@@ -1,6 +1,6 @@
 # HTML — Learning Module
 
-**Status:** Not started  
+**Status:** In progress  
 **Subject order:** 01 — First subject in the roadmap  
 **Notes language:** English  
 **Interview questions:** [HTML QA](./qa/README.md)
@@ -26,8 +26,8 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 
 ## Topic progress
 
-- [ ] HTML introduction and role of HTML
-- [ ] Document structure and first HTML page
+- [x] HTML introduction and role of HTML
+- [x] Document structure and first HTML page
 - [ ] Tags, elements, attributes and nesting
 - [ ] Headings, paragraphs and text formatting
 - [ ] Links and navigation
