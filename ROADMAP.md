@@ -56,8 +56,8 @@
 ## Phase 2 — CSS
 
 - [x] CSS purpose, syntax, selectors, declarations, comments
-- [ ] Ways to add CSS; cascade, inheritance, specificity, source order
-- [ ] Colors, units, variables/custom properties, typography, web fonts
+- [x] Ways to add CSS; cascade, inheritance, specificity, source order
+- [x] Colors, units, variables/custom properties, typography, web fonts
 - [ ] Box model, box-sizing, width/height, margin, padding, border, outline
 - [ ] Display, visibility, overflow, positioning, z-index, stacking context
 - [ ] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
