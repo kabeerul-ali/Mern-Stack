@@ -6,7 +6,7 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 21
+- **Completed topics:** 22
 
 ## Completed topics
 
@@ -31,6 +31,7 @@ This file records only topics that have been taught, understood, practised, and 
 - CSS Lesson 03 — colors, units, variables and typography
 - CSS Lesson 04 — box model and sizing
 - CSS Lesson 05 — display, overflow and positioning
+- CSS Lesson 06 — Flexbox
 
 ## Completion checklist for each topic
 
