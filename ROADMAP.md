@@ -60,7 +60,7 @@
 - [x] Colors, units, variables/custom properties, typography, web fonts
 - [x] Box model, box-sizing, width/height, margin, padding, border, outline
 - [x] Display, visibility, overflow, positioning, z-index, stacking context
-- [ ] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
+- [x] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
 - [ ] Grid: tracks, fractions, repeat, minmax, areas, auto placement
 - [ ] Responsive design: viewport, media queries, mobile-first, fluid sizing
 - [ ] Pseudo-classes, pseudo-elements, attribute selectors, combinators
