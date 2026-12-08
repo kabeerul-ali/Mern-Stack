@@ -33,7 +33,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Links and navigation
 - [x] Images and responsive image basics
 - [x] Lists
-- [ ] Tables
+- [x] Tables
 - [ ] Forms and input types
 - [ ] Form validation and advanced controls
 - [ ] Semantic HTML
