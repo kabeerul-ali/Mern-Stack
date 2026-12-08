@@ -29,36 +29,36 @@
 
 ## Phase 1 — HTML
 
-- [ ] What HTML is; HTML vs CSS vs JavaScript
-- [ ] HTML document structure: doctype, html, head, body
-- [ ] Elements, tags, attributes, nesting, void elements
-- [ ] Headings, paragraphs, line breaks, horizontal rules
-- [ ] Text semantics: strong, em, mark, small, code, pre, blockquote, q, abbr, time
-- [ ] Links: absolute/relative URLs, fragments, target, download, mailto, tel
-- [ ] Images: src, alt, width/height, responsive images, picture, figure/figcaption
-- [ ] Lists: ordered, unordered, description, nested lists
-- [ ] Tables: caption, thead, tbody, tfoot, tr, th, td, scope, colspan, rowspan
-- [ ] Forms: form, label, input types, name, value, placeholder, required
-- [ ] Form controls: textarea, select, option, button, fieldset, legend, datalist
-- [ ] Native validation: required, min/max, minlength/maxlength, pattern, type
-- [ ] Semantic layout: header, nav, main, section, article, aside, footer
-- [ ] Audio, video, source, track, iframe, embed considerations
-- [ ] Metadata: title, description, viewport, charset, favicon, canonical basics
-- [ ] Script loading: defer, async, module; link rel stylesheet
-- [ ] Global attributes: id, class, style, hidden, title, data-*
-- [ ] Accessibility: landmarks, labels, alt text, heading order, keyboard basics
-- [ ] SEO-friendly HTML and structured content basics
-- [ ] HTML validation, browser rendering, debugging
-- [ ] Mini project and HTML interview revision
+- [x] What HTML is; HTML vs CSS vs JavaScript
+- [x] HTML document structure: doctype, html, head, body
+- [x] Elements, tags, attributes, nesting, void elements
+- [x] Headings, paragraphs, line breaks, horizontal rules
+- [x] Text semantics: strong, em, mark, small, code, pre, blockquote, q, abbr, time
+- [x] Links: absolute/relative URLs, fragments, target, download, mailto, tel
+- [x] Images: src, alt, width/height, responsive images, picture, figure/figcaption
+- [x] Lists: ordered, unordered, description, nested lists
+- [x] Tables: caption, thead, tbody, tfoot, tr, th, td, scope, colspan, rowspan
+- [x] Forms: form, label, input types, name, value, placeholder, required
+- [x] Form controls: textarea, select, option, button, fieldset, legend, datalist
+- [x] Native validation: required, min/max, minlength/maxlength, pattern, type
+- [x] Semantic layout: header, nav, main, section, article, aside, footer
+- [x] Audio, video, source, track, iframe, embed considerations
+- [x] Metadata: title, description, viewport, charset, favicon, canonical basics
+- [x] Script loading: defer, async, module; link rel stylesheet
+- [x] Global attributes: id, class, style, hidden, title, data-*
+- [x] Accessibility: landmarks, labels, alt text, heading order, keyboard basics
+- [x] SEO-friendly HTML and structured content basics
+- [x] HTML validation, browser rendering, debugging
+- [x] Mini project and HTML interview revision
 
-**Project:** Semantic, accessible multi-page portfolio with a contact form.
+**Project:** Semantic, accessible multi-page portfolio with a contact form. — Completed
 
 ## Phase 2 — CSS
 
-- [ ] CSS purpose, syntax, selectors, declarations, comments
-- [ ] Ways to add CSS; cascade, inheritance, specificity, source order
-- [ ] Colors, units, variables/custom properties, typography, web fonts
-- [ ] Box model, box-sizing, width/height, margin, padding, border, outline
+- [x] CSS purpose, syntax, selectors, declarations, comments
+- [x] Ways to add CSS; cascade, inheritance, specificity, source order
+- [x] Colors, units, variables/custom properties, typography, web fonts
+- [x] Box model, box-sizing, width/height, margin, padding, border, outline
 - [ ] Display, visibility, overflow, positioning, z-index, stacking context
 - [ ] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
 - [ ] Grid: tracks, fractions, repeat, minmax, areas, auto placement

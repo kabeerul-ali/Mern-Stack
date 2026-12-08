@@ -15,7 +15,7 @@ A step-by-step learning repository covering HTML, CSS, JavaScript, React, Node.j
 
 1. Read [the complete roadmap](./ROADMAP.md).
 2. Check [completed topics](./ROADMAP-COMPLETED.md).
-3. Current subject: [HTML](./HTML/README.md).
+3. Current subject: [CSS](./CSS/README.md).
 
 ## Repository structure
 
@@ -24,10 +24,15 @@ Mern-Stack/
 ├── README.md
 ├── ROADMAP.md
 ├── ROADMAP-COMPLETED.md
-└── HTML/
+├── HTML/
     ├── README.md
     └── qa/
         └── README.md
+└── CSS/
+    ├── README.md
+    ├── 01-introduction-selectors.md
+    └── qa/
+        └── 01-introduction-selectors.md
 ```
 
 More subject folders will be created when we begin those subjects. This keeps the repository organised and avoids creating empty folders for subjects we have not started.

@@ -1,6 +1,6 @@
 # HTML — Learning Module
 
-**Status:** In progress  
+**Status:** Completed  
 **Subject order:** 01 — First subject in the roadmap  
 **Notes language:** English  
 **Interview questions:** [HTML QA](./qa/README.md)
@@ -41,6 +41,6 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Metadata, title, SEO and scripts
 - [x] Accessibility and HTML best practices
 - [x] HTML practice project
-- [ ] HTML interview revision
+- [x] HTML interview revision
 
 > Progress is updated only after the corresponding lesson and practice are completed.

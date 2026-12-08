@@ -1,0 +1,32 @@
+# CSS — Learning Module
+
+**Status:** In progress  
+**Subject order:** 02  
+**Notes language:** English
+
+## Progress
+
+- [x] CSS purpose, syntax, selectors, declarations and comments
+- [x] Cascade, inheritance, specificity and source order
+- [x] Colors, units, variables/custom properties and typography
+- [x] Box model, box-sizing, width/height, margin, padding, border, outline
+- [ ] Display, overflow, positioning and stacking context
+- [ ] Flexbox
+- [ ] Grid
+- [ ] Responsive design and media queries
+- [ ] Pseudo-classes, pseudo-elements, attribute selectors and combinators
+- [ ] Backgrounds, gradients, shadows and borders
+- [ ] Transforms, transitions and animations
+- [ ] Images and aspect ratio
+- [ ] Forms and tables styling; focus states
+- [ ] CSS architecture and maintainability
+- [ ] DevTools and CSS debugging
+
+## Lessons
+
+- [Lesson 01 — Introduction, Syntax and Selectors](./01-introduction-selectors.md)
+- [Lesson 02 — Cascade, Inheritance and Specificity](./02-cascade-inheritance-specificity.md)
+- [Lesson 03 — Colors, Units, Variables and Typography](./03-colors-units-variables-typography.md)
+- [Lesson 04 — Box Model and Sizing](./04-box-model-sizing.md)
+
+Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
