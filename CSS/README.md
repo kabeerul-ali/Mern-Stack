@@ -9,7 +9,7 @@
 - [x] CSS purpose, syntax, selectors, declarations and comments
 - [x] Cascade, inheritance, specificity and source order
 - [x] Colors, units, variables/custom properties and typography
-- [ ] Box model, box-sizing, width/height, margin, padding, border, outline
+- [x] Box model, box-sizing, width/height, margin, padding, border, outline
 - [ ] Display, overflow, positioning and stacking context
 - [ ] Flexbox
 - [ ] Grid
@@ -27,5 +27,6 @@
 - [Lesson 01 — Introduction, Syntax and Selectors](./01-introduction-selectors.md)
 - [Lesson 02 — Cascade, Inheritance and Specificity](./02-cascade-inheritance-specificity.md)
 - [Lesson 03 — Colors, Units, Variables and Typography](./03-colors-units-variables-typography.md)
+- [Lesson 04 — Box Model and Sizing](./04-box-model-sizing.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
