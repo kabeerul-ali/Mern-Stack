@@ -30,7 +30,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Document structure and first HTML page
 - [x] Tags, elements, attributes and nesting
 - [x] Headings, paragraphs and text formatting
-- [ ] Links and navigation
+- [x] Links and navigation
 - [ ] Images and responsive image basics
 - [ ] Lists
 - [ ] Tables
