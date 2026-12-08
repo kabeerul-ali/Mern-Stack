@@ -27,6 +27,7 @@ This file records only topics that have been taught, understood, practised, and 
 - HTML practice project — Developer Portfolio
 - HTML interview revision and final review
 - CSS Lesson 01 — introduction, syntax, selectors and comments
+- CSS Lesson 01 — introduction, syntax, selectors and comments
 
 ## Completion checklist for each topic
 
