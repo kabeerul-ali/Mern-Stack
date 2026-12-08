@@ -28,7 +28,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 
 - [x] HTML introduction and role of HTML
 - [x] Document structure and first HTML page
-- [ ] Tags, elements, attributes and nesting
+- [x] Tags, elements, attributes and nesting
 - [ ] Headings, paragraphs and text formatting
 - [ ] Links and navigation
 - [ ] Images and responsive image basics
