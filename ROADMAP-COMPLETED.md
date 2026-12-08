@@ -6,7 +6,7 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** HTML
 - **Current status:** In progress
-- **Completed topics:** 8
+- **Completed topics:** 9
 
 ## Completed topics
 
@@ -18,6 +18,7 @@ This file records only topics that have been taught, understood, practised, and 
 - HTML images and responsive image basics
 - HTML lists
 - HTML tables
+- HTML forms and input types
 
 ## Completion checklist for each topic
 
