@@ -2,17 +2,15 @@
 
 **Status:** In progress  
 **Subject order:** 02  
-**Notes language:** English  
-**Interview questions:** [CSS QA](./qa/01-introduction-selectors.md)
+**Notes language:** English
 
 ## Progress
 
 - [x] CSS purpose, syntax, selectors, declarations and comments
 - [x] Cascade, inheritance, specificity and source order
-- [ ] Ways to add CSS; cascade, inheritance, specificity and source order
-- [ ] Colors, units, variables and typography
-- [ ] Box model and sizing
-- [ ] Display, overflow and positioning
+- [x] Colors, units, variables/custom properties and typography
+- [ ] Box model, box-sizing, width/height, margin, padding, border, outline
+- [ ] Display, overflow, positioning and stacking context
 - [ ] Flexbox
 - [ ] Grid
 - [ ] Responsive design and media queries
@@ -23,5 +21,11 @@
 - [ ] Forms and tables styling; focus states
 - [ ] CSS architecture and maintainability
 - [ ] DevTools and CSS debugging
+
+## Lessons
+
+- [Lesson 01 — Introduction, Syntax and Selectors](./01-introduction-selectors.md)
+- [Lesson 02 — Cascade, Inheritance and Specificity](./02-cascade-inheritance-specificity.md)
+- [Lesson 03 — Colors, Units, Variables and Typography](./03-colors-units-variables-typography.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
