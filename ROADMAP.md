@@ -55,7 +55,7 @@
 
 ## Phase 2 — CSS
 
-- [ ] CSS purpose, syntax, selectors, declarations, comments
+- [x] CSS purpose, syntax, selectors, declarations, comments
 - [ ] Ways to add CSS; cascade, inheritance, specificity, source order
 - [ ] Colors, units, variables/custom properties, typography, web fonts
 - [ ] Box model, box-sizing, width/height, margin, padding, border, outline
