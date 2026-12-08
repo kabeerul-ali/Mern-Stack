@@ -8,6 +8,7 @@
 ## Progress
 
 - [x] CSS purpose, syntax, selectors, declarations and comments
+- [x] Cascade, inheritance, specificity and source order
 - [ ] Ways to add CSS; cascade, inheritance, specificity and source order
 - [ ] Colors, units, variables and typography
 - [ ] Box model and sizing
