@@ -40,7 +40,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Audio, video and iframe
 - [x] Metadata, title, SEO and scripts
 - [x] Accessibility and HTML best practices
-- [ ] HTML practice project
+- [x] HTML practice project
 - [ ] HTML interview revision
 
 > Progress is updated only after the corresponding lesson and practice are completed.
