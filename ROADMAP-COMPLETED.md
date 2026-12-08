@@ -6,7 +6,7 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** HTML
 - **Current status:** In progress
-- **Completed topics:** 13
+- **Completed topics:** 14
 
 ## Completed topics
 
@@ -23,6 +23,7 @@ This file records only topics that have been taught, understood, practised, and 
 - HTML semantic elements and page structure
 - HTML audio, video and iframe
 - HTML metadata, title, SEO and scripts
+- HTML accessibility and best practices
 
 ## Completion checklist for each topic
 
