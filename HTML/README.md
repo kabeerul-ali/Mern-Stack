@@ -34,7 +34,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Images and responsive image basics
 - [x] Lists
 - [x] Tables
-- [ ] Forms and input types
+- [x] Forms and input types
 - [ ] Form validation and advanced controls
 - [ ] Semantic HTML
 - [ ] Audio, video and iframe
