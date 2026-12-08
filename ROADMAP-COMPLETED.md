@@ -6,12 +6,13 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** HTML
 - **Current status:** In progress
-- **Completed topics:** 2
+- **Completed topics:** 3
 
 ## Completed topics
 
 - HTML introduction and role of HTML
 - HTML document structure and first HTML page
+- HTML tags, elements, attributes and nesting
 
 ## Completion checklist for each topic
 
