@@ -6,7 +6,7 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 16
+- **Completed topics:** 17
 
 ## Completed topics
 
@@ -26,6 +26,7 @@ This file records only topics that have been taught, understood, practised, and 
 - HTML accessibility and best practices
 - HTML practice project — Developer Portfolio
 - HTML interview revision and final review
+- CSS Lesson 01 — introduction, syntax, selectors and comments
 
 ## Completion checklist for each topic
 
