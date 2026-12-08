@@ -11,7 +11,7 @@
 - [x] Colors, units, variables/custom properties and typography
 - [x] Box model, box-sizing, width/height, margin, padding, border, outline
 - [x] Display, overflow, positioning and stacking context
-- [ ] Flexbox
+- [x] Flexbox: axes, alignment, wrapping, sizing, gap and common layouts
 - [ ] Grid
 - [ ] Responsive design and media queries
 - [ ] Pseudo-classes, pseudo-elements, attribute selectors and combinators
@@ -29,5 +29,6 @@
 - [Lesson 03 — Colors, Units, Variables and Typography](./03-colors-units-variables-typography.md)
 - [Lesson 04 — Box Model and Sizing](./04-box-model-sizing.md)
 - [Lesson 05 — Display, Overflow and Positioning](./05-display-overflow-positioning.md)
+- [Lesson 06 — Flexbox](./06-flexbox.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
