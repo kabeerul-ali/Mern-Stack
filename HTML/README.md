@@ -32,7 +32,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Headings, paragraphs and text formatting
 - [x] Links and navigation
 - [x] Images and responsive image basics
-- [ ] Lists
+- [x] Lists
 - [ ] Tables
 - [ ] Forms and input types
 - [ ] Form validation and advanced controls
