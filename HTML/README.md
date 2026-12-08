@@ -31,7 +31,7 @@ Follow the HTML section in the [main roadmap](../ROADMAP.md). It covers document
 - [x] Tags, elements, attributes and nesting
 - [x] Headings, paragraphs and text formatting
 - [x] Links and navigation
-- [ ] Images and responsive image basics
+- [x] Images and responsive image basics
 - [ ] Lists
 - [ ] Tables
 - [ ] Forms and input types
