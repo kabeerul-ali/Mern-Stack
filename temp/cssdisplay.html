@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display Property Complete Guide</title>
+
+    <style>
+        /* ===============================
+           BASIC STYLING
+        =============================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background: #101323;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            color: #f5c96a;
+        }
+
+        h2 {
+            color: #a78bfa;
+        }
+
+        section {
+            background: #1b2035;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 12px;
+            max-width: 1000px;
+        }
+
+        .demo {
+            background: #080912;
+            padding: 15px;
+            border: 1px dashed #777;
+            margin: 15px 0;
+        }
+
+        .box {
+            background: #7856d8;
+            color: white;
+            padding: 12px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        code {
+            color: #70e1ff;
+        }
+
+        /* ===============================
+           1. DISPLAY: BLOCK
+
+           Starts on a new line.
+           Takes available width by default.
+           Width and height can be applied.
+        =============================== */
+
+        .block {
+            display: block;
+        }
+
+        /* ===============================
+           2. DISPLAY: INLINE
+
+           Does not start a new line.
+           Width and height generally
+           do not apply to inline boxes.
+        =============================== */
+
+        .inline {
+            display: inline;
+        }
+
+        /* ===============================
+           3. DISPLAY: INLINE-BLOCK
+
+           Stays inline but supports
+           width and height.
+        =============================== */
+
+        .inline-block {
+            display: inline-block;
+            width: 150px;
+            height: 60px;
+        }
+
+        /* ===============================
+           4. DISPLAY: NONE
+
+           Element is removed from layout.
+           It occupies no space.
+        =============================== */
+
+        .none {
+            display: none;
+        }
+
+        /* ===============================
+           5. DISPLAY: FLEX
+
+           Creates a flex container.
+           Direct children become flex items.
+        =============================== */
+
+        .flex {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        /* ===============================
+           6. DISPLAY: INLINE-FLEX
+
+           Flex container that participates
+           in inline layout.
+        =============================== */
+
+        .inline-flex {
+            display: inline-flex;
+            gap: 10px;
+        }
+
+        /* ===============================
+           7. DISPLAY: GRID
+
+           Creates a grid container.
+        =============================== */
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        /* ===============================
+           8. DISPLAY: INLINE-GRID
+        =============================== */
+
+        .inline-grid {
+            display: inline-grid;
+            grid-template-columns: repeat(2, 100px);
+            gap: 10px;
+        }
+
+        /* ===============================
+           9. DISPLAY: TABLE
+        =============================== */
+
+        .table {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .table-row {
+            display: table-row;
+        }
+
+        .table-cell {
+            display: table-cell;
+            border: 1px solid white;
+            padding: 10px;
+        }
+
+        .table-caption {
+            display: table-caption;
+            caption-side: top;
+        }
+
+        .table-column {
+            display: table-column;
+        }
+
+        .table-column-group {
+            display: table-column-group;
+        }
+
+        .table-header-group {
+            display: table-header-group;
+        }
+
+        .table-footer-group {
+            display: table-footer-group;
+        }
+
+        .table-row-group {
+            display: table-row-group;
+        }
+
+        /* ===============================
+           10. DISPLAY: LIST-ITEM
+
+           Behaves like a list item,
+           usually showing a marker.
+        =============================== */
+
+        .list-item {
+            display: list-item;
+            list-style-type: square;
+            margin-left: 30px;
+        }
+
+        /* ===============================
+           11. DISPLAY: FLOW-ROOT
+
+           Creates a block container
+           with its own formatting context.
+        =============================== */
+
+        .flow-root {
+            display: flow-root;
+            border: 2px solid orange;
+        }
+
+        /* ===============================
+           12. DISPLAY: CONTENTS
+
+           Element's own box disappears.
+           Its children participate in
+           surrounding layout.
+        =============================== */
+
+        .contents {
+            display: contents;
+        }
+
+        /* ===============================
+           13. DISPLAY: RUN-IN
+
+           Limited / inconsistent support.
+           Avoid relying on it.
+        =============================== */
+
+        .run-in {
+            display: run-in;
+        }
+
+        /* ===============================
+           14. RUBY DISPLAY VALUES
+        =============================== */
+
+        .ruby {
+            display: ruby;
+        }
+
+        .ruby-base {
+            display: ruby-base;
+        }
+
+        .ruby-text {
+            display: ruby-text;
+        }
+
+        .ruby-base-container {
+            display: ruby-base-container;
+        }
+
+        .ruby-text-container {
+            display: ruby-text-container;
+        }
+
+        /* ===============================
+           GLOBAL VALUES
+        =============================== */
+
+        .inherit {
+            display: inherit;
+        }
+
+        .initial {
+            display: initial;
+        }
+
+        .unset {
+            display: unset;
+        }
+
+        .revert {
+            display: revert;
+        }
+
+        .revert-layer {
+            display: revert-layer;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>CSS Display Property</h1>
+<p style="text-align:center">
+    Complete Guide with Examples
+</p>
+
+<section>
+    <h2>1. display: block</h2>
+    <p>Block element starts on a new line and occupies available width.</p>
+
+    <div class="demo">
+        <span class="box block">Block 1</span>
+        <span class="box block">Block 2</span>
+        <span class="box block">Block 3</span>
+    </div>
+
+    <code>display: block;</code>
+</section>
+
+<section>
+    <h2>2. display: inline</h2>
+    <p>Inline elements stay in the same line and take required width.</p>
+
+    <div class="demo">
+        <span class="box inline">Inline 1</span>
+        <span class="box inline">Inline 2</span>
+        <span class="box inline">Inline 3</span>
+    </div>
+
+    <code>display: inline;</code>
+</section>
+
+<section>
+    <h2>3. display: inline-block</h2>
+    <p>Inline placement with width and height support.</p>
+
+    <div class="demo">
+        <div class="box inline-block">Box 1</div>
+        <div class="box inline-block">Box 2</div>
+        <div class="box inline-block">Box 3</div>
+    </div>
+
+    <code>display: inline-block;</code>
+</section>
+
+<section>
+    <h2>4. display: none</h2>
+    <p>Completely hides an element and removes its layout space.</p>
+
+    <div class="demo">
+        <div class="box">Visible</div>
+        <div class="box none">Hidden</div>
+        <div class="box">Visible after hidden element</div>
+    </div>
+
+    <code>display: none;</code>
+</section>
+
+<section>
+    <h2>5. display: flex</h2>
+    <p>Arranges children using flexible layout.</p>
+
+    <div class="demo flex">
+        <div class="box">Flex 1</div>
+        <div class="box">Flex 2</div>
+        <div class="box">Flex 3</div>
+    </div>
+
+    <code>display: flex;</code>
+</section>
+
+<section>
+    <h2>6. display: inline-flex</h2>
+    <p>Flex container that behaves inline with surrounding content.</p>
+
+    <div class="demo">
+        Text before
+        <div class="box inline-flex">
+            <span class="box">A</span>
+            <span class="box">B</span>
+        </div>
+        Text after
+    </div>
+
+    <code>display: inline-flex;</code>
+</section>
+
+<section>
+    <h2>7. display: grid</h2>
+    <p>Creates rows and columns for two-dimensional layouts.</p>
+
+    <div class="demo grid">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+
+    <code>display: grid;</code>
+</section>
+
+<section>
+    <h2>8. display: inline-grid</h2>
+    <p>Grid container participating in inline layout.</p>
+
+    <div class="demo">
+        Before
+        <div class="box inline-grid">
+            <div class="box">A</div>
+            <div class="box">B</div>
+            <div class="box">C</div>
+            <div class="box">D</div>
+        </div>
+        After
+    </div>
+
+    <code>display: inline-grid;</code>
+</section>
+
+<section>
+    <h2>9. display: table</h2>
+    <p>Creates table-like layout without HTML table elements.</p>
+
+    <div class="demo table">
+        <div class="table-row">
+            <div class="table-cell">Name</div>
+            <div class="table-cell">Age</div>
+        </div>
+        <div class="table-row">
+            <div class="table-cell">Kabeer</div>
+            <div class="table-cell">21</div>
+        </div>
+    </div>
+
+    <code>display: table;</code>
+</section>
+
+<section>
+    <h2>10. display: table-cell</h2>
+    <p>Behaves like a table cell.</p>
+
+    <div class="demo">
+        <div class="table-cell">Cell 1</div>
+        <div class="table-cell">Cell 2</div>
+    </div>
+
+    <code>display: table-cell;</code>
+</section>
+
+<section>
+    <h2>11. display: table-row</h2>
+    <p>Behaves like a table row.</p>
+
+    <div class="demo">
+        <div class="table-row">
+            <div class="table-cell">Row 1 Cell 1</div>
+            <div class="table-cell">Row 1 Cell 2</div>
+        </div>
+    </div>
+
+    <code>display: table-row;</code>
+</section>
+
+<section>
+    <h2>12. display: list-item</h2>
+    <p>Creates a list item box with a marker.</p>
+
+    <div class="demo">
+        <div class="list-item">First Item</div>
+        <div class="list-item">Second Item</div>
+        <div class="list-item">Third Item</div>
+    </div>
+
+    <code>display: list-item;</code>
+</section>
+
+<section>
+    <h2>13. display: flow-root</h2>
+    <p>Creates a block formatting context and contains floats.</p>
+
+    <div class="demo flow-root">
+        <div style="float:left" class="box">Floating element</div>
+        <p>This container contains the float.</p>
+    </div>
+
+    <code>display: flow-root;</code>
+</section>
+
+<section>
+    <h2>14. display: contents</h2>
+    <p>The wrapper box disappears but its children remain.</p>
+
+    <div class="demo">
+        <div class="contents">
+            <span class="box">Child 1</span>
+            <span class="box">Child 2</span>
+        </div>
+    </div>
+
+    <code>display: contents;</code>
+</section>
+
+<section>
+    <h2>15. display: run-in</h2>
+    <p>Historical/limited-support value. Browser behavior is not reliable.</p>
+
+    <div class="demo">
+        <div class="box run-in">Run-in element</div>
+        <p>Following content.</p>
+    </div>
+
+    <code>display: run-in;</code>
+</section>
+
+<section>
+    <h2>16. display: ruby</h2>
+    <p>Used for ruby annotation layouts, commonly in East Asian typography.</p>
+
+    <div class="demo">
+        <ruby>
+            漢 <rt>かん</rt>
+            字 <rt>じ</rt>
+        </ruby>
+    </div>
+
+    <code>display: ruby;</code>
+</section>
+
+<section>
+    <h2>17. Global display values</h2>
+
+    <p><b>inherit:</b> Gets display value from parent.</p>
+    <p><b>initial:</b> Resets to property's initial value (inline).</p>
+    <p><b>unset:</b> Acts as inherit for inherited properties,
+       initial otherwise. Display is not inherited.</p>
+    <p><b>revert:</b> Reverts to browser/user stylesheet behavior.</p>
+    <p><b>revert-layer:</b> Reverts the current cascade layer's value.</p>
+
+    <code>
+        display: inherit;<br>
+        display: initial;<br>
+        display: unset;<br>
+        display: revert;<br>
+        display: revert-layer;
+    </code>
+</section>
+
+<section>
+    <h2>Quick Revision</h2>
+
+    <ul>
+        <li><b>block:</b> New line, available width</li>
+        <li><b>inline:</b> Same line, content width</li>
+        <li><b>inline-block:</b> Same line + dimensions</li>
+        <li><b>none:</b> Hide and remove layout space</li>
+        <li><b>flex:</b> One-dimensional layouts</li>
+        <li><b>grid:</b> Rows and columns</li>
+        <li><b>contents:</b> Wrapper box removed</li>
+        <li><b>flow-root:</b> Independent block formatting context</li>
+    </ul>
+</section>
+
+</body>
+</html>
