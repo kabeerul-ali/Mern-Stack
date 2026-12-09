@@ -7,3 +7,5 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 - [Lesson 03 — Data Types](./03-data-types.md)
 - [Lesson 04 — Operators](./04-operators.md)
 - [Lesson 05 — Strings and Template Literals](./05-strings.md)
+
+- [Lesson 06 — Numbers and Math](./06-numbers.md)
