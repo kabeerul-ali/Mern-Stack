@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 28
+- **Completed topics:** 29
 
 ## Completed topics
 
@@ -38,6 +38,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - CSS Lesson 10 — Backgrounds, Gradients, Shadows and Borders
 - CSS Lesson 11 — Transforms, Transitions and Animations
 - CSS Lesson 12 — Images, Object-Fit, Aspect-Ratio, Clipping and Filters
+- CSS Lesson 13 — Forms, Tables and Accessible Focus States
 
 ## Completion checklist for each topic
 
