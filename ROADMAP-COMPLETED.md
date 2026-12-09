@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 41
+- **Completed topics:** 42
 
 ## Completed topics
 
@@ -52,6 +52,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 08 — Loops
 - JavaScript Lesson 09 — Functions
 - JavaScript Lesson 10 — Arrays and Array Methods
+- JavaScript Lesson 11 — Objects and Destructuring
 
 ## Completion checklist for each topic
 
