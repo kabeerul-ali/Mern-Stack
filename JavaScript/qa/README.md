@@ -10,3 +10,4 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 
 - [Lesson 06 — Numbers and Math](./06-numbers.md)
 - [Lesson 07 — Conditions and Decision Making](./07-conditions.md)
+- [Lesson 08 — Loops](./08-loops.md)
