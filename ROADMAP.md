@@ -80,7 +80,7 @@
 - [x] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
 - [x] Strings and template literals
 - [x] Numbers, Math, BigInt basics
-- [ ] Conditions: if/else, switch, ternary
+- [x] Conditions: if/else, switch, ternary
 - [ ] Loops: for, while, do-while, for...of, for...in
 - [ ] Functions: declarations, expressions, arrows, parameters, return
 - [ ] Default, rest, spread, callback functions
