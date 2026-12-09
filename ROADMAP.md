@@ -70,7 +70,7 @@
 - [x] CSS architecture, naming, reusable components, maintainability
 - [x] CSS debugging and browser DevTools
 
-**Project:** Responsive landing page and dashboard UI without a CSS framework.
+**Project:** [Responsive landing page and dashboard UI](./CSS/projects/responsive-saas-landing-dashboard/README.md) without a CSS framework — Completed.
 
 ## Phase 3 — JavaScript Fundamentals
 
