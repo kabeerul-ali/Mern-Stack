@@ -1,12 +1,12 @@
 # Completed Roadmap
 
-This file records only topics that have been taught, understood, practised, and reviewed.
+This file records lessons that have been taught and whose practice/revision the learner has acknowledged as complete.
 
 ## Progress
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 24
+- **Completed topics:** 25
 
 ## Completed topics
 
@@ -34,6 +34,7 @@ This file records only topics that have been taught, understood, practised, and 
 - CSS Lesson 06 — Flexbox
 - CSS Lesson 07 — Grid
 - CSS Lesson 08 — Responsive Design and Media Queries
+- CSS Lesson 09 — Pseudo-Classes, Pseudo-Elements and Advanced Selectors
 
 ## Completion checklist for each topic
 
@@ -45,4 +46,4 @@ This file records only topics that have been taught, understood, practised, and 
 - [ ] Interview QA answered
 - [ ] Revision passed
 
-> A topic is added to the completed list only after the learner has completed the checklist. See [ROADMAP.md](./ROADMAP.md) for the full syllabus.
+> See [ROADMAP.md](./ROADMAP.md) for the full syllabus.
