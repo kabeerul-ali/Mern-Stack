@@ -12,7 +12,7 @@
 - [x] Strings and template literals
 - [x] Numbers, Math, BigInt basics
 - [x] Conditions and branching
-- [ ] Loops
+- [x] Loops
 - [ ] Functions and parameters
 - [ ] Arrays and array methods
 - [ ] Objects and destructuring
@@ -34,6 +34,7 @@
 - [Lesson 05 — Strings and Template Literals](./05-strings-template-literals.md)
 - [Lesson 06 — Numbers, Math Object and Number Conversion](./06-numbers-math-conversion.md)
 - [Lesson 07 — Conditions and Decision Making](./07-conditions-decision-making.md)
+- [Lesson 08 — Loops](./08-loops.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -43,5 +44,6 @@
 - [QA 05 — Strings](./qa/05-strings.md)
 - [QA 06 — Numbers](./qa/06-numbers.md)
 - [QA 07 — Conditions](./qa/07-conditions.md)
+- [QA 08 — Loops](./qa/08-loops.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
