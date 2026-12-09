@@ -61,7 +61,7 @@
 - [x] Display, visibility, overflow, positioning, z-index, stacking context
 - [x] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
 - [x] Grid: tracks, fractions, repeat, minmax, areas, auto placement
-- [ ] Responsive design: viewport, media queries, mobile-first, fluid sizing
+- [x] Responsive design: viewport, media queries, mobile-first, fluid sizing
 - [ ] Pseudo-classes, pseudo-elements, attribute selectors, combinators
 - [ ] Backgrounds, gradients, shadows, borders, radius, filters
 - [ ] Transforms, transitions, keyframes, animations, reduced motion
