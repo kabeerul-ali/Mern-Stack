@@ -16,8 +16,8 @@
 - [x] Responsive design and media queries
 - [x] Pseudo-classes, pseudo-elements, attribute selectors and combinators
 - [x] Backgrounds, gradients, shadows and borders
-- [ ] Transforms, transitions and animations
-- [ ] Images and aspect ratio
+- [x] Transforms, transitions and animations
+- [ ] Images, object-fit, aspect-ratio, clipping and filters
 - [ ] Forms and tables styling; focus states
 - [ ] CSS architecture and maintainability
 - [ ] DevTools and CSS debugging
@@ -34,5 +34,6 @@
 - [Lesson 08 — Responsive Design and Media Queries](./08-responsive-design.md)
 - [Lesson 09 — Pseudo-Classes, Pseudo-Elements and Advanced Selectors](./09-pseudo-classes-elements-selectors.md)
 - [Lesson 10 — Backgrounds, Gradients, Shadows and Borders](./10-backgrounds-gradients-shadows-borders.md)
+- [Lesson 11 — Transforms, Transitions and Animations](./11-transforms-transitions-animations.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
