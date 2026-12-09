@@ -3,3 +3,7 @@
 Lesson-wise interview questions, answers and revision keys are stored here.
 
 - [Lesson 01 — Runtime and Execution](./01-runtime-execution.md)
+- [Lesson 02 — Variables, Scope, Hoisting and TDZ](./02-variables-scope-hoisting-tdz.md)
+- [Lesson 03 — Data Types](./03-data-types.md)
+- [Lesson 04 — Operators](./04-operators.md)
+- [Lesson 05 — Strings and Template Literals](./05-strings.md)
