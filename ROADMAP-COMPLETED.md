@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 30
+- **Completed topics:** 31
 
 ## Completed topics
 
@@ -40,6 +40,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - CSS Lesson 12 — Images, Object-Fit, Aspect-Ratio, Clipping and Filters
 - CSS Lesson 13 — Forms, Tables and Accessible Focus States
 - CSS Lesson 14 — CSS Architecture, Naming and Maintainability
+- CSS Lesson 15 — Chrome DevTools, Debugging and Responsive Testing
 
 ## Completion checklist for each topic
 
