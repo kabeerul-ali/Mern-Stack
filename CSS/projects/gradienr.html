@@ -1,0 +1,1003 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gradients Complete Guide</title>
+
+    <style>
+        /* =====================================
+           GLOBAL CSS
+        ===================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #10131f;
+            color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #b7bfd5;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin: 35px 0 20px;
+            color: #8ee7ff;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1b2030;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #30384d;
+        }
+
+        .box {
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        code {
+            display: block;
+            background: #080b12;
+            color: #9df3d5;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+            line-height: 1.6;
+        }
+
+        p {
+            color: #c5ccdc;
+            line-height: 1.6;
+        }
+
+        /* =====================================
+           1. LINEAR GRADIENT
+        ===================================== */
+
+        .linear-1 {
+            background: linear-gradient(red, blue);
+        }
+
+        .linear-2 {
+            background: linear-gradient(to right, red, blue);
+        }
+
+        .linear-3 {
+            background: linear-gradient(to left, orange, purple);
+        }
+
+        .linear-4 {
+            background: linear-gradient(to top, green, yellow);
+        }
+
+        .linear-5 {
+            background: linear-gradient(to bottom right, red, yellow);
+        }
+
+        .linear-6 {
+            background: linear-gradient(to top left, blue, pink);
+        }
+
+        .linear-7 {
+            background: linear-gradient(45deg, red, blue);
+        }
+
+        .linear-8 {
+            background: linear-gradient(90deg, red, blue);
+        }
+
+        .linear-9 {
+            background: linear-gradient(180deg, purple, orange);
+        }
+
+        .linear-10 {
+            background: linear-gradient(270deg, cyan, blue);
+        }
+
+        /* =====================================
+           2. MULTIPLE COLOR STOPS
+        ===================================== */
+
+        .multi-1 {
+            background: linear-gradient(red, yellow, green);
+        }
+
+        .multi-2 {
+            background: linear-gradient(
+                to right,
+                red,
+                orange,
+                yellow,
+                green,
+                blue,
+                indigo,
+                violet
+            );
+        }
+
+        .multi-3 {
+            background: linear-gradient(
+                45deg,
+                #ff0000,
+                #ff9900,
+                #ffff00,
+                #00ff00,
+                #0000ff
+            );
+        }
+
+        /* =====================================
+           3. COLOR STOP POSITIONS
+        ===================================== */
+
+        .stop-1 {
+            background: linear-gradient(
+                to right,
+                red 0%,
+                yellow 50%,
+                blue 100%
+            );
+        }
+
+        .stop-2 {
+            background: linear-gradient(
+                to right,
+                red 20%,
+                blue 80%
+            );
+        }
+
+        .stop-3 {
+            background: linear-gradient(
+                to right,
+                red 0%,
+                red 30%,
+                blue 70%,
+                blue 100%
+            );
+        }
+
+        .stop-4 {
+            background: linear-gradient(
+                90deg,
+                red 0px,
+                blue 200px
+            );
+        }
+
+        /* =====================================
+           4. RADIAL GRADIENT
+        ===================================== */
+
+        .radial-1 {
+            background: radial-gradient(red, blue);
+        }
+
+        .radial-2 {
+            background: radial-gradient(circle, red, blue);
+        }
+
+        .radial-3 {
+            background: radial-gradient(ellipse, yellow, purple);
+        }
+
+        .radial-4 {
+            background: radial-gradient(circle at top, white, blue);
+        }
+
+        .radial-5 {
+            background: radial-gradient(circle at bottom right, orange, red);
+        }
+
+        .radial-6 {
+            background: radial-gradient(circle at 20% 30%, white, purple, black);
+        }
+
+        .radial-7 {
+            background: radial-gradient(circle closest-side, yellow, red, black);
+        }
+
+        .radial-8 {
+            background: radial-gradient(circle farthest-corner, cyan, blue);
+        }
+
+        .radial-9 {
+            background: radial-gradient(100px 70px at center, yellow, red, blue);
+        }
+
+        /* =====================================
+           5. CONIC GRADIENT
+        ===================================== */
+
+        .conic-1 {
+            background: conic-gradient(red, yellow, green, blue, red);
+        }
+
+        .conic-2 {
+            background: conic-gradient(from 90deg, red, yellow, blue);
+        }
+
+        .conic-3 {
+            background: conic-gradient(
+                red 0deg,
+                yellow 120deg,
+                green 240deg,
+                red 360deg
+            );
+        }
+
+        .conic-4 {
+            background: conic-gradient(
+                from 45deg at center,
+                red,
+                yellow,
+                green,
+                blue,
+                red
+            );
+        }
+
+        .conic-5 {
+            background: conic-gradient(
+                red 0% 25%,
+                yellow 25% 50%,
+                green 50% 75%,
+                blue 75% 100%
+            );
+        }
+
+        /* =====================================
+           6. REPEATING LINEAR GRADIENT
+        ===================================== */
+
+        .repeat-linear-1 {
+            background: repeating-linear-gradient(
+                45deg,
+                red 0px,
+                red 10px,
+                white 10px,
+                white 20px
+            );
+        }
+
+        .repeat-linear-2 {
+            background: repeating-linear-gradient(
+                to right,
+                #111 0px,
+                #111 10px,
+                #eee 10px,
+                #eee 20px
+            );
+        }
+
+        .repeat-linear-3 {
+            background: repeating-linear-gradient(
+                90deg,
+                purple 0%,
+                purple 10%,
+                pink 10%,
+                pink 20%
+            );
+        }
+
+        /* =====================================
+           7. REPEATING RADIAL GRADIENT
+        ===================================== */
+
+        .repeat-radial-1 {
+            background: repeating-radial-gradient(
+                circle,
+                red 0px,
+                red 10px,
+                yellow 10px,
+                yellow 20px
+            );
+        }
+
+        .repeat-radial-2 {
+            background: repeating-radial-gradient(
+                circle at center,
+                black 0%,
+                black 5%,
+                white 5%,
+                white 10%
+            );
+        }
+
+        /* =====================================
+           8. REPEATING CONIC GRADIENT
+        ===================================== */
+
+        .repeat-conic-1 {
+            background: repeating-conic-gradient(
+                red 0deg 10deg,
+                yellow 10deg 20deg
+            );
+        }
+
+        .repeat-conic-2 {
+            background: repeating-conic-gradient(
+                from 45deg,
+                blue 0deg 15deg,
+                white 15deg 30deg
+            );
+        }
+
+        /* =====================================
+           9. TRANSPARENT GRADIENT
+        ===================================== */
+
+        .transparent-1 {
+            background: linear-gradient(
+                to right,
+                rgba(255, 0, 0, 1),
+                rgba(255, 0, 0, 0)
+            );
+        }
+
+        .transparent-2 {
+            background: linear-gradient(
+                to bottom,
+                #000000cc,
+                transparent
+            );
+        }
+
+        .transparent-3 {
+            background: linear-gradient(
+                45deg,
+                rgba(0, 0, 255, 0.8),
+                rgba(255, 0, 255, 0.2)
+            );
+        }
+
+        /* =====================================
+           10. MULTIPLE GRADIENT LAYERS
+        ===================================== */
+
+        .layer-1 {
+            background:
+                linear-gradient(
+                    45deg,
+                    rgba(255, 0, 0, 0.5),
+                    transparent
+                ),
+                linear-gradient(
+                    -45deg,
+                    blue,
+                    yellow
+                );
+        }
+
+        .layer-2 {
+            background:
+                radial-gradient(circle at top left, pink, transparent 50%),
+                radial-gradient(circle at bottom right, cyan, transparent 50%),
+                linear-gradient(135deg, #111827, #4c1d95);
+        }
+
+        .layer-3 {
+            background:
+                linear-gradient(90deg, transparent, #ffffff55, transparent),
+                linear-gradient(135deg, #7928ca, #ff0080);
+        }
+
+        /* =====================================
+           11. GRADIENT OVERLAY ON IMAGE
+        ===================================== */
+
+        .image-overlay {
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0, 0, 0, 0.9),
+                    transparent
+                ),
+                url("https://images.unsplash.com/photo-1519608487953-e999c86e7455")
+                center / cover;
+        }
+
+        /* =====================================
+           12. GRADIENT TEXT
+        ===================================== */
+
+        .gradient-text {
+            font-size: 38px;
+            font-weight: bold;
+            background: linear-gradient(
+                90deg,
+                #ff0080,
+                #7928ca,
+                #00d4ff
+            );
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* =====================================
+           13. GRADIENT BORDER
+        ===================================== */
+
+        .gradient-border {
+            height: 180px;
+            padding: 5px;
+            background: linear-gradient(45deg, red, blue, cyan);
+            border-radius: 12px;
+        }
+
+        .gradient-border-inner {
+            height: 100%;
+            border-radius: 8px;
+            background: #151827;
+        }
+
+        /* =====================================
+           14. GRADIENT BUTTON
+        ===================================== */
+
+        .gradient-button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+
+            background: linear-gradient(
+                45deg,
+                #ff0080,
+                #7928ca,
+                #00d4ff
+            );
+
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gradient-button:hover {
+            transform: scale(1.05);
+        }
+
+        /* =====================================
+           15. ANIMATED GRADIENT
+        ===================================== */
+
+        .animated-gradient {
+            background: linear-gradient(
+                270deg,
+                red,
+                purple,
+                blue,
+                cyan
+            );
+
+            background-size: 400% 400%;
+
+            animation: gradientMove 6s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* =====================================
+           16. MODERN GLASS GRADIENT
+        ===================================== */
+
+        .glass-gradient {
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255, 255, 255, 0.2),
+                    rgba(255, 255, 255, 0.02)
+                ),
+                linear-gradient(
+                    45deg,
+                    #4f46e5,
+                    #9333ea,
+                    #ec4899
+                );
+
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* =====================================
+           17. GRADIENT GLOW
+        ===================================== */
+
+        .gradient-glow {
+            background: radial-gradient(
+                circle,
+                #9333ea,
+                #1e1b4b,
+                #080912
+            );
+
+            box-shadow: 0 0 35px rgba(147, 51, 234, 0.4);
+        }
+
+        /* =====================================
+           RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .gradient-text {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Gradients Complete Guide</h1>
+
+    <p class="intro">
+        Learn Linear, Radial, Conic, Repeating and Advanced Gradients
+    </p>
+
+    <!-- LINEAR GRADIENT -->
+
+    <h2>1. Linear Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box linear-1"></div>
+            <h3>Default Linear</h3>
+            <code>linear-gradient(red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-2"></div>
+            <h3>Right Direction</h3>
+            <code>linear-gradient(to right, red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-3"></div>
+            <h3>Left Direction</h3>
+            <code>linear-gradient(to left, orange, purple)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-4"></div>
+            <h3>Top Direction</h3>
+            <code>linear-gradient(to top, green, yellow)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-5"></div>
+            <h3>Bottom Right</h3>
+            <code>linear-gradient(to bottom right, red, yellow)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-6"></div>
+            <h3>Top Left</h3>
+            <code>linear-gradient(to top left, blue, pink)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-7"></div>
+            <h3>45 Degree</h3>
+            <code>linear-gradient(45deg, red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-8"></div>
+            <h3>90 Degree</h3>
+            <code>linear-gradient(90deg, red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-9"></div>
+            <h3>180 Degree</h3>
+            <code>linear-gradient(180deg, purple, orange)</code>
+        </div>
+
+        <div class="card">
+            <div class="box linear-10"></div>
+            <h3>270 Degree</h3>
+            <code>linear-gradient(270deg, cyan, blue)</code>
+        </div>
+
+    </div>
+
+    <!-- MULTIPLE COLORS -->
+
+    <h2>2. Multiple Colors</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box multi-1"></div>
+            <code>linear-gradient(red, yellow, green)</code>
+        </div>
+
+        <div class="card">
+            <div class="box multi-2"></div>
+            <code>linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet)</code>
+        </div>
+
+        <div class="card">
+            <div class="box multi-3"></div>
+            <code>linear-gradient(45deg, red, orange, yellow, green, blue)</code>
+        </div>
+
+    </div>
+
+    <!-- COLOR STOPS -->
+
+    <h2>3. Color Stops</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box stop-1"></div>
+            <code>linear-gradient(to right, red 0%, yellow 50%, blue 100%)</code>
+        </div>
+
+        <div class="card">
+            <div class="box stop-2"></div>
+            <code>linear-gradient(to right, red 20%, blue 80%)</code>
+        </div>
+
+        <div class="card">
+            <div class="box stop-3"></div>
+            <code>linear-gradient(to right, red 0% 30%, blue 70% 100%)</code>
+        </div>
+
+        <div class="card">
+            <div class="box stop-4"></div>
+            <code>linear-gradient(90deg, red 0px, blue 200px)</code>
+        </div>
+
+    </div>
+
+    <!-- RADIAL -->
+
+    <h2>4. Radial Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box radial-1"></div>
+            <code>radial-gradient(red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-2"></div>
+            <code>radial-gradient(circle, red, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-3"></div>
+            <code>radial-gradient(ellipse, yellow, purple)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-4"></div>
+            <code>radial-gradient(circle at top, white, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-5"></div>
+            <code>radial-gradient(circle at bottom right, orange, red)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-6"></div>
+            <code>radial-gradient(circle at 20% 30%, white, purple, black)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-7"></div>
+            <code>radial-gradient(circle closest-side, yellow, red, black)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-8"></div>
+            <code>radial-gradient(circle farthest-corner, cyan, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box radial-9"></div>
+            <code>radial-gradient(100px 70px at center, yellow, red, blue)</code>
+        </div>
+
+    </div>
+
+    <!-- CONIC -->
+
+    <h2>5. Conic Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box conic-1"></div>
+            <code>conic-gradient(red, yellow, green, blue, red)</code>
+        </div>
+
+        <div class="card">
+            <div class="box conic-2"></div>
+            <code>conic-gradient(from 90deg, red, yellow, blue)</code>
+        </div>
+
+        <div class="card">
+            <div class="box conic-3"></div>
+            <code>conic-gradient(red 0deg, yellow 120deg, green 240deg, red 360deg)</code>
+        </div>
+
+        <div class="card">
+            <div class="box conic-4"></div>
+            <code>conic-gradient(from 45deg at center, red, yellow, green, blue, red)</code>
+        </div>
+
+        <div class="card">
+            <div class="box conic-5"></div>
+            <code>conic-gradient(red 0% 25%, yellow 25% 50%, green 50% 75%, blue 75% 100%)</code>
+        </div>
+
+    </div>
+
+    <!-- REPEATING -->
+
+    <h2>6. Repeating Linear Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box repeat-linear-1"></div>
+            <code>repeating-linear-gradient(45deg, red 0 10px, white 10px 20px)</code>
+        </div>
+
+        <div class="card">
+            <div class="box repeat-linear-2"></div>
+            <code>repeating-linear-gradient(to right, #111 0 10px, #eee 10px 20px)</code>
+        </div>
+
+        <div class="card">
+            <div class="box repeat-linear-3"></div>
+            <code>repeating-linear-gradient(90deg, purple 0 10%, pink 10% 20%)</code>
+        </div>
+
+    </div>
+
+    <h2>7. Repeating Radial Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box repeat-radial-1"></div>
+            <code>repeating-radial-gradient(circle, red 0 10px, yellow 10px 20px)</code>
+        </div>
+
+        <div class="card">
+            <div class="box repeat-radial-2"></div>
+            <code>repeating-radial-gradient(circle, black 0 5%, white 5% 10%)</code>
+        </div>
+
+    </div>
+
+    <h2>8. Repeating Conic Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box repeat-conic-1"></div>
+            <code>repeating-conic-gradient(red 0deg 10deg, yellow 10deg 20deg)</code>
+        </div>
+
+        <div class="card">
+            <div class="box repeat-conic-2"></div>
+            <code>repeating-conic-gradient(from 45deg, blue 0deg 15deg, white 15deg 30deg)</code>
+        </div>
+
+    </div>
+
+    <!-- TRANSPARENT -->
+
+    <h2>9. Transparent Gradients</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box transparent-1"></div>
+            <code>linear-gradient(to right, rgba(255,0,0,1), rgba(255,0,0,0))</code>
+        </div>
+
+        <div class="card">
+            <div class="box transparent-2"></div>
+            <code>linear-gradient(to bottom, #000000cc, transparent)</code>
+        </div>
+
+        <div class="card">
+            <div class="box transparent-3"></div>
+            <code>linear-gradient(45deg, rgba(0,0,255,.8), rgba(255,0,255,.2))</code>
+        </div>
+
+    </div>
+
+    <!-- LAYERS -->
+
+    <h2>10. Multiple Gradient Layers</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box layer-1"></div>
+            <code>background: linear-gradient(...), linear-gradient(...);</code>
+        </div>
+
+        <div class="card">
+            <div class="box layer-2"></div>
+            <code>background: radial-gradient(...), radial-gradient(...), linear-gradient(...);</code>
+        </div>
+
+        <div class="card">
+            <div class="box layer-3"></div>
+            <code>background: linear-gradient(...), linear-gradient(...);</code>
+        </div>
+
+    </div>
+
+    <!-- IMAGE OVERLAY -->
+
+    <h2>11. Gradient Overlay on Image</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box image-overlay"></div>
+            <code>background: linear-gradient(to top, #000, transparent), url("image.jpg") center/cover;</code>
+        </div>
+
+    </div>
+
+    <!-- TEXT -->
+
+    <h2>12. Gradient Text</h2>
+
+    <div class="card">
+        <h3 class="gradient-text">Beautiful Gradient Text</h3>
+
+        <code>
+            background: linear-gradient(red, blue);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        </code>
+    </div>
+
+    <!-- BORDER -->
+
+    <h2>13. Gradient Border</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="gradient-border">
+                <div class="gradient-border-inner"></div>
+            </div>
+
+            <code>Gradient background wrapper + inner element</code>
+        </div>
+
+    </div>
+
+    <!-- BUTTON -->
+
+    <h2>14. Gradient Button</h2>
+
+    <div class="card">
+
+        <button class="gradient-button">
+            Gradient Button
+        </button>
+
+        <br><br>
+
+        <code>background: linear-gradient(45deg, #ff0080, #7928ca, #00d4ff);</code>
+
+    </div>
+
+    <!-- ANIMATION -->
+
+    <h2>15. Animated Gradient</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box animated-gradient"></div>
+
+            <code>
+                background-size: 400% 400%;
+                animation: gradientMove 6s ease infinite;
+            </code>
+        </div>
+
+    </div>
+
+    <!-- GLASS -->
+
+    <h2>16. Glass Gradient</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box glass-gradient"></div>
+
+            <code>
+                background: linear-gradient(rgba(255,255,255,.2), transparent),
+                linear-gradient(45deg, blue, purple, pink);
+            </code>
+        </div>
+
+    </div>
+
+    <!-- GLOW -->
+
+    <h2>17. Gradient Glow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box gradient-glow"></div>
+
+            <code>
+                radial-gradient(circle, purple, darkblue, black);
+                box-shadow: 0 0 35px purple;
+            </code>
+        </div>
+
+    </div>
+
+</body>
+</html>
