@@ -13,7 +13,6 @@
 7. Use Git and GitHub throughout. Never commit secrets such as `.env` files.
 
 ---
-
 ## Phase 0 — Developer Setup and Web Foundations
 
 - [ ] What happens when you open a website: client, server, request, response
@@ -61,7 +60,7 @@
 - [x] Box model, box-sizing, width/height, margin, padding, border, outline
 - [x] Display, visibility, overflow, positioning, z-index, stacking context
 - [x] Flexbox: axes, alignment, wrapping, sizing, gap, common layouts
-- [ ] Grid: tracks, fractions, repeat, minmax, areas, auto placement
+- [x] Grid: tracks, fractions, repeat, minmax, areas, auto placement
 - [ ] Responsive design: viewport, media queries, mobile-first, fluid sizing
 - [ ] Pseudo-classes, pseudo-elements, attribute selectors, combinators
 - [ ] Backgrounds, gradients, shadows, borders, radius, filters
@@ -152,7 +151,7 @@
 - [ ] Context API and avoiding prop drilling
 - [ ] useReducer and state modeling
 - [ ] React Router: routes, nested routes, params, query strings, navigation, protected layouts
-- [ ] API integration, fetch/Axios, loading/error states
+- [ ] API integration, loading/error states
 - [ ] Authentication UI, token handling concepts, role-based rendering
 - [ ] Error boundaries, Suspense and lazy loading
 - [ ] Portals, forwardRef/useImperativeHandle concepts
