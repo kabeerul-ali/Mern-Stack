@@ -1,0 +1,803 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Box Shadow Complete Guide</title>
+
+    <style>
+
+        /* ============================
+           GLOBAL CSS
+        ============================ */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #10131f;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #aeb8cc;
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: #8ee7ff;
+            margin: 40px 0 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1b2030;
+            border: 1px solid #30384d;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .box {
+            height: 150px;
+            width: 150px;
+            background: #252d43;
+            border-radius: 12px;
+            margin: 20px auto 35px;
+        }
+
+        code {
+            display: block;
+            background: #080b12;
+            color: #a5f3c5;
+            padding: 12px;
+            border-radius: 7px;
+            overflow-wrap: anywhere;
+            line-height: 1.6;
+            font-size: 13px;
+        }
+
+        h3 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #bdc7da;
+            line-height: 1.6;
+        }
+
+        /* ============================
+           1. BASIC BOX SHADOW
+        ============================ */
+
+        .shadow-1 {
+            box-shadow: 10px 10px;
+        }
+
+        .shadow-2 {
+            box-shadow: 10px 10px black;
+        }
+
+        .shadow-3 {
+            box-shadow: 10px 10px gray;
+        }
+
+        /* ============================
+           2. OFFSET X AND Y
+        ============================ */
+
+        .shadow-4 {
+            box-shadow: 10px 0 black;
+        }
+
+        .shadow-5 {
+            box-shadow: 0 10px black;
+        }
+
+        .shadow-6 {
+            box-shadow: -10px -10px black;
+        }
+
+        .shadow-7 {
+            box-shadow: -10px 10px black;
+        }
+
+        /* ============================
+           3. BLUR RADIUS
+        ============================ */
+
+        .shadow-8 {
+            box-shadow: 10px 10px 5px black;
+        }
+
+        .shadow-9 {
+            box-shadow: 10px 10px 20px black;
+        }
+
+        .shadow-10 {
+            box-shadow: 10px 10px 40px black;
+        }
+
+        /* ============================
+           4. SPREAD RADIUS
+        ============================ */
+
+        .shadow-11 {
+            box-shadow: 0 0 10px 5px black;
+        }
+
+        .shadow-12 {
+            box-shadow: 0 0 10px 15px black;
+        }
+
+        .shadow-13 {
+            box-shadow: 10px 10px 15px 5px black;
+        }
+
+        .shadow-14 {
+            box-shadow: 0 0 0 5px cyan;
+        }
+
+        /* ============================
+           5. COLORED SHADOWS
+        ============================ */
+
+        .shadow-15 {
+            box-shadow: 10px 10px 20px red;
+        }
+
+        .shadow-16 {
+            box-shadow: 10px 10px 20px blue;
+        }
+
+        .shadow-17 {
+            box-shadow: 0 0 25px purple;
+        }
+
+        .shadow-18 {
+            box-shadow: 0 0 30px cyan;
+        }
+
+        /* ============================
+           6. RGBA SHADOW
+        ============================ */
+
+        .shadow-19 {
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .shadow-20 {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .shadow-21 {
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+        }
+
+        .shadow-22 {
+            box-shadow: 0 0 30px rgba(255, 0, 255, 0.4);
+        }
+
+        /* ============================
+           7. INSET SHADOW
+        ============================ */
+
+        .shadow-23 {
+            box-shadow: inset 10px 10px black;
+        }
+
+        .shadow-24 {
+            box-shadow: inset 0 0 20px black;
+        }
+
+        .shadow-25 {
+            box-shadow: inset 0 0 20px red;
+        }
+
+        .shadow-26 {
+            box-shadow: inset 0 0 10px 5px blue;
+        }
+
+        /* ============================
+           8. NEGATIVE SPREAD
+        ============================ */
+
+        .shadow-27 {
+            box-shadow: 0 0 20px -10px black;
+        }
+
+        .shadow-28 {
+            box-shadow: 10px 10px 20px -5px black;
+        }
+
+        .shadow-29 {
+            box-shadow: 0 0 30px -15px cyan;
+        }
+
+        /* ============================
+           9. MULTIPLE SHADOWS
+        ============================ */
+
+        .shadow-30 {
+            box-shadow:
+                5px 5px 10px red,
+                10px 10px 20px blue;
+        }
+
+        .shadow-31 {
+            box-shadow:
+                0 0 10px red,
+                0 0 20px blue,
+                0 0 40px purple;
+        }
+
+        .shadow-32 {
+            box-shadow:
+                5px 5px 10px rgba(255, 0, 0, 0.5),
+                -5px -5px 10px rgba(0, 255, 255, 0.5);
+        }
+
+        /* ============================
+           10. NEUMORPHISM
+        ============================ */
+
+        .neumorphism {
+            background: #e0e5ec;
+            box-shadow:
+                10px 10px 20px #a3b1c6,
+                -10px -10px 20px #ffffff;
+        }
+
+        .neumorphism-inset {
+            background: #e0e5ec;
+            box-shadow:
+                inset 8px 8px 15px #a3b1c6,
+                inset -8px -8px 15px #ffffff;
+        }
+
+        /* ============================
+           11. MODERN CARD SHADOWS
+        ============================ */
+
+        .card-shadow-1 {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-shadow-2 {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-shadow-3 {
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        }
+
+        .card-shadow-4 {
+            box-shadow:
+                0 10px 20px rgba(0, 0, 0, 0.15),
+                0 3px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ============================
+           12. GLOW EFFECTS
+        ============================ */
+
+        .glow-red {
+            box-shadow: 0 0 15px red, 0 0 35px red;
+        }
+
+        .glow-blue {
+            box-shadow: 0 0 15px blue, 0 0 35px cyan;
+        }
+
+        .glow-purple {
+            box-shadow: 0 0 15px purple, 0 0 40px magenta;
+        }
+
+        /* ============================
+           13. HOVER SHADOW
+        ============================ */
+
+        .hover-shadow {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+
+        .hover-shadow:hover {
+            box-shadow: 0 20px 40px rgba(0, 255, 255, 0.3);
+            transform: translateY(-8px);
+        }
+
+        /* ============================
+           14. SHADOW ANIMATION
+        ============================ */
+
+        .animated-shadow {
+            animation: shadowPulse 2s infinite alternate;
+        }
+
+        @keyframes shadowPulse {
+            from {
+                box-shadow: 0 0 10px cyan;
+            }
+
+            to {
+                box-shadow: 0 0 40px blue;
+            }
+        }
+
+        /* ============================
+           15. BORDER + SHADOW
+        ============================ */
+
+        .border-shadow {
+            border: 2px solid cyan;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+        }
+
+        /* ============================
+           16. SHADOW WITH RADIUS
+        ============================ */
+
+        .rounded-shadow {
+            border-radius: 50%;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        /* ============================
+           17. SHADOW ON TRANSPARENT
+        ============================ */
+
+        .transparent-shadow {
+            background: transparent;
+            border: 2px solid white;
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+        }
+
+        /* ============================
+           18. BUTTON SHADOW
+        ============================ */
+
+        .shadow-button {
+            padding: 15px 25px;
+            border: none;
+            color: white;
+            background: #6d28d9;
+            border-radius: 10px;
+            box-shadow: 0 8px 0 #3b0764;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .shadow-button:active {
+            transform: translateY(6px);
+            box-shadow: 0 2px 0 #3b0764;
+        }
+
+        /* ============================
+           RESPONSIVE
+        ============================ */
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Shadow Complete Guide</h1>
+
+    <p class="intro">
+        Learn every important box-shadow concept with practical examples.
+    </p>
+
+    <!-- BASIC -->
+
+    <h2>1. Basic Box Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-1"></div>
+            <h3>Default Shadow</h3>
+            <code>box-shadow: 10px 10px;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-2"></div>
+            <h3>Black Shadow</h3>
+            <code>box-shadow: 10px 10px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-3"></div>
+            <h3>Gray Shadow</h3>
+            <code>box-shadow: 10px 10px gray;</code>
+        </div>
+
+    </div>
+
+    <!-- OFFSET -->
+
+    <h2>2. Horizontal and Vertical Offset</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-4"></div>
+            <code>box-shadow: 10px 0 black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-5"></div>
+            <code>box-shadow: 0 10px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-6"></div>
+            <code>box-shadow: -10px -10px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-7"></div>
+            <code>box-shadow: -10px 10px black;</code>
+        </div>
+
+    </div>
+
+    <!-- BLUR -->
+
+    <h2>3. Blur Radius</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-8"></div>
+            <code>box-shadow: 10px 10px 5px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-9"></div>
+            <code>box-shadow: 10px 10px 20px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-10"></div>
+            <code>box-shadow: 10px 10px 40px black;</code>
+        </div>
+
+    </div>
+
+    <!-- SPREAD -->
+
+    <h2>4. Spread Radius</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-11"></div>
+            <code>box-shadow: 0 0 10px 5px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-12"></div>
+            <code>box-shadow: 0 0 10px 15px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-13"></div>
+            <code>box-shadow: 10px 10px 15px 5px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-14"></div>
+            <code>box-shadow: 0 0 0 5px cyan;</code>
+        </div>
+
+    </div>
+
+    <!-- COLORS -->
+
+    <h2>5. Colored Shadows</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-15"></div>
+            <code>box-shadow: 10px 10px 20px red;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-16"></div>
+            <code>box-shadow: 10px 10px 20px blue;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-17"></div>
+            <code>box-shadow: 0 0 25px purple;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-18"></div>
+            <code>box-shadow: 0 0 30px cyan;</code>
+        </div>
+
+    </div>
+
+    <!-- RGBA -->
+
+    <h2>6. RGBA Shadows</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-19"></div>
+            <code>box-shadow: 10px 10px 20px rgba(0,0,0,.5);</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-20"></div>
+            <code>box-shadow: 0 10px 30px rgba(0,0,0,.2);</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-21"></div>
+            <code>box-shadow: 0 0 30px rgba(0,255,255,.5);</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-22"></div>
+            <code>box-shadow: 0 0 30px rgba(255,0,255,.4);</code>
+        </div>
+
+    </div>
+
+    <!-- INSET -->
+
+    <h2>7. Inset Shadows</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-23"></div>
+            <code>box-shadow: inset 10px 10px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-24"></div>
+            <code>box-shadow: inset 0 0 20px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-25"></div>
+            <code>box-shadow: inset 0 0 20px red;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-26"></div>
+            <code>box-shadow: inset 0 0 10px 5px blue;</code>
+        </div>
+
+    </div>
+
+    <!-- NEGATIVE SPREAD -->
+
+    <h2>8. Negative Spread</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-27"></div>
+            <code>box-shadow: 0 0 20px -10px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-28"></div>
+            <code>box-shadow: 10px 10px 20px -5px black;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-29"></div>
+            <code>box-shadow: 0 0 30px -15px cyan;</code>
+        </div>
+
+    </div>
+
+    <!-- MULTIPLE -->
+
+    <h2>9. Multiple Shadows</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box shadow-30"></div>
+            <code>box-shadow: 5px 5px 10px red, 10px 10px 20px blue;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-31"></div>
+            <code>box-shadow: 0 0 10px red, 0 0 20px blue, 0 0 40px purple;</code>
+        </div>
+
+        <div class="card">
+            <div class="box shadow-32"></div>
+            <code>box-shadow: 5px 5px 10px rgba(...), -5px -5px 10px rgba(...);</code>
+        </div>
+
+    </div>
+
+    <!-- NEUMORPHISM -->
+
+    <h2>10. Neumorphism</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box neumorphism"></div>
+            <code>box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px white;</code>
+        </div>
+
+        <div class="card">
+            <div class="box neumorphism-inset"></div>
+            <code>box-shadow: inset 8px 8px 15px #a3b1c6, inset -8px -8px 15px white;</code>
+        </div>
+
+    </div>
+
+    <!-- MODERN -->
+
+    <h2>11. Modern Card Shadows</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box card-shadow-1"></div>
+            <code>box-shadow: 0 4px 6px rgba(0,0,0,.1);</code>
+        </div>
+
+        <div class="card">
+            <div class="box card-shadow-2"></div>
+            <code>box-shadow: 0 10px 25px rgba(0,0,0,.2);</code>
+        </div>
+
+        <div class="card">
+            <div class="box card-shadow-3"></div>
+            <code>box-shadow: 0 20px 50px rgba(0,0,0,.35);</code>
+        </div>
+
+        <div class="card">
+            <div class="box card-shadow-4"></div>
+            <code>box-shadow: 0 10px 20px rgba(...), 0 3px 6px rgba(...);</code>
+        </div>
+
+    </div>
+
+    <!-- GLOW -->
+
+    <h2>12. Neon Glow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box glow-red"></div>
+            <code>box-shadow: 0 0 15px red, 0 0 35px red;</code>
+        </div>
+
+        <div class="card">
+            <div class="box glow-blue"></div>
+            <code>box-shadow: 0 0 15px blue, 0 0 35px cyan;</code>
+        </div>
+
+        <div class="card">
+            <div class="box glow-purple"></div>
+            <code>box-shadow: 0 0 15px purple, 0 0 40px magenta;</code>
+        </div>
+
+    </div>
+
+    <!-- HOVER -->
+
+    <h2>13. Hover Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box hover-shadow"></div>
+            <code>Hover the box to see shadow and movement.</code>
+        </div>
+
+    </div>
+
+    <!-- ANIMATION -->
+
+    <h2>14. Animated Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box animated-shadow"></div>
+            <code>animation: shadowPulse 2s infinite alternate;</code>
+        </div>
+
+    </div>
+
+    <!-- BORDER -->
+
+    <h2>15. Border + Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box border-shadow"></div>
+            <code>border: 2px solid cyan; box-shadow: 0 0 20px cyan;</code>
+        </div>
+
+    </div>
+
+    <!-- RADIUS -->
+
+    <h2>16. Rounded Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box rounded-shadow"></div>
+            <code>border-radius: 50%; box-shadow: 0 15px 30px rgba(0,0,0,.4);</code>
+        </div>
+
+    </div>
+
+    <!-- TRANSPARENT -->
+
+    <h2>17. Transparent Element Shadow</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="box transparent-shadow"></div>
+            <code>background: transparent; box-shadow: 0 0 25px white;</code>
+        </div>
+
+    </div>
+
+    <!-- BUTTON -->
+
+    <h2>18. 3D Button Shadow</h2>
+
+    <div class="card">
+
+        <button class="shadow-button">
+            Click Me
+        </button>
+
+        <br><br>
+
+        <code>
+            box-shadow: 0 8px 0 #3b0764;
+            transform: translateY(6px);
+        </code>
+
+    </div>
+
+</body>
+</html>

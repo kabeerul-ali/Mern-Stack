@@ -1,0 +1,1236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Transforms Transitions Animations</title>
+
+<style>
+
+/* ==========================================
+   GLOBAL CSS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #aab4c8;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #8ee7ff;
+    margin: 40px 0 20px;
+}
+
+h3 {
+    margin-bottom: 15px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #171e30;
+    border: 1px solid #30384d;
+    padding: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.demo {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0d1425;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #7928ca, #00d4ff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+}
+
+code {
+    display: block;
+    background: #070b14;
+    color: #a5f3c5;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    margin-top: 12px;
+}
+
+.note {
+    color: #aab4c8;
+    font-size: 14px;
+}
+
+/* ==========================================
+   1. TRANSFORM: TRANSLATE
+========================================== */
+
+.translate-x:hover {
+    transform: translateX(50px);
+}
+
+.translate-y:hover {
+    transform: translateY(-30px);
+}
+
+.translate-xy:hover {
+    transform: translate(30px, -30px);
+}
+
+.translate-percent:hover {
+    transform: translate(100%, 0);
+}
+
+/* ==========================================
+   2. TRANSFORM: SCALE
+========================================== */
+
+.scale:hover {
+    transform: scale(1.3);
+}
+
+.scale-x:hover {
+    transform: scaleX(1.5);
+}
+
+.scale-y:hover {
+    transform: scaleY(1.5);
+}
+
+.scale-negative:hover {
+    transform: scale(-1);
+}
+
+/* ==========================================
+   3. TRANSFORM: ROTATE
+========================================== */
+
+.rotate:hover {
+    transform: rotate(45deg);
+}
+
+.rotate-negative:hover {
+    transform: rotate(-45deg);
+}
+
+.rotate-full:hover {
+    transform: rotate(360deg);
+}
+
+.rotate-x:hover {
+    transform: rotateX(180deg);
+}
+
+.rotate-y:hover {
+    transform: rotateY(180deg);
+}
+
+.rotate-z:hover {
+    transform: rotateZ(45deg);
+}
+
+/* ==========================================
+   4. TRANSFORM: SKEW
+========================================== */
+
+.skew:hover {
+    transform: skew(20deg);
+}
+
+.skew-x:hover {
+    transform: skewX(25deg);
+}
+
+.skew-y:hover {
+    transform: skewY(25deg);
+}
+
+/* ==========================================
+   5. TRANSFORM: COMBINATIONS
+========================================== */
+
+.combine-1:hover {
+    transform: translateX(20px) rotate(20deg);
+}
+
+.combine-2:hover {
+    transform: scale(1.2) rotate(15deg);
+}
+
+.combine-3:hover {
+    transform: translate(20px, -20px) scale(1.2) rotate(20deg);
+}
+
+/* ==========================================
+   6. TRANSFORM ORIGIN
+========================================== */
+
+.origin-center:hover {
+    transform: rotate(45deg);
+    transform-origin: center;
+}
+
+.origin-top:hover {
+    transform: rotate(45deg);
+    transform-origin: top;
+}
+
+.origin-left:hover {
+    transform: rotate(45deg);
+    transform-origin: left center;
+}
+
+.origin-custom:hover {
+    transform: rotate(45deg);
+    transform-origin: 0% 100%;
+}
+
+/* ==========================================
+   7. 3D TRANSFORMS
+========================================== */
+
+.scene {
+    perspective: 600px;
+}
+
+.rotate3d:hover {
+    transform: rotate3d(1, 1, 0, 45deg);
+}
+
+.translate-z:hover {
+    transform: translateZ(80px);
+}
+
+.rotate3d-x:hover {
+    transform: rotateX(50deg);
+}
+
+.rotate3d-y:hover {
+    transform: rotateY(50deg);
+}
+
+.preserve-3d {
+    transform-style: preserve-3d;
+}
+
+.backface:hover {
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+}
+
+/* ==========================================
+   8. TRANSITION BASICS
+========================================== */
+
+.transition-color {
+    background: #2563eb;
+    transition: background-color 0.5s;
+}
+
+.transition-color:hover {
+    background: #ec4899;
+}
+
+.transition-transform {
+    transition: transform 0.5s;
+}
+
+.transition-transform:hover {
+    transform: scale(1.3);
+}
+
+.transition-all {
+    transition: all 0.5s;
+}
+
+.transition-all:hover {
+    transform: translateY(-20px) rotate(10deg);
+    background: orange;
+    border-radius: 50%;
+}
+
+/* ==========================================
+   9. TRANSITION DURATION
+========================================== */
+
+.duration-fast {
+    transition: transform 0.2s;
+}
+
+.duration-medium {
+    transition: transform 1s;
+}
+
+.duration-slow {
+    transition: transform 2s;
+}
+
+.duration-fast:hover,
+.duration-medium:hover,
+.duration-slow:hover {
+    transform: rotate(180deg);
+}
+
+/* ==========================================
+   10. TRANSITION DELAY
+========================================== */
+
+.delay:hover {
+    transform: scale(1.3);
+    transition: transform 0.5s 1s;
+}
+
+/* ==========================================
+   11. TRANSITION TIMING FUNCTIONS
+========================================== */
+
+.ease {
+    transition: transform 1s ease;
+}
+
+.linear {
+    transition: transform 1s linear;
+}
+
+.ease-in {
+    transition: transform 1s ease-in;
+}
+
+.ease-out {
+    transition: transform 1s ease-out;
+}
+
+.ease-in-out {
+    transition: transform 1s ease-in-out;
+}
+
+.cubic {
+    transition: transform 1s cubic-bezier(.68, -0.55, .27, 1.55);
+}
+
+.ease:hover,
+.linear:hover,
+.ease-in:hover,
+.ease-out:hover,
+.ease-in-out:hover,
+.cubic:hover {
+    transform: translateX(60px);
+}
+
+/* ==========================================
+   12. MULTIPLE TRANSITIONS
+========================================== */
+
+.multiple {
+    transition:
+        transform 0.5s,
+        background-color 0.5s,
+        border-radius 0.5s,
+        box-shadow 0.5s;
+}
+
+.multiple:hover {
+    transform: rotate(20deg) scale(1.2);
+    background: orange;
+    border-radius: 50%;
+    box-shadow: 0 0 30px orange;
+}
+
+/* ==========================================
+   13. KEYFRAME ANIMATIONS
+========================================== */
+
+@keyframes moveRight {
+    from {
+        transform: translateX(-50px);
+    }
+
+    to {
+        transform: translateX(50px);
+    }
+}
+
+.move-animation {
+    animation: moveRight 2s infinite alternate;
+}
+
+/* ==========================================
+   14. ANIMATION DURATION
+========================================== */
+
+.duration-animation {
+    animation: moveRight 3s infinite alternate;
+}
+
+/* ==========================================
+   15. ANIMATION ITERATION
+========================================== */
+
+.once {
+    animation: rotateAnim 2s;
+}
+
+.twice {
+    animation: rotateAnim 2s 2;
+}
+
+.infinite {
+    animation: rotateAnim 2s infinite;
+}
+
+@keyframes rotateAnim {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ==========================================
+   16. ANIMATION DIRECTION
+========================================== */
+
+.normal {
+    animation: moveRight 2s infinite normal;
+}
+
+.reverse {
+    animation: moveRight 2s infinite reverse;
+}
+
+.alternate {
+    animation: moveRight 2s infinite alternate;
+}
+
+.alternate-reverse {
+    animation: moveRight 2s infinite alternate-reverse;
+}
+
+/* ==========================================
+   17. ANIMATION FILL MODE
+========================================== */
+
+.fill-forwards {
+    animation: colorAnim 2s forwards;
+}
+
+.fill-backwards {
+    animation: colorAnim 2s backwards;
+}
+
+.fill-both {
+    animation: colorAnim 2s 1s both;
+}
+
+@keyframes colorAnim {
+    from {
+        background: red;
+        transform: translateX(-30px);
+    }
+
+    to {
+        background: lime;
+        transform: translateX(30px);
+    }
+}
+
+/* ==========================================
+   18. ANIMATION TIMING
+========================================== */
+
+.anim-linear {
+    animation: moveRight 2s infinite linear alternate;
+}
+
+.anim-ease {
+    animation: moveRight 2s infinite ease alternate;
+}
+
+.anim-ease-in {
+    animation: moveRight 2s infinite ease-in alternate;
+}
+
+.anim-ease-out {
+    animation: moveRight 2s infinite ease-out alternate;
+}
+
+/* ==========================================
+   19. ANIMATION DELAY
+========================================== */
+
+.anim-delay {
+    animation: rotateAnim 2s 2s infinite;
+}
+
+/* ==========================================
+   20. ANIMATION PLAY STATE
+========================================== */
+
+.pause-animation {
+    animation: moveRight 2s infinite alternate;
+    animation-play-state: paused;
+}
+
+.pause-animation:hover {
+    animation-play-state: running;
+}
+
+/* ==========================================
+   21. ANIMATION SHORTHAND
+========================================== */
+
+.shorthand {
+    animation: bounce 1s ease-in-out infinite alternate;
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(-30px);
+    }
+
+    to {
+        transform: translateY(30px);
+    }
+}
+
+/* ==========================================
+   22. MULTI-STEP ANIMATION
+========================================== */
+
+@keyframes colorCycle {
+    0% {
+        background: red;
+        transform: translateX(-50px);
+    }
+
+    25% {
+        background: yellow;
+        transform: translateY(-40px);
+    }
+
+    50% {
+        background: lime;
+        transform: rotate(180deg);
+    }
+
+    75% {
+        background: cyan;
+        transform: scale(1.3);
+    }
+
+    100% {
+        background: purple;
+        transform: translateX(50px);
+    }
+}
+
+.multi-step {
+    animation: colorCycle 4s infinite alternate;
+}
+
+/* ==========================================
+   23. LOADING SPINNER
+========================================== */
+
+.spinner {
+    width: 70px;
+    height: 70px;
+    border: 8px solid #334155;
+    border-top-color: cyan;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ==========================================
+   24. PULSE EFFECT
+========================================== */
+
+.pulse {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(0, 255, 255, 0.7);
+    }
+
+    70% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 20px rgba(0, 255, 255, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(0, 255, 255, 0);
+    }
+}
+
+/* ==========================================
+   25. FLIP CARD
+========================================== */
+
+.flip-container {
+    perspective: 800px;
+}
+
+.flip-card {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.7s;
+}
+
+.flip-container:hover .flip-card {
+    transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, purple, cyan);
+    backface-visibility: hidden;
+}
+
+.flip-back {
+    transform: rotateY(180deg);
+    background: linear-gradient(135deg, orange, red);
+}
+
+/* ==========================================
+   26. REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS Transforms, Transitions & Animations</h1>
+
+<p class="intro">
+Complete practical guide with hover examples and keyframes.
+Hover over boxes to see effects.
+</p>
+
+<!-- TRANSFORMS -->
+
+<h2>1. Transform: Translate</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Translate X</h3>
+<div class="demo"><div class="box translate-x">Hover</div></div>
+<code>transform: translateX(50px);</code>
+</div>
+
+<div class="card">
+<h3>Translate Y</h3>
+<div class="demo"><div class="box translate-y">Hover</div></div>
+<code>transform: translateY(-30px);</code>
+</div>
+
+<div class="card">
+<h3>Translate XY</h3>
+<div class="demo"><div class="box translate-xy">Hover</div></div>
+<code>transform: translate(30px, -30px);</code>
+</div>
+
+<div class="card">
+<h3>Translate Percentage</h3>
+<div class="demo"><div class="box translate-percent">Hover</div></div>
+<code>transform: translate(100%, 0);</code>
+</div>
+
+</div>
+
+<h2>2. Transform: Scale</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Scale</h3>
+<div class="demo"><div class="box scale">Hover</div></div>
+<code>transform: scale(1.3);</code>
+</div>
+
+<div class="card">
+<h3>Scale X</h3>
+<div class="demo"><div class="box scale-x">Hover</div></div>
+<code>transform: scaleX(1.5);</code>
+</div>
+
+<div class="card">
+<h3>Scale Y</h3>
+<div class="demo"><div class="box scale-y">Hover</div></div>
+<code>transform: scaleY(1.5);</code>
+</div>
+
+<div class="card">
+<h3>Negative Scale</h3>
+<div class="demo"><div class="box scale-negative">Hover</div></div>
+<code>transform: scale(-1);</code>
+</div>
+
+</div>
+
+<h2>3. Transform: Rotate</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Rotate</h3>
+<div class="demo"><div class="box rotate">Hover</div></div>
+<code>transform: rotate(45deg);</code>
+</div>
+
+<div class="card">
+<h3>Negative Rotate</h3>
+<div class="demo"><div class="box rotate-negative">Hover</div></div>
+<code>transform: rotate(-45deg);</code>
+</div>
+
+<div class="card">
+<h3>Full Rotation</h3>
+<div class="demo"><div class="box rotate-full">Hover</div></div>
+<code>transform: rotate(360deg);</code>
+</div>
+
+<div class="card">
+<h3>Rotate X</h3>
+<div class="demo"><div class="box rotate-x">Hover</div></div>
+<code>transform: rotateX(180deg);</code>
+</div>
+
+<div class="card">
+<h3>Rotate Y</h3>
+<div class="demo"><div class="box rotate-y">Hover</div></div>
+<code>transform: rotateY(180deg);</code>
+</div>
+
+<div class="card">
+<h3>Rotate Z</h3>
+<div class="demo"><div class="box rotate-z">Hover</div></div>
+<code>transform: rotateZ(45deg);</code>
+</div>
+
+</div>
+
+<h2>4. Transform: Skew</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Skew</h3>
+<div class="demo"><div class="box skew">Hover</div></div>
+<code>transform: skew(20deg);</code>
+</div>
+
+<div class="card">
+<h3>Skew X</h3>
+<div class="demo"><div class="box skew-x">Hover</div></div>
+<code>transform: skewX(25deg);</code>
+</div>
+
+<div class="card">
+<h3>Skew Y</h3>
+<div class="demo"><div class="box skew-y">Hover</div></div>
+<code>transform: skewY(25deg);</code>
+</div>
+
+</div>
+
+<h2>5. Combined Transforms</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Translate + Rotate</h3>
+<div class="demo"><div class="box combine-1">Hover</div></div>
+<code>transform: translateX(20px) rotate(20deg);</code>
+</div>
+
+<div class="card">
+<h3>Scale + Rotate</h3>
+<div class="demo"><div class="box combine-2">Hover</div></div>
+<code>transform: scale(1.2) rotate(15deg);</code>
+</div>
+
+<div class="card">
+<h3>Multiple Transform</h3>
+<div class="demo"><div class="box combine-3">Hover</div></div>
+<code>transform: translate(20px,-20px) scale(1.2) rotate(20deg);</code>
+</div>
+
+</div>
+
+<h2>6. Transform Origin</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Center Origin</h3>
+<div class="demo"><div class="box origin-center">Hover</div></div>
+<code>transform-origin: center;</code>
+</div>
+
+<div class="card">
+<h3>Top Origin</h3>
+<div class="demo"><div class="box origin-top">Hover</div></div>
+<code>transform-origin: top;</code>
+</div>
+
+<div class="card">
+<h3>Left Center</h3>
+<div class="demo"><div class="box origin-left">Hover</div></div>
+<code>transform-origin: left center;</code>
+</div>
+
+<div class="card">
+<h3>Custom Origin</h3>
+<div class="demo"><div class="box origin-custom">Hover</div></div>
+<code>transform-origin: 0% 100%;</code>
+</div>
+
+</div>
+
+<h2>7. 3D Transforms</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Rotate 3D</h3>
+<div class="demo scene"><div class="box rotate3d">Hover</div></div>
+<code>transform: rotate3d(1,1,0,45deg);</code>
+</div>
+
+<div class="card">
+<h3>Translate Z</h3>
+<div class="demo scene"><div class="box translate-z">Hover</div></div>
+<code>transform: translateZ(80px);</code>
+</div>
+
+<div class="card">
+<h3>Rotate X 3D</h3>
+<div class="demo scene"><div class="box rotate3d-x">Hover</div></div>
+<code>transform: rotateX(50deg);</code>
+</div>
+
+<div class="card">
+<h3>Rotate Y 3D</h3>
+<div class="demo scene"><div class="box rotate3d-y">Hover</div></div>
+<code>transform: rotateY(50deg);</code>
+</div>
+
+</div>
+
+<!-- TRANSITIONS -->
+
+<h2>8. Transition Basics</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Color Transition</h3>
+<div class="demo"><div class="box transition-color">Hover</div></div>
+<code>transition: background-color 0.5s;</code>
+</div>
+
+<div class="card">
+<h3>Transform Transition</h3>
+<div class="demo"><div class="box transition-transform">Hover</div></div>
+<code>transition: transform 0.5s;</code>
+</div>
+
+<div class="card">
+<h3>All Transition</h3>
+<div class="demo"><div class="box transition-all">Hover</div></div>
+<code>transition: all 0.5s;</code>
+</div>
+
+</div>
+
+<h2>9. Transition Duration</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Fast: 0.2s</h3>
+<div class="demo"><div class="box duration-fast">Hover</div></div>
+<code>transition: transform 0.2s;</code>
+</div>
+
+<div class="card">
+<h3>Medium: 1s</h3>
+<div class="demo"><div class="box duration-medium">Hover</div></div>
+<code>transition: transform 1s;</code>
+</div>
+
+<div class="card">
+<h3>Slow: 2s</h3>
+<div class="demo"><div class="box duration-slow">Hover</div></div>
+<code>transition: transform 2s;</code>
+</div>
+
+</div>
+
+<h2>10. Transition Delay</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>One Second Delay</h3>
+<div class="demo"><div class="box delay">Hover</div></div>
+<code>transition: transform 0.5s 1s;</code>
+</div>
+
+</div>
+
+<h2>11. Timing Functions</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Ease</h3>
+<div class="demo"><div class="box ease">Hover</div></div>
+<code>transition: transform 1s ease;</code>
+</div>
+
+<div class="card">
+<h3>Linear</h3>
+<div class="demo"><div class="box linear">Hover</div></div>
+<code>transition: transform 1s linear;</code>
+</div>
+
+<div class="card">
+<h3>Ease In</h3>
+<div class="demo"><div class="box ease-in">Hover</div></div>
+<code>transition: transform 1s ease-in;</code>
+</div>
+
+<div class="card">
+<h3>Ease Out</h3>
+<div class="demo"><div class="box ease-out">Hover</div></div>
+<code>transition: transform 1s ease-out;</code>
+</div>
+
+<div class="card">
+<h3>Ease In Out</h3>
+<div class="demo"><div class="box ease-in-out">Hover</div></div>
+<code>transition: transform 1s ease-in-out;</code>
+</div>
+
+<div class="card">
+<h3>Cubic Bezier</h3>
+<div class="demo"><div class="box cubic">Hover</div></div>
+<code>transition: transform 1s cubic-bezier(.68,-.55,.27,1.55);</code>
+</div>
+
+</div>
+
+<h2>12. Multiple Transitions</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Multiple Properties</h3>
+<div class="demo"><div class="box multiple">Hover</div></div>
+<code>transition: transform .5s, background-color .5s, border-radius .5s;</code>
+</div>
+
+</div>
+
+<!-- ANIMATIONS -->
+
+<h2>13. Keyframe Animation</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>From To</h3>
+<div class="demo"><div class="box move-animation">Moving</div></div>
+<code>
+@keyframes moveRight {
+from { transform: translateX(-50px); }
+to { transform: translateX(50px); }
+}
+</code>
+</div>
+
+</div>
+
+<h2>14. Animation Iteration</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Once</h3>
+<div class="demo"><div class="box once">Once</div></div>
+<code>animation: rotateAnim 2s;</code>
+</div>
+
+<div class="card">
+<h3>Twice</h3>
+<div class="demo"><div class="box twice">2 Times</div></div>
+<code>animation: rotateAnim 2s 2;</code>
+</div>
+
+<div class="card">
+<h3>Infinite</h3>
+<div class="demo"><div class="box infinite">Infinite</div></div>
+<code>animation: rotateAnim 2s infinite;</code>
+</div>
+
+</div>
+
+<h2>15. Animation Direction</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Normal</h3>
+<div class="demo"><div class="box normal">Normal</div></div>
+<code>animation-direction: normal;</code>
+</div>
+
+<div class="card">
+<h3>Reverse</h3>
+<div class="demo"><div class="box reverse">Reverse</div></div>
+<code>animation-direction: reverse;</code>
+</div>
+
+<div class="card">
+<h3>Alternate</h3>
+<div class="demo"><div class="box alternate">Alternate</div></div>
+<code>animation-direction: alternate;</code>
+</div>
+
+<div class="card">
+<h3>Alternate Reverse</h3>
+<div class="demo"><div class="box alternate-reverse">Alternate Reverse</div></div>
+<code>animation-direction: alternate-reverse;</code>
+</div>
+
+</div>
+
+<h2>16. Animation Fill Mode</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Forwards</h3>
+<div class="demo"><div class="box fill-forwards">Forwards</div></div>
+<code>animation-fill-mode: forwards;</code>
+</div>
+
+<div class="card">
+<h3>Backwards</h3>
+<div class="demo"><div class="box fill-backwards">Backwards</div></div>
+<code>animation-fill-mode: backwards;</code>
+</div>
+
+<div class="card">
+<h3>Both</h3>
+<div class="demo"><div class="box fill-both">Both</div></div>
+<code>animation-fill-mode: both;</code>
+</div>
+
+</div>
+
+<h2>17. Animation Timing Functions</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Linear</h3>
+<div class="demo"><div class="box anim-linear">Linear</div></div>
+<code>animation-timing-function: linear;</code>
+</div>
+
+<div class="card">
+<h3>Ease</h3>
+<div class="demo"><div class="box anim-ease">Ease</div></div>
+<code>animation-timing-function: ease;</code>
+</div>
+
+<div class="card">
+<h3>Ease In</h3>
+<div class="demo"><div class="box anim-ease-in">Ease In</div></div>
+<code>animation-timing-function: ease-in;</code>
+</div>
+
+<div class="card">
+<h3>Ease Out</h3>
+<div class="demo"><div class="box anim-ease-out">Ease Out</div></div>
+<code>animation-timing-function: ease-out;</code>
+</div>
+
+</div>
+
+<h2>18. Animation Delay</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>2 Second Delay</h3>
+<div class="demo"><div class="box anim-delay">Delayed</div></div>
+<code>animation: rotateAnim 2s 2s infinite;</code>
+</div>
+
+</div>
+
+<h2>19. Play State</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Paused / Running</h3>
+<div class="demo"><div class="box pause-animation">Hover to start</div></div>
+<code>animation-play-state: paused;</code>
+</div>
+
+</div>
+
+<h2>20. Animation Shorthand</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Bouncing Animation</h3>
+<div class="demo"><div class="box shorthand">Bounce</div></div>
+<code>animation: bounce 1s ease-in-out infinite alternate;</code>
+</div>
+
+</div>
+
+<h2>21. Multi-Step Animation</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Multiple Keyframes</h3>
+<div class="demo"><div class="box multi-step">Color Cycle</div></div>
+<code>animation: colorCycle 4s infinite alternate;</code>
+</div>
+
+</div>
+
+<h2>22. Practical Loading Spinner</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Spinner</h3>
+<div class="demo">
+<div class="spinner"></div>
+</div>
+<code>animation: spin 1s linear infinite;</code>
+</div>
+
+</div>
+
+<h2>23. Pulse Animation</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Pulse Effect</h3>
+<div class="demo">
+<div class="box pulse">Pulse</div>
+</div>
+<code>animation: pulse 1.5s infinite;</code>
+</div>
+
+</div>
+
+<h2>24. 3D Flip Card</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Hover to Flip</h3>
+<div class="demo flip-container">
+<div class="flip-card">
+<div class="flip-front">FRONT</div>
+<div class="flip-back">BACK</div>
+</div>
+</div>
+<code>transform-style: preserve-3d; backface-visibility: hidden;</code>
+</div>
+
+</div>
+
+</body>
+</html>

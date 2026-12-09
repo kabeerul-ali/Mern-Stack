@@ -1,0 +1,941 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Forms, Tables & Focus States</title>
+
+<style>
+/* =================================
+   1. GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 18px;
+    border-bottom: 2px solid #cbd5e1;
+    padding-bottom: 8px;
+}
+
+h3 {
+    margin: 15px 0 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+code {
+    background: #e2e8f0;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.demo {
+    background: #f8fafc;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.note {
+    padding: 15px;
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    margin: 15px 0;
+}
+
+/* =================================
+   2. FORM BASIC STRUCTURE
+================================= */
+
+.form-container {
+    max-width: 550px;
+    margin: auto;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    color: #1e293b;
+    outline: none;
+}
+
+/* =================================
+   3. INPUT TYPES
+================================= */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+input[type="date"],
+input[type="search"] {
+    width: 100%;
+}
+
+/* =================================
+   4. FOCUS STATES
+================================= */
+
+/* Focus: jab element keyboard ya pointer se focus ho */
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2563eb;
+    outline: 3px solid #bfdbfe;
+}
+
+/* Focus-visible: browser ke focus indication
+   heuristics ke according visible focus */
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Focus-within: parent ke andar koi child focused ho */
+
+.form-group:focus-within label {
+    color: #2563eb;
+}
+
+/* =================================
+   5. PLACEHOLDER
+================================= */
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* =================================
+   6. VALIDATION STATES
+================================= */
+
+input:required {
+    border-left: 3px solid #f59e0b;
+}
+
+input:valid {
+    border-color: #16a34a;
+}
+
+input:invalid:not(:placeholder-shown) {
+    border-color: #dc2626;
+}
+
+/* =================================
+   7. DISABLED AND READONLY
+================================= */
+
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background: #e2e8f0;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+input:read-only {
+    background: #f1f5f9;
+    cursor: default;
+}
+
+/* =================================
+   8. TEXTAREA
+================================= */
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =================================
+   9. SELECT
+================================= */
+
+select {
+    cursor: pointer;
+}
+
+/* =================================
+   10. CHECKBOX AND RADIO
+================================= */
+
+.choice-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.choice input {
+    width: auto;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* =================================
+   11. BUTTONS
+================================= */
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* =================================
+   12. FLOATING LABEL
+================================= */
+
+.floating-group {
+    position: relative;
+    margin-top: 25px;
+}
+
+.floating-group input {
+    padding: 16px 12px;
+}
+
+.floating-group label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    background: white;
+    padding: 0 5px;
+    pointer-events: none;
+    color: #64748b;
+    transition: 0.2s;
+}
+
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label {
+    top: -10px;
+    font-size: 12px;
+    color: #2563eb;
+}
+
+/* =================================
+   13. TABLE BASIC STYLING
+================================= */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th,
+td {
+    border: 1px solid #cbd5e1;
+    padding: 13px 16px;
+    text-align: left;
+}
+
+th {
+    background: #1e40af;
+    color: white;
+}
+
+/* =================================
+   14. ZEBRA STRIPES
+================================= */
+
+tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+tbody tr:nth-child(odd) {
+    background: white;
+}
+
+/* =================================
+   15. TABLE HOVER
+================================= */
+
+tbody tr:hover {
+    background: #dbeafe;
+}
+
+/* =================================
+   16. TABLE BORDER STYLES
+================================= */
+
+.table-borderless th,
+.table-borderless td {
+    border: none;
+}
+
+.table-borderless th {
+    background: #0f172a;
+}
+
+.table-spaced {
+    border-collapse: separate;
+    border-spacing: 8px;
+}
+
+.table-spaced th,
+.table-spaced td {
+    border: none;
+    background: #e2e8f0;
+    border-radius: 5px;
+}
+
+.table-compact th,
+.table-compact td {
+    padding: 6px 10px;
+}
+
+/* =================================
+   17. STATUS BADGES
+================================= */
+
+.status {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.failed {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* =================================
+   18. STICKY HEADER
+================================= */
+
+.sticky-table {
+    max-height: 250px;
+    overflow: auto;
+}
+
+.sticky-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+/* =================================
+   19. RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    .choice-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>CSS Forms, Tables & Focus States</h1>
+
+<!-- =================================
+     FORM BASIC
+================================== -->
+
+<section class="section">
+<h2>1. Complete Registration Form</h2>
+
+<div class="form-container">
+
+<form action="#" method="post">
+
+<div class="form-group">
+<label for="name">Full Name *</label>
+<input
+    type="text"
+    id="name"
+    name="name"
+    placeholder="Enter your name"
+    required
+    minlength="3"
+>
+</div>
+
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input
+    type="email"
+    id="email"
+    name="email"
+    placeholder="Enter your email"
+    required
+>
+</div>
+
+<div class="form-group">
+<label for="password">Password *</label>
+<input
+    type="password"
+    id="password"
+    name="password"
+    placeholder="Enter password"
+    required
+    minlength="6"
+>
+</div>
+
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="Enter phone number"
+>
+</div>
+
+<div class="form-group">
+<label for="age">Age</label>
+<input
+    type="number"
+    id="age"
+    name="age"
+    min="18"
+    max="60"
+    placeholder="Enter age"
+>
+</div>
+
+<div class="form-group">
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" name="dob">
+</div>
+
+<div class="form-group">
+<label for="course">Select Course</label>
+<select id="course" name="course">
+    <option value="">Choose a course</option>
+    <option value="mern">MERN Stack</option>
+    <option value="java">Java</option>
+    <option value="python">Python</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="message">Your Message</label>
+<textarea
+    id="message"
+    name="message"
+    placeholder="Write your message..."
+></textarea>
+</div>
+
+<h3>Gender</h3>
+
+<div class="choice-group">
+    <label class="choice">
+        <input type="radio" name="gender" value="male">
+        Male
+    </label>
+
+    <label class="choice">
+        <input type="radio" name="gender" value="female">
+        Female
+    </label>
+
+    <label class="choice">
+        <input type="radio" name="gender" value="other">
+        Other
+    </label>
+</div>
+
+<h3>Skills</h3>
+
+<div class="choice-group">
+    <label class="choice">
+        <input type="checkbox" name="skills" value="html">
+        HTML
+    </label>
+
+    <label class="choice">
+        <input type="checkbox" name="skills" value="css">
+        CSS
+    </label>
+
+    <label class="choice">
+        <input type="checkbox" name="skills" value="react">
+        React
+    </label>
+</div>
+
+<br>
+
+<button class="btn-primary" type="submit">
+    Register
+</button>
+
+<button class="btn-secondary" type="reset">
+    Reset
+</button>
+
+</form>
+</div>
+</section>
+
+<!-- =================================
+     FOCUS STATES
+================================== -->
+
+<section class="section">
+<h2>2. Focus States</h2>
+
+<div class="demo">
+<h3>:focus</h3>
+<p>Input par click karo ya keyboard se focus karo.</p>
+
+<input type="text" placeholder="Click here to focus">
+</div>
+
+<div class="demo">
+<h3>:focus-visible</h3>
+<p>Keyboard navigation se focus karne par visible outline.</p>
+
+<button class="btn-primary">Press Tab to focus</button>
+</div>
+
+<div class="demo">
+<h3>:focus-within</h3>
+<p>Parent ka label blue ho jayega jab input focus hoga.</p>
+
+<div class="form-group">
+<label>Username</label>
+<input type="text" placeholder="Focus inside this group">
+</div>
+</div>
+
+</section>
+
+<!-- =================================
+     VALIDATION STATES
+================================== -->
+
+<section class="section">
+<h2>3. Input Validation States</h2>
+
+<div class="demo">
+<h3>:required</h3>
+<input type="text" placeholder="Required input" required>
+</div>
+
+<div class="demo">
+<h3>:valid and :invalid</h3>
+<input type="email" placeholder="Enter valid email" required>
+</div>
+
+<div class="demo">
+<h3>:disabled</h3>
+<input type="text" value="You cannot edit this" disabled>
+</div>
+
+<div class="demo">
+<h3>:read-only</h3>
+<input type="text" value="Read only value" readonly>
+</div>
+
+</section>
+
+<!-- =================================
+     FLOATING LABEL
+================================== -->
+
+<section class="section">
+<h2>4. Floating Label Form</h2>
+
+<div class="form-container">
+
+<div class="floating-group">
+<input type="text" id="floating-name" placeholder=" ">
+<label for="floating-name">Full Name</label>
+</div>
+
+<div class="floating-group">
+<input type="email" id="floating-email" placeholder=" ">
+<label for="floating-email">Email Address</label>
+</div>
+
+</div>
+
+</section>
+
+<!-- =================================
+     TABLE BASIC
+================================== -->
+
+<section class="section">
+<h2>5. Basic Styled Table</h2>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Email</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>1</td>
+    <td>Kabeer</td>
+    <td>MERN</td>
+    <td>kabeer@example.com</td>
+</tr>
+
+<tr>
+    <td>2</td>
+    <td>Rahul</td>
+    <td>React</td>
+    <td>rahul@example.com</td>
+</tr>
+
+<tr>
+    <td>3</td>
+    <td>Aman</td>
+    <td>Node.js</td>
+    <td>aman@example.com</td>
+</tr>
+
+<tr>
+    <td>4</td>
+    <td>Arjun</td>
+    <td>MongoDB</td>
+    <td>arjun@example.com</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+<!-- =================================
+     ZEBRA TABLE
+================================== -->
+
+<section class="section">
+<h2>6. Zebra Striped Table</h2>
+
+<p>Alternate rows par different background colors.</p>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Student</th>
+    <th>Marks</th>
+    <th>Result</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>Rahul</td>
+    <td>85</td>
+    <td>Pass</td>
+</tr>
+
+<tr>
+    <td>Aman</td>
+    <td>72</td>
+    <td>Pass</td>
+</tr>
+
+<tr>
+    <td>Arjun</td>
+    <td>45</td>
+    <td>Pass</td>
+</tr>
+
+<tr>
+    <td>Vikas</td>
+    <td>30</td>
+    <td>Fail</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+<!-- =================================
+     STATUS TABLE
+================================== -->
+
+<section class="section">
+<h2>7. Professional Admin Table</h2>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Order ID</th>
+    <th>Customer</th>
+    <th>Amount</th>
+    <th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>#1001</td>
+    <td>Rahul</td>
+    <td>₹2,500</td>
+    <td><span class="status success">Completed</span></td>
+</tr>
+
+<tr>
+    <td>#1002</td>
+    <td>Aman</td>
+    <td>₹1,200</td>
+    <td><span class="status pending">Pending</span></td>
+</tr>
+
+<tr>
+    <td>#1003</td>
+    <td>Arjun</td>
+    <td>₹3,000</td>
+    <td><span class="status failed">Failed</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+<!-- =================================
+     BORDERLESS TABLE
+================================== -->
+
+<section class="section">
+<h2>8. Borderless Table</h2>
+
+<div class="table-wrapper">
+<table class="table-borderless">
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Role</th>
+    <th>City</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>Kabeer</td>
+    <td>Developer</td>
+    <td>Faridabad</td>
+</tr>
+
+<tr>
+    <td>Rahul</td>
+    <td>Designer</td>
+    <td>Delhi</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- =================================
+     SPACED TABLE
+================================== -->
+
+<section class="section">
+<h2>9. Spaced Table</h2>
+
+<div class="table-wrapper">
+<table class="table-spaced">
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Department</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>Kabeer</td>
+    <td>Development</td>
+</tr>
+
+<tr>
+    <td>Rahul</td>
+    <td>Design</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- =================================
+     STICKY HEADER
+================================== -->
+
+<section class="section">
+<h2>10. Sticky Table Header</h2>
+
+<div class="sticky-table">
+<table>
+<thead>
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Course</th>
+</tr>
+</thead>
+
+<tbody>
+<tr><td>1</td><td>Rahul</td><td>React</td></tr>
+<tr><td>2</td><td>Aman</td><td>Node</td></tr>
+<tr><td>3</td><td>Arjun</td><td>MongoDB</td></tr>
+<tr><td>4</td><td>Vikas</td><td>Express</td></tr>
+<tr><td>5</td><td>Rohit</td><td>HTML</td></tr>
+<tr><td>6</td><td>Sumit</td><td>CSS</td></tr>
+<tr><td>7</td><td>Ajay</td><td>JavaScript</td></tr>
+<tr><td>8</td><td>Mohit</td><td>React</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- =================================
+     REVISION
+================================== -->
+
+<section class="section">
+<h2>11. Quick Revision</h2>
+
+<p><code>:focus</code> — Element currently focused hai.</p>
+<p><code>:focus-visible</code> — Browser ke focus-visible heuristics ke according visible focus.</p>
+<p><code>:focus-within</code> — Parent ya uska koi descendant focused hai.</p>
+<p><code>:valid</code> — Form control constraint validation pass karta hai.</p>
+<p><code>:invalid</code> — Form control validation fail karta hai.</p>
+<p><code>:required</code> — Required field.</p>
+<p><code>:disabled</code> — Disabled form control.</p>
+<p><code>:read-only</code> — Read-only element.</p>
+<p><code>border-collapse: collapse</code> — Adjacent table borders merge karta hai.</p>
+<p><code>border-spacing</code> — Separate borders ke beech spacing set karta hai.</p>
+<p><code>nth-child(even)</code> — Even position wale elements select karta hai.</p>
+<p><code>overflow-x: auto</code> — Zarurat par horizontal scrolling allow karta hai.</p>
+
+</section>
+
+</body>
+</html>

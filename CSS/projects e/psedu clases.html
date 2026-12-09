@@ -1,0 +1,1161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors Complete Guide</title>
+
+<style>
+
+/* =========================================
+   GLOBAL CSS
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131f;
+    color: #f5f5f5;
+    padding: 30px;
+    line-height: 1.7;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #aab4c8;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #8ee7ff;
+    margin: 40px 0 20px;
+}
+
+h3 {
+    margin-bottom: 12px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1b2030;
+    border: 1px solid #30384d;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.demo {
+    background: #111827;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+code {
+    display: block;
+    background: #080b12;
+    color: #a5f3c5;
+    padding: 12px;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.note {
+    color: #aab4c8;
+    font-size: 14px;
+}
+
+/* =========================================
+   1. PSEUDO-CLASSES
+========================================= */
+
+/* Hover */
+
+.pc-hover {
+    background: #6d28d9;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.pc-hover:hover {
+    background: #ec4899;
+    transform: scale(1.05);
+}
+
+/* Active */
+
+.pc-active {
+    background: #2563eb;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pc-active:active {
+    background: red;
+    transform: scale(0.95);
+}
+
+/* Focus */
+
+.pc-focus {
+    padding: 12px;
+    width: 100%;
+    border: 2px solid #444;
+    border-radius: 6px;
+    outline: none;
+}
+
+.pc-focus:focus {
+    border-color: cyan;
+    box-shadow: 0 0 15px cyan;
+}
+
+/* Focus-visible */
+
+.pc-focus-visible:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 4px;
+}
+
+/* Focus-within */
+
+.focus-parent {
+    padding: 15px;
+    border: 2px solid #555;
+    border-radius: 8px;
+}
+
+.focus-parent:focus-within {
+    border-color: lime;
+    background: #26332b;
+}
+
+/* First child */
+
+.first-demo p:first-child {
+    color: yellow;
+}
+
+/* Last child */
+
+.last-demo p:last-child {
+    color: orange;
+}
+
+/* Only child */
+
+.only-demo p:only-child {
+    color: lime;
+}
+
+/* Nth child */
+
+.nth-demo p:nth-child(2) {
+    color: cyan;
+}
+
+/* Odd */
+
+.odd-demo p:nth-child(odd) {
+    background: #374151;
+}
+
+/* Even */
+
+.even-demo p:nth-child(even) {
+    color: pink;
+}
+
+/* Nth formula */
+
+.formula-demo p:nth-child(3n) {
+    color: orange;
+}
+
+/* Nth last child */
+
+.last-nth-demo p:nth-last-child(2) {
+    color: violet;
+}
+
+/* First of type */
+
+.type-demo p:first-of-type {
+    color: lime;
+}
+
+/* Last of type */
+
+.type-demo p:last-of-type {
+    color: orange;
+}
+
+/* Only of type */
+
+.only-type-demo span:only-of-type {
+    color: cyan;
+}
+
+/* Empty */
+
+.empty-demo div:empty {
+    height: 30px;
+    background: red;
+    border: 2px solid white;
+}
+
+/* Not */
+
+.not-demo p:not(.special) {
+    color: #9ca3af;
+}
+
+/* Is */
+
+.is-demo :is(h3, p, span) {
+    border-left: 3px solid cyan;
+    padding-left: 8px;
+}
+
+/* Where */
+
+.where-demo :where(h3, p, span) {
+    background: #263044;
+    padding: 5px;
+}
+
+/* Has */
+
+.has-demo:has(input:checked) {
+    border: 2px solid lime;
+    background: #183324;
+}
+
+/* Checked */
+
+.checked-demo input:checked + label {
+    color: lime;
+}
+
+/* Disabled */
+
+.disabled-demo button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* Enabled */
+
+.enabled-demo input:enabled {
+    border: 2px solid lime;
+}
+
+/* Required */
+
+.required-demo input:required {
+    border-left: 5px solid red;
+}
+
+/* Optional */
+
+.optional-demo input:optional {
+    border-left: 5px solid cyan;
+}
+
+/* Valid */
+
+.valid-demo input:valid {
+    border-color: lime;
+}
+
+/* Invalid */
+
+.invalid-demo input:invalid {
+    border-color: red;
+}
+
+/* Read-only */
+
+.readonly-demo input:read-only {
+    background: #374151;
+    color: white;
+}
+
+/* Read-write */
+
+.readwrite-demo input:read-write {
+    background: #fff;
+    color: #111;
+}
+
+/* Default */
+
+.default-demo input:default {
+    outline: 2px solid orange;
+}
+
+/* Indeterminate */
+
+.indeterminate-demo input:indeterminate {
+    outline: 3px solid purple;
+}
+
+/* Link states */
+
+.link-demo a:link {
+    color: cyan;
+}
+
+.link-demo a:visited {
+    color: violet;
+}
+
+.link-demo a:hover {
+    color: yellow;
+}
+
+.link-demo a:active {
+    color: red;
+}
+
+/* Target */
+
+.target-demo div {
+    display: none;
+}
+
+.target-demo div:target {
+    display: block;
+    background: #14532d;
+    padding: 15px;
+}
+
+/* Language */
+
+.lang-demo p:lang(en) {
+    color: cyan;
+}
+
+.lang-demo p:lang(fr) {
+    color: pink;
+}
+
+/* =========================================
+   2. PSEUDO-ELEMENTS
+========================================= */
+
+/* Before */
+
+.before-demo::before {
+    content: "★ ";
+    color: gold;
+}
+
+/* After */
+
+.after-demo::after {
+    content: " ✔";
+    color: lime;
+}
+
+/* First letter */
+
+.first-letter-demo::first-letter {
+    font-size: 40px;
+    color: orange;
+    font-weight: bold;
+}
+
+/* First line */
+
+.first-line-demo::first-line {
+    color: cyan;
+    font-weight: bold;
+}
+
+/* Selection */
+
+.selection-demo::selection {
+    background: yellow;
+    color: black;
+}
+
+/* Placeholder */
+
+.placeholder-demo::placeholder {
+    color: purple;
+    font-style: italic;
+}
+
+/* Marker */
+
+.marker-demo li::marker {
+    color: orange;
+    font-size: 25px;
+}
+
+/* Before decorative */
+
+.decorative-demo {
+    position: relative;
+    padding-left: 20px;
+}
+
+.decorative-demo::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 5px;
+    height: 90%;
+    background: linear-gradient(cyan, purple);
+}
+
+/* Multiple pseudo elements */
+
+.multiple-demo::before {
+    content: "NEW ";
+    color: lime;
+}
+
+.multiple-demo::after {
+    content: " 🔥";
+}
+
+/* =========================================
+   3. ATTRIBUTE SELECTORS
+========================================= */
+
+/* Exact */
+
+input[type="text"] {
+    background: #e5e7eb;
+    color: black;
+}
+
+/* Exists */
+
+[data-highlight] {
+    border: 2px solid orange;
+}
+
+/* Exact value */
+
+[data-role="admin"] {
+    color: lime;
+}
+
+/* Contains word */
+
+[class~="featured"] {
+    background: #374151;
+}
+
+/* Starts with */
+
+[href^="https"] {
+    color: cyan;
+}
+
+/* Ends with */
+
+[href$=".pdf"] {
+    color: orange;
+}
+
+/* Contains substring */
+
+[href*="github"] {
+    font-weight: bold;
+}
+
+/* Prefix followed by hyphen */
+
+[lang|="en"] {
+    border-left: 4px solid lime;
+}
+
+/* Case insensitive */
+
+[data-status="ACTIVE" i] {
+    color: lime;
+}
+
+/* Case sensitive */
+
+[data-code="ABC"] {
+    color: orange;
+}
+
+/* =========================================
+   4. COMBINATORS
+========================================= */
+
+/* Descendant */
+
+.descendant-demo div p {
+    color: cyan;
+}
+
+/* Child */
+
+.child-demo > p {
+    color: lime;
+}
+
+/* Adjacent sibling */
+
+.adjacent-demo h3 + p {
+    color: orange;
+}
+
+/* General sibling */
+
+.general-demo h3 ~ p {
+    color: violet;
+}
+
+/* Combined combinators */
+
+.combined-demo > div p.special {
+    color: cyan;
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS Selectors Complete Guide</h1>
+
+<p class="intro">
+Pseudo-classes, Pseudo-elements, Attribute Selectors and Combinators
+</p>
+
+<!-- =====================================
+     PSEUDO CLASSES
+===================================== -->
+
+<h2>1. Pseudo-Classes</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>:hover</h3>
+<div class="demo">
+<div class="pc-hover">Hover over me</div>
+</div>
+<code>.box:hover { background: pink; }</code>
+</div>
+
+<div class="card">
+<h3>:active</h3>
+<div class="demo">
+<div class="pc-active">Click and hold me</div>
+</div>
+<code>.box:active { background: red; }</code>
+</div>
+
+<div class="card">
+<h3>:focus</h3>
+<div class="demo">
+<input class="pc-focus" placeholder="Click to focus">
+</div>
+<code>input:focus { border-color: cyan; }</code>
+</div>
+
+<div class="card">
+<h3>:focus-visible</h3>
+<div class="demo">
+<button class="pc-focus-visible">Use keyboard Tab</button>
+</div>
+<code>button:focus-visible { outline: 3px solid orange; }</code>
+</div>
+
+<div class="card">
+<h3>:focus-within</h3>
+<div class="demo focus-parent">
+<input placeholder="Focus inside parent">
+</div>
+<code>.parent:focus-within { border-color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>:first-child</h3>
+<div class="demo first-demo">
+<p>First paragraph</p>
+<p>Second paragraph</p>
+<p>Third paragraph</p>
+</div>
+<code>p:first-child { color: yellow; }</code>
+</div>
+
+<div class="card">
+<h3>:last-child</h3>
+<div class="demo last-demo">
+<p>First paragraph</p>
+<p>Second paragraph</p>
+<p>Last paragraph</p>
+</div>
+<code>p:last-child { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>:only-child</h3>
+<div class="demo only-demo">
+<p>I am the only child</p>
+</div>
+<code>p:only-child { color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>:nth-child(2)</h3>
+<div class="demo nth-demo">
+<p>First</p>
+<p>Second</p>
+<p>Third</p>
+</div>
+<code>p:nth-child(2) { color: cyan; }</code>
+</div>
+
+<div class="card">
+<h3>:nth-child(odd)</h3>
+<div class="demo odd-demo">
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
+<p>Four</p>
+</div>
+<code>p:nth-child(odd) { background: gray; }</code>
+</div>
+
+<div class="card">
+<h3>:nth-child(even)</h3>
+<div class="demo even-demo">
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
+<p>Four</p>
+</div>
+<code>p:nth-child(even) { color: pink; }</code>
+</div>
+
+<div class="card">
+<h3>:nth-child(3n)</h3>
+<div class="demo formula-demo">
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
+<p>Four</p>
+<p>Five</p>
+<p>Six</p>
+</div>
+<code>p:nth-child(3n) { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>:nth-last-child(2)</h3>
+<div class="demo last-nth-demo">
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
+<p>Four</p>
+</div>
+<code>p:nth-last-child(2) { color: violet; }</code>
+</div>
+
+<div class="card">
+<h3>:first-of-type</h3>
+<div class="demo type-demo">
+<h4>Heading</h4>
+<p>First paragraph</p>
+<p>Second paragraph</p>
+</div>
+<code>p:first-of-type { color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>:last-of-type</h3>
+<div class="demo type-demo">
+<p>First paragraph</p>
+<p>Last paragraph</p>
+<h4>Heading</h4>
+</div>
+<code>p:last-of-type { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>:only-of-type</h3>
+<div class="demo only-type-demo">
+<span>Only span of its type</span>
+<p>Paragraph</p>
+</div>
+<code>span:only-of-type { color: cyan; }</code>
+</div>
+
+<div class="card">
+<h3>:empty</h3>
+<div class="demo empty-demo">
+<div></div>
+<p>Empty box above</p>
+</div>
+<code>div:empty { background: red; }</code>
+</div>
+
+<div class="card">
+<h3>:not()</h3>
+<div class="demo not-demo">
+<p>Normal paragraph</p>
+<p class="special">Special paragraph</p>
+<p>Another normal paragraph</p>
+</div>
+<code>p:not(.special) { color: gray; }</code>
+</div>
+
+<div class="card">
+<h3>:is()</h3>
+<div class="demo is-demo">
+<h3>Heading</h3>
+<p>Paragraph</p>
+<span>Span</span>
+</div>
+<code>:is(h3, p, span) { border-left: 3px solid cyan; }</code>
+</div>
+
+<div class="card">
+<h3>:where()</h3>
+<div class="demo where-demo">
+<h3>Heading</h3>
+<p>Paragraph</p>
+<span>Span</span>
+</div>
+<code>:where(h3, p, span) { background: gray; }</code>
+</div>
+
+<div class="card">
+<h3>:has()</h3>
+<div class="demo has-demo">
+<label>
+<input type="checkbox">
+Check me
+</label>
+</div>
+<code>.parent:has(input:checked) { border: 2px solid lime; }</code>
+</div>
+
+<div class="card">
+<h3>:checked</h3>
+<div class="demo checked-demo">
+<input type="checkbox" id="check1">
+<label for="check1">Select me</label>
+</div>
+<code>input:checked + label { color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>:disabled</h3>
+<div class="demo disabled-demo">
+<button disabled>Disabled button</button>
+</div>
+<code>button:disabled { background: gray; }</code>
+</div>
+
+<div class="card">
+<h3>:enabled</h3>
+<div class="demo enabled-demo">
+<input value="Enabled input">
+</div>
+<code>input:enabled { border: 2px solid lime; }</code>
+</div>
+
+<div class="card">
+<h3>:required</h3>
+<div class="demo required-demo">
+<input required placeholder="Required field">
+</div>
+<code>input:required { border-left: 5px solid red; }</code>
+</div>
+
+<div class="card">
+<h3>:optional</h3>
+<div class="demo optional-demo">
+<input placeholder="Optional field">
+</div>
+<code>input:optional { border-left: 5px solid cyan; }</code>
+</div>
+
+<div class="card">
+<h3>:valid</h3>
+<div class="demo valid-demo">
+<input type="email" value="test@example.com">
+</div>
+<code>input:valid { border-color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>:invalid</h3>
+<div class="demo invalid-demo">
+<input type="email" value="wrong-email">
+</div>
+<code>input:invalid { border-color: red; }</code>
+</div>
+
+<div class="card">
+<h3>:read-only</h3>
+<div class="demo readonly-demo">
+<input readonly value="Read only">
+</div>
+<code>input:read-only { background: gray; }</code>
+</div>
+
+<div class="card">
+<h3>:read-write</h3>
+<div class="demo readwrite-demo">
+<input value="Editable input">
+</div>
+<code>input:read-write { background: white; }</code>
+</div>
+
+<div class="card">
+<h3>:default</h3>
+<div class="demo default-demo">
+<input type="radio" name="default-radio" checked>
+<input type="radio" name="default-radio">
+</div>
+<code>input:default { outline: 2px solid orange; }</code>
+</div>
+
+<div class="card">
+<h3>:indeterminate</h3>
+<div class="demo indeterminate-demo">
+<input type="checkbox" id="indeterminate">
+<label for="indeterminate">Indeterminate demo</label>
+</div>
+<code>input:indeterminate { outline: 3px solid purple; }</code>
+</div>
+
+<div class="card">
+<h3>Link States</h3>
+<div class="demo link-demo">
+<a href="https://example.com">Visit example.com</a>
+</div>
+<code>:link :visited :hover :active</code>
+</div>
+
+<div class="card">
+<h3>:target</h3>
+<div class="demo target-demo">
+<a href="#target-example">Click to target</a>
+<div id="target-example">Target activated!</div>
+</div>
+<code>div:target { display: block; }</code>
+</div>
+
+<div class="card">
+<h3>:lang()</h3>
+<div class="demo lang-demo">
+<p lang="en">English text</p>
+<p lang="fr">French text</p>
+</div>
+<code>p:lang(en) { color: cyan; }</code>
+</div>
+
+</div>
+
+<!-- =====================================
+     PSEUDO ELEMENTS
+===================================== -->
+
+<h2>2. Pseudo-Elements</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>::before</h3>
+<div class="demo before-demo">
+Hello World
+</div>
+<code>.text::before { content: "★ "; }</code>
+</div>
+
+<div class="card">
+<h3>::after</h3>
+<div class="demo after-demo">
+Completed
+</div>
+<code>.text::after { content: " ✔"; }</code>
+</div>
+
+<div class="card">
+<h3>::first-letter</h3>
+<div class="demo first-letter-demo">
+Welcome to CSS Pseudo Elements.
+</div>
+<code>p::first-letter { font-size: 40px; }</code>
+</div>
+
+<div class="card">
+<h3>::first-line</h3>
+<div class="demo first-line-demo">
+This is the first line of this paragraph.
+This is the second line of the paragraph.
+This is the third line.
+</div>
+<code>p::first-line { color: cyan; }</code>
+</div>
+
+<div class="card">
+<h3>::selection</h3>
+<div class="demo selection-demo">
+Select this text using your mouse.
+</div>
+<code>::selection { background: yellow; color: black; }</code>
+</div>
+
+<div class="card">
+<h3>::placeholder</h3>
+<div class="demo">
+<input class="placeholder-demo" placeholder="Custom placeholder">
+</div>
+<code>input::placeholder { color: purple; }</code>
+</div>
+
+<div class="card">
+<h3>::marker</h3>
+<div class="demo marker-demo">
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+</div>
+<code>li::marker { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>Decorative Before</h3>
+<div class="demo decorative-demo">
+Decorative line using pseudo-element.
+</div>
+<code>::before { content: ""; position: absolute; }</code>
+</div>
+
+<div class="card">
+<h3>Before + After</h3>
+<div class="demo multiple-demo">
+Amazing CSS
+</div>
+<code>::before + ::after</code>
+</div>
+
+</div>
+
+<!-- =====================================
+     ATTRIBUTE SELECTORS
+===================================== -->
+
+<h2>3. Attribute Selectors</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Exists [attribute]</h3>
+<div class="demo">
+<p data-highlight>Highlighted paragraph</p>
+</div>
+<code>[data-highlight] { border: 2px solid orange; }</code>
+</div>
+
+<div class="card">
+<h3>Exact Value [=]</h3>
+<div class="demo">
+<p data-role="admin">Admin role</p>
+</div>
+<code>[data-role="admin"] { color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>Contains Word [~=]</h3>
+<div class="demo">
+<p class="featured card">Featured element</p>
+</div>
+<code>[class~="featured"] { background: gray; }</code>
+</div>
+
+<div class="card">
+<h3>Starts With [^=]</h3>
+<div class="demo">
+<a href="https://example.com">HTTPS link</a>
+</div>
+<code>[href^="https"] { color: cyan; }</code>
+</div>
+
+<div class="card">
+<h3>Ends With [$=]</h3>
+<div class="demo">
+<a href="document.pdf">PDF document</a>
+</div>
+<code>[href$=".pdf"] { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>Contains Substring [*=]</h3>
+<div class="demo">
+<a href="https://github.com">Github</a>
+</div>
+<code>[href*="github"] { font-weight: bold; }</code>
+</div>
+
+<div class="card">
+<h3>Hyphen Prefix [|=]</h3>
+<div class="demo">
+<p lang="en-US">English US</p>
+<p lang="en-GB">English UK</p>
+</div>
+<code>[lang|="en"] { border-left: 4px solid lime; }</code>
+</div>
+
+<div class="card">
+<h3>Case Insensitive [i]</h3>
+<div class="demo">
+<p data-status="active">Active status</p>
+</div>
+<code>[data-status="ACTIVE" i] { color: lime; }</code>
+</div>
+
+<div class="card">
+<h3>Case Sensitive</h3>
+<div class="demo">
+<p data-code="ABC">Uppercase code</p>
+</div>
+<code>[data-code="ABC"] { color: orange; }</code>
+</div>
+
+<div class="card">
+<h3>Input Type</h3>
+<div class="demo">
+<input type="text" placeholder="Text input">
+</div>
+<code>input[type="text"] { background: white; }</code>
+</div>
+
+</div>
+
+<!-- =====================================
+     COMBINATORS
+===================================== -->
+
+<h2>4. CSS Combinators</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Descendant (space)</h3>
+<div class="demo descendant-demo">
+<div>
+<p>Nested paragraph selected</p>
+<section>
+<p>Deep nested paragraph selected</p>
+</section>
+</div>
+<p>Outside div not selected</p>
+</div>
+<code>div p { color: cyan; }</code>
+<p class="note">Selects all p descendants inside div.</p>
+</div>
+
+<div class="card">
+<h3>Child (&gt;)</h3>
+<div class="demo child-demo">
+<p>Direct child selected</p>
+<div>
+<p>Nested paragraph not selected</p>
+</div>
+</div>
+<code>div > p { color: lime; }</code>
+<p class="note">Only direct children are selected.</p>
+</div>
+
+<div class="card">
+<h3>Adjacent Sibling (+)</h3>
+<div class="demo adjacent-demo">
+<h3>Heading</h3>
+<p>Immediately following paragraph selected.</p>
+<p>Second paragraph not selected.</p>
+</div>
+<code>h3 + p { color: orange; }</code>
+<p class="note">Selects only the next matching sibling.</p>
+</div>
+
+<div class="card">
+<h3>General Sibling (~)</h3>
+<div class="demo general-demo">
+<h3>Heading</h3>
+<p>First sibling selected.</p>
+<p>Second sibling selected.</p>
+<div>Other element</div>
+<p>Third sibling selected.</p>
+</div>
+<code>h3 ~ p { color: violet; }</code>
+<p class="note">Selects all matching following siblings.</p>
+</div>
+
+<div class="card">
+<h3>Combined Combinators</h3>
+<div class="demo combined-demo">
+<div>
+<p class="special">Matching paragraph</p>
+<p>Normal paragraph</p>
+</div>
+</div>
+<code>div > p.special { color: cyan; }</code>
+<p class="note">Direct child p elements with class special.</p>
+</div>
+
+</div>
+
+<h2>5. Quick Summary</h2>
+
+<div class="card">
+<p><strong>Pseudo-class:</strong> Selects an element based on state or position.</p>
+<code>a:hover { color: red; }</code>
+
+<p><strong>Pseudo-element:</strong> Styles a specific part or generated content.</p>
+<code>p::first-letter { font-size: 30px; }</code>
+
+<p><strong>Attribute selector:</strong> Selects elements using attributes or their values.</p>
+<code>input[type="email"] { border: 1px solid blue; }</code>
+
+<p><strong>Combinator:</strong> Selects elements based on relationships.</p>
+<code>div > p { color: green; }</code>
+</div>
+
+</body>
+</html>

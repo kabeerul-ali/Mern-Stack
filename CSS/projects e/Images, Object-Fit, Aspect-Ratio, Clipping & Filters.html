@@ -1,0 +1,814 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Images Complete Guide</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+      padding: 30px;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2563eb;
+    }
+
+    h2 {
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+      padding-bottom: 8px;
+      margin-top: 25px;
+    }
+
+    h3 {
+      margin-top: 10px;
+      color: #334155;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    code {
+      background: #e2e8f0;
+      padding: 3px 6px;
+      border-radius: 4px;
+    }
+
+    .section {
+      background: white;
+      padding: 25px;
+      margin: 25px auto;
+      max-width: 1100px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px #00000008;
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .demo {
+      background: #f8fafc;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid #e2e8f0;
+    }
+
+    .demo img {
+      width: 100%;
+      height: 180px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    /* OBJECT FIT */
+
+    .fit-fill {
+      object-fit: fill;
+    }
+
+    .fit-cover {
+      object-fit: cover;
+    }
+
+    .fit-contain {
+      object-fit: contain;
+      background: #cbd5e1;
+    }
+
+    .fit-none {
+      object-fit: none;
+    }
+
+    .fit-scale-down {
+      object-fit: scale-down;
+    }
+
+    /* OBJECT POSITION */
+
+    .position-top {
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .position-left {
+      object-fit: cover;
+      object-position: left;
+    }
+
+    .position-custom {
+      object-fit: cover;
+      object-position: 70% 30%;
+    }
+
+    /* ASPECT RATIO */
+
+    .ratio-16-9 {
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      height: auto;
+    }
+
+    .ratio-square {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      height: auto;
+    }
+
+    .ratio-4-3 {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      height: auto;
+    }
+
+    .ratio-portrait {
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      height: auto;
+    }
+
+    .ratio-container {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #bfdbfe;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .ratio-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* CLIP PATH */
+
+    .clip-circle {
+      clip-path: circle(45% at 50% 50%);
+    }
+
+    .clip-ellipse {
+      clip-path: ellipse(45% 35% at 50% 50%);
+    }
+
+    .clip-triangle {
+      clip-path: polygon(50% 0, 0 100%, 100% 100%);
+    }
+
+    .clip-diamond {
+      clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+    }
+
+    .clip-hexagon {
+      clip-path: polygon(
+        25% 0,
+        75% 0,
+        100% 50%,
+        75% 100%,
+        25% 100%,
+        0 50%
+      );
+    }
+
+    .clip-inset {
+      clip-path: inset(10% 15% 10% 15% round 15px);
+    }
+
+    /* FILTERS */
+
+    .filter-grayscale {
+      filter: grayscale(100%);
+    }
+
+    .filter-sepia {
+      filter: sepia(100%);
+    }
+
+    .filter-blur {
+      filter: blur(3px);
+    }
+
+    .filter-brightness {
+      filter: brightness(1.5);
+    }
+
+    .filter-contrast {
+      filter: contrast(180%);
+    }
+
+    .filter-saturate {
+      filter: saturate(250%);
+    }
+
+    .filter-invert {
+      filter: invert(100%);
+    }
+
+    .filter-opacity {
+      filter: opacity(40%);
+    }
+
+    .filter-hue {
+      filter: hue-rotate(120deg);
+    }
+
+    .filter-shadow {
+      filter: drop-shadow(8px 8px 5px #64748b);
+    }
+
+    .filter-combined {
+      filter: grayscale(50%) contrast(120%) brightness(110%);
+    }
+
+    /* IMAGE HOVER */
+
+    .hover-image {
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .hover-image img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .hover-image:hover img {
+      transform: scale(1.1);
+      filter: brightness(70%);
+    }
+
+    /* IMAGE OVERLAY */
+
+    .overlay-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .overlay-card img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .overlay-card .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent, #000b);
+      color: white;
+      display: flex;
+      align-items: end;
+      padding: 20px;
+    }
+
+    /* RESPONSIVE IMAGE */
+
+    .responsive-image {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      margin: auto;
+    }
+
+    .note {
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      padding: 15px;
+      margin: 15px 0;
+    }
+
+    .quiz {
+      background: #ecfdf5;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      .section {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>CSS Images Complete Guide</h1>
+
+<!-- BASIC IMAGE -->
+<section class="section">
+  <h2>1. Basic HTML Images</h2>
+
+  <p>
+    HTML <code>&lt;img&gt;</code> element webpage par image display karta hai.
+    CSS se image ka size, shape aur presentation control karte hain.
+  </p>
+
+  <img
+    class="responsive-image"
+    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+    alt="Beautiful nature landscape"
+  >
+
+  <pre>
+&lt;img src="image.jpg" alt="Nature"&gt;
+
+img {
+  width: 100%;
+  height: auto;
+}
+  </pre>
+
+  <div class="note">
+    <strong>Important:</strong> Meaningful images ke liye alt text use karo.
+    Responsive image ke liye generally width: 100% aur height: auto helpful hain.
+  </div>
+</section>
+
+<!-- OBJECT FIT -->
+<section class="section">
+  <h2>2. object-fit</h2>
+
+  <p>
+    <code>object-fit</code> control karta hai ki image apne fixed dimensions
+    wale container mein kaise fit hogi.
+  </p>
+
+  <div class="demo-grid">
+
+    <div class="demo">
+      <h3>fill</h3>
+      <p>Image stretch ho sakti hai.</p>
+      <img class="fit-fill"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Nature fill">
+      <code>object-fit: fill;</code>
+    </div>
+
+    <div class="demo">
+      <h3>cover</h3>
+      <p>Container fill hoga, image crop ho sakti hai.</p>
+      <img class="fit-cover"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Nature cover">
+      <code>object-fit: cover;</code>
+    </div>
+
+    <div class="demo">
+      <h3>contain</h3>
+      <p>Full image visible, empty space aa sakta hai.</p>
+      <img class="fit-contain"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Nature contain">
+      <code>object-fit: contain;</code>
+    </div>
+
+    <div class="demo">
+      <h3>none</h3>
+      <p>Image natural size par, container se crop ho sakti hai.</p>
+      <img class="fit-none"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Nature none">
+      <code>object-fit: none;</code>
+    </div>
+
+    <div class="demo">
+      <h3>scale-down</h3>
+      <p>none ya contain mein jo smaller rendering ho.</p>
+      <img class="fit-scale-down"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Nature scale down">
+      <code>object-fit: scale-down;</code>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <strong>Real-world usage:</strong> Product cards, user avatars aur blog thumbnails
+    mein commonly <code>object-fit: cover</code> use hota hai.
+  </div>
+</section>
+
+<!-- OBJECT POSITION -->
+<section class="section">
+  <h2>3. object-position</h2>
+
+  <p>
+    Jab image cover ki wajah se crop hoti hai, <code>object-position</code>
+    decide karta hai ki image ka kaunsa part visible rahe.
+  </p>
+
+  <div class="demo-grid">
+
+    <div class="demo">
+      <h3>Center</h3>
+      <img class="fit-cover"
+        style="object-position:center"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Center crop">
+      <code>object-position: center;</code>
+    </div>
+
+    <div class="demo">
+      <h3>Top</h3>
+      <img class="position-top"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Top crop">
+      <code>object-position: top;</code>
+    </div>
+
+    <div class="demo">
+      <h3>Left</h3>
+      <img class="position-left"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Left crop">
+      <code>object-position: left;</code>
+    </div>
+
+    <div class="demo">
+      <h3>Custom position</h3>
+      <img class="position-custom"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Custom crop">
+      <code>object-position: 70% 30%;</code>
+    </div>
+
+  </div>
+
+  <pre>
+img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: 70% 30%;
+}
+  </pre>
+</section>
+
+<!-- ASPECT RATIO -->
+<section class="section">
+  <h2>4. aspect-ratio</h2>
+
+  <p>
+    <code>aspect-ratio</code> element ki width aur height ka proportion
+    define karta hai.
+  </p>
+
+  <div class="demo-grid">
+
+    <div class="demo">
+      <h3>16 / 9</h3>
+      <img class="ratio-16-9"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="16 by 9 image">
+      <code>aspect-ratio: 16 / 9;</code>
+    </div>
+
+    <div class="demo">
+      <h3>1 / 1</h3>
+      <img class="ratio-square"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Square image">
+      <code>aspect-ratio: 1 / 1;</code>
+    </div>
+
+    <div class="demo">
+      <h3>4 / 3</h3>
+      <img class="ratio-4-3"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="4 by 3 image">
+      <code>aspect-ratio: 4 / 3;</code>
+    </div>
+
+    <div class="demo">
+      <h3>3 / 4</h3>
+      <img class="ratio-portrait"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Portrait image">
+      <code>aspect-ratio: 3 / 4;</code>
+    </div>
+
+  </div>
+
+  <h3>Aspect Ratio Container</h3>
+
+  <div class="ratio-container">
+    <img
+      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+      alt="Responsive aspect ratio">
+  </div>
+
+  <pre>
+.image-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+  </pre>
+
+  <div class="note">
+    <strong>Use case:</strong> Responsive cards, video thumbnails, gallery grids.
+    Aspect ratio maintains proportions as width changes.
+  </div>
+</section>
+
+<!-- CLIP PATH -->
+<section class="section">
+  <h2>5. clip-path</h2>
+
+  <p>
+    <code>clip-path</code> element ke visible area ko shape mein clip karta hai.
+    Image ki original file modify nahi hoti.
+  </p>
+
+  <div class="demo-grid">
+
+    <div class="demo">
+      <h3>Circle</h3>
+      <img class="clip-circle"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Circle clipped">
+      <code>clip-path: circle(45%);</code>
+    </div>
+
+    <div class="demo">
+      <h3>Ellipse</h3>
+      <img class="clip-ellipse"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Ellipse clipped">
+      <code>clip-path: ellipse(45% 35%);</code>
+    </div>
+
+    <div class="demo">
+      <h3>Triangle</h3>
+      <img class="clip-triangle"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Triangle clipped">
+      <code>clip-path: polygon(...);</code>
+    </div>
+
+    <div class="demo">
+      <h3>Diamond</h3>
+      <img class="clip-diamond"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Diamond clipped">
+      <code>clip-path: polygon(...);</code>
+    </div>
+
+    <div class="demo">
+      <h3>Hexagon</h3>
+      <img class="clip-hexagon"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Hexagon clipped">
+      <code>clip-path: polygon(...);</code>
+    </div>
+
+    <div class="demo">
+      <h3>Inset Rounded</h3>
+      <img class="clip-inset"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Inset clipped">
+      <code>clip-path: inset(...);</code>
+    </div>
+
+  </div>
+</section>
+
+<!-- FILTERS -->
+<section class="section">
+  <h2>6. CSS Filters</h2>
+
+  <p>
+    <code>filter</code> image ke visual appearance ko modify karta hai.
+  </p>
+
+  <div class="demo-grid">
+
+    <div class="demo">
+      <h3>Grayscale</h3>
+      <img class="filter-grayscale"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Grayscale">
+      <code>grayscale(100%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Sepia</h3>
+      <img class="filter-sepia"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Sepia">
+      <code>sepia(100%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Blur</h3>
+      <img class="filter-blur"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Blur">
+      <code>blur(3px)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Brightness</h3>
+      <img class="filter-brightness"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Brightness">
+      <code>brightness(1.5)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Contrast</h3>
+      <img class="filter-contrast"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Contrast">
+      <code>contrast(180%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Saturate</h3>
+      <img class="filter-saturate"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Saturation">
+      <code>saturate(250%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Invert</h3>
+      <img class="filter-invert"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Invert">
+      <code>invert(100%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Opacity</h3>
+      <img class="filter-opacity"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Opacity">
+      <code>opacity(40%)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Hue Rotate</h3>
+      <img class="filter-hue"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Hue rotate">
+      <code>hue-rotate(120deg)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Drop Shadow</h3>
+      <img class="filter-shadow"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Drop shadow">
+      <code>drop-shadow(...)</code>
+    </div>
+
+    <div class="demo">
+      <h3>Combined Filters</h3>
+      <img class="filter-combined"
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+        alt="Combined filters">
+      <code>grayscale + contrast + brightness</code>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOVER -->
+<section class="section">
+  <h2>7. Image Hover Zoom</h2>
+
+  <p>Image hover par zoom aur brightness change karna.</p>
+
+  <div class="hover-image">
+    <img
+      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+      alt="Hover zoom image">
+  </div>
+
+  <pre>
+.image-wrapper {
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  transition: transform 0.4s ease;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.1);
+}
+  </pre>
+</section>
+
+<!-- OVERLAY -->
+<section class="section">
+  <h2>8. Image Overlay</h2>
+
+  <p>Image ke upar gradient aur text show karna.</p>
+
+  <div class="overlay-card">
+    <img
+      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+      alt="Nature overlay">
+    <div class="overlay">
+      <h3>Explore Nature</h3>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section class="section">
+  <h2>9. Quick Revision</h2>
+
+  <div class="demo-grid">
+    <div class="demo">
+      <h3>object-fit</h3>
+      Image ko box mein fit karna.
+    </div>
+
+    <div class="demo">
+      <h3>object-position</h3>
+      Image ka visible focus set karna.
+    </div>
+
+    <div class="demo">
+      <h3>aspect-ratio</h3>
+      Width-height proportion maintain karna.
+    </div>
+
+    <div class="demo">
+      <h3>clip-path</h3>
+      Image ko custom shape mein clip karna.
+    </div>
+
+    <div class="demo">
+      <h3>filter</h3>
+      Image visual effects apply karna.
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="section quiz">
+  <h2>10. Quiz with Answers</h2>
+
+  <h3>Q1. Image ko crop karke box fill karne ke liye kya use karoge?</h3>
+  <p><strong>Answer:</strong> object-fit: cover;</p>
+
+  <h3>Q2. Image ka top portion visible rakhna hai?</h3>
+  <p><strong>Answer:</strong> object-position: top;</p>
+
+  <h3>Q3. Square image ka aspect ratio?</h3>
+  <p><strong>Answer:</strong> aspect-ratio: 1 / 1;</p>
+
+  <h3>Q4. Image ko black and white karna hai?</h3>
+  <p><strong>Answer:</strong> filter: grayscale(100%);</p>
+
+  <h3>Q5. Image ko circular shape mein clip karna hai?</h3>
+  <p><strong>Answer:</strong> clip-path: circle(50%);</p>
+
+  <h3>Q6. Image ke original proportions maintain karna hai?</h3>
+  <p><strong>Answer:</strong> object-fit: contain; ya image par width: 100%; height: auto; depending on layout.</p>
+
+</section>
+
+</body>
+</html>

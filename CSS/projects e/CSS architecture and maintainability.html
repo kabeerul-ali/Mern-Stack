@@ -1,0 +1,1128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Architecture & Maintainability Complete Guide</title>
+
+<style>
+
+/* =====================================================
+   01. CSS RESET
+===================================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* =====================================================
+   02. DESIGN TOKENS / CSS VARIABLES
+===================================================== */
+
+:root {
+    /* Brand */
+    --color-primary: #6366f1;
+    --color-primary-hover: #4f46e5;
+
+    /* Semantic */
+    --color-success: #16a34a;
+    --color-danger: #dc2626;
+    --color-warning: #f59e0b;
+
+    /* Surface */
+    --color-background: #f1f5f9;
+    --color-surface: #ffffff;
+    --color-surface-muted: #f8fafc;
+
+    /* Text */
+    --color-heading: #0f172a;
+    --color-text: #475569;
+    --color-muted: #64748b;
+
+    /* Borders */
+    --color-border: #e2e8f0;
+
+    /* Spacing scale */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+
+    /* Radius */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 22px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 6px rgba(0,0,0,.05);
+    --shadow-md: 0 8px 24px rgba(0,0,0,.08);
+
+    /* Typography */
+    --font-family: Inter, Arial, sans-serif;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 20px;
+
+    /* Layout */
+    --container-width: 1200px;
+}
+
+/* =====================================================
+   03. DARK THEME TOKENS
+===================================================== */
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-background: #080912;
+    --color-surface: #151827;
+    --color-surface-muted: #101321;
+
+    --color-heading: #f8fafc;
+    --color-text: #cbd5e1;
+    --color-muted: #94a3b8;
+
+    --color-border: #2b3042;
+}
+
+/* =====================================================
+   04. BASE / GLOBAL STYLES
+===================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.7;
+    transition: background .2s, color .2s;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--color-heading);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+p {
+    margin-bottom: var(--space-3);
+}
+
+a {
+    color: var(--color-primary);
+}
+
+code {
+    background: var(--color-surface-muted);
+    padding: 3px 7px;
+    border-radius: 5px;
+    font-size: .9em;
+}
+
+pre {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 20px;
+    border-radius: var(--radius-md);
+    overflow-x: auto;
+    margin: var(--space-4) 0;
+}
+
+pre code {
+    background: transparent;
+    padding: 0;
+    color: inherit;
+}
+
+/* =====================================================
+   05. LAYOUT
+===================================================== */
+
+.container {
+    width: min(92%, var(--container-width));
+    margin-inline: auto;
+}
+
+.section {
+    padding-block: var(--space-10);
+}
+
+.section__header {
+    margin-bottom: var(--space-6);
+}
+
+.section__description {
+    color: var(--color-muted);
+}
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+.grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* =====================================================
+   06. HEADER COMPONENT
+===================================================== */
+
+.header {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-4);
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.header__logo {
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--color-primary);
+}
+
+/* =====================================================
+   07. BUTTON COMPONENT / BEM
+===================================================== */
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-2);
+
+    padding: 11px 18px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.button--primary {
+    background: var(--color-primary);
+    color: white;
+}
+
+.button--primary:hover {
+    background: var(--color-primary-hover);
+}
+
+.button--success {
+    background: var(--color-success);
+    color: white;
+}
+
+.button--danger {
+    background: var(--color-danger);
+    color: white;
+}
+
+.button--outline {
+    border-color: var(--color-border);
+    color: var(--color-text);
+    background: transparent;
+}
+
+.button:focus-visible {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 3px;
+}
+
+/* =====================================================
+   08. CARD COMPONENT
+===================================================== */
+
+.card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-sm);
+}
+
+.card__title {
+    font-size: 18px;
+    margin-bottom: var(--space-2);
+}
+
+.card__description {
+    color: var(--color-muted);
+}
+
+.card--featured {
+    border-top: 4px solid var(--color-primary);
+}
+
+.card--success {
+    border-top: 4px solid var(--color-success);
+}
+
+.card--danger {
+    border-top: 4px solid var(--color-danger);
+}
+
+/* =====================================================
+   09. BADGE COMPONENT
+===================================================== */
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.badge--success {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.badge--warning {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.badge--danger {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+/* =====================================================
+   10. TABLE COMPONENT
+===================================================== */
+
+.table-wrapper {
+    overflow-x: auto;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.table__heading,
+.table__cell {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.table__heading {
+    background: var(--color-surface-muted);
+    color: var(--color-heading);
+}
+
+.table__row:hover {
+    background: var(--color-surface-muted);
+}
+
+/* =====================================================
+   11. FORM COMPONENT
+===================================================== */
+
+.form {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.form__group {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.form__label {
+    color: var(--color-heading);
+    font-weight: 600;
+}
+
+.form__input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-text);
+}
+
+.form__input:focus-visible {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 2px;
+}
+
+/* =====================================================
+   12. UTILITIES
+===================================================== */
+
+.u-text-center {
+    text-align: center;
+}
+
+.u-mt-4 {
+    margin-top: var(--space-4);
+}
+
+.u-mt-6 {
+    margin-top: var(--space-6);
+}
+
+.u-hidden {
+    display: none !important;
+}
+
+.u-flex {
+    display: flex;
+}
+
+.u-gap-4 {
+    gap: var(--space-4);
+}
+
+/* =====================================================
+   13. CSS CASCADE LAYERS DEMO
+===================================================== */
+
+@layer reset-demo, base-demo, component-demo, utility-demo;
+
+@layer reset-demo {
+    .layer-demo {
+        box-sizing: border-box;
+    }
+}
+
+@layer base-demo {
+    .layer-demo {
+        color: #2563eb;
+    }
+}
+
+@layer component-demo {
+    .layer-demo {
+        color: #16a34a;
+    }
+}
+
+@layer utility-demo {
+    .layer-demo {
+        color: #dc2626;
+    }
+}
+
+/* =====================================================
+   14. SPECIFICITY DEMO
+===================================================== */
+
+.specificity-demo p {
+    color: blue;
+}
+
+.specificity-demo .message {
+    color: green;
+}
+
+.specificity-demo #special-message {
+    color: red;
+}
+
+/* =====================================================
+   15. DRY DEMO
+===================================================== */
+
+.shared-card {
+    background: var(--color-surface);
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+}
+
+.shared-card--student {
+    border-left: 5px solid var(--color-primary);
+}
+
+.shared-card--teacher {
+    border-left: 5px solid var(--color-success);
+}
+
+/* =====================================================
+   16. RESPONSIVE
+===================================================== */
+
+@media (max-width: 800px) {
+    .grid--3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid--2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .grid--3 {
+        grid-template-columns: 1fr;
+    }
+
+    .header__content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section {
+        padding-block: var(--space-6);
+    }
+
+    .card {
+        padding: var(--space-4);
+    }
+}
+
+/* =====================================================
+   17. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header__content">
+        <div class="header__logo">CSS Architecture Lab</div>
+
+        <button class="button button--outline" id="theme-toggle">
+            Toggle Theme
+        </button>
+    </div>
+</header>
+
+<main class="container">
+
+<!-- INTRO -->
+
+<section class="section">
+    <div class="section__header">
+        <h1>CSS Architecture & Maintainability</h1>
+        <p class="section__description">
+            Complete practical guide to scalable, reusable,
+            organized and maintainable CSS.
+        </p>
+    </div>
+
+    <div class="grid grid--3">
+        <article class="card card--featured">
+            <h3 class="card__title">Architecture</h3>
+            <p class="card__description">
+                Organize styles into predictable layers and modules.
+            </p>
+        </article>
+
+        <article class="card card--success">
+            <h3 class="card__title">Reusability</h3>
+            <p class="card__description">
+                Reuse common styles through shared components.
+            </p>
+        </article>
+
+        <article class="card card--danger">
+            <h3 class="card__title">Maintainability</h3>
+            <p class="card__description">
+                Keep code readable and easy to change.
+            </p>
+        </article>
+    </div>
+</section>
+
+<!-- BEM -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>1. BEM Naming Convention</h2>
+        <p>Block, Element, Modifier</p>
+    </div>
+
+    <pre><code>
+.student-card {}
+.student-card__title {}
+.student-card__description {}
+.student-card--featured {}
+    </code></pre>
+
+    <article class="card card--featured">
+        <h3 class="card__title">Student Card</h3>
+        <p class="card__description">
+            BEM provides consistent class naming.
+        </p>
+        <span class="badge badge--success">Featured</span>
+    </article>
+</section>
+
+<!-- DRY -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>2. DRY Principle</h2>
+        <p>Don't Repeat Yourself</p>
+    </div>
+
+    <pre><code>
+.shared-card {
+    padding: 24px;
+    border-radius: 10px;
+}
+
+.shared-card--student {
+    border-left: 5px solid blue;
+}
+
+.shared-card--teacher {
+    border-left: 5px solid green;
+}
+    </code></pre>
+
+    <div class="grid grid--2">
+        <article class="shared-card shared-card--student">
+            Student Card
+        </article>
+
+        <article class="shared-card shared-card--teacher">
+            Teacher Card
+        </article>
+    </div>
+</section>
+
+<!-- REUSABLE BUTTONS -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>3. Reusable Components</h2>
+    </div>
+
+    <div class="u-flex u-gap-4">
+        <button class="button button--primary">Primary</button>
+        <button class="button button--success">Success</button>
+        <button class="button button--danger">Danger</button>
+        <button class="button button--outline">Outline</button>
+    </div>
+</section>
+
+<!-- CSS VARIABLES -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>4. CSS Variables / Design Tokens</h2>
+    </div>
+
+    <pre><code>
+:root {
+    --color-primary: #6366f1;
+    --space-4: 16px;
+    --radius-md: 10px;
+}
+
+.card {
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+}
+    </code></pre>
+
+    <p>
+        Design tokens centralize colors, spacing,
+        typography, shadows and radius.
+    </p>
+</section>
+
+<!-- CASCADE LAYERS -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>5. CSS Cascade Layers</h2>
+    </div>
+
+    <pre><code>
+@layer reset, base, components, utilities;
+
+@layer base {
+    .example {
+        color: blue;
+    }
+}
+
+@layer utilities {
+    .example {
+        color: red;
+    }
+}
+    </code></pre>
+
+    <p class="layer-demo">
+        This text demonstrates cascade layer priority.
+        Utility layer wins among these normal layered rules.
+    </p>
+</section>
+
+<!-- SPECIFICITY -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>6. Specificity</h2>
+    </div>
+
+    <pre><code>
+p {
+    color: blue;
+}
+
+.message {
+    color: green;
+}
+
+#special-message {
+    color: red;
+}
+    </code></pre>
+
+    <div class="specificity-demo">
+        <p id="special-message" class="message">
+            ID selector wins against class and element selectors.
+        </p>
+    </div>
+</section>
+
+<!-- TABLE -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>7. Reusable Table Component</h2>
+    </div>
+
+    <div class="table-wrapper">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="table__heading">Name</th>
+                    <th class="table__heading">Role</th>
+                    <th class="table__heading">Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="table__row">
+                    <td class="table__cell">Kabeer</td>
+                    <td class="table__cell">Developer</td>
+                    <td class="table__cell">
+                        <span class="badge badge--success">Active</span>
+                    </td>
+                </tr>
+
+                <tr class="table__row">
+                    <td class="table__cell">Rahul</td>
+                    <td class="table__cell">Student</td>
+                    <td class="table__cell">
+                        <span class="badge badge--warning">Pending</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- FORM -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>8. Reusable Form Styles</h2>
+    </div>
+
+    <article class="card">
+        <form class="form">
+            <div class="form__group">
+                <label class="form__label" for="name">
+                    Full Name
+                </label>
+
+                <input
+                    class="form__input"
+                    id="name"
+                    placeholder="Enter your name"
+                >
+            </div>
+
+            <div class="form__group">
+                <label class="form__label" for="email">
+                    Email
+                </label>
+
+                <input
+                    class="form__input"
+                    id="email"
+                    type="email"
+                    placeholder="Enter your email"
+                >
+            </div>
+
+            <button class="button button--primary" type="submit">
+                Submit
+            </button>
+        </form>
+    </article>
+</section>
+
+<!-- ARCHITECTURE -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>9. Recommended Project Architecture</h2>
+    </div>
+
+    <pre><code>
+src/
+|
+|-- styles/
+|   |-- reset.css
+|   |-- tokens.css
+|   |-- base.css
+|   |-- layout.css
+|   |-- utilities.css
+|
+|-- components/
+|   |-- Button/
+|   |   |-- Button.jsx
+|   |   |-- Button.css
+|   |
+|   |-- Modal/
+|   |-- Card/
+|   |-- DataTable/
+|
+|-- features/
+|   |-- students/
+|   |-- attendance/
+|   |-- fees/
+|
+|-- pages/
+|   |-- Dashboard/
+|   |-- Settings/
+|
+|-- App.jsx
+|-- main.jsx
+    </code></pre>
+</section>
+
+<!-- CSS MODULES -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>10. CSS Modules</h2>
+    </div>
+
+    <pre><code>
+/* Button.module.css */
+
+.button {
+    background: blue;
+    color: white;
+}
+    </code></pre>
+
+    <pre><code>
+// Button.jsx
+
+import styles from "./Button.module.css";
+
+function Button() {
+    return (
+        &lt;button className={styles.button}&gt;
+            Click
+        &lt;/button&gt;
+    );
+}
+    </code></pre>
+
+    <p>
+        CSS Modules local scoping provide karta hai
+        aur naming collisions reduce karta hai.
+    </p>
+</section>
+
+<!-- QUIZ -->
+
+<section class="section">
+    <div class="section__header">
+        <h2>11. Quiz</h2>
+        <p>Test your CSS architecture knowledge.</p>
+    </div>
+
+    <div class="card">
+        <form id="quiz">
+
+            <div class="form__group">
+                <p><strong>1. BEM ka full form?</strong></p>
+
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Basic Element Model
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    Block Element Modifier
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Browser Element Method
+                </label>
+            </div>
+
+            <hr>
+
+            <div class="form__group">
+                <p><strong>2. DRY means?</strong></p>
+
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Do Repeat Yourself
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Don't Repeat Yourself
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    Design Responsive Yourself
+                </label>
+            </div>
+
+            <hr>
+
+            <div class="form__group">
+                <p><strong>3. CSS Variables declaration?</strong></p>
+
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    $primary: blue;
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    --primary: blue;
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    var primary = blue;
+                </label>
+            </div>
+
+            <hr>
+
+            <div class="form__group">
+                <p><strong>4. CSS Modules ka benefit?</strong></p>
+
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    Local class scoping
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    HTML remove karna
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    JavaScript replace karna
+                </label>
+            </div>
+
+            <hr>
+
+            <div class="form__group">
+                <p><strong>5. Maintainable CSS ka best practice?</strong></p>
+
+                <label>
+                    <input type="radio" name="q5" value="a">
+                    Deeply nested selectors
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    Excessive !important
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    Clear names and low specificity
+                </label>
+            </div>
+
+            <button class="button button--primary u-mt-4" type="submit">
+                Check Answers
+            </button>
+        </form>
+
+        <div id="quiz-result" class="u-mt-4"></div>
+    </div>
+</section>
+
+<!-- REVISION -->
+
+<section class="section">
+    <div class="card card--featured">
+        <h2>Quick Revision</h2>
+
+        <ul>
+            <li>BEM = Block, Element, Modifier.</li>
+            <li>DRY = Don't Repeat Yourself.</li>
+            <li>CSS Variables centralize design values.</li>
+            <li>CSS Modules provide local scoping.</li>
+            <li>Specificity should remain predictable.</li>
+            <li>Reusable components reduce duplication.</li>
+            <li>Architecture improves scalability.</li>
+            <li>Global CSS should have intentional scope.</li>
+        </ul>
+    </div>
+</section>
+
+</main>
+
+<script>
+
+/* =====================================================
+   18. THEME TOGGLE
+===================================================== */
+
+const themeToggle = document.getElementById("theme-toggle");
+
+themeToggle.addEventListener("click", () => {
+    const currentTheme = document.documentElement.dataset.theme;
+
+    document.documentElement.dataset.theme =
+        currentTheme === "dark" ? "light" : "dark";
+});
+
+/* =====================================================
+   19. QUIZ ANSWER CHECKER
+===================================================== */
+
+const quiz = document.getElementById("quiz");
+const result = document.getElementById("quiz-result");
+
+const answers = {
+    q1: "b",
+    q2: "b",
+    q3: "b",
+    q4: "a",
+    q5: "c"
+};
+
+quiz.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let score = 0;
+    let output = "";
+
+    Object.entries(answers).forEach(([question, answer], index) => {
+        const selected = quiz.querySelector(
+            `input[name="${question}"]:checked`
+        );
+
+        const correct = selected && selected.value === answer;
+
+        if (correct) score++;
+
+        output += `
+            <p>
+                Question ${index + 1}:
+                ${correct ? "Correct" : "Incorrect"}
+            </p>
+        `;
+    });
+
+    result.innerHTML = `
+        <div class="card">
+            <h3>Your Score: ${score}/5</h3>
+            ${output}
+            <p>
+                Answers:
+                1-B, 2-B, 3-B, 4-A, 5-C
+            </p>
+        </div>
+    `;
+});
+
+</script>
+
+</body>
+</html>
