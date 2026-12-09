@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 39
+- **Completed topics:** 40
 
 ## Completed topics
 
@@ -50,6 +50,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 06 — Numbers, Math Object and Number Conversion
 - JavaScript Lesson 07 — Conditions and Decision Making
 - JavaScript Lesson 08 — Loops
+- JavaScript Lesson 09 — Functions
 
 ## Completion checklist for each topic
 
