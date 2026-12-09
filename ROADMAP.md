@@ -68,7 +68,7 @@
 - [x] Object-fit, aspect-ratio, clipping, responsive images
 - [x] Forms and tables styling; accessible focus states
 - [x] CSS architecture, naming, reusable components, maintainability
-- [ ] CSS debugging and browser DevTools
+- [x] CSS debugging and browser DevTools
 
 **Project:** Responsive landing page and dashboard UI without a CSS framework.
 
