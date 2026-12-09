@@ -19,7 +19,7 @@
 - [x] Transforms, transitions and animations
 - [x] Images, object-fit, aspect-ratio, clipping and filters
 - [x] Forms and tables styling; focus states
-- [ ] CSS architecture and maintainability
+- [x] CSS architecture and maintainability
 - [ ] DevTools and CSS debugging
 
 ## Lessons
@@ -37,5 +37,6 @@
 - [Lesson 11 — Transforms, Transitions and Animations](./11-transforms-transitions-animations.md)
 - [Lesson 12 — Images, Object-Fit, Aspect-Ratio, Clipping and Filters](./12-images-object-fit-aspect-ratio-clipping-filters.md)
 - [Lesson 13 — Forms, Tables and Accessible Focus States](./13-forms-tables-focus-states.md)
+- [Lesson 14 — CSS Architecture, Naming and Maintainability](./14-css-architecture-naming-maintainability.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
