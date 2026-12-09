@@ -9,3 +9,4 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 - [Lesson 05 — Strings and Template Literals](./05-strings.md)
 
 - [Lesson 06 — Numbers and Math](./06-numbers.md)
+- [Lesson 07 — Conditions and Decision Making](./07-conditions.md)
