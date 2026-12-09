@@ -6,7 +6,7 @@ This file records only topics that have been taught, understood, practised, and 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 23
+- **Completed topics:** 24
 
 ## Completed topics
 
@@ -33,6 +33,7 @@ This file records only topics that have been taught, understood, practised, and 
 - CSS Lesson 05 — display, overflow and positioning
 - CSS Lesson 06 — Flexbox
 - CSS Lesson 07 — Grid
+- CSS Lesson 08 — Responsive Design and Media Queries
 
 ## Completion checklist for each topic
 
