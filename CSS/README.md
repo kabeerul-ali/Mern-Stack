@@ -41,3 +41,7 @@
 - [Lesson 15 — Chrome DevTools, Debugging and Responsive Testing](./15-devtools-css-debugging-responsive-testing.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
+
+## Phase Project
+
+- [x] [Responsive SaaS Landing Page + Workspace Dashboard](./projects/responsive-saas-landing-dashboard/README.md) — HTML/CSS static demo project
