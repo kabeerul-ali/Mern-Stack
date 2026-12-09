@@ -66,7 +66,7 @@
 - [x] Backgrounds, gradients, shadows, borders, radius, filters
 - [x] Transforms, transitions, keyframes, animations, reduced motion
 - [x] Object-fit, aspect-ratio, clipping, responsive images
-- [ ] Forms and tables styling; accessible focus states
+- [x] Forms and tables styling; accessible focus states
 - [ ] CSS architecture, naming, reusable components, maintainability
 - [ ] CSS debugging and browser DevTools
 
