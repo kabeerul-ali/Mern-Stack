@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive SaaS landing page and dashboard built with semantic HTML and modern CSS.">
+  <title>Nova — Workspace for ambitious teams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Nova home"><span class="brand__mark">N</span> nova<span class="brand__dot">.</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#workflow">Workflow</a><a href="#pricing">Pricing</a>
+      </nav>
+      <div class="header__actions"><a class="button button--quiet" href="dashboard.html">Dashboard demo</a><a class="button button--primary button--small" href="#pricing">Get started <span aria-hidden="true">↗</span></a></div>
+      <a class="mobile-cta" href="dashboard.html">Demo ↗</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow"><span class="eyebrow__spark">✦</span> THE WORKSPACE THAT WORKS</span>
+          <h1>Make room for<br><span class="text-gradient">great work.</span></h1>
+          <p class="hero__lead">Bring your projects, people and progress into one beautifully focused workspace. Less busywork. More meaningful momentum.</p>
+          <div class="hero__actions"><a class="button button--primary" href="#pricing">Start building <span aria-hidden="true">→</span></a><a class="button button--outline" href="dashboard.html"><span class="play-icon">▶</span> Explore dashboard</a></div>
+          <div class="hero__proof"><div class="avatar-stack" aria-hidden="true"><span>AK</span><span>MJ</span><span>SR</span><span>+</span></div><div><strong>Built for teams that care</strong><small>Thoughtful work, together.</small></div></div>
+        </div>
+        <div class="hero__visual" aria-label="Preview of the Nova workspace">
+          <div class="orb orb--one"></div><div class="orb orb--two"></div>
+          <div class="workspace-card">
+            <div class="workspace__top"><div class="workspace__brand"><span class="brand__mark brand__mark--sm">N</span><span>Nova workspace</span></div><span class="live-pill"><i></i> Live</span></div>
+            <div class="workspace__welcome"><div><small>MONDAY, OCTOBER 21</small><h3>Good morning, Alex <span>✦</span></h3><p>Here's your team's pulse today.</p></div><div class="user-avatar">A</div></div>
+            <div class="mini-stats"><article><span>Open projects</span><strong>12 <em>↗ 18%</em></strong><small>vs. last month</small></article><article><span>Tasks completed</span><strong>84 <em>↗ 12%</em></strong><small>this week</small></article></div>
+            <div class="chart-card"><div class="chart__head"><strong>Team momentum</strong><span>Last 7 days⌄</span></div><div class="chart"><div class="chart__grid"></div><svg viewBox="0 0 440 120" role="img" aria-label="Upward trend chart"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b7bff" stop-opacity=".3"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></linearGradient></defs><path d="M0 94 C30 80 35 90 62 69 S105 82 130 55 S168 72 198 44 S238 62 265 32 S307 47 334 25 S383 35 440 8 L440 120 L0 120Z" fill="url(#area)"/><path d="M0 94 C30 80 35 90 62 69 S105 82 130 55 S168 72 198 44 S238 62 265 32 S307 47 334 25 S383 35 440 8" fill="none" stroke="#9b8cff" stroke-width="3" stroke-linecap="round"/></svg></div><div class="chart__labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+            <div class="task-row"><span class="task-check">✓</span><div><strong>Website refresh</strong><small>Design team · 8 tasks</small></div><span class="task-tag">On track</span></div>
+          </div>
+          <div class="floating-note"><span class="note-icon">✦</span><div><strong>Nice momentum!</strong><small>Team is 18% more productive</small></div></div>
+        </div>
+      </div>
+      <div class="container hero__bottom"><span>MADE FOR PEOPLE WHO MAKE THINGS</span><div class="trust-logos"><b>◈ orbit</b><b>✳ layers</b><b>◉ vertex</b><b>⌘ Northstar</b><b>✦ goodfolk</b></div></div>
+    </section>
+
+    <section class="section section--soft" id="features"><div class="container">
+      <div class="section-heading"><span class="eyebrow">A BETTER WAY TO WORK</span><h2>Everything in sync.<br><span class="text-muted">Nothing in the way.</span></h2><p>All the pieces of your team's work, connected in one calm and capable place.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card--large"><div class="feature-visual feature-visual--flow"><div class="flow-node flow-node--purple">✦ Strategy</div><span class="flow-line">↘</span><div class="flow-node">Design sprint <small>4 tasks · 3 people</small></div><span class="flow-line">↙</span><div class="flow-node flow-node--mint">Launch day <small>Ready to go ✓</small></div></div><span class="feature-number">01 / PLAN</span><h3>See the big picture</h3><p>Turn ambitious goals into clear plans. Keep priorities visible and everyone moving in the same direction.</p></article>
+        <article class="feature-card"><div class="feature-visual feature-visual--people"><span class="people-avatar people-avatar--a">M</span><span class="people-avatar people-avatar--b">J</span><span class="people-avatar people-avatar--c">S</span><div class="people-bubble">Working together <i></i><i></i><i></i></div></div><span class="feature-number">02 / COLLABORATE</span><h3>Make teamwork feel easy</h3><p>Share context, exchange feedback and bring your best ideas to the table.</p></article>
+        <article class="feature-card"><div class="feature-visual feature-visual--focus"><div class="focus-ring"><span>82%</span><small>focus time</small></div><span class="focus-star">✦</span></div><span class="feature-number">03 / FOCUS</span><h3>Protect your attention</h3><p>A thoughtful workspace helps your team spend less time searching and more time creating.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="workflow"><div class="container workflow"><div class="workflow__copy"><span class="eyebrow">YOUR WORK, IN FLOW</span><h2>From scattered<br>to <span class="text-gradient">in sync.</span></h2><p>Give your team a shared rhythm. Nova keeps the details organized while you focus on the work that moves you forward.</p><ul class="check-list"><li><span>✓</span> One clear home for every project</li><li><span>✓</span> Progress everyone can understand</li><li><span>✓</span> Flexible enough for your team's style</li></ul><a class="text-link" href="dashboard.html">Take a look inside <span>→</span></a></div><div class="workflow__visual"><div class="workflow-panel"><div class="panel-title"><span>Weekly priorities</span><span>•••</span></div><div class="priority"><span class="priority__icon priority__icon--violet">✦</span><div><strong>Launch new homepage</strong><small>Design · Marketing</small></div><span class="priority__status">In progress</span></div><div class="priority"><span class="priority__icon priority__icon--orange">↗</span><div><strong>Customer interviews</strong><small>Research · Product</small></div><span class="priority__status priority__status--done">Complete</span></div><div class="priority"><span class="priority__icon priority__icon--green">◎</span><div><strong>Q4 planning session</strong><small>Leadership · Team</small></div><span class="priority__status">Upcoming</span></div><div class="panel-progress"><div><small>Weekly progress</small><strong>68%</strong></div><span class="progress-track"><i></i></span></div></div><span class="workflow-badge">Good things are happening <b>✦</b></span></div></div></section>
+
+    <section class="section pricing-section" id="pricing"><div class="container"><div class="section-heading"><span class="eyebrow">SIMPLE, HUMAN PRICING</span><h2>Room to do your<br><span class="text-muted">best work.</span></h2><p>Start small. Grow together. No complicated surprises.</p></div><div class="pricing-grid"><article class="price-card"><span class="price-label">STARTER</span><h3>For your next big idea.</h3><div class="price"><strong>Free</strong><span>forever</span></div><p>Get your work organized and build a rhythm that sticks.</p><ul><li>✓ Up to 3 active projects</li><li>✓ Essential team collaboration</li><li>✓ Simple project views</li></ul><a class="button button--outline button--full" href="dashboard.html">Explore the demo</a></article><article class="price-card price-card--featured"><span class="price-popular">MOST LOVED</span><span class="price-label">TEAM</span><h3>For work that moves.</h3><div class="price"><strong>$12</strong><span>/ member / month</span></div><p>Everything your growing team needs to work in sync.</p><ul><li>✓ Unlimited projects</li><li>✓ Advanced planning & insights</li><li>✓ Shared team workflows</li><li>✓ Priority support</li></ul><a class="button button--primary button--full" href="dashboard.html">See your workspace <span>→</span></a></article><article class="price-card"><span class="price-label">STUDIO</span><h3>For teams shaping tomorrow.</h3><div class="price"><strong>Let's talk</strong></div><p>Flexible workflows and thoughtful support for larger teams.</p><ul><li>✓ Everything in Team</li><li>✓ Custom onboarding</li><li>✓ Advanced permissions</li></ul><a class="button button--outline button--full" href="mailto:hello@example.com">Contact the team</a></article></div></div></section>
+    <section class="final-cta"><div class="container final-cta__inner"><div><span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Make space for<br><span>what matters.</span></h2></div><a class="button button--light" href="dashboard.html">Step into Nova <span>↗</span></a><div class="cta-spark cta-spark--one">✦</div><div class="cta-spark cta-spark--two">✧</div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer__inner"><a class="brand" href="#home"><span class="brand__mark">N</span> nova<span class="brand__dot">.</span></a><p>Thoughtful tools for meaningful work.</p><span>© 2026 Nova Studio · Learning project</span></div></footer>
+</body>
+</html>
