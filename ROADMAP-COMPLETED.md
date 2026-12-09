@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** CSS
 - **Current status:** HTML completed; CSS in progress
-- **Completed topics:** 26
+- **Completed topics:** 27
 
 ## Completed topics
 
@@ -36,6 +36,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - CSS Lesson 08 — Responsive Design and Media Queries
 - CSS Lesson 09 — Pseudo-Classes, Pseudo-Elements and Advanced Selectors
 - CSS Lesson 10 — Backgrounds, Gradients, Shadows and Borders
+- CSS Lesson 11 — Transforms, Transitions and Animations
 
 ## Completion checklist for each topic
 
