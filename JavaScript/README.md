@@ -11,7 +11,7 @@
 - [x] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
 - [x] Strings and template literals
 - [x] Numbers, Math, BigInt basics
-- [ ] Conditions and branching
+- [x] Conditions and branching
 - [ ] Loops
 - [ ] Functions and parameters
 - [ ] Arrays and array methods
@@ -33,6 +33,7 @@
 - [Lesson 04 — Operators, Comparisons, Short-Circuiting and Optional Chaining](./04-operators-comparisons-short-circuit-optional-chaining.md)
 - [Lesson 05 — Strings and Template Literals](./05-strings-template-literals.md)
 - [Lesson 06 — Numbers, Math Object and Number Conversion](./06-numbers-math-conversion.md)
+- [Lesson 07 — Conditions and Decision Making](./07-conditions-decision-making.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -41,5 +42,6 @@
 - [QA 04 — Operators](./qa/04-operators.md)
 - [QA 05 — Strings](./qa/05-strings.md)
 - [QA 06 — Numbers](./qa/06-numbers.md)
+- [QA 07 — Conditions](./qa/07-conditions.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
