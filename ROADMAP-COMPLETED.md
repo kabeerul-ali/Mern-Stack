@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 33
+- **Completed topics:** 36
 
 ## Completed topics
 
@@ -44,6 +44,9 @@ This file records lessons that have been taught and whose practice/revision the 
 - CSS Phase Project — Responsive SaaS Landing Page + Workspace Dashboard
 - JavaScript Lesson 01 — Runtime, Execution, Script Loading and Strict Mode
 - JavaScript Lesson 02 — Variables, Scope, Hoisting and Temporal Dead Zone
+- JavaScript Lesson 03 — Data Types, Primitives, References and Coercion
+- JavaScript Lesson 04 — Operators, Comparisons, Short-Circuiting and Optional Chaining
+- JavaScript Lesson 05 — Strings and Template Literals
 
 ## Completion checklist for each topic
 
