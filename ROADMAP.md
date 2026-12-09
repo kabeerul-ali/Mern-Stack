@@ -67,7 +67,7 @@
 - [x] Transforms, transitions, keyframes, animations, reduced motion
 - [x] Object-fit, aspect-ratio, clipping, responsive images
 - [x] Forms and tables styling; accessible focus states
-- [ ] CSS architecture, naming, reusable components, maintainability
+- [x] CSS architecture, naming, reusable components, maintainability
 - [ ] CSS debugging and browser DevTools
 
 **Project:** Responsive landing page and dashboard UI without a CSS framework.
