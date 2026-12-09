@@ -85,7 +85,7 @@
 - [x] Functions: declarations, expressions, arrows, parameters, return
 - [ ] Default, rest, spread, callback functions
 - [x] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
-- [ ] Objects: properties, methods, destructuring, computed keys, copying, optional chaining
+- [x] Objects: properties, methods, destructuring, computed keys, copying, optional chaining
 - [ ] Set, Map, WeakSet, WeakMap
 - [ ] Dates, JSON, error types, try/catch/finally, throw
 - [ ] Execution context, call stack, lexical environment, scope chain, closures
