@@ -84,7 +84,7 @@
 - [x] Loops: for, while, do-while, for...of, for...in
 - [x] Functions: declarations, expressions, arrows, parameters, return
 - [ ] Default, rest, spread, callback functions
-- [ ] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
+- [x] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
 - [ ] Objects: properties, methods, destructuring, computed keys, copying, optional chaining
 - [ ] Set, Map, WeakSet, WeakMap
 - [ ] Dates, JSON, error types, try/catch/finally, throw
