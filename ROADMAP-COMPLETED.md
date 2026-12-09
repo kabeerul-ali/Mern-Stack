@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 32
+- **Completed topics:** 33
 
 ## Completed topics
 
@@ -43,6 +43,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - CSS Lesson 15 — Chrome DevTools, Debugging and Responsive Testing
 - CSS Phase Project — Responsive SaaS Landing Page + Workspace Dashboard
 - JavaScript Lesson 01 — Runtime, Execution, Script Loading and Strict Mode
+- JavaScript Lesson 02 — Variables, Scope, Hoisting and Temporal Dead Zone
 
 ## Completion checklist for each topic
 
