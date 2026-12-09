@@ -76,9 +76,9 @@
 
 - [x] JavaScript runtime, execution, adding scripts, strict mode
 - [x] Variables: var, let, const; scope and hoisting
-- [ ] Data types, primitive vs reference, typeof, type conversion/coercion
-- [ ] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
-- [ ] Strings and template literals
+- [x] Data types, primitive vs reference, typeof, type conversion/coercion
+- [x] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
+- [x] Strings and template literals
 - [ ] Numbers, Math, BigInt basics
 - [ ] Conditions: if/else, switch, ternary
 - [ ] Loops: for, while, do-while, for...of, for...in
