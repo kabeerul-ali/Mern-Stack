@@ -74,8 +74,8 @@
 
 ## Phase 3 — JavaScript Fundamentals
 
-- [ ] JavaScript runtime, execution, adding scripts, strict mode
-- [ ] Variables: var, let, const; scope and hoisting
+- [x] JavaScript runtime, execution, adding scripts, strict mode
+- [x] Variables: var, let, const; scope and hoisting
 - [ ] Data types, primitive vs reference, typeof, type conversion/coercion
 - [ ] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
 - [ ] Strings and template literals
