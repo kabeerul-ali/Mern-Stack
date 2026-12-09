@@ -13,7 +13,7 @@
 - [x] Numbers, Math, BigInt basics
 - [x] Conditions and branching
 - [x] Loops
-- [ ] Functions and parameters
+- [x] Functions and parameters
 - [ ] Arrays and array methods
 - [ ] Objects and destructuring
 - [ ] Set, Map, WeakSet, WeakMap
@@ -35,6 +35,7 @@
 - [Lesson 06 — Numbers, Math Object and Number Conversion](./06-numbers-math-conversion.md)
 - [Lesson 07 — Conditions and Decision Making](./07-conditions-decision-making.md)
 - [Lesson 08 — Loops](./08-loops.md)
+- [Lesson 09 — Functions](./09-functions.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -45,5 +46,6 @@
 - [QA 06 — Numbers](./qa/06-numbers.md)
 - [QA 07 — Conditions](./qa/07-conditions.md)
 - [QA 08 — Loops](./qa/08-loops.md)
+- [QA 09 — Functions](./qa/09-functions.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
