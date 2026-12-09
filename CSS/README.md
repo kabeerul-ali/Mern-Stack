@@ -15,7 +15,7 @@
 - [x] Grid: tracks, fractions, repeat, minmax, areas and auto-placement
 - [x] Responsive design and media queries
 - [x] Pseudo-classes, pseudo-elements, attribute selectors and combinators
-- [ ] Backgrounds, gradients, shadows and borders
+- [x] Backgrounds, gradients, shadows and borders
 - [ ] Transforms, transitions and animations
 - [ ] Images and aspect ratio
 - [ ] Forms and tables styling; focus states
@@ -33,5 +33,6 @@
 - [Lesson 07 — Grid](./07-grid.md)
 - [Lesson 08 — Responsive Design and Media Queries](./08-responsive-design.md)
 - [Lesson 09 — Pseudo-Classes, Pseudo-Elements and Advanced Selectors](./09-pseudo-classes-elements-selectors.md)
+- [Lesson 10 — Backgrounds, Gradients, Shadows and Borders](./10-backgrounds-gradients-shadows-borders.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
