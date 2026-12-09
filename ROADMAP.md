@@ -79,7 +79,7 @@
 - [x] Data types, primitive vs reference, typeof, type conversion/coercion
 - [x] Operators, comparisons, truthy/falsy, short-circuiting, optional chaining
 - [x] Strings and template literals
-- [ ] Numbers, Math, BigInt basics
+- [x] Numbers, Math, BigInt basics
 - [ ] Conditions: if/else, switch, ternary
 - [ ] Loops: for, while, do-while, for...of, for...in
 - [ ] Functions: declarations, expressions, arrows, parameters, return
