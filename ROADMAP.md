@@ -64,7 +64,7 @@
 - [x] Responsive design: viewport, media queries, mobile-first, fluid sizing
 - [x] Pseudo-classes, pseudo-elements, attribute selectors, combinators
 - [x] Backgrounds, gradients, shadows, borders, radius, filters
-- [ ] Transforms, transitions, keyframes, animations, reduced motion
+- [x] Transforms, transitions, keyframes, animations, reduced motion
 - [ ] Object-fit, aspect-ratio, clipping, responsive images
 - [ ] Forms and tables styling; accessible focus states
 - [ ] CSS architecture, naming, reusable components, maintainability
