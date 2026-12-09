@@ -13,3 +13,5 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 - [Lesson 08 — Loops](./08-loops.md)
 - [Lesson 09 — Functions](./09-functions.md)
 - [Lesson 10 — Arrays and Array Methods](./10-arrays-array-methods.md)
+
+- [Lesson 11 — Objects and Destructuring](./11-objects-destructuring.md)
