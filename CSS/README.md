@@ -20,7 +20,7 @@
 - [x] Images, object-fit, aspect-ratio, clipping and filters
 - [x] Forms and tables styling; focus states
 - [x] CSS architecture and maintainability
-- [ ] DevTools and CSS debugging
+- [x] DevTools and CSS debugging
 
 ## Lessons
 
@@ -38,5 +38,6 @@
 - [Lesson 12 — Images, Object-Fit, Aspect-Ratio, Clipping and Filters](./12-images-object-fit-aspect-ratio-clipping-filters.md)
 - [Lesson 13 — Forms, Tables and Accessible Focus States](./13-forms-tables-focus-states.md)
 - [Lesson 14 — CSS Architecture, Naming and Maintainability](./14-css-architecture-naming-maintainability.md)
+- [Lesson 15 — Chrome DevTools, Debugging and Responsive Testing](./15-devtools-css-debugging-responsive-testing.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
