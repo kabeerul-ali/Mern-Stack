@@ -14,7 +14,7 @@
 - [x] Flexbox: axes, alignment, wrapping, sizing, gap and common layouts
 - [x] Grid: tracks, fractions, repeat, minmax, areas and auto-placement
 - [x] Responsive design and media queries
-- [ ] Pseudo-classes, pseudo-elements, attribute selectors and combinators
+- [x] Pseudo-classes, pseudo-elements, attribute selectors and combinators
 - [ ] Backgrounds, gradients, shadows and borders
 - [ ] Transforms, transitions and animations
 - [ ] Images and aspect ratio
@@ -32,5 +32,6 @@
 - [Lesson 06 — Flexbox](./06-flexbox.md)
 - [Lesson 07 — Grid](./07-grid.md)
 - [Lesson 08 — Responsive Design and Media Queries](./08-responsive-design.md)
+- [Lesson 09 — Pseudo-Classes, Pseudo-Elements and Advanced Selectors](./09-pseudo-classes-elements-selectors.md)
 
 Follow [the main roadmap](../ROADMAP.md). A topic is marked complete after teaching, coding practice and revision.
