@@ -14,7 +14,7 @@
 - [x] Conditions and branching
 - [x] Loops
 - [x] Functions and parameters
-- [ ] Arrays and array methods
+- [x] Arrays and array methods
 - [ ] Objects and destructuring
 - [ ] Set, Map, WeakSet, WeakMap
 - [ ] Dates, JSON and error handling
@@ -36,6 +36,7 @@
 - [Lesson 07 — Conditions and Decision Making](./07-conditions-decision-making.md)
 - [Lesson 08 — Loops](./08-loops.md)
 - [Lesson 09 — Functions](./09-functions.md)
+- [Lesson 10 — Arrays and Array Methods](./10-arrays-array-methods.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -47,5 +48,6 @@
 - [QA 07 — Conditions](./qa/07-conditions.md)
 - [QA 08 — Loops](./qa/08-loops.md)
 - [QA 09 — Functions](./qa/09-functions.md)
+- [QA 10 — Arrays and Array Methods](./qa/10-arrays-array-methods.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
