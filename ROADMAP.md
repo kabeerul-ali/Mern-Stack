@@ -81,7 +81,7 @@
 - [x] Strings and template literals
 - [x] Numbers, Math, BigInt basics
 - [x] Conditions: if/else, switch, ternary
-- [ ] Loops: for, while, do-while, for...of, for...in
+- [x] Loops: for, while, do-while, for...of, for...in
 - [ ] Functions: declarations, expressions, arrows, parameters, return
 - [ ] Default, rest, spread, callback functions
 - [ ] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
