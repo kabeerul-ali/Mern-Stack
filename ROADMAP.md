@@ -87,7 +87,7 @@
 - [x] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
 - [x] Objects: properties, methods, destructuring, computed keys, copying, optional chaining
 - [x] Set, Map, WeakSet, WeakMap
-- [ ] Dates, JSON, error types, try/catch/finally, throw
+- [x] Dates, JSON, error types, try/catch/finally, throw
 - [ ] Execution context, call stack, lexical environment, scope chain, closures
 - [ ] this, bind, call, apply; arrow-function this
 - [ ] Prototype chain, constructor functions, classes, inheritance
