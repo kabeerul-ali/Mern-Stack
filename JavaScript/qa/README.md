@@ -17,3 +17,5 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 - [Lesson 11 — Objects and Destructuring](./11-objects-destructuring.md)
 
 - [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
+
+- [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
