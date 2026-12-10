@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 44
+- **Completed topics:** 45
 
 ## Completed topics
 
@@ -55,6 +55,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 11 — Objects and Destructuring
 - JavaScript Lesson 12 — Set, Map, WeakSet and WeakMap
 - JavaScript Lesson 13 — Dates, JSON and Error Handling
+- JavaScript Lesson 14 — Execution Context, Call Stack, Lexical Environment and Closures
 
 ## Completion checklist for each topic
 
