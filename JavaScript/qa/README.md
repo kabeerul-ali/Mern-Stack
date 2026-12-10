@@ -18,3 +18,4 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 
 - [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
 - [Lesson 13 — Dates, JSON and Error Handling](./13-dates-json-error-handling.md)
+- [Lesson 14 — Execution Context, Call Stack and Closures](./14-execution-context-call-stack-closures.md)
