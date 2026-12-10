@@ -20,3 +20,4 @@ Lesson-wise interview questions, answers and revision keys are stored here.
 - [Lesson 13 — Dates, JSON and Error Handling](./13-dates-json-error-handling.md)
 - [Lesson 14 — Execution Context, Call Stack and Closures](./14-execution-context-call-stack-closures.md)
 - [Lesson 15 — this, call, apply and bind](./15-this-call-apply-bind.md)
+\n- [Lesson 16 — Prototype Chain, Classes and Inheritance](./16-prototype-chain-classes-inheritance.md)\n
