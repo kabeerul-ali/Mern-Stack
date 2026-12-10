@@ -90,7 +90,7 @@
 - [x] Dates, JSON, error types, try/catch/finally, throw
 - [x] Execution context, call stack, lexical environment, scope chain, closures
 - [x] this, bind, call, apply; arrow-function this
-- [ ] Prototype chain, constructor functions, classes, inheritance
+- [x] Prototype chain, constructor functions, classes, inheritance
 - [ ] Event loop, call stack, task queue, microtasks
 - [ ] Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods
 - [ ] Modules: import/export, default/named exports
