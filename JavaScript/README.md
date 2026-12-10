@@ -18,7 +18,7 @@
 - [x] Objects and destructuring
 - [x] Set, Map, WeakSet, WeakMap
 - [x] Dates, JSON and error handling
-- [ ] Execution context, call stack, lexical environment and closures
+- [x] Execution context, call stack, lexical environment and closures
 - [ ] this, bind, call, apply
 - [ ] Prototypes and classes
 - [ ] Event loop and asynchronous JavaScript
@@ -40,6 +40,7 @@
 - [Lesson 11 — Objects and Destructuring](./11-objects-destructuring.md)
 - [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
 - [Lesson 13 — Dates, JSON and Error Handling](./13-dates-json-error-handling.md)
+- [Lesson 14 — Execution Context, Call Stack and Closures](./14-execution-context-call-stack-closures.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -55,5 +56,6 @@
 - [QA 11 — Objects and Destructuring](./qa/11-objects-destructuring.md)
 - [QA 12 — Set, Map, WeakSet and WeakMap](./qa/12-set-map-weakset-weakmap.md)
 - [QA 13 — Dates, JSON and Error Handling](./qa/13-dates-json-error-handling.md)
+- [QA 14 — Execution Context, Call Stack and Closures](./qa/14-execution-context-call-stack-closures.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
