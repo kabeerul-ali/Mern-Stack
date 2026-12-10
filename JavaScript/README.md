@@ -39,6 +39,7 @@
 - [Lesson 10 — Arrays and Array Methods](./10-arrays-array-methods.md)
 - [Lesson 11 — Objects and Destructuring](./11-objects-destructuring.md)
 - [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
+- [Lesson 12 — Set, Map, WeakSet and WeakMap](./12-set-map-weakset-weakmap.md)
 
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
@@ -52,6 +53,7 @@
 - [QA 09 — Functions](./qa/09-functions.md)
 - [QA 10 — Arrays and Array Methods](./qa/10-arrays-array-methods.md)
 - [QA 11 — Objects and Destructuring](./qa/11-objects-destructuring.md)
+- [QA 12 — Set, Map, WeakSet and WeakMap](./qa/12-set-map-weakset-weakmap.md)
 - [QA 12 — Set, Map, WeakSet and WeakMap](./qa/12-set-map-weakset-weakmap.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
