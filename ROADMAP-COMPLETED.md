@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 47
+- **Completed topics:** 48
 
 ## Completed topics
 
@@ -58,6 +58,7 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 14 — Execution Context, Call Stack, Lexical Environment and Closures
 - JavaScript Lesson 15 — this, call, apply, bind and Arrow Function this
 - JavaScript Lesson 16 — Prototype Chain, Constructor Functions, Classes and Inheritance
+- JavaScript Lesson 17 — Event Loop, Call Stack, Tasks and Microtasks
 
 ## Completion checklist for each topic
 
