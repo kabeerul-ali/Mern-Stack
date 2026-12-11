@@ -91,7 +91,7 @@
 - [x] Execution context, call stack, lexical environment, scope chain, closures
 - [x] this, bind, call, apply; arrow-function this
 - [x] Prototype chain, constructor functions, classes, inheritance
-- [ ] Event loop, call stack, task queue, microtasks
+- [x] Event loop, call stack, task queue, microtasks
 - [ ] Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods
 - [ ] Modules: import/export, default/named exports
 - [ ] Memory basics, garbage collection, shallow vs deep copy
