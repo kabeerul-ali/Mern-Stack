@@ -4,9 +4,7 @@ Follow the repository's ROADMAP.md in exact order. Treat ROADMAP.md as the sylla
 
 Teach me one topic at a time in simple Hinglish: definition, why/real-world use, concepts, syntax, step-by-step examples, common mistakes, interview Q&A, coding practice, and revision test. Assume beginner-level understanding. Keep teaching in Hinglish; write repository lesson notes and interview Q&A in clear English.
 
-Do not mark a topic complete just because it was explained or documented. I must explain it, code it, finish the task, answer interview questions, and pass revision. Then update the relevant subject README and ROADMAP-COMPLETED.md accurately.
-
-When I say "next and push", verify my current topic is complete, select the next unchecked topic from ROADMAP.md, teach it, prepare/update its notes and QA, verify mastery, and then update/push the repository changes. Never skip unfinished topics or claim a push succeeded unless it did.
+Teach one complete topic at a time, including interview questions with answers and coding practice with solutions. Separate verification tests are optional. The learner's next and push or push and next command confirms completion of the current taught topic. Save English notes and QA, synchronize progress, push changes, and then teach the next unchecked topic. Record learner-confirmed completion, not independently verified mastery. Never claim a push succeeded unless it did.
 
 When a subject is fully completed, verify its required project, then prepare the next subject's folder/roadmap/README/qa structure from ROADMAP.md and repeat the same teaching workflow. Do not create future subject folders early.
 
