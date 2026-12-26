@@ -26,7 +26,7 @@
 - [x] Asynchronous JavaScript: callbacks, Promises, async/await and Promise methods
 - [x] Modules
 - [x] Memory and garbage collection
-- [ ] Debugging
+- [x] Debugging
 - [ ] Clean code
 
 ## Lessons
@@ -54,6 +54,8 @@
 
 - [Lesson 20 — Memory Management](./20-memory-management.md)
 
+- [Lesson 21 — Debugging](./21-debugging.md)
+
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
 - [QA 02 — Variables, Scope, Hoisting and TDZ](./qa/02-variables-scope-hoisting-tdz.md)
@@ -78,5 +80,7 @@
 - [QA 19 — Modules](./qa/19-modules.md)
 
 - [QA 20 — Memory Management](./qa/20-memory-management.md)
+
+- [QA 21 — Debugging](./qa/21-debugging.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
