@@ -1,6 +1,6 @@
 # JavaScript — Learning Module
 
-**Status:** In progress  
+**Status:** Theory completed; projects pending  
 **Subject order:** 03  
 **Notes language:** English
 
@@ -27,7 +27,7 @@
 - [x] Modules
 - [x] Memory and garbage collection
 - [x] Debugging
-- [ ] Clean code
+- [x] Clean code
 
 ## Lessons
 - [Lesson 01 — Runtime, Execution, Script Loading and Strict Mode](./01-runtime-execution-script-loading-strict-mode.md)
@@ -56,6 +56,8 @@
 
 - [Lesson 21 — Debugging](./21-debugging.md)
 
+- [Lesson 22 — Clean Code](./22-clean-code.md)
+
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
 - [QA 02 — Variables, Scope, Hoisting and TDZ](./qa/02-variables-scope-hoisting-tdz.md)
@@ -82,5 +84,7 @@
 - [QA 20 — Memory Management](./qa/20-memory-management.md)
 
 - [QA 21 — Debugging](./qa/21-debugging.md)
+
+- [QA 22 — Clean Code](./qa/22-clean-code.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
