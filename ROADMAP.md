@@ -103,7 +103,7 @@
 ## Phase 4 — Browser JavaScript and Web APIs
 
 - [x] DOM tree, selecting elements, traversing, creating/removing elements
-- [ ] Text/content, attributes, classes, styles, dataset
+- [x] Text/content, attributes, classes, styles, dataset
 - [ ] Events, event object, bubbling, capturing, delegation, preventDefault
 - [ ] Forms, validation, FormData, input events
 - [ ] Browser storage: localStorage, sessionStorage, cookies
