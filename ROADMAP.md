@@ -96,7 +96,7 @@
 - [x] Modules: import/export, default/named exports
 - [x] Memory basics, garbage collection, shallow vs deep copy
 - [x] Debugging, breakpoints, console, reading stack traces
-- [ ] Clean code, immutability concepts, common pitfalls
+- [x] Clean code, immutability concepts, common pitfalls
 
 **Projects:** Calculator, quiz app, expense tracker, searchable product catalogue.
 
