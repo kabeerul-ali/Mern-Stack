@@ -8,7 +8,7 @@
 2. Every lesson is taught interactively: definition first, then why/where it is used, concepts, syntax, examples, common mistakes, and a small task.
 3. Notes and interview questions are written in clear English.
 4. Each subject folder contains topic notes and a `qa/` directory for interview questions with answers.
-5. Do not mark a topic complete just because it was read. Explain it back, code it, and pass its revision questions.
+5. Completion is learner-confirmed after studying and practicing; separate revision tests are optional. The push and next command confirms completion.
 6. Build the phase project before moving on. The final capstone must combine the complete syllabus.
 7. Use Git and GitHub throughout. Never commit secrets such as `.env` files.
 
@@ -83,7 +83,7 @@
 - [x] Conditions: if/else, switch, ternary
 - [x] Loops: for, while, do-while, for...of, for...in
 - [x] Functions: declarations, expressions, arrows, parameters, return
-- [ ] Default, rest, spread, callback functions
+- [x] Default, rest, spread, callback functions
 - [x] Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort
 - [x] Objects: properties, methods, destructuring, computed keys, copying, optional chaining
 - [x] Set, Map, WeakSet, WeakMap
