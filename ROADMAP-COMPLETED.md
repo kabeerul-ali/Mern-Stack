@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 52
+- **Completed topics:** 53
 
 ## Completed topics
 
@@ -66,6 +66,8 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 19 — Modules (learner-confirmed)
 
 - JavaScript Lesson 20 — Memory Management (learner-confirmed)
+
+- JavaScript Lesson 21 — Debugging (learner-confirmed)
 
 ## Recommended self-review checklist (optional separate testing)
 
