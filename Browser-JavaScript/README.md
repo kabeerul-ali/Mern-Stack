@@ -6,7 +6,7 @@
 
 ## Progress
 - [x] DOM tree, selecting elements, traversing, creating/removing elements
-- [ ] Text/content, attributes, classes, styles, dataset
+- [x] Text/content, attributes, classes, styles, dataset
 - [ ] Events, event object, bubbling, capturing, delegation, preventDefault
 - [ ] Forms, validation, FormData, input events
 - [ ] Browser storage: localStorage, sessionStorage, cookies
@@ -22,7 +22,11 @@
 ## Lessons
 - [Lesson 01 — DOM](./01-dom.md)
 
+- [Lesson 02 — DOM Content](./02-dom-content.md)
+
 ## Interview QA
 - [QA 01 — DOM](./qa/01-dom.md)
+
+- [QA 02 — DOM Content](./qa/02-dom-content.md)
 
 Follow the [main roadmap](../ROADMAP.md).
