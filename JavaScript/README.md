@@ -14,6 +14,7 @@
 - [x] Conditions and branching
 - [x] Loops
 - [x] Functions and parameters
+- [x] Default, rest, spread and callback functions
 - [x] Arrays and array methods
 - [x] Objects and destructuring
 - [x] Set, Map, WeakSet, WeakMap
@@ -21,10 +22,12 @@
 - [x] Execution context, call stack, lexical environment and closures
 - [x] this, bind, call, apply
 - [x] Prototypes and classes
-- [x] Event loop and asynchronous JavaScript
+- [x] Event loop, tasks and microtasks
+- [ ] Asynchronous JavaScript: callbacks, Promises, async/await and Promise methods
 - [ ] Modules
 - [ ] Memory and garbage collection
-- [ ] Debugging and clean code
+- [ ] Debugging
+- [ ] Clean code
 
 ## Lessons
 - [Lesson 01 — Runtime, Execution, Script Loading and Strict Mode](./01-runtime-execution-script-loading-strict-mode.md)
