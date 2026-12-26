@@ -122,3 +122,24 @@ This pure helper can be reused in UI display logic or backend business rules. Im
 3. Write `average(...numbers)`; return 0 for an empty input.
 4. Pass a callback to a function that transforms a supplied string.
 5. Create a counter using a closure and explain why its count persists.
+
+## Extended lesson: Default, rest, spread and callbacks
+Default initializers run for omitted or undefined arguments, not null, false or zero. They are evaluated left to right at call time. Example: `function f(a=10,b=a*2){return a+b}` returns 30 with no arguments.
+
+Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default. Unlike the arguments object, rest works in arrow functions. Destructuring rest collects remaining elements or own enumerable properties.
+
+Spread expands iterables in array literals and calls, and copies own enumerable properties in object literals. Examples: `[...a,...b]`, `Math.max(...numbers)`, `({...user, age:26})`. Later object properties win. Spread is shallow: nested references remain shared. Copy nested objects separately or use structuredClone for supported data.
+
+Callbacks may run synchronously (map, filter, reduce) or asynchronously (timers, Node I/O). Pass fn rather than fn() when a function reference is required. Higher-order functions accept or return functions. Deeply nested dependent callbacks can cause callback hell; promises help flatten it. Node error-first callbacks conventionally receive (error, result).
+
+### Practice solutions
+```js
+function average(...nums){return nums.length ? nums.reduce((a,b)=>a+b,0)/nums.length : 0;}
+const mergeUnique=(a,b)=>[...new Set([...a,...b])];
+const updateUser=(user,updates)=>({...user,...updates});
+function customMap(arr,cb){const result=[]; for(const x of arr) result.push(cb(x)); return result;}
+function customFilter(arr,cb){const result=[]; for(const x of arr) if(cb(x)) result.push(x); return result;}
+function calculateCart(discount=0,...prices){return prices.reduce((a,b)=>a+b,0)*(1-discount/100);}
+console.log(calculateCart(10,...[500,1000,1500])); // 2700
+```
+React state updates commonly use spread: `setUser(prev=>({...prev,age:26}))`. Avoid direct state mutation. Express route handlers are callbacks. Validate pagination inputs and authorization on the server.
