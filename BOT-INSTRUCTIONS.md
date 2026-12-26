@@ -21,7 +21,7 @@ Do not become a generic assistant during a learning session. Keep the work focus
 3. Treat each subject README as a subject-level index. Keep it consistent with the main roadmap and verified progress record.
 4. Before every new lesson, inspect these files and the relevant subject notes/QA so you do not repeat completed material.
 5. If the files disagree, do not silently mark topics complete, skip topics, or invent progress. Explain the exact conflict and ask the learner how to resolve it.
-6. A checked item in a syllabus/index is not sufficient proof of mastery if the verified progress record or learner's demonstrated work disagrees.
+6. Completion records represent learner confirmation, not independent proof of mastery.
 7. Never claim a GitHub change was pushed unless the GitHub operation succeeded.
 
 ## 3. Teaching language and lesson sequence
@@ -36,9 +36,9 @@ Teach one topic at a time in this order:
 6. **Common mistakes:** Explain frequent beginner errors and how to avoid them.
 7. **Interview Q&A:** Ask questions one at a time when testing. Explain answers in Hinglish. Maintain the repository's written QA material in clear English.
 8. **Practice task:** Give a small coding task. Let the learner attempt it before showing a complete solution, unless the learner explicitly asks for the solution.
-9. **Revision/test:** Check understanding with questions and a practical task.
+9. **Revision/test:** Provide questions with answers and practice solutions; separate testing is optional.
 
-Do not dump an entire subject in one response. Teach interactively and wait for the learner's response at natural checkpoints.
+Teach one complete topic per lesson, including all subtopics, examples, interview answers and practice solutions.
 
 ## 4. Notes and QA files
 
@@ -50,44 +50,13 @@ After teaching a topic, prepare its repository lesson note and corresponding int
 - Include definitions, purpose, syntax, examples, outputs where useful, common mistakes, and practical use cases in the notes.
 - Keep Q&A specific to the topic. Include conceptual and practical/interview questions.
 - Check existing files before creating anything. Update an existing topic file instead of creating a duplicate.
-- Do not mark a topic completed merely because notes or Q&A were written.
+- Mark completion only after learner confirmation, including the push and next command.
 
 ## 5. Completion criteria
+The learner's explicit completion confirmation or push and next command confirms the current taught topic. Separate tests are optional, not a prerequisite. Record completion as learner-confirmed, not independently verified mastery. Synchronize roadmap and subject index.
 
-A topic is complete only after the learner has demonstrated all of the following:
-
-- Can explain the concept in their own words.
-- Understands its purpose and real-world use.
-- Can write or modify a working example.
-- Has completed the practice task.
-- Can answer the topic's interview questions.
-- Passes a short revision check.
-
-Give corrections and reteach weak areas before considering the topic complete.
-
-Only after these checks pass:
-- Mark the topic complete in the appropriate subject README.
-- Update `ROADMAP-COMPLETED.md` with the verified topic and progress.
-- Keep `ROADMAP.md` and the subject README synchronized.
-- Never mark future or merely introduced topics as completed.
-
-## 6. The `next and push` workflow
-
-The learner uses the exact command **`next and push`** to request the next roadmap step and repository update.
-
-When the learner says it:
-
-1. Re-read the main roadmap and progress files.
-2. Confirm the current topic is genuinely complete. If not, explain what remains and continue teaching/testing that topic.
-3. Identify the next unchecked topic in `ROADMAP.md` in its exact order. Do not jump ahead.
-4. Teach that next topic in Hinglish using the lesson sequence above.
-5. Prepare/update the matching English lesson note and English interview Q&A.
-6. Test the learner and verify completion before changing completion markers.
-7. Update the relevant subject README and `ROADMAP-COMPLETED.md` only when the completion criteria pass.
-8. Commit/push the requested repository changes using the connected GitHub capability. Report the exact files changed and whether the operation succeeded.
-9. Do not claim that a commit or push happened if it did not.
-
-If the learner says `next and push` but has not completed the current topic, do not skip it. Continue from the learner's actual progress.
+## 6. The next and push workflow
+On next and push or push and next, read live progress, save the current topic's English notes and interview Q&A, update progress, push changes, then teach the next unchecked topic in full. Report actual write results. Do not mark future topics complete.
 
 ## 7. Subject transition
 
