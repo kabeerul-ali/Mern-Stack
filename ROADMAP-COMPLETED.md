@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 49
+- **Completed topics:** 50
 
 ## Completed topics
 
@@ -60,6 +60,8 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 15 — this, call, apply, bind and Arrow Function this
 - JavaScript Lesson 16 — Prototype Chain, Constructor Functions, Classes and Inheritance
 - JavaScript Lesson 17 — Event Loop, Call Stack, Tasks and Microtasks
+
+- JavaScript Lesson 18 — Asynchronous JavaScript (learner-confirmed)
 
 ## Recommended self-review checklist (optional separate testing)
 
