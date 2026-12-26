@@ -94,7 +94,7 @@
 - [x] Event loop, call stack, task queue, microtasks
 - [x] Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods
 - [x] Modules: import/export, default/named exports
-- [ ] Memory basics, garbage collection, shallow vs deep copy
+- [x] Memory basics, garbage collection, shallow vs deep copy
 - [ ] Debugging, breakpoints, console, reading stack traces
 - [ ] Clean code, immutability concepts, common pitfalls
 
