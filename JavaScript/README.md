@@ -25,7 +25,7 @@
 - [x] Event loop, tasks and microtasks
 - [x] Asynchronous JavaScript: callbacks, Promises, async/await and Promise methods
 - [x] Modules
-- [ ] Memory and garbage collection
+- [x] Memory and garbage collection
 - [ ] Debugging
 - [ ] Clean code
 
@@ -52,6 +52,8 @@
 
 - [Lesson 19 — Modules](./19-modules.md)
 
+- [Lesson 20 — Memory Management](./20-memory-management.md)
+
 ## Interview QA
 - [QA 01 — Runtime and Execution](./qa/01-runtime-execution.md)
 - [QA 02 — Variables, Scope, Hoisting and TDZ](./qa/02-variables-scope-hoisting-tdz.md)
@@ -74,5 +76,7 @@
 - [QA 18 — Asynchronous JavaScript](./qa/18-asynchronous-javascript.md)
 
 - [QA 19 — Modules](./qa/19-modules.md)
+
+- [QA 20 — Memory Management](./qa/20-memory-management.md)
 
 Follow the [main roadmap](../ROADMAP.md). Notes and QA are maintained in English; lessons are taught interactively in Hinglish.
