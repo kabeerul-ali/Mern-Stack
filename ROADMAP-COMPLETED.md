@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** JavaScript
 - **Current status:** HTML and CSS completed; JavaScript in progress
-- **Completed topics:** 50
+- **Completed topics:** 51
 
 ## Completed topics
 
@@ -62,6 +62,8 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 17 — Event Loop, Call Stack, Tasks and Microtasks
 
 - JavaScript Lesson 18 — Asynchronous JavaScript (learner-confirmed)
+
+- JavaScript Lesson 19 — Modules (learner-confirmed)
 
 ## Recommended self-review checklist (optional separate testing)
 
