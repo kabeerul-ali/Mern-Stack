@@ -58,3 +58,20 @@ Output: A, then undefined. The function has no explicit return.
 2. Callback: a function passed to another function.
 3. Rest parameter: collects remaining arguments into an array.
 4. Arrow function's this: lexical; it does not create its own this.
+
+## Extended interview Q&A
+- Does null trigger a default? No; only omitted or undefined arguments do.
+- Can a default reference an earlier parameter? Yes, defaults evaluate left to right.
+- Can rest have a default or appear before another parameter? No.
+- Rest versus arguments? Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.
+- What does object spread copy? Own enumerable properties, not the prototype.
+- What happens with duplicate spread keys? The last value wins.
+- Is spread a deep copy? No; nested references are shared.
+- Are all callbacks asynchronous? No; map and filter invoke callbacks synchronously, while timers schedule them later.
+- What is callback hell? Deeply nested dependent callbacks that complicate maintenance and error handling.
+- What is an error-first callback? A Node convention with error first and successful result next.
+- Why pass fn instead of fn()? fn passes a reference; fn() invokes it immediately.
+- Output of sum(...[10,20,30]) with sum(...nums) reducing by addition? 60. The call spreads; the parameter collects.
+- Output of a default parameter of 10 with null and undefined? null and 10 respectively.
+- How do you implement a custom filter? Iterate over elements, call the predicate, and append elements for which it returns a truthy value.
+- How do you implement a custom map? Iterate over elements and append each callback return value.
