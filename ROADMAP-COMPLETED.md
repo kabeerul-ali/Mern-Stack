@@ -6,7 +6,7 @@ This file records lessons that have been taught and whose practice/revision the 
 
 - **Current subject:** Browser JavaScript
 - **Current status:** HTML and CSS completed; JavaScript theory completed; projects pending; Browser JavaScript in progress
-- **Completed topics:** 55
+- **Completed topics:** 56
 
 ## Completed topics
 
@@ -72,6 +72,8 @@ This file records lessons that have been taught and whose practice/revision the 
 - JavaScript Lesson 22 — Clean Code (learner-confirmed)
 
 - Browser JavaScript Lesson 01 — DOM (learner-confirmed)
+
+- Browser JavaScript Lesson 02 — DOM Content, Attributes, Classes, Styles and Dataset (learner-confirmed)
 
 ## Recommended self-review checklist (optional separate testing)
 
