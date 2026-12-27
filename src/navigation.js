@@ -6,7 +6,7 @@ export function resolveSelection(catalog, value) {
   const subject = catalog.subjects.find(s => s.id === value?.subject);
   if (!subject) return defaultSelection(catalog);
   const topic = subject.topics.find(t => t.id === value?.topic) ?? subject.topics[0];
-  const view = value?.view === 'qa' ? 'qa' : value?.view === 'project' && subject.projectGuide ? 'project' : 'notes';
+  const view = value?.view === 'qa' ? 'qa' : value?.view === 'quiz' ? 'quiz' : value?.view === 'project' && subject.projectGuide ? 'project' : 'notes';
   return { subject: subject.id, topic: topic.id, view };
 }
 export function parseHash(hash) {

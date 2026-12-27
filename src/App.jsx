@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from
 import { loadCatalog } from './api.js';
 import { defaultSelection, resolveSelection, parseHash, toHash, subjectSelection, stepSelection, selectionForPath, storageKey } from './navigation.js';
 import { LessonFrame } from './LessonFrame.jsx';
+import { QuizPanel, QuizStart } from './QuizPanel.jsx';
 
 function Icon({name,size=20,...props}) {
   const paths = {
@@ -159,7 +160,7 @@ function LearningApp({catalog}){
   const topic=subject.topics[index];
   const previous=stepSelection(catalog,selection,-1);
   const next=stepSelection(catalog,selection,1);
-  const documents=selection.view==='project'?[subject.projectGuide]:selection.view==='qa'?topic.qa:topic.notes;
+  const documents=selection.view==='quiz'?[]:selection.view==='project'?[subject.projectGuide]:selection.view==='qa'?topic.qa:topic.notes;
   const route=toHash(selection);
   useEffect(()=>{
     const readLocation=()=>setSelection(resolveSelection(catalog,parseHash(location.hash)));
@@ -171,7 +172,7 @@ function LearningApp({catalog}){
     if(location.hash!==route)history.replaceState(null,'',route);
     try{localStorage.setItem(storageKey,JSON.stringify(selection))}catch{}
     window.scrollTo({top:0,left:0,behavior:'auto'});
-    document.title=(selection.view==='project'?'Project guide':topic.title)+' | MERN Stack by Kabeerul';
+    document.title=(selection.view==='quiz'?'Quiz: '+topic.title:selection.view==='project'?'Project guide':topic.title)+' | MERN Stack by Kabeerul';
   },[route]);
   useEffect(()=>()=>clearTimeout(timeout.current),[]);
   function navigate(value) {
@@ -211,16 +212,20 @@ function LearningApp({catalog}){
       <div className="lesson-column">
         <div className="lesson-toolbar">
           <div className="breadcrumb"><span>{subject.label}</span><Icon name="right" size={15}/><span>Topic {index+1} of {subject.topics.length}</span></div>
-          <div className="view-tabs" role="group" aria-label="Lesson content">
+          <div className="view-tabs" role="group" aria-label="Topic content">
             <button type="button" aria-pressed={selection.view==='notes'} onClick={()=>navigate({...selection,view:'notes'})}>Lesson</button>
             <button type="button" aria-pressed={selection.view==='qa'} onClick={()=>navigate({...selection,view:'qa'})}>Interview Q&amp;A</button>
+            <button type="button" aria-pressed={selection.view==='quiz'} onClick={()=>navigate({...selection,view:'quiz'})}>Quiz</button>
             {subject.projectGuide && index===subject.topics.length-1 && <button type="button" aria-pressed={selection.view==='project'} onClick={()=>navigate({...selection,view:'project'})}>Project guide</button>}
           </div>
         </div>
         <h1 className="current-title">{selection.view==='project'?subject.label+' — Project Guide':topic.title}</h1>
+        {selection.view==='quiz'?<QuizPanel key={route} subject={subject.id} topic={topic.id} revision={catalog.source.revision} onLesson={()=>navigate({...selection,view:'notes'})}/>:<>
         <div className="lesson-documents" key={route}>
           {documents.map((path,i)=><LessonFrame key={path} path={path} revision={catalog.source.revision} title={(selection.view==='project'?'Project guide':topic.title)+(documents.length>1?' — Part '+(i+1):'')} displayedTitle={i===0&&selection.view==='notes'?topic.title:undefined} onNavigate={onLink} onCopy={onCopy}/>)}
         </div>
+        {(selection.view==='notes'||selection.view==='qa')&&<QuizStart onStart={()=>navigate({...selection,view:'quiz'})}/>}
+        </>}
         <nav className="lesson-navigation" aria-label="Previous and next topic">
           <button type="button" className="topic-nav previous" disabled={!previous} onClick={()=>navigate(previous)}>
             <span className="nav-arrow"><Icon name="arrowLeft" size={21}/></span><span><small>Previous Topic</small><strong>{previous?subject.topics[index-1].title:'First topic'}</strong></span>

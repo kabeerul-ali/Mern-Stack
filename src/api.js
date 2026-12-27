@@ -11,6 +11,7 @@ async function request(action, params = {}) {
 const content = import.meta.env.DEV ? local : {
   getCatalog: () => request('catalog'),
   getLesson: (path,revision) => request('lesson',{path,revision}),
+  getQuiz: (subject,topic,revision) => request('quiz',{subject,topic,revision}),
 };
 
 // Each caller can cancel its wait independently without cancelling shared,
@@ -27,3 +28,5 @@ function cancellable(run, signal) {
 }
 export const loadCatalog = signal => cancellable(()=>content.getCatalog(),signal);
 export const loadLesson = (path,revision,signal) => cancellable(()=>content.getLesson(path,revision),signal);
+
+export const loadQuiz = (subject,topic,revision,signal) => cancellable(()=>content.getQuiz(subject,topic,revision),signal);
