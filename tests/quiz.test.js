@@ -3,14 +3,21 @@ import assert from 'node:assert/strict';
 import {makeCatalog} from '../src/content-model.js';
 import {makeQuizIndex, validateQuiz, quizScore, restoreAttempt, emptyAttempt} from '../src/quiz-model.js';
 import {createGitHubContent} from '../src/github-content.js';
-import {resolveSelection, parseHash, toHash, stepSelection} from '../src/navigation.js';
+import {resolveSelection, parseHash, toHash, stepSelection, selectionForPath} from '../src/navigation.js';
 import {tracker, revision, sampleHtml} from './fixtures/mock-tracker.js';
 
-function fixture() {
+function fixture(withDSA = false) {
   // Two distinct roadmap topics can deliberately share their HTML documents.
   const source=structuredClone(tracker);
   source.phases[1].topics[1].notes=source.phases[1].topics[0].notes;
   source.phases[1].topics[1].qa=source.phases[1].topics[0].qa;
+  if(withDSA) {
+    source.phases.push({phase:16,name:'DSA JavaScript',projectGuide:'DSA-JavaScript/ROADMAP.html',topics:Array.from({length:128},(_,i)=>{
+      const id=String(i+1).padStart(2,'0');
+      return {number:i+1,topic:'DSA '+(i+1),module:'Algorithms',status:'notes-ready',notes:['DSA-JavaScript/'+id+'-fixture.html'],qa:['DSA-JavaScript/qa/'+id+'-fixture.html']};
+    })});
+    source.counts.roadmapTopics+=128;
+  }
   const catalog=makeCatalog(source,revision);
   const topics=source.phases.flatMap(phase=>phase.topics.map(t=>{
     const dir=t.notes[0].split('/')[0];
@@ -128,5 +135,33 @@ test('quiz fetch failure is retryable without breaking lessons',async()=>{
   await assert.rejects(service.getQuiz('html','01',revision),{status:502});
   assert.equal(await service.getLesson(catalog.subjects[0].topics[0].notes[0],revision),sampleHtml);
   failed=false;
+  assert.equal((await service.getQuiz('html','01',revision)).id,'Phase-1/01');
+});
+
+test('DSA module, roadmap links and quizzes support 128 topics without breaking existing subjects', async()=>{
+  const {source,catalog,manifest,bank}=fixture(true);
+  assert.equal(catalog.subjects.length,17);
+  const subject=catalog.subjects.at(-1);
+  assert.equal(subject.id,'dsa-javascript');
+  assert.equal(subject.topics.at(-1).id,'128');
+  assert.equal(subject.topics[0].module,'Algorithms');
+  const selection={subject:subject.id,topic:'128',view:'quiz'};
+  assert.deepEqual(resolveSelection(catalog,parseHash(toHash(selection))),selection);
+  assert.deepEqual(selectionForPath(catalog,'DSA-JavaScript/quiz/128-fixture.json',selection),selection);
+  assert.deepEqual(selectionForPath(catalog,'DSA-JavaScript/ROADMAP.html',selection),{...selection,view:'project'});
+  assert.equal(stepSelection(catalog,selection,1),null);
+  const index=makeQuizIndex(manifest,catalog);
+  assert.equal(index.size,176);
+  const service=createGitHubContent({fetchImpl:async url=>{
+    if(url.includes('/git/ref/heads/'))return Response.json({object:{sha:revision}});
+    if(url.includes('ROADMAP-CONTENT-TRACKER.json'))return Response.json(source);
+    if(url.includes('QUIZ-MANIFEST.json'))return Response.json(manifest);
+    const path=decodeURIComponent(new URL(url).pathname.split('/contents/')[1]);
+    const entry=manifest.topics.find(t=>t.path===path);
+    return entry?Response.json(bank(entry)):new Response('',{status:404});
+  }});
+  assert.equal((await service.getCatalog()).subjects.length,17);
+  for (const id of ['99','100','128']) assert.equal((await service.getQuiz('dsa-javascript',id,revision)).topicNumber,Number(id));
+  await assert.rejects(service.getQuiz('dsa-javascript','1000',revision),{status:400});
   assert.equal((await service.getQuiz('html','01',revision)).id,'Phase-1/01');
 });

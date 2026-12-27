@@ -6,7 +6,7 @@ const text = (value, limit = 12000) => typeof value === 'string' && value.trim()
 const samePaths = (a, b) => Array.isArray(a) && a.length === b.length &&
   a.every((path, index) => path === b[index]);
 const safeQuizPath = path => typeof path === 'string' &&
-  /^[A-Za-z0-9-]+\/quiz\/[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(path);
+  /^[A-Za-z0-9-]+\/quiz\/[0-9]{2,3}-[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(path);
 
 export function makeQuizIndex(manifest, catalog) {
   const expected = new Map();

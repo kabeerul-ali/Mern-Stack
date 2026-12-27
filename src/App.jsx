@@ -71,7 +71,7 @@ function Topics({subject,selection,onSelect,mobile=false,visible=true}) {
   const listRef=useRef(null);
   const [query,setQuery]=useState('');
   const value=query.trim().toLowerCase();
-  const topics=subject.topics.map((topic,index)=>({...topic,index})).filter(topic=>!value||topic.title.toLowerCase().includes(value)||String(topic.index+1)===value);
+  const topics=subject.topics.map((topic,index)=>({...topic,index})).filter(topic=>!value||topic.title.toLowerCase().includes(value)||topic.module?.toLowerCase().includes(value)||String(topic.index+1)===value);
   useEffect(()=>{
     if(!visible)return;
     const frame=requestAnimationFrame(()=>{
@@ -96,11 +96,13 @@ function Topics({subject,selection,onSelect,mobile=false,visible=true}) {
       {query&&<button type="button" className="search-clear" aria-label="Clear topic search" onClick={()=>setQuery('')}><Icon name="close" size={16}/></button>}
     </div>
     <nav className="topic-list" aria-label={subject.label+' topics'} ref={listRef}>
-      {topics.map(topic=><button
-        type="button" key={topic.id} className="topic-item"
+      {topics.map((topic,i)=><React.Fragment key={topic.id}>
+        {topic.module && (i===0 || topics[i-1].module!==topic.module) && <div className="topic-module-heading">{topic.module}</div>}
+        <button
+        type="button" className="topic-item"
         aria-current={topic.id===selection.topic?'page':undefined}
         onClick={()=>{setQuery('');onSelect(topic.id);}}
-      ><span className="topic-number">{String(topic.index+1).padStart(2,'0')}</span><span className="topic-text">{topic.title}</span></button>)}
+      ><span className="topic-number">{String(topic.index+1).padStart(2,'0')}</span><span className="topic-text">{topic.title}</span></button></React.Fragment>)}
       {!topics.length&&<div className="no-topics" role="status"><p>No matching topics.</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>}
     </nav>
   </>;
@@ -160,6 +162,7 @@ function LearningApp({catalog}){
   const topic=subject.topics[index];
   const previous=stepSelection(catalog,selection,-1);
   const next=stepSelection(catalog,selection,1);
+  const guideLabel=subject.id==='dsa-javascript'?'Roadmap':'Project guide';
   const documents=selection.view==='quiz'?[]:selection.view==='project'?[subject.projectGuide]:selection.view==='qa'?topic.qa:topic.notes;
   const route=toHash(selection);
   useEffect(()=>{
@@ -172,7 +175,7 @@ function LearningApp({catalog}){
     if(location.hash!==route)history.replaceState(null,'',route);
     try{localStorage.setItem(storageKey,JSON.stringify(selection))}catch{}
     window.scrollTo({top:0,left:0,behavior:'auto'});
-    document.title=(selection.view==='quiz'?'Quiz: '+topic.title:selection.view==='project'?'Project guide':topic.title)+' | MERN Stack by Kabeerul';
+    document.title=(selection.view==='quiz'?'Quiz: '+topic.title:selection.view==='project'?guideLabel:topic.title)+' | MERN Stack by Kabeerul';
   },[route]);
   useEffect(()=>()=>clearTimeout(timeout.current),[]);
   function navigate(value) {
@@ -216,13 +219,13 @@ function LearningApp({catalog}){
             <button type="button" aria-pressed={selection.view==='notes'} onClick={()=>navigate({...selection,view:'notes'})}>Lesson</button>
             <button type="button" aria-pressed={selection.view==='qa'} onClick={()=>navigate({...selection,view:'qa'})}>Interview Q&amp;A</button>
             <button type="button" aria-pressed={selection.view==='quiz'} onClick={()=>navigate({...selection,view:'quiz'})}>Quiz</button>
-            {subject.projectGuide && index===subject.topics.length-1 && <button type="button" aria-pressed={selection.view==='project'} onClick={()=>navigate({...selection,view:'project'})}>Project guide</button>}
+            {subject.projectGuide && (subject.id==='dsa-javascript'||index===subject.topics.length-1) && <button type="button" aria-pressed={selection.view==='project'} onClick={()=>navigate({...selection,view:'project'})}>{guideLabel}</button>}
           </div>
         </div>
-        <h1 className="current-title">{selection.view==='project'?subject.label+' — Project Guide':topic.title}</h1>
+        <h1 className="current-title">{selection.view==='project'?subject.label+' — '+guideLabel:topic.title}</h1>
         {selection.view==='quiz'?<QuizPanel key={route} subject={subject.id} topic={topic.id} revision={catalog.source.revision} onLesson={()=>navigate({...selection,view:'notes'})}/>:<>
         <div className="lesson-documents" key={route}>
-          {documents.map((path,i)=><LessonFrame key={path} path={path} revision={catalog.source.revision} title={(selection.view==='project'?'Project guide':topic.title)+(documents.length>1?' — Part '+(i+1):'')} displayedTitle={i===0&&selection.view==='notes'?topic.title:undefined} onNavigate={onLink} onCopy={onCopy}/>)}
+          {documents.map((path,i)=><LessonFrame key={path} path={path} revision={catalog.source.revision} title={(selection.view==='project'?guideLabel:topic.title)+(documents.length>1?' — Part '+(i+1):'')} displayedTitle={i===0&&selection.view==='notes'?topic.title:undefined} onNavigate={onLink} onCopy={onCopy}/>)}
         </div>
         {(selection.view==='notes'||selection.view==='qa')&&<QuizStart onStart={()=>navigate({...selection,view:'quiz'})}/>}
         </>}

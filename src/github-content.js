@@ -160,7 +160,7 @@ export function createGitHubContent({ token = '', fetchImpl = globalThis.fetch, 
   }
   async function getQuiz(subject, topic, revision) {
     if (!validRevision(revision) || typeof subject !== 'string' || !/^[a-z0-9-]{1,40}$/.test(subject) ||
-        typeof topic !== 'string' || !/^[0-9]{2}$/.test(topic)) {
+        typeof topic !== 'string' || !/^[0-9]{2,3}$/.test(topic)) {
       throw new ContentError(400, 'Invalid quiz topic or revision.');
     }
     if (!catalogs.has(revision)) await getCatalog();

@@ -12,6 +12,7 @@ const subjects = [
   ['authentication-security', 'Auth & Security'], ['mern-integration', 'MERN Integration'],
   ['testing', 'Testing & Quality'], ['deployment', 'Deployment'],
   ['job-readiness', 'Job Readiness'], ['capstone', 'Capstone'],
+  ['dsa-javascript', 'DSA JavaScript'],
 ];
 export const safePath = path => typeof path === 'string' &&
   /^[A-Za-z0-9][A-Za-z0-9 _.,()/-]*\.html$/.test(path) &&
@@ -32,6 +33,7 @@ export function makeCatalog(tracker, revision) {
         title: topic.topic,
         notes: [...new Set(topic.notes)],
         qa: [...new Set(topic.qa)],
+        ...(typeof topic.module === 'string' && topic.module.trim() ? { module: topic.module } : {}),
       };
     });
     return { id, label, name: phase.name, topics, ...(phase.projectGuide ? { projectGuide: phase.projectGuide } : {}) };

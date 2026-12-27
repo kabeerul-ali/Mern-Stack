@@ -32,10 +32,11 @@ export function selectionForPath(catalog, path, active) {
   if (currentTopic.notes.includes(path)) return { ...current, view: 'notes' };
   if (currentTopic.qa.includes(path)) return { ...current, view: 'qa' };
   for (const subject of catalog.subjects) {
-    if (subject.projectGuide === path) return { subject: subject.id, topic: subject.topics.at(-1).id, view: 'project' };
+    if (subject.projectGuide === path) return { subject: subject.id, topic: subject.id === 'dsa-javascript' ? (current.subject === subject.id ? current.topic : subject.topics[0].id) : subject.topics.at(-1).id, view: 'project' };
     for (const topic of subject.topics) {
       if (topic.notes.includes(path)) return { subject: subject.id, topic: topic.id, view: 'notes' };
       if (topic.qa.includes(path)) return { subject: subject.id, topic: topic.id, view: 'qa' };
+      if (subject.id === 'dsa-javascript' && topic.notes.some(note => note.replace(/^DSA-JavaScript\//, 'DSA-JavaScript/quiz/').replace(/\.html$/, '.json') === path)) return { subject: subject.id, topic: topic.id, view: 'quiz' };
     }
   }
   return null;
