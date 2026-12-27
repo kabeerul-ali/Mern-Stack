@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/62",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 62,
+  "title": "Binary tree representation and terminology",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/62-binary-tree.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/62-binary-tree.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Binary tree representation and terminology: What is maximum children of binary node?",
+      "explanation": "Correct: 2. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes."
+      },
+      "id": "DSA-JavaScript/62/01",
+      "options": [
+        "2",
+        "Unlimited",
+        "1",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What defines a leaf?",
+      "explanation": "Correct: No children. A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes."
+      },
+      "id": "DSA-JavaScript/62/02",
+      "options": [
+        "Exactly two children",
+        "No children",
+        "Root always",
+        "Always smallest value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What is height of singleton in edge convention?",
+      "explanation": "Correct: 0. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes."
+      },
+      "id": "DSA-JavaScript/62/03",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Is every binary tree a BST?",
+      "explanation": "Correct: No. A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A tree is a connected acyclic hierarchy; root has no parent, leaf has no children. A binary node has at most two children, not necessarily ordered. Here an array uses heap-style indexes with null marking missing nodes."
+      },
+      "id": "DSA-JavaScript/62/04",
+      "options": [
+        "No",
+        "Only if complete",
+        "Yes always",
+        "Only when balanced"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — visit reachable nodes. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — visit reachable nodes"
+      },
+      "id": "DSA-JavaScript/62/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(n) — visit reachable nodes",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) recursion stack; h can be n-1. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) recursion stack; h can be n-1"
+      },
+      "id": "DSA-JavaScript/62/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(h) recursion stack; h can be n-1",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [7,2,9,1,4] returns 2. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7,2,9,1,4] → 2"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const height = 1 + Math.max(h(2 * i + 1), h(2 * i + 2));\n    e(\"Compute node height\", { tree: a, index: i, height }, [i]);\n    return height;\n  }\n  return h(0);\n};\nconst input = [7,2,9,1,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/62/07",
+      "options": [
+        "-1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns -1. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → -1"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const height = 1 + Math.max(h(2 * i + 1), h(2 * i + 2));\n    e(\"Compute node height\", { tree: a, index: i, height }, [i]);\n    return height;\n  }\n  return h(0);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/62/08",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "-2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns 0. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const height = 1 + Math.max(h(2 * i + 1), h(2 * i + 2));\n    e(\"Compute node height\", { tree: a, index: i, height }, [i]);\n    return height;\n  }\n  return h(0);\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/62/09",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary tree representation and terminology: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,null,2,null,null,3] returns 2. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,null,2,null,null,3] → 2"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const height = 1 + Math.max(h(2 * i + 1), h(2 * i + 2));\n    e(\"Compute node height\", { tree: a, index: i, height }, [i]);\n    return height;\n  }\n  return h(0);\n};\nconst input = [1,null,2,null,null,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/62/10",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 1 with input [7,2,9,1,4], at animated step 2 (“Compute node height”), what is tree?",
+      "explanation": "Step 2 records tree = [7,2,9,1,4]. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [7,2,9,1,4]"
+      },
+      "id": "DSA-JavaScript/62/11",
+      "options": [
+        "[8,2,9,1,4]",
+        "[4,1,9,2,7]",
+        "[7,2,9,1]",
+        "[7,2,9,1,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 1 with input [7,2,9,1,4], at animated step 2 (“Compute node height”), what is index?",
+      "explanation": "Step 2 records index = 3. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/62/12",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 3 with input [5], at animated step 2 (“Compute node height”), what is index?",
+      "explanation": "Step 2 records index = 0. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/62/13",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 4 with input [1,null,2,null,null,3], at animated step 2 (“Compute node height”), what is tree?",
+      "explanation": "Step 2 records tree = [1,null,2,null,null,3]. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,null,2,null,null,3]"
+      },
+      "id": "DSA-JavaScript/62/14",
+      "options": [
+        "[1,null,2,null,null,3]",
+        "[2,null,2,null,null,3]",
+        "[3,null,null,2,null,1]",
+        "[1,null,2,null,null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 4 with input [1,null,2,null,null,3], at animated step 2 (“Compute node height”), what is index?",
+      "explanation": "Step 2 records index = 5. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 5"
+      },
+      "id": "DSA-JavaScript/62/15",
+      "options": [
+        "0",
+        "6",
+        "2",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary tree representation and terminology: For example 3 with input [5], at animated step 2 (“Compute node height”), what is tree?",
+      "explanation": "Step 2 records tree = [5]. Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [5]"
+      },
+      "id": "DSA-JavaScript/62/16",
+      "options": [
+        "[5,null]",
+        "[]",
+        "[6]",
+        "[5]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Evaluate both proposed answers.\nA. What is maximum children of binary node? Proposed: 2\nB. What defines a leaf? Proposed: No children\nWhich proposed answers are correct?",
+      "explanation": "A: 2. B: No children. An arbitrary sparse level-order encoding must define its index convention; this uses 2i+1 and 2i+2.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1."
+      },
+      "id": "DSA-JavaScript/62/17",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Evaluate both proposed answers.\nA. What defines a leaf? Proposed: Always smallest value\nB. What is height of singleton in edge convention? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: No children. B: 0. An arbitrary sparse level-order encoding must define its index convention; this uses 2i+1 and 2i+2.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1."
+      },
+      "id": "DSA-JavaScript/62/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Evaluate both proposed answers.\nA. What is height of singleton in edge convention? Proposed: 0\nB. Is every binary tree a BST? Proposed: Only if complete\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: No. An arbitrary sparse level-order encoding must define its index convention; this uses 2i+1 and 2i+2.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1."
+      },
+      "id": "DSA-JavaScript/62/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary tree representation and terminology: Evaluate both proposed answers.\nA. Is every binary tree a BST? Proposed: Yes always\nB. What is maximum children of binary node? Proposed: 3\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: 2. An arbitrary sparse level-order encoding must define its index convention; this uses 2i+1 and 2i+2.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/62-binary-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Only non-null nodes connected to root through non-null ancestors are visited. Height counts edges; empty height -1."
+      },
+      "id": "DSA-JavaScript/62/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

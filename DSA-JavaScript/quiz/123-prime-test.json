@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/123",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 123,
+  "title": "Prime testing by trial division",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/123-prime-test.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/123-prime-test.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Prime testing by trial division: Why test through sqrt(n)?",
+      "explanation": "Correct: Every composite has a factor no larger than sqrt(n). No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n)."
+      },
+      "id": "DSA-JavaScript/123/01",
+      "options": [
+        "Every composite has a factor no larger than sqrt(n)",
+        "All primes are smaller than sqrt(n)",
+        "Every divisor equals sqrt(n)",
+        "Only even values matter"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime testing by trial division: Is 1 prime?",
+      "explanation": "Correct: No. A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n)."
+      },
+      "id": "DSA-JavaScript/123/02",
+      "options": [
+        "Yes",
+        "No",
+        "Only when odd",
+        "Only in JS"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime testing by trial division: After testing 2, which divisors can be skipped?",
+      "explanation": "Correct: Even divisors. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n)."
+      },
+      "id": "DSA-JavaScript/123/03",
+      "options": [
+        "Odd divisors",
+        "All primes",
+        "All factors",
+        "Even divisors"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime testing by trial division: What is worst trial count order?",
+      "explanation": "Correct: O(√n). A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "A prime integer >=2 has exactly two positive divisors. If composite n=a×b, one factor is <=sqrt(n). Test 2, then odd divisors through sqrt(n)."
+      },
+      "id": "DSA-JavaScript/123/04",
+      "options": [
+        "O(1)",
+        "O(n²)",
+        "O(log n) always",
+        "O(√n)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime testing by trial division: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(√n) divisions worst. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "O(√n) divisions worst"
+      },
+      "id": "DSA-JavaScript/123/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(√n) divisions worst"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime testing by trial division: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1)"
+      },
+      "id": "DSA-JavaScript/123/06",
+      "options": [
+        "O(1)",
+        "O(n) — one value per input",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime testing by trial division: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 49 returns false. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 49 → false"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  if (!Number.isSafeInteger(n) || n < 2) return false;\n  if (n === 2) return true;\n  if (n % 2 === 0) return false;\n  for (let d = 3; d <= Math.floor(n / d); d += 2) {\n    e(\"Test divisor \" + d, { n, divisor: d, remainder: n % d });\n    if (n % d === 0) return false;\n  }\n  return true;\n};\nconst input = 49;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/123/07",
+      "options": [
+        "null",
+        "false",
+        "true",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime testing by trial division: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 2 returns true. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 2 → true"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  if (!Number.isSafeInteger(n) || n < 2) return false;\n  if (n === 2) return true;\n  if (n % 2 === 0) return false;\n  for (let d = 3; d <= Math.floor(n / d); d += 2) {\n    e(\"Test divisor \" + d, { n, divisor: d, remainder: n % d });\n    if (n % d === 0) return false;\n  }\n  return true;\n};\nconst input = 2;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/123/08",
+      "options": [
+        "true",
+        "0",
+        "null",
+        "false"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime testing by trial division: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns false. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → false"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  if (!Number.isSafeInteger(n) || n < 2) return false;\n  if (n === 2) return true;\n  if (n % 2 === 0) return false;\n  for (let d = 3; d <= Math.floor(n / d); d += 2) {\n    e(\"Test divisor \" + d, { n, divisor: d, remainder: n % d });\n    if (n % d === 0) return false;\n  }\n  return true;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/123/09",
+      "options": [
+        "0",
+        "true",
+        "false",
+        "null"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime testing by trial division: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 97 returns true. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 97 → true"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  if (!Number.isSafeInteger(n) || n < 2) return false;\n  if (n === 2) return true;\n  if (n % 2 === 0) return false;\n  for (let d = 3; d <= Math.floor(n / d); d += 2) {\n    e(\"Test divisor \" + d, { n, divisor: d, remainder: n % d });\n    if (n % d === 0) return false;\n  }\n  return true;\n};\nconst input = 97;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/123/10",
+      "options": [
+        "null",
+        "false",
+        "0",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 1 with input 49, at animated step 2 (“Test divisor 3”), what is remainder?",
+      "explanation": "Step 2 records remainder = 1. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 1"
+      },
+      "id": "DSA-JavaScript/123/11",
+      "options": [
+        "4",
+        "1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 1 with input 49, at animated step 3 (“Test divisor 5”), what is remainder?",
+      "explanation": "Step 3 records remainder = 4. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 4"
+      },
+      "id": "DSA-JavaScript/123/12",
+      "options": [
+        "1",
+        "0",
+        "5",
+        "4"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 4 with input 97, at animated step 2 (“Test divisor 3”), what is remainder?",
+      "explanation": "Step 2 records remainder = 1. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 1"
+      },
+      "id": "DSA-JavaScript/123/13",
+      "options": [
+        "7",
+        "2",
+        "1",
+        "6"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 4 with input 97, at animated step 3 (“Test divisor 5”), what is remainder?",
+      "explanation": "Step 3 records remainder = 2. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 2"
+      },
+      "id": "DSA-JavaScript/123/14",
+      "options": [
+        "6",
+        "2",
+        "1",
+        "7"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 1 with input 49, at animated step 4 (“Test divisor 7”), what is remainder?",
+      "explanation": "Step 4 records remainder = 0. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 0"
+      },
+      "id": "DSA-JavaScript/123/15",
+      "options": [
+        "4",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime testing by trial division: For example 4 with input 97, at animated step 4 (“Test divisor 7”), what is remainder?",
+      "explanation": "Step 4 records remainder = 6. No tested divisor divides n; any composite must have a small factor in the tested range.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 6"
+      },
+      "id": "DSA-JavaScript/123/16",
+      "options": [
+        "7",
+        "1",
+        "6",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime testing by trial division: Evaluate both proposed answers.\nA. Why test through sqrt(n)? Proposed: Every composite has a factor no larger than sqrt(n)\nB. Is 1 prime? Proposed: No\nWhich proposed answers are correct?",
+      "explanation": "A: Every composite has a factor no larger than sqrt(n). B: No. 1 is not prime. Require safe integer input; handle n<2 and even values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "No tested divisor divides n; any composite must have a small factor in the tested range."
+      },
+      "id": "DSA-JavaScript/123/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime testing by trial division: Evaluate both proposed answers.\nA. Is 1 prime? Proposed: Yes\nB. After testing 2, which divisors can be skipped? Proposed: Even divisors\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Even divisors. 1 is not prime. Require safe integer input; handle n<2 and even values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "No tested divisor divides n; any composite must have a small factor in the tested range."
+      },
+      "id": "DSA-JavaScript/123/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime testing by trial division: Evaluate both proposed answers.\nA. After testing 2, which divisors can be skipped? Proposed: Even divisors\nB. What is worst trial count order? Proposed: O(log n) always\nWhich proposed answers are correct?",
+      "explanation": "A: Even divisors. B: O(√n). 1 is not prime. Require safe integer input; handle n<2 and even values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "No tested divisor divides n; any composite must have a small factor in the tested range."
+      },
+      "id": "DSA-JavaScript/123/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime testing by trial division: Evaluate both proposed answers.\nA. What is worst trial count order? Proposed: O(1)\nB. Why test through sqrt(n)? Proposed: Every divisor equals sqrt(n)\nWhich proposed answers are correct?",
+      "explanation": "A: O(√n). B: Every composite has a factor no larger than sqrt(n). 1 is not prime. Require safe integer input; handle n<2 and even values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/123-prime-test.html",
+        "section": "Concept and worked example",
+        "evidence": "No tested divisor divides n; any composite must have a small factor in the tested range."
+      },
+      "id": "DSA-JavaScript/123/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/77",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 77,
+  "title": "Segment tree: point update and range sum",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/77-segment-tree.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/77-segment-tree.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Segment tree: point update and range sum: What does each internal segment tree node store?",
+      "explanation": "Correct: Aggregate of its child ranges. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments."
+      },
+      "id": "DSA-JavaScript/77/01",
+      "options": [
+        "Aggregate of its child ranges",
+        "Only an arbitrary index",
+        "Hash of root",
+        "All original values as a string"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: What changes after point update?",
+      "explanation": "Correct: Leaf and its ancestors. A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments."
+      },
+      "id": "DSA-JavaScript/77/02",
+      "options": [
+        "Leaf and its ancestors",
+        "Only root ignoring leaf",
+        "Every unrelated leaf always",
+        "Array length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Which range convention is used?",
+      "explanation": "Correct: Half-open [l,r). Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments."
+      },
+      "id": "DSA-JavaScript/77/03",
+      "options": [
+        "Inclusive upper bound always",
+        "Open both ends",
+        "No bounds",
+        "Half-open [l,r)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Which operations are logarithmic?",
+      "explanation": "Correct: Point update and associative range query. A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "A segment tree stores aggregate for recursively divided index ranges. Build bottom-up in a power-of-two padded array, update a leaf and its ancestors, and query [l,r) by covering disjoint segments."
+      },
+      "id": "DSA-JavaScript/77/04",
+      "options": [
+        "Reading all values",
+        "Point update and associative range query",
+        "Sorting entire input",
+        "Build always O(log n)"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) build; O(log n) point update or range query. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) build; O(log n) point update or range query"
+      },
+      "id": "DSA-JavaScript/77/05",
+      "options": [
+        "O(n) build; O(log n) point update or range query",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n²) — quadratic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) tree storage plus outputs. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) tree storage plus outputs"
+      },
+      "id": "DSA-JavaScript/77/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(n) tree storage plus outputs",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]} returns [15,10]. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]} → [15,10]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  let n = 1;\n  while (n < a.length) n *= 2;\n  const t = Array(2 * n).fill(0), out = [];\n  a.forEach((v, i) => t[n + i] = v);\n  for (let i = n - 1; i; i--) t[i] = t[2 * i] + t[2 * i + 1];\n  for (const [op, x, y] of ops) {\n    if (op === \"set\") {\n      let i = n + x;\n      t[i] = y;\n      while (i > 1) {\n        i >>= 1;\n        t[i] = t[i * 2] + t[i * 2 + 1];\n      }\n      e(\"Update ancestors\", { tree: t.slice(1), index: x });\n    } else {\n      let l = x + n, r = y + n, sum = 0;\n      while (l < r) {\n        if (l % 2) sum += t[l++];\n        if (r % 2) sum += t[--r];\n        e(\"Cover segments\", { tree: t.slice(1), left: l, right: r, sum });\n        l >>= 1;\n        r >>= 1;\n      }\n      out.push(sum);\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/77/07",
+      "options": [
+        "[15,10]",
+        "[4]",
+        "[0]",
+        "[10,15]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[4],\"ops\":[[\"sum\",0,1]]} returns [4]. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4],\"ops\":[[\"sum\",0,1]]} → [4]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  let n = 1;\n  while (n < a.length) n *= 2;\n  const t = Array(2 * n).fill(0), out = [];\n  a.forEach((v, i) => t[n + i] = v);\n  for (let i = n - 1; i; i--) t[i] = t[2 * i] + t[2 * i + 1];\n  for (const [op, x, y] of ops) {\n    if (op === \"set\") {\n      let i = n + x;\n      t[i] = y;\n      while (i > 1) {\n        i >>= 1;\n        t[i] = t[i * 2] + t[i * 2 + 1];\n      }\n      e(\"Update ancestors\", { tree: t.slice(1), index: x });\n    } else {\n      let l = x + n, r = y + n, sum = 0;\n      while (l < r) {\n        if (l % 2) sum += t[l++];\n        if (r % 2) sum += t[--r];\n        e(\"Cover segments\", { tree: t.slice(1), left: l, right: r, sum });\n        l >>= 1;\n        r >>= 1;\n      }\n      out.push(sum);\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[4],\"ops\":[[\"sum\",0,1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/77/08",
+      "options": [
+        "[]",
+        "[0]",
+        "[15,10]",
+        "[4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"ops\":[[\"sum\",0,0]]} returns [0]. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"ops\":[[\"sum\",0,0]]} → [0]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  let n = 1;\n  while (n < a.length) n *= 2;\n  const t = Array(2 * n).fill(0), out = [];\n  a.forEach((v, i) => t[n + i] = v);\n  for (let i = n - 1; i; i--) t[i] = t[2 * i] + t[2 * i + 1];\n  for (const [op, x, y] of ops) {\n    if (op === \"set\") {\n      let i = n + x;\n      t[i] = y;\n      while (i > 1) {\n        i >>= 1;\n        t[i] = t[i * 2] + t[i * 2 + 1];\n      }\n      e(\"Update ancestors\", { tree: t.slice(1), index: x });\n    } else {\n      let l = x + n, r = y + n, sum = 0;\n      while (l < r) {\n        if (l % 2) sum += t[l++];\n        if (r % 2) sum += t[--r];\n        e(\"Cover segments\", { tree: t.slice(1), left: l, right: r, sum });\n        l >>= 1;\n        r >>= 1;\n      }\n      out.push(sum);\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[],\"ops\":[[\"sum\",0,0]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/77/09",
+      "options": [
+        "[15,10]",
+        "[4]",
+        "[]",
+        "[0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,-3,1],\"ops\":[[\"sum\",0,3]]} returns [0]. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,-3,1],\"ops\":[[\"sum\",0,3]]} → [0]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  let n = 1;\n  while (n < a.length) n *= 2;\n  const t = Array(2 * n).fill(0), out = [];\n  a.forEach((v, i) => t[n + i] = v);\n  for (let i = n - 1; i; i--) t[i] = t[2 * i] + t[2 * i + 1];\n  for (const [op, x, y] of ops) {\n    if (op === \"set\") {\n      let i = n + x;\n      t[i] = y;\n      while (i > 1) {\n        i >>= 1;\n        t[i] = t[i * 2] + t[i * 2 + 1];\n      }\n      e(\"Update ancestors\", { tree: t.slice(1), index: x });\n    } else {\n      let l = x + n, r = y + n, sum = 0;\n      while (l < r) {\n        if (l % 2) sum += t[l++];\n        if (r % 2) sum += t[--r];\n        e(\"Cover segments\", { tree: t.slice(1), left: l, right: r, sum });\n        l >>= 1;\n        r >>= 1;\n      }\n      out.push(sum);\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[2,-3,1],\"ops\":[[\"sum\",0,3]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/77/10",
+      "options": [
+        "[]",
+        "[0]",
+        "[4]",
+        "[15,10]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 1 with input {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]}, at animated step 2 (“Cover segments”), what is tree?",
+      "explanation": "Step 2 records tree = [16,4,12,1,3,5,7]. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [16,4,12,1,3,5,7]"
+      },
+      "id": "DSA-JavaScript/77/11",
+      "options": [
+        "[16,4,12,1,3,5]",
+        "[22,10,12,1,9,5,7]",
+        "[16,4,12,1,3,5,7]",
+        "[7,5,3,1,12,4,16]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 1 with input {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]}, at animated step 2 (“Cover segments”), what is left?",
+      "explanation": "Step 2 records left = 6. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 6"
+      },
+      "id": "DSA-JavaScript/77/12",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 2 with input {\"a\":[4],\"ops\":[[\"sum\",0,1]]}, at animated step 2 (“Cover segments”), what is right?",
+      "explanation": "Step 2 records right = 2. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/77/13",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 4 with input {\"a\":[2,-3,1],\"ops\":[[\"sum\",0,3]]}, at animated step 2 (“Cover segments”), what is sum?",
+      "explanation": "Step 2 records sum = 1. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 1"
+      },
+      "id": "DSA-JavaScript/77/14",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 1 with input {\"a\":[1,3,5,7],\"ops\":[[\"sum\",1,4],[\"set\",1,9],[\"sum\",0,2]]}, at animated step 4 (“Update ancestors”), what is index?",
+      "explanation": "Step 4 records index = 1. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/77/15",
+      "options": [
+        "1",
+        "0",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: For example 4 with input {\"a\":[2,-3,1],\"ops\":[[\"sum\",0,3]]}, at animated step 3 (“Cover segments”), what is sum?",
+      "explanation": "Step 3 records sum = 0. Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 0"
+      },
+      "id": "DSA-JavaScript/77/16",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Evaluate both proposed answers.\nA. What does each internal segment tree node store? Proposed: Aggregate of its child ranges\nB. What changes after point update? Proposed: Leaf and its ancestors\nWhich proposed answers are correct?",
+      "explanation": "A: Aggregate of its child ranges. B: Leaf and its ancestors. Use consistent half-open bounds. General lazy range updates need extra tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval."
+      },
+      "id": "DSA-JavaScript/77/17",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Evaluate both proposed answers.\nA. What changes after point update? Proposed: Every unrelated leaf always\nB. Which range convention is used? Proposed: Half-open [l,r)\nWhich proposed answers are correct?",
+      "explanation": "A: Leaf and its ancestors. B: Half-open [l,r). Use consistent half-open bounds. General lazy range updates need extra tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval."
+      },
+      "id": "DSA-JavaScript/77/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Evaluate both proposed answers.\nA. Which range convention is used? Proposed: Half-open [l,r)\nB. Which operations are logarithmic? Proposed: Reading all values\nWhich proposed answers are correct?",
+      "explanation": "A: Half-open [l,r). B: Point update and associative range query. Use consistent half-open bounds. General lazy range updates need extra tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval."
+      },
+      "id": "DSA-JavaScript/77/19",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Segment tree: point update and range sum: Evaluate both proposed answers.\nA. Which operations are logarithmic? Proposed: Build always O(log n)\nB. What does each internal segment tree node store? Proposed: Hash of root\nWhich proposed answers are correct?",
+      "explanation": "A: Point update and associative range query. B: Aggregate of its child ranges. Use consistent half-open bounds. General lazy range updates need extra tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/77-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Each internal value equals the sum of its two children; chosen query segments exactly cover the requested interval."
+      },
+      "id": "DSA-JavaScript/77/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

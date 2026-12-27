@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/118",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 118,
+  "title": "KMP pattern matching",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/118-kmp.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/118-kmp.html"
+  ],
+  "questions": [
+    {
+      "prompt": "KMP pattern matching: What does LPS store?",
+      "explanation": "Correct: Longest proper prefix also suffix length. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing."
+      },
+      "id": "DSA-JavaScript/118/01",
+      "options": [
+        "Number of text occurrences",
+        "All pattern indexes sorted",
+        "Hash code",
+        "Longest proper prefix also suffix length"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "KMP pattern matching: On mismatch with j>0 what happens?",
+      "explanation": "Correct: j = lps[j-1]. Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing."
+      },
+      "id": "DSA-JavaScript/118/02",
+      "options": [
+        "j = lps[j-1]",
+        "Restart i at zero always",
+        "Delete text",
+        "Increment j"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "KMP pattern matching: Why linear scanning?",
+      "explanation": "Correct: Fallback reduces matched state without rewinding text. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing."
+      },
+      "id": "DSA-JavaScript/118/03",
+      "options": [
+        "Fallback reduces matched state without rewinding text",
+        "All letters unique",
+        "Every pattern alignment compares fully",
+        "It sorts text"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "KMP pattern matching: Which index convention is used?",
+      "explanation": "Correct: UTF-16 code units. Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Knuth-Morris-Pratt builds longest proper prefix that is also suffix (LPS) for pattern prefixes. On mismatch fall back using LPS rather than restarting matched text. Return first match using JS code-unit indexing."
+      },
+      "id": "DSA-JavaScript/118/04",
+      "options": [
+        "UTF-8 bytes",
+        "Always Unicode code points",
+        "Grapheme clusters",
+        "UTF-16 code units"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "KMP pattern matching: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+m) — linear text scan and LPS construction. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m) — linear text scan and LPS construction"
+      },
+      "id": "DSA-JavaScript/118/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n+m) — linear text scan and LPS construction",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "KMP pattern matching: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(m) LPS table. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "O(m) LPS table"
+      },
+      "id": "DSA-JavaScript/118/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(m) LPS table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "KMP pattern matching: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"text\":\"ababcabcabababd\",\"pattern\":\"ababd\"} returns 10. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"ababcabcabababd\",\"pattern\":\"ababd\"} → 10"
+      },
+      "code": "const solve = ({ text, pattern: p }, e = () => {\n}) => {\n  if (!p.length) return 0;\n  const lps = Array(p.length).fill(0);\n  for (let i = 1, j = 0; i < p.length; ) {\n    if (p[i] === p[j]) lps[i++] = ++j;\n    else if (j) j = lps[j - 1];\n    else i++;\n    e(\"Build prefix table\", { pattern: p, lps, index: i, matched: j });\n  }\n  for (let i = 0, j = 0; i < text.length; ) {\n    e(\"Match or fall back\", { text, pattern: p, index: i, matched: j, lps });\n    if (text[i] === p[j]) {\n      i++;\n      j++;\n      if (j === p.length) return i - j;\n    } else if (j) j = lps[j - 1];\n    else i++;\n  }\n  return -1;\n};\nconst input = {\"text\":\"ababcabcabababd\",\"pattern\":\"ababd\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/118/07",
+      "options": [
+        "0",
+        "10",
+        "-1",
+        "11"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "KMP pattern matching: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"text\":\"abc\",\"pattern\":\"\"} returns 0. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"abc\",\"pattern\":\"\"} → 0"
+      },
+      "code": "const solve = ({ text, pattern: p }, e = () => {\n}) => {\n  if (!p.length) return 0;\n  const lps = Array(p.length).fill(0);\n  for (let i = 1, j = 0; i < p.length; ) {\n    if (p[i] === p[j]) lps[i++] = ++j;\n    else if (j) j = lps[j - 1];\n    else i++;\n    e(\"Build prefix table\", { pattern: p, lps, index: i, matched: j });\n  }\n  for (let i = 0, j = 0; i < text.length; ) {\n    e(\"Match or fall back\", { text, pattern: p, index: i, matched: j, lps });\n    if (text[i] === p[j]) {\n      i++;\n      j++;\n      if (j === p.length) return i - j;\n    } else if (j) j = lps[j - 1];\n    else i++;\n  }\n  return -1;\n};\nconst input = {\"text\":\"abc\",\"pattern\":\"\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/118/08",
+      "options": [
+        "10",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "KMP pattern matching: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"text\":\"aaaaa\",\"pattern\":\"aa\"} returns 0. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"aaaaa\",\"pattern\":\"aa\"} → 0"
+      },
+      "code": "const solve = ({ text, pattern: p }, e = () => {\n}) => {\n  if (!p.length) return 0;\n  const lps = Array(p.length).fill(0);\n  for (let i = 1, j = 0; i < p.length; ) {\n    if (p[i] === p[j]) lps[i++] = ++j;\n    else if (j) j = lps[j - 1];\n    else i++;\n    e(\"Build prefix table\", { pattern: p, lps, index: i, matched: j });\n  }\n  for (let i = 0, j = 0; i < text.length; ) {\n    e(\"Match or fall back\", { text, pattern: p, index: i, matched: j, lps });\n    if (text[i] === p[j]) {\n      i++;\n      j++;\n      if (j === p.length) return i - j;\n    } else if (j) j = lps[j - 1];\n    else i++;\n  }\n  return -1;\n};\nconst input = {\"text\":\"aaaaa\",\"pattern\":\"aa\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/118/09",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "10"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "KMP pattern matching: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"text\":\"abc\",\"pattern\":\"d\"} returns -1. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"abc\",\"pattern\":\"d\"} → -1"
+      },
+      "code": "const solve = ({ text, pattern: p }, e = () => {\n}) => {\n  if (!p.length) return 0;\n  const lps = Array(p.length).fill(0);\n  for (let i = 1, j = 0; i < p.length; ) {\n    if (p[i] === p[j]) lps[i++] = ++j;\n    else if (j) j = lps[j - 1];\n    else i++;\n    e(\"Build prefix table\", { pattern: p, lps, index: i, matched: j });\n  }\n  for (let i = 0, j = 0; i < text.length; ) {\n    e(\"Match or fall back\", { text, pattern: p, index: i, matched: j, lps });\n    if (text[i] === p[j]) {\n      i++;\n      j++;\n      if (j === p.length) return i - j;\n    } else if (j) j = lps[j - 1];\n    else i++;\n  }\n  return -1;\n};\nconst input = {\"text\":\"abc\",\"pattern\":\"d\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/118/10",
+      "options": [
+        "0",
+        "10",
+        "-1",
+        "-2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "KMP pattern matching: For example 1 with input {\"text\":\"ababcabcabababd\",\"pattern\":\"ababd\"}, at animated step 2 (“Build prefix table”), what is lps?",
+      "explanation": "Step 2 records lps = [0,0,0,0,0]. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: lps = [0,0,0,0,0]"
+      },
+      "id": "DSA-JavaScript/118/11",
+      "options": [
+        "[0,0,0,0]",
+        "[0,0,0,0,0]",
+        "[0,0,1,0,0]",
+        "[0,0,1,2,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "KMP pattern matching: For example 1 with input {\"text\":\"ababcabcabababd\",\"pattern\":\"ababd\"}, at animated step 2 (“Build prefix table”), what is index?",
+      "explanation": "Step 2 records index = 2. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 2"
+      },
+      "id": "DSA-JavaScript/118/12",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "KMP pattern matching: For example 3 with input {\"text\":\"aaaaa\",\"pattern\":\"aa\"}, at animated step 2 (“Build prefix table”), what is matched?",
+      "explanation": "Step 2 records matched = 1. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matched = 1"
+      },
+      "id": "DSA-JavaScript/118/13",
+      "options": [
+        "1",
+        "The function throws an error",
+        "2",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "KMP pattern matching: For example 4 with input {\"text\":\"abc\",\"pattern\":\"d\"}, at animated step 2 (“Match or fall back”), what is matched?",
+      "explanation": "Step 2 records matched = 0. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matched = 0"
+      },
+      "id": "DSA-JavaScript/118/14",
+      "options": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "KMP pattern matching: For example 4 with input {\"text\":\"abc\",\"pattern\":\"d\"}, at animated step 2 (“Match or fall back”), what is index?",
+      "explanation": "Step 2 records index = 0. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/118/15",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "KMP pattern matching: For example 3 with input {\"text\":\"aaaaa\",\"pattern\":\"aa\"}, at animated step 2 (“Build prefix table”), what is lps?",
+      "explanation": "Step 2 records lps = [0,1]. j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: lps = [0,1]"
+      },
+      "id": "DSA-JavaScript/118/16",
+      "options": [
+        "[1,1]",
+        "[1,0]",
+        "[0]",
+        "[0,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "KMP pattern matching: Evaluate both proposed answers.\nA. What does LPS store? Proposed: Longest proper prefix also suffix length\nB. On mismatch with j>0 what happens? Proposed: j = lps[j-1]\nWhich proposed answers are correct?",
+      "explanation": "A: Longest proper prefix also suffix length. B: j = lps[j-1]. Empty pattern matches index 0; proper prefix cannot equal full string. Code-unit indexing is deliberate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix."
+      },
+      "id": "DSA-JavaScript/118/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "KMP pattern matching: Evaluate both proposed answers.\nA. On mismatch with j>0 what happens? Proposed: Restart i at zero always\nB. Why linear scanning? Proposed: Fallback reduces matched state without rewinding text\nWhich proposed answers are correct?",
+      "explanation": "A: j = lps[j-1]. B: Fallback reduces matched state without rewinding text. Empty pattern matches index 0; proper prefix cannot equal full string. Code-unit indexing is deliberate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix."
+      },
+      "id": "DSA-JavaScript/118/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "KMP pattern matching: Evaluate both proposed answers.\nA. Why linear scanning? Proposed: Fallback reduces matched state without rewinding text\nB. Which index convention is used? Proposed: UTF-8 bytes\nWhich proposed answers are correct?",
+      "explanation": "A: Fallback reduces matched state without rewinding text. B: UTF-16 code units. Empty pattern matches index 0; proper prefix cannot equal full string. Code-unit indexing is deliberate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix."
+      },
+      "id": "DSA-JavaScript/118/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "KMP pattern matching: Evaluate both proposed answers.\nA. Which index convention is used? Proposed: Grapheme clusters\nB. What does LPS store? Proposed: Number of text occurrences\nWhich proposed answers are correct?",
+      "explanation": "A: UTF-16 code units. B: Longest proper prefix also suffix length. Empty pattern matches index 0; proper prefix cannot equal full string. Code-unit indexing is deliberate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/118-kmp.html",
+        "section": "Concept and worked example",
+        "evidence": "j counts matched pattern prefix ending immediately before current text index; fallback preserves the longest possible compatible prefix."
+      },
+      "id": "DSA-JavaScript/118/20",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

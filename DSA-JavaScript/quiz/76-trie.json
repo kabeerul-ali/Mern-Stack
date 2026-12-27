@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/76",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 76,
+  "title": "Trie (prefix tree)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/76-trie.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/76-trie.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Trie (prefix tree): What does terminal flag mean?",
+      "explanation": "Correct: A complete stored word ends here. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence."
+      },
+      "id": "DSA-JavaScript/76/01",
+      "options": [
+        "A complete stored word ends here",
+        "Prefix cannot be extended",
+        "Root is red",
+        "Node has no children always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Trie (prefix tree): How can two words share memory?",
+      "explanation": "Correct: Shared prefix edges. Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence."
+      },
+      "id": "DSA-JavaScript/76/02",
+      "options": [
+        "Same last letter only",
+        "Identical length",
+        "Random hash value",
+        "Shared prefix edges"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Trie (prefix tree): How check prefix existence?",
+      "explanation": "Correct: Follow all prefix edges successfully. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence."
+      },
+      "id": "DSA-JavaScript/76/03",
+      "options": [
+        "Sort all words",
+        "Reverse query",
+        "Follow all prefix edges successfully",
+        "Require terminal flag always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Trie (prefix tree): What controls lookup time?",
+      "explanation": "Correct: Query length and child lookup cost. Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge represents a character. Nodes store child maps and a terminal flag. Insert each word; prefix existence differs from full-word existence."
+      },
+      "id": "DSA-JavaScript/76/04",
+      "options": [
+        "Tree numeric maximum",
+        "All stored words necessarily",
+        "Query length and child lookup cost",
+        "n squared"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Trie (prefix tree): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(total inserted code points + query length) expected with Map. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "O(total inserted code points + query length) expected with Map"
+      },
+      "id": "DSA-JavaScript/76/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(total inserted code points + query length) expected with Map"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Trie (prefix tree): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(total distinct prefix edges) — trie nodes. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "O(total distinct prefix edges) — trie nodes"
+      },
+      "id": "DSA-JavaScript/76/06",
+      "options": [
+        "O(total distinct prefix edges) — trie nodes",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Trie (prefix tree): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"words\":[\"cat\",\"car\",\"dog\"],\"query\":\"ca\",\"prefix\":true} returns true. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"words\":[\"cat\",\"car\",\"dog\"],\"query\":\"ca\",\"prefix\":true} → true"
+      },
+      "code": "const solve = ({ words, query, prefix }, e = () => {\n}) => {\n  const root = { end: false, ch: /* @__PURE__ */ new Map() };\n  for (const word of words) {\n    let p2 = root;\n    for (const c of word) {\n      if (!p2.ch.has(c)) p2.ch.set(c, { end: false, ch: /* @__PURE__ */ new Map() });\n      p2 = p2.ch.get(c);\n      e(\"Follow or create edge\", { word, character: c });\n    }\n    p2.end = true;\n  }\n  let p = root;\n  for (const c of query) {\n    if (!p.ch.has(c)) return false;\n    p = p.ch.get(c);\n    e(\"Follow query edge\", { query, character: c, terminal: p.end });\n  }\n  return prefix || p.end;\n};\nconst input = {\"words\":[\"cat\",\"car\",\"dog\"],\"query\":\"ca\",\"prefix\":true};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/76/07",
+      "options": [
+        "true",
+        "0",
+        "false",
+        "null"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Trie (prefix tree): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"words\":[\"cat\"],\"query\":\"ca\",\"prefix\":false} returns false. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"words\":[\"cat\"],\"query\":\"ca\",\"prefix\":false} → false"
+      },
+      "code": "const solve = ({ words, query, prefix }, e = () => {\n}) => {\n  const root = { end: false, ch: /* @__PURE__ */ new Map() };\n  for (const word of words) {\n    let p2 = root;\n    for (const c of word) {\n      if (!p2.ch.has(c)) p2.ch.set(c, { end: false, ch: /* @__PURE__ */ new Map() });\n      p2 = p2.ch.get(c);\n      e(\"Follow or create edge\", { word, character: c });\n    }\n    p2.end = true;\n  }\n  let p = root;\n  for (const c of query) {\n    if (!p.ch.has(c)) return false;\n    p = p.ch.get(c);\n    e(\"Follow query edge\", { query, character: c, terminal: p.end });\n  }\n  return prefix || p.end;\n};\nconst input = {\"words\":[\"cat\"],\"query\":\"ca\",\"prefix\":false};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/76/08",
+      "options": [
+        "null",
+        "0",
+        "false",
+        "true"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Trie (prefix tree): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"words\":[\"a\"],\"query\":\"a\",\"prefix\":false} returns true. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"words\":[\"a\"],\"query\":\"a\",\"prefix\":false} → true"
+      },
+      "code": "const solve = ({ words, query, prefix }, e = () => {\n}) => {\n  const root = { end: false, ch: /* @__PURE__ */ new Map() };\n  for (const word of words) {\n    let p2 = root;\n    for (const c of word) {\n      if (!p2.ch.has(c)) p2.ch.set(c, { end: false, ch: /* @__PURE__ */ new Map() });\n      p2 = p2.ch.get(c);\n      e(\"Follow or create edge\", { word, character: c });\n    }\n    p2.end = true;\n  }\n  let p = root;\n  for (const c of query) {\n    if (!p.ch.has(c)) return false;\n    p = p.ch.get(c);\n    e(\"Follow query edge\", { query, character: c, terminal: p.end });\n  }\n  return prefix || p.end;\n};\nconst input = {\"words\":[\"a\"],\"query\":\"a\",\"prefix\":false};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/76/09",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Trie (prefix tree): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"words\":[],\"query\":\"x\",\"prefix\":true} returns false. Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"words\":[],\"query\":\"x\",\"prefix\":true} → false"
+      },
+      "code": "const solve = ({ words, query, prefix }, e = () => {\n}) => {\n  const root = { end: false, ch: /* @__PURE__ */ new Map() };\n  for (const word of words) {\n    let p2 = root;\n    for (const c of word) {\n      if (!p2.ch.has(c)) p2.ch.set(c, { end: false, ch: /* @__PURE__ */ new Map() });\n      p2 = p2.ch.get(c);\n      e(\"Follow or create edge\", { word, character: c });\n    }\n    p2.end = true;\n  }\n  let p = root;\n  for (const c of query) {\n    if (!p.ch.has(c)) return false;\n    p = p.ch.get(c);\n    e(\"Follow query edge\", { query, character: c, terminal: p.end });\n  }\n  return prefix || p.end;\n};\nconst input = {\"words\":[],\"query\":\"x\",\"prefix\":true};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/76/10",
+      "options": [
+        "false",
+        "true",
+        "null",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Trie (prefix tree): How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"words\":[\"cat\",\"car\",\"dog\"],\"query\":\"ca\",\"prefix\":true})?",
+      "explanation": "The executed fixture records 11 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 11"
+      },
+      "id": "DSA-JavaScript/76/11",
+      "options": [
+        "0",
+        "11",
+        "2",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Trie (prefix tree): How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"words\":[\"cat\"],\"query\":\"ca\",\"prefix\":false})?",
+      "explanation": "The executed fixture records 5 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 5"
+      },
+      "id": "DSA-JavaScript/76/12",
+      "options": [
+        "0",
+        "11",
+        "2",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Trie (prefix tree): How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"words\":[\"a\"],\"query\":\"a\",\"prefix\":false})?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/76/13",
+      "options": [
+        "11",
+        "0",
+        "2",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Trie (prefix tree): How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ({\"words\":[],\"query\":\"x\",\"prefix\":true})?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/76/14",
+      "options": [
+        "11",
+        "0",
+        "5",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Trie (prefix tree): Immediately after the first recorded step after initialization in example 1 (“Follow or create edge”), what is word?",
+      "explanation": "The actual frame records word = \"cat\". Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: \"cat\""
+      },
+      "id": "DSA-JavaScript/76/15",
+      "options": [
+        "\"cat0\"",
+        "\"cat\"",
+        "\"ca\"",
+        "\"tac\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Trie (prefix tree): Immediately after the first recorded step after initialization in example 2 (“Follow or create edge”), what is word?",
+      "explanation": "The actual frame records word = \"cat\". Following a prefix reaches the unique node representing that prefix if it exists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: \"cat\""
+      },
+      "id": "DSA-JavaScript/76/16",
+      "options": [
+        "\"cat0\"",
+        "\"cat\"",
+        "\"ca\"",
+        "\"tac\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Trie (prefix tree): Evaluate both proposed answers.\nA. What does terminal flag mean? Proposed: A complete stored word ends here\nB. How can two words share memory? Proposed: Shared prefix edges\nWhich proposed answers are correct?",
+      "explanation": "A: A complete stored word ends here. B: Shared prefix edges. A prefix node may not be terminal; do not confuse startsWith and full search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Following a prefix reaches the unique node representing that prefix if it exists."
+      },
+      "id": "DSA-JavaScript/76/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Trie (prefix tree): Evaluate both proposed answers.\nA. How can two words share memory? Proposed: Same last letter only\nB. How check prefix existence? Proposed: Follow all prefix edges successfully\nWhich proposed answers are correct?",
+      "explanation": "A: Shared prefix edges. B: Follow all prefix edges successfully. A prefix node may not be terminal; do not confuse startsWith and full search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Following a prefix reaches the unique node representing that prefix if it exists."
+      },
+      "id": "DSA-JavaScript/76/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Trie (prefix tree): Evaluate both proposed answers.\nA. How check prefix existence? Proposed: Follow all prefix edges successfully\nB. What controls lookup time? Proposed: n squared\nWhich proposed answers are correct?",
+      "explanation": "A: Follow all prefix edges successfully. B: Query length and child lookup cost. A prefix node may not be terminal; do not confuse startsWith and full search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Following a prefix reaches the unique node representing that prefix if it exists."
+      },
+      "id": "DSA-JavaScript/76/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Trie (prefix tree): Evaluate both proposed answers.\nA. What controls lookup time? Proposed: All stored words necessarily\nB. What does terminal flag mean? Proposed: Prefix cannot be extended\nWhich proposed answers are correct?",
+      "explanation": "A: Query length and child lookup cost. B: A complete stored word ends here. A prefix node may not be terminal; do not confuse startsWith and full search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/76-trie.html",
+        "section": "Concept and worked example",
+        "evidence": "Following a prefix reaches the unique node representing that prefix if it exists."
+      },
+      "id": "DSA-JavaScript/76/20",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

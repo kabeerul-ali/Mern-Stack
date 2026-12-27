@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/124",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 124,
+  "title": "Sieve of Eratosthenes",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/124-sieve.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/124-sieve.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Sieve of Eratosthenes: Where start marking multiples of prime p?",
+      "explanation": "Correct: p². Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor."
+      },
+      "id": "DSA-JavaScript/124/01",
+      "options": [
+        "p²",
+        "n+1",
+        "1",
+        "p itself"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Why can smaller multiples be skipped?",
+      "explanation": "Correct: Already marked by a smaller prime factor. To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor."
+      },
+      "id": "DSA-JavaScript/124/02",
+      "options": [
+        "They do not exist",
+        "Already marked by a smaller prime factor",
+        "They are all primes",
+        "They are negative"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Which integers are not prime initially?",
+      "explanation": "Correct: 0 and 1. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor."
+      },
+      "id": "DSA-JavaScript/124/03",
+      "options": [
+        "Every odd number",
+        "0 and 1",
+        "2 and 3",
+        "Every even number including 2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: What is useful workload?",
+      "explanation": "Correct: Many primality results up to bound. To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "To find all primes <=n, mark 0 and 1 composite, then for each unmarked p with p²<=n mark multiples from p². Smaller multiples already have a smaller prime factor."
+      },
+      "id": "DSA-JavaScript/124/04",
+      "options": [
+        "Many primality results up to bound",
+        "Shortest weighted path",
+        "Sorting strings",
+        "Single enormous integer with limited memory"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log log n) typical sieve marking. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log log n) typical sieve marking"
+      },
+      "id": "DSA-JavaScript/124/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log log n) typical sieve marking",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) boolean table and result. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) boolean table and result"
+      },
+      "id": "DSA-JavaScript/124/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(n) boolean table and result",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 10 returns [2,3,5,7]. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 10 → [2,3,5,7]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const composite = Array(n + 1).fill(false);\n  composite[0] = true;\n  if (n >= 1) composite[1] = true;\n  for (let p = 2; p * p <= n; p++) if (!composite[p]) {\n    for (let k = p * p; k <= n; k += p) composite[k] = true;\n    e(\"Mark multiples of \" + p, { prime: p, composite });\n  }\n  return Array.from({ length: n + 1 }, (_, i) => i).filter((i) => !composite[i]);\n};\nconst input = 10;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/124/07",
+      "options": [
+        "[2,3,5,7]",
+        "[2,3,5,7,11,13,17,19]",
+        "[2]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns []. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → []"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const composite = Array(n + 1).fill(false);\n  composite[0] = true;\n  if (n >= 1) composite[1] = true;\n  for (let p = 2; p * p <= n; p++) if (!composite[p]) {\n    for (let k = p * p; k <= n; k += p) composite[k] = true;\n    e(\"Mark multiples of \" + p, { prime: p, composite });\n  }\n  return Array.from({ length: n + 1 }, (_, i) => i).filter((i) => !composite[i]);\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/124/08",
+      "options": [
+        "[2,3,5,7,11,13,17,19]",
+        "[2]",
+        "[]",
+        "[2,3,5,7]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 2 returns [2]. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 2 → [2]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const composite = Array(n + 1).fill(false);\n  composite[0] = true;\n  if (n >= 1) composite[1] = true;\n  for (let p = 2; p * p <= n; p++) if (!composite[p]) {\n    for (let k = p * p; k <= n; k += p) composite[k] = true;\n    e(\"Mark multiples of \" + p, { prime: p, composite });\n  }\n  return Array.from({ length: n + 1 }, (_, i) => i).filter((i) => !composite[i]);\n};\nconst input = 2;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/124/09",
+      "options": [
+        "[2]",
+        "[2,3,5,7]",
+        "[2,3,5,7,11,13,17,19]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 20 returns [2,3,5,7,11,13,17,19]. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 20 → [2,3,5,7,11,13,17,19]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const composite = Array(n + 1).fill(false);\n  composite[0] = true;\n  if (n >= 1) composite[1] = true;\n  for (let p = 2; p * p <= n; p++) if (!composite[p]) {\n    for (let k = p * p; k <= n; k += p) composite[k] = true;\n    e(\"Mark multiples of \" + p, { prime: p, composite });\n  }\n  return Array.from({ length: n + 1 }, (_, i) => i).filter((i) => !composite[i]);\n};\nconst input = 20;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/124/10",
+      "options": [
+        "[2]",
+        "[2,3,5,7]",
+        "[]",
+        "[2,3,5,7,11,13,17,19]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 (10)?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/124/11",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 (0)?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/124/12",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 (2)?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/124/13",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 (20)?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/124/14",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Immediately after the first recorded step after initialization in example 1 (“Mark multiples of 2”), what is prime?",
+      "explanation": "The actual frame records prime = 2. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: 2"
+      },
+      "id": "DSA-JavaScript/124/15",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. Unmarked integers below current prime² have been correctly classified.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/124/16",
+      "options": [
+        "[0]",
+        "[null]",
+        "[]",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Evaluate both proposed answers.\nA. Where start marking multiples of prime p? Proposed: p²\nB. Why can smaller multiples be skipped? Proposed: Already marked by a smaller prime factor\nWhich proposed answers are correct?",
+      "explanation": "A: p². B: Already marked by a smaller prime factor. Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Unmarked integers below current prime² have been correctly classified."
+      },
+      "id": "DSA-JavaScript/124/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Evaluate both proposed answers.\nA. Why can smaller multiples be skipped? Proposed: They are all primes\nB. Which integers are not prime initially? Proposed: 0 and 1\nWhich proposed answers are correct?",
+      "explanation": "A: Already marked by a smaller prime factor. B: 0 and 1. Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Unmarked integers below current prime² have been correctly classified."
+      },
+      "id": "DSA-JavaScript/124/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Evaluate both proposed answers.\nA. Which integers are not prime initially? Proposed: 0 and 1\nB. What is useful workload? Proposed: Sorting strings\nWhich proposed answers are correct?",
+      "explanation": "A: 0 and 1. B: Many primality results up to bound. Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Unmarked integers below current prime² have been correctly classified."
+      },
+      "id": "DSA-JavaScript/124/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sieve of Eratosthenes: Evaluate both proposed answers.\nA. What is useful workload? Proposed: Single enormous integer with limited memory\nB. Where start marking multiples of prime p? Proposed: 1\nWhich proposed answers are correct?",
+      "explanation": "A: Many primality results up to bound. B: p². Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/124-sieve.html",
+        "section": "Concept and worked example",
+        "evidence": "Unmarked integers below current prime² have been correctly classified."
+      },
+      "id": "DSA-JavaScript/124/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

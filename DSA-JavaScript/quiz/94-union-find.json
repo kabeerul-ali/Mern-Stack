@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/94",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 94,
+  "title": "Disjoint set union (Union-Find)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/94-union-find.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/94-union-find.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Disjoint set union (Union-Find): What identifies set membership?",
+      "explanation": "Correct: Root representative. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands."
+      },
+      "id": "DSA-JavaScript/94/01",
+      "options": [
+        "Numeric key magnitude",
+        "Direct parent only",
+        "Root representative",
+        "Insertion timestamp"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What does path compression do?",
+      "explanation": "Correct: Shortens paths toward root. DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands."
+      },
+      "id": "DSA-JavaScript/94/02",
+      "options": [
+        "Adds edge weights",
+        "Sorts vertices",
+        "Deletes sets",
+        "Shortens paths toward root"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Why union by size?",
+      "explanation": "Correct: Attach smaller tree to larger root. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands."
+      },
+      "id": "DSA-JavaScript/94/03",
+      "options": [
+        "Attach smaller tree to larger root",
+        "Prevent all merges",
+        "Attach largest to smallest always",
+        "Create cycles"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What is DSU useful for?",
+      "explanation": "Correct: Connectivity and Kruskal MST. DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "DSU represents disjoint sets with parent pointers. Find compresses paths; union attaches smaller root to larger size root. Return connectivity answers after union commands."
+      },
+      "id": "DSA-JavaScript/94/04",
+      "options": [
+        "Array default sorting",
+        "Connectivity and Kruskal MST",
+        "CSS layout",
+        "Substring search only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O((n+m) α(n)) amortized with size and path compression. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "O((n+m) α(n)) amortized with size and path compression"
+      },
+      "id": "DSA-JavaScript/94/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O((n+m) α(n)) amortized with size and path compression",
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) parent and size plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) parent and size plus output"
+      },
+      "id": "DSA-JavaScript/94/06",
+      "options": [
+        "O(n) parent and size plus output",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":4,\"ops\":[[\"union\",0,1],[\"same\",0,2],[\"union\",1,2],[\"same\",0,2]]} returns [false,true]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":4,\"ops\":[[\"union\",0,1],[\"same\",0,2],[\"union\",1,2],[\"same\",0,2]]} → [false,true]"
+      },
+      "code": "const solve = ({ n, ops }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i), size = Array(n).fill(1), out = [];\n  function find(x) {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  }\n  for (const [op, a, b] of ops) {\n    let x = find(a), y = find(b);\n    if (op === \"union\" && x !== y) {\n      if (size[x] < size[y]) [x, y] = [y, x];\n      p[y] = x;\n      size[x] += size[y];\n    } else if (op === \"same\") out.push(x === y);\n    e(op, { parent: p, size, output: out });\n  }\n  return out;\n};\nconst input = {\"n\":4,\"ops\":[[\"union\",0,1],[\"same\",0,2],[\"union\",1,2],[\"same\",0,2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/94/07",
+      "options": [
+        "[true]",
+        "[false]",
+        "[false,true]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"ops\":[[\"same\",0,0]]} returns [true]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"ops\":[[\"same\",0,0]]} → [true]"
+      },
+      "code": "const solve = ({ n, ops }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i), size = Array(n).fill(1), out = [];\n  function find(x) {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  }\n  for (const [op, a, b] of ops) {\n    let x = find(a), y = find(b);\n    if (op === \"union\" && x !== y) {\n      if (size[x] < size[y]) [x, y] = [y, x];\n      p[y] = x;\n      size[x] += size[y];\n    } else if (op === \"same\") out.push(x === y);\n    e(op, { parent: p, size, output: out });\n  }\n  return out;\n};\nconst input = {\"n\":1,\"ops\":[[\"same\",0,0]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/94/08",
+      "options": [
+        "[false,true]",
+        "[true]",
+        "[]",
+        "[false]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"ops\":[[\"same\",0,1]]} returns [false]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"ops\":[[\"same\",0,1]]} → [false]"
+      },
+      "code": "const solve = ({ n, ops }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i), size = Array(n).fill(1), out = [];\n  function find(x) {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  }\n  for (const [op, a, b] of ops) {\n    let x = find(a), y = find(b);\n    if (op === \"union\" && x !== y) {\n      if (size[x] < size[y]) [x, y] = [y, x];\n      p[y] = x;\n      size[x] += size[y];\n    } else if (op === \"same\") out.push(x === y);\n    e(op, { parent: p, size, output: out });\n  }\n  return out;\n};\nconst input = {\"n\":3,\"ops\":[[\"same\",0,1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/94/09",
+      "options": [
+        "[true]",
+        "[]",
+        "[false]",
+        "[false,true]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":0,\"ops\":[]} returns []. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":0,\"ops\":[]} → []"
+      },
+      "code": "const solve = ({ n, ops }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i), size = Array(n).fill(1), out = [];\n  function find(x) {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  }\n  for (const [op, a, b] of ops) {\n    let x = find(a), y = find(b);\n    if (op === \"union\" && x !== y) {\n      if (size[x] < size[y]) [x, y] = [y, x];\n      p[y] = x;\n      size[x] += size[y];\n    } else if (op === \"same\") out.push(x === y);\n    e(op, { parent: p, size, output: out });\n  }\n  return out;\n};\nconst input = {\"n\":0,\"ops\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/94/10",
+      "options": [
+        "[false]",
+        "[false,true]",
+        "[true]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 1 with input {\"n\":4,\"ops\":[[\"union\",0,1],[\"same\",0,2],[\"union\",1,2],[\"same\",0,2]]}, at animated step 2 (“union”), what is parent?",
+      "explanation": "Step 2 records parent = [0,0,2,3]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0,0,2,3]"
+      },
+      "id": "DSA-JavaScript/94/11",
+      "options": [
+        "[0,0,2,3]",
+        "[3,2,0,0]",
+        "[0,0,2]",
+        "[0,0,0,3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 1 with input {\"n\":4,\"ops\":[[\"union\",0,1],[\"same\",0,2],[\"union\",1,2],[\"same\",0,2]]}, at animated step 2 (“union”), what is output?",
+      "explanation": "Step 2 records output = []. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = []"
+      },
+      "id": "DSA-JavaScript/94/12",
+      "options": [
+        "[false]",
+        "[false,true]",
+        "[null]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 2 with input {\"n\":1,\"ops\":[[\"same\",0,0]]}, at animated step 2 (“same”), what is output?",
+      "explanation": "Step 2 records output = [true]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [true]"
+      },
+      "id": "DSA-JavaScript/94/13",
+      "options": [
+        "[]",
+        "[false]",
+        "[true,null]",
+        "[true]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 3 with input {\"n\":3,\"ops\":[[\"same\",0,1]]}, at animated step 2 (“same”), what is parent?",
+      "explanation": "Step 2 records parent = [0,1,2]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0,1,2]"
+      },
+      "id": "DSA-JavaScript/94/14",
+      "options": [
+        "[0,1]",
+        "[2,1,0]",
+        "[1,1,2]",
+        "[0,1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 3 with input {\"n\":3,\"ops\":[[\"same\",0,1]]}, at animated step 2 (“same”), what is output?",
+      "explanation": "Step 2 records output = [false]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [false]"
+      },
+      "id": "DSA-JavaScript/94/15",
+      "options": [
+        "[]",
+        "[false]",
+        "[false,null]",
+        "[true]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): For example 2 with input {\"n\":1,\"ops\":[[\"same\",0,0]]}, at animated step 2 (“same”), what is parent?",
+      "explanation": "Step 2 records parent = [0]. Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0]"
+      },
+      "id": "DSA-JavaScript/94/16",
+      "options": [
+        "[0]",
+        "[0,null]",
+        "[1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Evaluate both proposed answers.\nA. What identifies set membership? Proposed: Root representative\nB. What does path compression do? Proposed: Shortens paths toward root\nWhich proposed answers are correct?",
+      "explanation": "A: Root representative. B: Shortens paths toward root. Compare roots, not direct parents; path compression mutates the parent structure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets."
+      },
+      "id": "DSA-JavaScript/94/17",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Evaluate both proposed answers.\nA. What does path compression do? Proposed: Sorts vertices\nB. Why union by size? Proposed: Attach smaller tree to larger root\nWhich proposed answers are correct?",
+      "explanation": "A: Shortens paths toward root. B: Attach smaller tree to larger root. Compare roots, not direct parents; path compression mutates the parent structure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets."
+      },
+      "id": "DSA-JavaScript/94/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Evaluate both proposed answers.\nA. Why union by size? Proposed: Attach smaller tree to larger root\nB. What is DSU useful for? Proposed: CSS layout\nWhich proposed answers are correct?",
+      "explanation": "A: Attach smaller tree to larger root. B: Connectivity and Kruskal MST. Compare roots, not direct parents; path compression mutates the parent structure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets."
+      },
+      "id": "DSA-JavaScript/94/19",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Disjoint set union (Union-Find): Evaluate both proposed answers.\nA. What is DSU useful for? Proposed: Substring search only\nB. What identifies set membership? Proposed: Numeric key magnitude\nWhich proposed answers are correct?",
+      "explanation": "A: Connectivity and Kruskal MST. B: Root representative. Compare roots, not direct parents; path compression mutates the parent structure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/94-union-find.html",
+        "section": "Concept and worked example",
+        "evidence": "Each parent forest has one root per set; size is valid at roots, and union never changes membership except merging sets."
+      },
+      "id": "DSA-JavaScript/94/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

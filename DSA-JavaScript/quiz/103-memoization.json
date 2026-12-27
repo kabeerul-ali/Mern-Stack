@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/103",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 103,
+  "title": "Memoization: top-down Fibonacci",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/103-memoization.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/103-memoization.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Memoization: top-down Fibonacci: What does memoization store?",
+      "explanation": "Correct: Results keyed by subproblem state. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1."
+      },
+      "id": "DSA-JavaScript/103/01",
+      "options": [
+        "Random candidates",
+        "Every input permutation blindly",
+        "Results keyed by subproblem state",
+        "Only last output"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: What causes naive Fibonacci blowup?",
+      "explanation": "Correct: Repeated overlapping subproblems. DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1."
+      },
+      "id": "DSA-JavaScript/103/02",
+      "options": [
+        "Array indexing",
+        "Only addition",
+        "Constant factors alone",
+        "Repeated overlapping subproblems"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Which states are base cases?",
+      "explanation": "Correct: 0 and 1. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1."
+      },
+      "id": "DSA-JavaScript/103/03",
+      "options": [
+        "Negative infinity",
+        "1 and 2 only in this definition",
+        "n and n+1",
+        "0 and 1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Which direction is memoization?",
+      "explanation": "Correct: Top-down. DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "DP reuses results of overlapping subproblems. Memoized Fibonacci caches each n, so recursive branches reuse previously computed values. Define F(0)=0,F(1)=1."
+      },
+      "id": "DSA-JavaScript/103/04",
+      "options": [
+        "Top-down",
+        "BFS only",
+        "Bottom-up exclusively",
+        "Greedy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — compute each distinct state once. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — compute each distinct state once"
+      },
+      "id": "DSA-JavaScript/103/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — compute each distinct state once",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) cache and recursion stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) cache and recursion stack"
+      },
+      "id": "DSA-JavaScript/103/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) cache and recursion stack",
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 6 returns 8. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 6 → 8"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map([[0, 0], [1, 1]]);\n  function f(k) {\n    if (m.has(k)) {\n      e(\"Reuse memo state\", { n: k, value: m.get(k), memo: [...m] });\n      return m.get(k);\n    }\n    const v = f(k - 1) + f(k - 2);\n    m.set(k, v);\n    e(\"Compute and save state\", { n: k, value: v, memo: [...m] });\n    return v;\n  }\n  return f(n);\n};\nconst input = 6;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/103/07",
+      "options": [
+        "0",
+        "55",
+        "1",
+        "8"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns 0. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map([[0, 0], [1, 1]]);\n  function f(k) {\n    if (m.has(k)) {\n      e(\"Reuse memo state\", { n: k, value: m.get(k), memo: [...m] });\n      return m.get(k);\n    }\n    const v = f(k - 1) + f(k - 2);\n    m.set(k, v);\n    e(\"Compute and save state\", { n: k, value: v, memo: [...m] });\n    return v;\n  }\n  return f(n);\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/103/08",
+      "options": [
+        "8",
+        "0",
+        "55",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns 1. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map([[0, 0], [1, 1]]);\n  function f(k) {\n    if (m.has(k)) {\n      e(\"Reuse memo state\", { n: k, value: m.get(k), memo: [...m] });\n      return m.get(k);\n    }\n    const v = f(k - 1) + f(k - 2);\n    m.set(k, v);\n    e(\"Compute and save state\", { n: k, value: v, memo: [...m] });\n    return v;\n  }\n  return f(n);\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/103/09",
+      "options": [
+        "55",
+        "1",
+        "8",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 10 returns 55. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 10 → 55"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map([[0, 0], [1, 1]]);\n  function f(k) {\n    if (m.has(k)) {\n      e(\"Reuse memo state\", { n: k, value: m.get(k), memo: [...m] });\n      return m.get(k);\n    }\n    const v = f(k - 1) + f(k - 2);\n    m.set(k, v);\n    e(\"Compute and save state\", { n: k, value: v, memo: [...m] });\n    return v;\n  }\n  return f(n);\n};\nconst input = 10;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/103/10",
+      "options": [
+        "55",
+        "1",
+        "8",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 1 with input 6, at animated step 2 (“Reuse memo state”), what is value?",
+      "explanation": "Step 2 records value = 1. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/103/11",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 1 with input 6, at animated step 3 (“Reuse memo state”), what is value?",
+      "explanation": "Step 3 records value = 0. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 0"
+      },
+      "id": "DSA-JavaScript/103/12",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 2 with input 0, at animated step 2 (“Reuse memo state”), what is value?",
+      "explanation": "Step 2 records value = 0. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 0"
+      },
+      "id": "DSA-JavaScript/103/13",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 3 with input 1, at animated step 2 (“Reuse memo state”), what is value?",
+      "explanation": "Step 2 records value = 1. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/103/14",
+      "options": [
+        "0",
+        "The function throws an error",
+        "1",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 4 with input 10, at animated step 2 (“Reuse memo state”), what is value?",
+      "explanation": "Step 2 records value = 1. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/103/15",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: For example 4 with input 10, at animated step 3 (“Reuse memo state”), what is value?",
+      "explanation": "Step 3 records value = 0. Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 0"
+      },
+      "id": "DSA-JavaScript/103/16",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Evaluate both proposed answers.\nA. What does memoization store? Proposed: Results keyed by subproblem state\nB. What causes naive Fibonacci blowup? Proposed: Repeated overlapping subproblems\nWhich proposed answers are correct?",
+      "explanation": "A: Results keyed by subproblem state. B: Repeated overlapping subproblems. Naive recursion repeats subproblems. Deep n can exceed call stack or Number precision.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments."
+      },
+      "id": "DSA-JavaScript/103/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Evaluate both proposed answers.\nA. What causes naive Fibonacci blowup? Proposed: Only addition\nB. Which states are base cases? Proposed: 0 and 1\nWhich proposed answers are correct?",
+      "explanation": "A: Repeated overlapping subproblems. B: 0 and 1. Naive recursion repeats subproblems. Deep n can exceed call stack or Number precision.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments."
+      },
+      "id": "DSA-JavaScript/103/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Evaluate both proposed answers.\nA. Which states are base cases? Proposed: 0 and 1\nB. Which direction is memoization? Proposed: Greedy\nWhich proposed answers are correct?",
+      "explanation": "A: 0 and 1. B: Top-down. Naive recursion repeats subproblems. Deep n can exceed call stack or Number precision.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments."
+      },
+      "id": "DSA-JavaScript/103/19",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Memoization: top-down Fibonacci: Evaluate both proposed answers.\nA. Which direction is memoization? Proposed: Bottom-up exclusively\nB. What does memoization store? Proposed: Only last output\nWhich proposed answers are correct?",
+      "explanation": "A: Top-down. B: Results keyed by subproblem state. Naive recursion repeats subproblems. Deep n can exceed call stack or Number precision.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/103-memoization.html",
+        "section": "Concept and worked example",
+        "evidence": "Memo[n] equals Fibonacci(n) once computed; recursive dependencies have smaller arguments."
+      },
+      "id": "DSA-JavaScript/103/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

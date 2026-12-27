@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/119",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 119,
+  "title": "Rabin-Karp rolling hash",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/119-rabin-karp.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/119-rabin-karp.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Rabin-Karp rolling hash: What if hashes match?",
+      "explanation": "Correct: Verify actual substring. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products."
+      },
+      "id": "DSA-JavaScript/119/01",
+      "options": [
+        "Verify actual substring",
+        "Reverse string",
+        "Discard the match",
+        "Always accept immediately"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: What does rolling update do?",
+      "explanation": "Correct: Remove outgoing contribution and add incoming. Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products."
+      },
+      "id": "DSA-JavaScript/119/02",
+      "options": [
+        "Recompute every substring always",
+        "Change modulus randomly",
+        "Remove outgoing contribution and add incoming",
+        "Sort characters"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Why worst-case O(nm)?",
+      "explanation": "Correct: Many hash hits trigger verification. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products."
+      },
+      "id": "DSA-JavaScript/119/03",
+      "options": [
+        "No collisions ever",
+        "Hash update is always O(m)",
+        "Text length equals zero",
+        "Many hash hits trigger verification"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Which contract is used for indexing?",
+      "explanation": "Correct: UTF-16 code units. Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Compute polynomial rolling hashes of equal-length windows modulo a prime. Compare hash to pattern hash, then verify actual substring to reject collisions. This small-modulus example uses safe Number integer products."
+      },
+      "id": "DSA-JavaScript/119/04",
+      "options": [
+        "Human graphemes",
+        "UTF-16 code units",
+        "UTF-8 bytes",
+        "Only ASCII"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: Expected O(n+m) for few hash hits; O(nm) worst due to verification. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Expected O(n+m) for few hash hits; O(nm) worst due to verification"
+      },
+      "id": "DSA-JavaScript/119/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "Expected O(n+m) for few hash hits; O(nm) worst due to verification",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) hash workspace excluding substring copies. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) hash workspace excluding substring copies"
+      },
+      "id": "DSA-JavaScript/119/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(n²) — full square table",
+        "O(1) hash workspace excluding substring copies",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"text\":\"abacaba\",\"pattern\":\"caba\"} returns 3. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"abacaba\",\"pattern\":\"caba\"} → 3"
+      },
+      "code": "const solve = ({ text: t, pattern: p }, e = () => {\n}) => {\n  const m = p.length;\n  if (!m) return 0;\n  if (m > t.length) return -1;\n  const B = 257, M = 1000003;\n  let power = 1, ph = 0, wh = 0;\n  for (let i = 0; i < m; i++) {\n    ph = (ph * B + p.charCodeAt(i)) % M;\n    wh = (wh * B + t.charCodeAt(i)) % M;\n    if (i < m - 1) power = power * B % M;\n  }\n  for (let i = 0; i <= t.length - m; i++) {\n    e(\"Compare rolling hash\", { text: t, pattern: p, index: i, windowHash: wh, patternHash: ph });\n    if (wh === ph && t.slice(i, i + m) === p) return i;\n    if (i < t.length - m) wh = ((wh - t.charCodeAt(i) * power % M + M) % M * B + t.charCodeAt(i + m)) % M;\n  }\n  return -1;\n};\nconst input = {\"text\":\"abacaba\",\"pattern\":\"caba\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/119/07",
+      "options": [
+        "3",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"text\":\"abc\",\"pattern\":\"\"} returns 0. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"abc\",\"pattern\":\"\"} → 0"
+      },
+      "code": "const solve = ({ text: t, pattern: p }, e = () => {\n}) => {\n  const m = p.length;\n  if (!m) return 0;\n  if (m > t.length) return -1;\n  const B = 257, M = 1000003;\n  let power = 1, ph = 0, wh = 0;\n  for (let i = 0; i < m; i++) {\n    ph = (ph * B + p.charCodeAt(i)) % M;\n    wh = (wh * B + t.charCodeAt(i)) % M;\n    if (i < m - 1) power = power * B % M;\n  }\n  for (let i = 0; i <= t.length - m; i++) {\n    e(\"Compare rolling hash\", { text: t, pattern: p, index: i, windowHash: wh, patternHash: ph });\n    if (wh === ph && t.slice(i, i + m) === p) return i;\n    if (i < t.length - m) wh = ((wh - t.charCodeAt(i) * power % M + M) % M * B + t.charCodeAt(i + m)) % M;\n  }\n  return -1;\n};\nconst input = {\"text\":\"abc\",\"pattern\":\"\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/119/08",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"text\":\"xxa\",\"pattern\":\"a\"} returns 2. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"xxa\",\"pattern\":\"a\"} → 2"
+      },
+      "code": "const solve = ({ text: t, pattern: p }, e = () => {\n}) => {\n  const m = p.length;\n  if (!m) return 0;\n  if (m > t.length) return -1;\n  const B = 257, M = 1000003;\n  let power = 1, ph = 0, wh = 0;\n  for (let i = 0; i < m; i++) {\n    ph = (ph * B + p.charCodeAt(i)) % M;\n    wh = (wh * B + t.charCodeAt(i)) % M;\n    if (i < m - 1) power = power * B % M;\n  }\n  for (let i = 0; i <= t.length - m; i++) {\n    e(\"Compare rolling hash\", { text: t, pattern: p, index: i, windowHash: wh, patternHash: ph });\n    if (wh === ph && t.slice(i, i + m) === p) return i;\n    if (i < t.length - m) wh = ((wh - t.charCodeAt(i) * power % M + M) % M * B + t.charCodeAt(i + m)) % M;\n  }\n  return -1;\n};\nconst input = {\"text\":\"xxa\",\"pattern\":\"a\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/119/09",
+      "options": [
+        "2",
+        "3",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"text\":\"ab\",\"pattern\":\"xyz\"} returns -1. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"text\":\"ab\",\"pattern\":\"xyz\"} → -1"
+      },
+      "code": "const solve = ({ text: t, pattern: p }, e = () => {\n}) => {\n  const m = p.length;\n  if (!m) return 0;\n  if (m > t.length) return -1;\n  const B = 257, M = 1000003;\n  let power = 1, ph = 0, wh = 0;\n  for (let i = 0; i < m; i++) {\n    ph = (ph * B + p.charCodeAt(i)) % M;\n    wh = (wh * B + t.charCodeAt(i)) % M;\n    if (i < m - 1) power = power * B % M;\n  }\n  for (let i = 0; i <= t.length - m; i++) {\n    e(\"Compare rolling hash\", { text: t, pattern: p, index: i, windowHash: wh, patternHash: ph });\n    if (wh === ph && t.slice(i, i + m) === p) return i;\n    if (i < t.length - m) wh = ((wh - t.charCodeAt(i) * power % M + M) % M * B + t.charCodeAt(i + m)) % M;\n  }\n  return -1;\n};\nconst input = {\"text\":\"ab\",\"pattern\":\"xyz\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/119/10",
+      "options": [
+        "0",
+        "-1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 1 with input {\"text\":\"abacaba\",\"pattern\":\"caba\"}, at animated step 2 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 2 records index = 0. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/119/11",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 1 with input {\"text\":\"abacaba\",\"pattern\":\"caba\"}, at animated step 3 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 3 records index = 1. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/119/12",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 3 with input {\"text\":\"xxa\",\"pattern\":\"a\"}, at animated step 2 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 2 records index = 0. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/119/13",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 3 with input {\"text\":\"xxa\",\"pattern\":\"a\"}, at animated step 3 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 3 records index = 1. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/119/14",
+      "options": [
+        "2",
+        "The function throws an error",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 1 with input {\"text\":\"abacaba\",\"pattern\":\"caba\"}, at animated step 4 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 4 records index = 2. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 2"
+      },
+      "id": "DSA-JavaScript/119/15",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: For example 1 with input {\"text\":\"abacaba\",\"pattern\":\"caba\"}, at animated step 5 (“Compare rolling hash”), what is index?",
+      "explanation": "Step 5 records index = 3. Window hash represents the current m code units under the same polynomial as the pattern.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/119/16",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Evaluate both proposed answers.\nA. What if hashes match? Proposed: Verify actual substring\nB. What does rolling update do? Proposed: Remove outgoing contribution and add incoming\nWhich proposed answers are correct?",
+      "explanation": "A: Verify actual substring. B: Remove outgoing contribution and add incoming. Hash equality is not proof of string equality; always verify. Empty pattern returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Window hash represents the current m code units under the same polynomial as the pattern."
+      },
+      "id": "DSA-JavaScript/119/17",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Evaluate both proposed answers.\nA. What does rolling update do? Proposed: Recompute every substring always\nB. Why worst-case O(nm)? Proposed: Many hash hits trigger verification\nWhich proposed answers are correct?",
+      "explanation": "A: Remove outgoing contribution and add incoming. B: Many hash hits trigger verification. Hash equality is not proof of string equality; always verify. Empty pattern returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Window hash represents the current m code units under the same polynomial as the pattern."
+      },
+      "id": "DSA-JavaScript/119/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Evaluate both proposed answers.\nA. Why worst-case O(nm)? Proposed: Many hash hits trigger verification\nB. Which contract is used for indexing? Proposed: Human graphemes\nWhich proposed answers are correct?",
+      "explanation": "A: Many hash hits trigger verification. B: UTF-16 code units. Hash equality is not proof of string equality; always verify. Empty pattern returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Window hash represents the current m code units under the same polynomial as the pattern."
+      },
+      "id": "DSA-JavaScript/119/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Rabin-Karp rolling hash: Evaluate both proposed answers.\nA. Which contract is used for indexing? Proposed: UTF-8 bytes\nB. What if hashes match? Proposed: Discard the match\nWhich proposed answers are correct?",
+      "explanation": "A: UTF-16 code units. B: Verify actual substring. Hash equality is not proof of string equality; always verify. Empty pattern returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/119-rabin-karp.html",
+        "section": "Concept and worked example",
+        "evidence": "Window hash represents the current m code units under the same polynomial as the pattern."
+      },
+      "id": "DSA-JavaScript/119/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

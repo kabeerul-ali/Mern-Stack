@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/48",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 48,
+  "title": "Combinations: choose k elements",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/48-combinations.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/48-combinations.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Combinations: choose k elements: What makes combinations unique here?",
+      "explanation": "Correct: Increasing chosen indexes. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches."
+      },
+      "id": "DSA-JavaScript/48/01",
+      "options": [
+        "Permute every selected item",
+        "Reverse every path",
+        "Increasing chosen indexes",
+        "Random choices"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Combinations: choose k elements: What is C(n,0)?",
+      "explanation": "Correct: 1. Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches."
+      },
+      "id": "DSA-JavaScript/48/02",
+      "options": [
+        "0",
+        "1",
+        "n!",
+        "n"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Combinations: choose k elements: How to prune a branch?",
+      "explanation": "Correct: Not enough remaining items to fill path. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches."
+      },
+      "id": "DSA-JavaScript/48/03",
+      "options": [
+        "Not enough remaining items to fill path",
+        "Path has any item",
+        "Path is currently sorted",
+        "n is even"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Combinations: choose k elements: What does k=0 produce?",
+      "explanation": "Correct: One empty combination. Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Combinations choose k items without considering order. Enumerate increasing positions; pruning when too few positions remain prevents needless branches."
+      },
+      "id": "DSA-JavaScript/48/04",
+      "options": [
+        "All singleton items",
+        "No results",
+        "One empty combination",
+        "All permutations"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Combinations: choose k elements: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(k·C(n,k)) output work plus traversal overhead. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k·C(n,k)) output work plus traversal overhead"
+      },
+      "id": "DSA-JavaScript/48/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(k·C(n,k)) output work plus traversal overhead",
+        "O(n) — linear growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Combinations: choose k elements: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(k) active path/stack plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k) active path/stack plus output"
+      },
+      "id": "DSA-JavaScript/48/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(k) active path/stack plus output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Combinations: choose k elements: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":4,\"k\":2} returns [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":4,\"k\":2} → [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]"
+      },
+      "code": "const solve = ({ n, k }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(start) {\n    e(\"Choose next increasing value\", { path: p, start, n, k });\n    if (p.length === k) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = start; i <= n - (k - p.length) + 1; i++) {\n      p.push(i);\n      dfs(i + 1);\n      p.pop();\n    }\n  }\n  if (k >= 0 && k <= n) dfs(1);\n  return out;\n};\nconst input = {\"n\":4,\"k\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/48/07",
+      "options": [
+        "[[]]",
+        "[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]",
+        "[]",
+        "[[1,2,3]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Combinations: choose k elements: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"k\":0} returns [[]]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"k\":0} → [[]]"
+      },
+      "code": "const solve = ({ n, k }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(start) {\n    e(\"Choose next increasing value\", { path: p, start, n, k });\n    if (p.length === k) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = start; i <= n - (k - p.length) + 1; i++) {\n      p.push(i);\n      dfs(i + 1);\n      p.pop();\n    }\n  }\n  if (k >= 0 && k <= n) dfs(1);\n  return out;\n};\nconst input = {\"n\":3,\"k\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/48/08",
+      "options": [
+        "[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]",
+        "[[]]",
+        "[[1,2,3]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Combinations: choose k elements: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"k\":3} returns []. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"k\":3} → []"
+      },
+      "code": "const solve = ({ n, k }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(start) {\n    e(\"Choose next increasing value\", { path: p, start, n, k });\n    if (p.length === k) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = start; i <= n - (k - p.length) + 1; i++) {\n      p.push(i);\n      dfs(i + 1);\n      p.pop();\n    }\n  }\n  if (k >= 0 && k <= n) dfs(1);\n  return out;\n};\nconst input = {\"n\":2,\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/48/09",
+      "options": [
+        "[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]",
+        "[[1,2,3]]",
+        "[]",
+        "[[]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Combinations: choose k elements: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"k\":3} returns [[1,2,3]]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"k\":3} → [[1,2,3]]"
+      },
+      "code": "const solve = ({ n, k }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(start) {\n    e(\"Choose next increasing value\", { path: p, start, n, k });\n    if (p.length === k) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = start; i <= n - (k - p.length) + 1; i++) {\n      p.push(i);\n      dfs(i + 1);\n      p.pop();\n    }\n  }\n  if (k >= 0 && k <= n) dfs(1);\n  return out;\n};\nconst input = {\"n\":3,\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/48/10",
+      "options": [
+        "[[]]",
+        "[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]",
+        "[]",
+        "[[1,2,3]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 1 with input {\"n\":4,\"k\":2}, at animated step 2 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 2 records path = []. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/48/11",
+      "options": [
+        "[]",
+        "[1]",
+        "[1,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 1 with input {\"n\":4,\"k\":2}, at animated step 3 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 3 records path = [1]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = [1]"
+      },
+      "id": "DSA-JavaScript/48/12",
+      "options": [
+        "[1,3]",
+        "[]",
+        "[1]",
+        "[1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 2 with input {\"n\":3,\"k\":0}, at animated step 2 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 2 records path = []. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/48/13",
+      "options": [
+        "[]",
+        "The function throws an error",
+        "[0]",
+        "[null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 4 with input {\"n\":3,\"k\":3}, at animated step 2 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 2 records path = []. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/48/14",
+      "options": [
+        "[1]",
+        "[]",
+        "[1,2,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 4 with input {\"n\":3,\"k\":3}, at animated step 3 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 3 records path = [1]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = [1]"
+      },
+      "id": "DSA-JavaScript/48/15",
+      "options": [
+        "[]",
+        "[1,2,3]",
+        "[1,2]",
+        "[1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Combinations: choose k elements: For example 1 with input {\"n\":4,\"k\":2}, at animated step 4 (“Choose next increasing value”), what is path?",
+      "explanation": "Step 4 records path = [1,2]. Path indexes are strictly increasing so the same set of positions is not generated twice.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = [1,2]"
+      },
+      "id": "DSA-JavaScript/48/16",
+      "options": [
+        "[1,3]",
+        "[]",
+        "[1]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Combinations: choose k elements: Evaluate both proposed answers.\nA. What makes combinations unique here? Proposed: Increasing chosen indexes\nB. What is C(n,0)? Proposed: 1\nWhich proposed answers are correct?",
+      "explanation": "A: Increasing chosen indexes. B: 1. Handle k=0 as one empty combination; k>n yields no combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Path indexes are strictly increasing so the same set of positions is not generated twice."
+      },
+      "id": "DSA-JavaScript/48/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Combinations: choose k elements: Evaluate both proposed answers.\nA. What is C(n,0)? Proposed: 0\nB. How to prune a branch? Proposed: Not enough remaining items to fill path\nWhich proposed answers are correct?",
+      "explanation": "A: 1. B: Not enough remaining items to fill path. Handle k=0 as one empty combination; k>n yields no combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Path indexes are strictly increasing so the same set of positions is not generated twice."
+      },
+      "id": "DSA-JavaScript/48/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Combinations: choose k elements: Evaluate both proposed answers.\nA. How to prune a branch? Proposed: Not enough remaining items to fill path\nB. What does k=0 produce? Proposed: All singleton items\nWhich proposed answers are correct?",
+      "explanation": "A: Not enough remaining items to fill path. B: One empty combination. Handle k=0 as one empty combination; k>n yields no combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Path indexes are strictly increasing so the same set of positions is not generated twice."
+      },
+      "id": "DSA-JavaScript/48/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Combinations: choose k elements: Evaluate both proposed answers.\nA. What does k=0 produce? Proposed: No results\nB. What makes combinations unique here? Proposed: Random choices\nWhich proposed answers are correct?",
+      "explanation": "A: One empty combination. B: Increasing chosen indexes. Handle k=0 as one empty combination; k>n yields no combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/48-combinations.html",
+        "section": "Concept and worked example",
+        "evidence": "Path indexes are strictly increasing so the same set of positions is not generated twice."
+      },
+      "id": "DSA-JavaScript/48/20",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

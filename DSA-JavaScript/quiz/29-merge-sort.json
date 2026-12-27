@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/29",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 29,
+  "title": "Merge sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/29-merge-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/29-merge-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Merge sort: What does the merge combine?",
+      "explanation": "Correct: Two sorted sequences. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability."
+      },
+      "id": "DSA-JavaScript/29/01",
+      "options": [
+        "Two sorted sequences",
+        "Only equal values",
+        "Two arbitrary unsorted lists without sorting",
+        "A graph and a tree"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sort: Why pick left on ties?",
+      "explanation": "Correct: Preserve input order of equal keys. Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability."
+      },
+      "id": "DSA-JavaScript/29/02",
+      "options": [
+        "Preserve input order of equal keys",
+        "Avoid memory allocation",
+        "Make recursion terminate earlier",
+        "Guarantee pivot balance"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sort: How many levels for balanced splitting?",
+      "explanation": "Correct: O(log n). During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability."
+      },
+      "id": "DSA-JavaScript/29/03",
+      "options": [
+        "O(n²)",
+        "O(1)",
+        "Exactly n",
+        "O(log n)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sort: Why avoid repeated Array.shift in merge?",
+      "explanation": "Correct: Front removal may shift remaining items. Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Split into halves, recursively sort each, then merge using two advancing pointers. Choose the left item on ties to retain stability."
+      },
+      "id": "DSA-JavaScript/29/04",
+      "options": [
+        "It automatically reverses",
+        "It is a syntax error",
+        "Front removal may shift remaining items",
+        "It changes numerical comparison"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) in best/average/worst cases. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) in best/average/worst cases"
+      },
+      "id": "DSA-JavaScript/29/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(n log n) in best/average/worst cases",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) auxiliary/output peak plus O(log n) recursion frames (excluding trace snapshots). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) auxiliary/output peak plus O(log n) recursion frames (excluding trace snapshots)"
+      },
+      "id": "DSA-JavaScript/29/06",
+      "options": [
+        "O(V+E) — adjacency graph storage",
+        "O(1) — constant working state and no output copy",
+        "O(n) auxiliary/output peak plus O(log n) recursion frames (excluding trace snapshots)",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [8,3,2,9,1] returns [1,2,3,8,9]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [8,3,2,9,1] → [1,2,3,8,9]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const m = Math.floor(b.length / 2);\n    e(\"Split array\", { array: b, mid: m }, [m]);\n    const l = sort(b.slice(0, m)), r = sort(b.slice(m));\n    let i = 0, j = 0;\n    const out = [];\n    while (i < l.length || j < r.length) {\n      if (j === r.length || i < l.length && l[i] <= r[j]) out.push(l[i++]);\n      else out.push(r[j++]);\n      e(\"Merge smallest next\", { left: l, right: r, output: [...out] });\n    }\n    return out;\n  }\n  return sort([...a]);\n};\nconst input = [8,3,2,9,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/29/07",
+      "options": [
+        "[4]",
+        "[1,3,3]",
+        "[]",
+        "[1,2,3,8,9]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const m = Math.floor(b.length / 2);\n    e(\"Split array\", { array: b, mid: m }, [m]);\n    const l = sort(b.slice(0, m)), r = sort(b.slice(m));\n    let i = 0, j = 0;\n    const out = [];\n    while (i < l.length || j < r.length) {\n      if (j === r.length || i < l.length && l[i] <= r[j]) out.push(l[i++]);\n      else out.push(r[j++]);\n      e(\"Merge smallest next\", { left: l, right: r, output: [...out] });\n    }\n    return out;\n  }\n  return sort([...a]);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/29/08",
+      "options": [
+        "[4]",
+        "[]",
+        "[1,3,3]",
+        "[1,2,3,8,9]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [4] returns [4]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4] → [4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const m = Math.floor(b.length / 2);\n    e(\"Split array\", { array: b, mid: m }, [m]);\n    const l = sort(b.slice(0, m)), r = sort(b.slice(m));\n    let i = 0, j = 0;\n    const out = [];\n    while (i < l.length || j < r.length) {\n      if (j === r.length || i < l.length && l[i] <= r[j]) out.push(l[i++]);\n      else out.push(r[j++]);\n      e(\"Merge smallest next\", { left: l, right: r, output: [...out] });\n    }\n    return out;\n  }\n  return sort([...a]);\n};\nconst input = [4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/29/09",
+      "options": [
+        "[1,2,3,8,9]",
+        "[]",
+        "[1,3,3]",
+        "[4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [3,1,3] returns [1,3,3]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,1,3] → [1,3,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const m = Math.floor(b.length / 2);\n    e(\"Split array\", { array: b, mid: m }, [m]);\n    const l = sort(b.slice(0, m)), r = sort(b.slice(m));\n    let i = 0, j = 0;\n    const out = [];\n    while (i < l.length || j < r.length) {\n      if (j === r.length || i < l.length && l[i] <= r[j]) out.push(l[i++]);\n      else out.push(r[j++]);\n      e(\"Merge smallest next\", { left: l, right: r, output: [...out] });\n    }\n    return out;\n  }\n  return sort([...a]);\n};\nconst input = [3,1,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/29/10",
+      "options": [
+        "[4]",
+        "[1,2,3,8,9]",
+        "[]",
+        "[1,3,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sort: For example 1 with input [8,3,2,9,1], at animated step 2 (“Split array”), what is array?",
+      "explanation": "Step 2 records array = [8,3,2,9,1]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [8,3,2,9,1]"
+      },
+      "id": "DSA-JavaScript/29/11",
+      "options": [
+        "[8,3]",
+        "[9,1]",
+        "[2,9,1]",
+        "[8,3,2,9,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sort: For example 1 with input [8,3,2,9,1], at animated step 2 (“Split array”), what is mid?",
+      "explanation": "Step 2 records mid = 2. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 2"
+      },
+      "id": "DSA-JavaScript/29/12",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sort: For example 4 with input [3,1,3], at animated step 4 (“Merge smallest next”), what is left?",
+      "explanation": "Step 4 records left = [1]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = [1]"
+      },
+      "id": "DSA-JavaScript/29/13",
+      "options": [
+        "[3]",
+        "[1]",
+        "[2]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sort: For example 4 with input [3,1,3], at animated step 4 (“Merge smallest next”), what is right?",
+      "explanation": "Step 4 records right = [3]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = [3]"
+      },
+      "id": "DSA-JavaScript/29/14",
+      "options": [
+        "[4]",
+        "[1,3]",
+        "[3]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sort: For example 1 with input [8,3,2,9,1], at animated step 4 (“Merge smallest next”), what is output?",
+      "explanation": "Step 4 records output = [3]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [3]"
+      },
+      "id": "DSA-JavaScript/29/15",
+      "options": [
+        "[1,9]",
+        "[1]",
+        "[3]",
+        "[3,8]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sort: For example 1 with input [8,3,2,9,1], at animated step 5 (“Merge smallest next”), what is output?",
+      "explanation": "Step 5 records output = [3,8]. During merge the output is sorted and contains the smallest already consumed values of both sorted halves.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [3,8]"
+      },
+      "id": "DSA-JavaScript/29/16",
+      "options": [
+        "[3,8]",
+        "[1,9]",
+        "[1]",
+        "[3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sort: Evaluate both proposed answers.\nA. What does the merge combine? Proposed: Two sorted sequences\nB. Why pick left on ties? Proposed: Preserve input order of equal keys\nWhich proposed answers are correct?",
+      "explanation": "A: Two sorted sequences. B: Preserve input order of equal keys. Both halves must be sorted before merging; do not repeatedly shift() from the front of arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "During merge the output is sorted and contains the smallest already consumed values of both sorted halves."
+      },
+      "id": "DSA-JavaScript/29/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sort: Evaluate both proposed answers.\nA. Why pick left on ties? Proposed: Make recursion terminate earlier\nB. How many levels for balanced splitting? Proposed: O(log n)\nWhich proposed answers are correct?",
+      "explanation": "A: Preserve input order of equal keys. B: O(log n). Both halves must be sorted before merging; do not repeatedly shift() from the front of arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "During merge the output is sorted and contains the smallest already consumed values of both sorted halves."
+      },
+      "id": "DSA-JavaScript/29/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sort: Evaluate both proposed answers.\nA. How many levels for balanced splitting? Proposed: O(log n)\nB. Why avoid repeated Array.shift in merge? Proposed: It changes numerical comparison\nWhich proposed answers are correct?",
+      "explanation": "A: O(log n). B: Front removal may shift remaining items. Both halves must be sorted before merging; do not repeatedly shift() from the front of arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "During merge the output is sorted and contains the smallest already consumed values of both sorted halves."
+      },
+      "id": "DSA-JavaScript/29/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sort: Evaluate both proposed answers.\nA. Why avoid repeated Array.shift in merge? Proposed: It is a syntax error\nB. What does the merge combine? Proposed: Only equal values\nWhich proposed answers are correct?",
+      "explanation": "A: Front removal may shift remaining items. B: Two sorted sequences. Both halves must be sorted before merging; do not repeatedly shift() from the front of arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/29-merge-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "During merge the output is sorted and contains the smallest already consumed values of both sorted halves."
+      },
+      "id": "DSA-JavaScript/29/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

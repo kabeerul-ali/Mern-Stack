@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/51",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 51,
+  "title": "Linked list insertion and deletion",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/51-linked-insert-delete.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/51-linked-insert-delete.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Linked list insertion and deletion: How delete after known predecessor?",
+      "explanation": "Correct: prev.next = prev.next.next. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match."
+      },
+      "id": "DSA-JavaScript/51/01",
+      "options": [
+        "prev.next = prev.next.next",
+        "Overwrite every value",
+        "prev = null",
+        "Sort the list"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Why use dummy node?",
+      "explanation": "Correct: Uniform handling of head deletion. Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match."
+      },
+      "id": "DSA-JavaScript/51/02",
+      "options": [
+        "Add extra data to result",
+        "Avoid every allocation",
+        "Uniform handling of head deletion",
+        "Make traversal random access"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Linked list insertion and deletion: What costs O(n)?",
+      "explanation": "Correct: Finding predecessor by traversal. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match."
+      },
+      "id": "DSA-JavaScript/51/03",
+      "options": [
+        "Checking null",
+        "Assigning one next link",
+        "Finding predecessor by traversal",
+        "Reading head"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Which match is removed?",
+      "explanation": "Correct: First encountered match. Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Changing a link can insert or delete after a known predecessor in O(1), but finding the predecessor costs O(n). Use a dummy node to simplify head operations. This example removes first match."
+      },
+      "id": "DSA-JavaScript/51/04",
+      "options": [
+        "Only maximum",
+        "Last match always",
+        "First encountered match",
+        "All matches"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — build/search/output; O(1) pointer update. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — build/search/output; O(1) pointer update"
+      },
+      "id": "DSA-JavaScript/51/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n²) — quadratic growth",
+        "O(n log n) — linearithmic growth",
+        "O(n) — build/search/output; O(1) pointer update"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) list/output; O(1) search workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) list/output; O(1) search workspace"
+      },
+      "id": "DSA-JavaScript/51/06",
+      "options": [
+        "O(n) list/output; O(1) search workspace",
+        "O(V+E) — adjacency graph storage",
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Linked list insertion and deletion: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3,2],\"target\":2} returns [1,3,2]. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3,2],\"target\":2} → [1,3,2]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const dummy = { next: null };\n  let t = dummy;\n  for (const v of a) {\n    t.next = { value: v, next: null };\n    t = t.next;\n  }\n  let p = dummy;\n  while (p.next) {\n    e(\"Inspect successor\", { list: a, value: p.next.value, target });\n    if (p.next.value === target) {\n      p.next = p.next.next;\n      e(\"Bypass matching node\", { removed: target });\n      break;\n    }\n    p = p.next;\n  }\n  const out = [];\n  for (let n = dummy.next; n; n = n.next) out.push(n.value);\n  return out;\n};\nconst input = {\"a\":[1,2,3,2],\"target\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/51/07",
+      "options": [
+        "[1,2]",
+        "[2,3,1]",
+        "[]",
+        "[1,3,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Linked list insertion and deletion: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[1],\"target\":1} returns []. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1],\"target\":1} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const dummy = { next: null };\n  let t = dummy;\n  for (const v of a) {\n    t.next = { value: v, next: null };\n    t = t.next;\n  }\n  let p = dummy;\n  while (p.next) {\n    e(\"Inspect successor\", { list: a, value: p.next.value, target });\n    if (p.next.value === target) {\n      p.next = p.next.next;\n      e(\"Bypass matching node\", { removed: target });\n      break;\n    }\n    p = p.next;\n  }\n  const out = [];\n  for (let n = dummy.next; n; n = n.next) out.push(n.value);\n  return out;\n};\nconst input = {\"a\":[1],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/51/08",
+      "options": [
+        "[null]",
+        "[]",
+        "[1,3,2]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Linked list insertion and deletion: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":1} returns []. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":1} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const dummy = { next: null };\n  let t = dummy;\n  for (const v of a) {\n    t.next = { value: v, next: null };\n    t = t.next;\n  }\n  let p = dummy;\n  while (p.next) {\n    e(\"Inspect successor\", { list: a, value: p.next.value, target });\n    if (p.next.value === target) {\n      p.next = p.next.next;\n      e(\"Bypass matching node\", { removed: target });\n      break;\n    }\n    p = p.next;\n  }\n  const out = [];\n  for (let n = dummy.next; n; n = n.next) out.push(n.value);\n  return out;\n};\nconst input = {\"a\":[],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/51/09",
+      "options": [
+        "[null]",
+        "[]",
+        "[1,3,2]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Linked list insertion and deletion: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2],\"target\":3} returns [1,2]. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2],\"target\":3} → [1,2]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const dummy = { next: null };\n  let t = dummy;\n  for (const v of a) {\n    t.next = { value: v, next: null };\n    t = t.next;\n  }\n  let p = dummy;\n  while (p.next) {\n    e(\"Inspect successor\", { list: a, value: p.next.value, target });\n    if (p.next.value === target) {\n      p.next = p.next.next;\n      e(\"Bypass matching node\", { removed: target });\n      break;\n    }\n    p = p.next;\n  }\n  const out = [];\n  for (let n = dummy.next; n; n = n.next) out.push(n.value);\n  return out;\n};\nconst input = {\"a\":[1,2],\"target\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/51/10",
+      "options": [
+        "[2,1]",
+        "[]",
+        "[1,2]",
+        "[1,3,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Linked list insertion and deletion: For example 1 with input {\"a\":[1,2,3,2],\"target\":2}, at animated step 2 (“Inspect successor”), what is value?",
+      "explanation": "Step 2 records value = 1. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/51/11",
+      "options": [
+        "2",
+        "The function throws an error",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Linked list insertion and deletion: For example 1 with input {\"a\":[1,2,3,2],\"target\":2}, at animated step 3 (“Inspect successor”), what is value?",
+      "explanation": "Step 3 records value = 2. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 2"
+      },
+      "id": "DSA-JavaScript/51/12",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Linked list insertion and deletion: For example 2 with input {\"a\":[1],\"target\":1}, at animated step 2 (“Inspect successor”), what is value?",
+      "explanation": "Step 2 records value = 1. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/51/13",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Linked list insertion and deletion: For example 4 with input {\"a\":[1,2],\"target\":3}, at animated step 2 (“Inspect successor”), what is value?",
+      "explanation": "Step 2 records value = 1. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 1"
+      },
+      "id": "DSA-JavaScript/51/14",
+      "options": [
+        "The function throws an error",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Linked list insertion and deletion: For example 4 with input {\"a\":[1,2],\"target\":3}, at animated step 3 (“Inspect successor”), what is value?",
+      "explanation": "Step 3 records value = 2. Nodes before the predecessor stay linked; bypass exactly the matched node.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 2"
+      },
+      "id": "DSA-JavaScript/51/15",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Linked list insertion and deletion: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"a\":[1,2,3,2],\"target\":2})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/51/16",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Evaluate both proposed answers.\nA. How delete after known predecessor? Proposed: prev.next = prev.next.next\nB. Why use dummy node? Proposed: Uniform handling of head deletion\nWhich proposed answers are correct?",
+      "explanation": "A: prev.next = prev.next.next. B: Uniform handling of head deletion. Do not lose the next reference or forget changing the head; remove first match only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes before the predecessor stay linked; bypass exactly the matched node."
+      },
+      "id": "DSA-JavaScript/51/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Evaluate both proposed answers.\nA. Why use dummy node? Proposed: Add extra data to result\nB. What costs O(n)? Proposed: Finding predecessor by traversal\nWhich proposed answers are correct?",
+      "explanation": "A: Uniform handling of head deletion. B: Finding predecessor by traversal. Do not lose the next reference or forget changing the head; remove first match only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes before the predecessor stay linked; bypass exactly the matched node."
+      },
+      "id": "DSA-JavaScript/51/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Evaluate both proposed answers.\nA. What costs O(n)? Proposed: Finding predecessor by traversal\nB. Which match is removed? Proposed: Last match always\nWhich proposed answers are correct?",
+      "explanation": "A: Finding predecessor by traversal. B: First encountered match. Do not lose the next reference or forget changing the head; remove first match only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes before the predecessor stay linked; bypass exactly the matched node."
+      },
+      "id": "DSA-JavaScript/51/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Linked list insertion and deletion: Evaluate both proposed answers.\nA. Which match is removed? Proposed: All matches\nB. How delete after known predecessor? Proposed: Overwrite every value\nWhich proposed answers are correct?",
+      "explanation": "A: First encountered match. B: prev.next = prev.next.next. Do not lose the next reference or forget changing the head; remove first match only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/51-linked-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes before the predecessor stay linked; bypass exactly the matched node."
+      },
+      "id": "DSA-JavaScript/51/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

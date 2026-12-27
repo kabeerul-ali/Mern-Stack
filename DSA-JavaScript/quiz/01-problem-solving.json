@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/01",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 1,
+  "title": "Problem solving: input, output and contracts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/01-problem-solving.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/01-problem-solving.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Problem solving: input, output and contracts: Which step defines what the solution must do?",
+      "explanation": "Correct: Write input/output contract. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers."
+      },
+      "id": "DSA-JavaScript/01/01",
+      "options": [
+        "Write input/output contract",
+        "Choose recursion blindly",
+        "Sort every input",
+        "Optimize memory first"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: What does the loop invariant count?",
+      "explanation": "Correct: Positive values in processed prefix. Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers."
+      },
+      "id": "DSA-JavaScript/01/02",
+      "options": [
+        "All unvisited values",
+        "Positive values in processed prefix",
+        "The index of the last zero",
+        "Only the maximum value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Why test an empty array?",
+      "explanation": "Correct: Verify boundary behavior. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers."
+      },
+      "id": "DSA-JavaScript/01/03",
+      "options": [
+        "Change the input contract",
+        "Increase complexity",
+        "Prove all inputs are sorted",
+        "Verify boundary behavior"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Which input includes an important boundary value?",
+      "explanation": "Correct: An array containing zero. Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Start with the contract: what input is legal, what output is expected, and whether ordering or mutation matters. A simple correct baseline is preferable to a premature optimization. Here the task counts positive integers."
+      },
+      "id": "DSA-JavaScript/01/04",
+      "options": [
+        "An array containing zero",
+        "Only identical positive values",
+        "Only large positive values",
+        "A screenshot"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — one visit for each input value. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — one visit for each input value"
+      },
+      "id": "DSA-JavaScript/01/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(n) — one visit for each input value",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — one counter, excluding traces. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — one counter, excluding traces"
+      },
+      "id": "DSA-JavaScript/01/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(1) — one counter, excluding traces",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [-2,3,0,5] returns 2. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-2,3,0,5] → 2"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (a[i] > 0) count++;\n    emit(\"Check element \" + i, { array: a, count }, [i]);\n  }\n  return count;\n};\nconst input = [-2,3,0,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/01/07",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (a[i] > 0) count++;\n    emit(\"Check element \" + i, { array: a, count }, [i]);\n  }\n  return count;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/01/08",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns 3. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → 3"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (a[i] > 0) count++;\n    emit(\"Check element \" + i, { array: a, count }, [i]);\n  }\n  return count;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/01/09",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [-1,0] returns 0. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-1,0] → 0"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (a[i] > 0) count++;\n    emit(\"Check element \" + i, { array: a, count }, [i]);\n  }\n  return count;\n};\nconst input = [-1,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/01/10",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 1 with input [-2,3,0,5], at animated step 2 (“Check element 0”), what is array?",
+      "explanation": "Step 2 records array = [-2,3,0,5]. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-2,3,0,5]"
+      },
+      "id": "DSA-JavaScript/01/11",
+      "options": [
+        "[5,0,3,-2]",
+        "[-2,3,0,5]",
+        "[-2,3,0]",
+        "[-1,3,0,5]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 1 with input [-2,3,0,5], at animated step 2 (“Check element 0”), what is count?",
+      "explanation": "Step 2 records count = 0. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 0"
+      },
+      "id": "DSA-JavaScript/01/12",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 3 with input [1,2,3], at animated step 2 (“Check element 0”), what is count?",
+      "explanation": "Step 2 records count = 1. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/01/13",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 4 with input [-1,0], at animated step 2 (“Check element 0”), what is array?",
+      "explanation": "Step 2 records array = [-1,0]. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-1,0]"
+      },
+      "id": "DSA-JavaScript/01/14",
+      "options": [
+        "[0,0]",
+        "[-1]",
+        "[-1,0]",
+        "[0,-1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 4 with input [-1,0], at animated step 2 (“Check element 0”), what is count?",
+      "explanation": "Step 2 records count = 0. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 0"
+      },
+      "id": "DSA-JavaScript/01/15",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: For example 3 with input [1,2,3], at animated step 2 (“Check element 0”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/01/16",
+      "options": [
+        "[2,2,3]",
+        "[3,2,1]",
+        "[1,2,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Evaluate both proposed answers.\nA. Which step defines what the solution must do? Proposed: Write input/output contract\nB. What does the loop invariant count? Proposed: Positive values in processed prefix\nWhich proposed answers are correct?",
+      "explanation": "A: Write input/output contract. B: Positive values in processed prefix. Do not assume zero is positive or that the input is nonempty. State the contract before implementing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations."
+      },
+      "id": "DSA-JavaScript/01/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Evaluate both proposed answers.\nA. What does the loop invariant count? Proposed: All unvisited values\nB. Why test an empty array? Proposed: Verify boundary behavior\nWhich proposed answers are correct?",
+      "explanation": "A: Positive values in processed prefix. B: Verify boundary behavior. Do not assume zero is positive or that the input is nonempty. State the contract before implementing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations."
+      },
+      "id": "DSA-JavaScript/01/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Evaluate both proposed answers.\nA. Why test an empty array? Proposed: Verify boundary behavior\nB. Which input includes an important boundary value? Proposed: Only identical positive values\nWhich proposed answers are correct?",
+      "explanation": "A: Verify boundary behavior. B: An array containing zero. Do not assume zero is positive or that the input is nonempty. State the contract before implementing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations."
+      },
+      "id": "DSA-JavaScript/01/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Problem solving: input, output and contracts: Evaluate both proposed answers.\nA. Which input includes an important boundary value? Proposed: Only large positive values\nB. Which step defines what the solution must do? Proposed: Choose recursion blindly\nWhich proposed answers are correct?",
+      "explanation": "A: An array containing zero. B: Write input/output contract. Do not assume zero is positive or that the input is nonempty. State the contract before implementing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/01-problem-solving.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing i elements, count equals the number of positive elements in the first i positions. Derive the invariant before writing the loop; compare against hand calculations."
+      },
+      "id": "DSA-JavaScript/01/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/120",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 120,
+  "title": "Z algorithm",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/120-z-algorithm.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/120-z-algorithm.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Z algorithm: What does Z[i] measure?",
+      "explanation": "Correct: Longest prefix matching at position i. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs."
+      },
+      "id": "DSA-JavaScript/120/01",
+      "options": [
+        "Longest suffix ending at i",
+        "Frequency of all characters",
+        "Index of minimum element",
+        "Longest prefix matching at position i"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Z algorithm: What is benefit of reuse interval?",
+      "explanation": "Correct: Skip known comparisons. Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs."
+      },
+      "id": "DSA-JavaScript/120/02",
+      "options": [
+        "Discard all match lengths",
+        "Skip known comparisons",
+        "Sort suffixes",
+        "Change input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Z algorithm: What convention for Z[0] here?",
+      "explanation": "Correct: 0. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs."
+      },
+      "id": "DSA-JavaScript/120/03",
+      "options": [
+        "undefined",
+        "-1",
+        "0",
+        "Length always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Z algorithm: What separator is safe for pattern search?",
+      "explanation": "Correct: A symbol absent from text and pattern. Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Z[i] gives length of longest substring starting at i that equals a prefix. Reuse a rightmost match interval [l,r) to initialize subsequent matches. Useful for pattern search with a separator absent from inputs."
+      },
+      "id": "DSA-JavaScript/120/04",
+      "options": [
+        "A symbol absent from text and pattern",
+        "A random existing character",
+        "Any repeated pattern symbol",
+        "Always letter a"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Z algorithm: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — right boundary advances at most n times. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — right boundary advances at most n times"
+      },
+      "id": "DSA-JavaScript/120/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — right boundary advances at most n times",
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Z algorithm: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) Z table. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) Z table"
+      },
+      "id": "DSA-JavaScript/120/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(n) Z table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Z algorithm: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on \"aaaa\" returns [0,3,2,1]. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"aaaa\" → [0,3,2,1]"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const z = Array(s.length).fill(0);\n  let l = 0, r = 0;\n  for (let i = 1; i < s.length; i++) {\n    if (i < r) z[i] = Math.min(r - i, z[i - l]);\n    while (i + z[i] < s.length && s[z[i]] === s[i + z[i]]) z[i]++;\n    if (i + z[i] > r) {\n      l = i;\n      r = i + z[i];\n    }\n    e(\"Extend prefix match\", { text: s, z, left: l, right: r, index: i }, [i]);\n  }\n  return z;\n};\nconst input = \"aaaa\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/120/07",
+      "options": [
+        "[]",
+        "[0,0,3,0,1]",
+        "[0,0,0]",
+        "[0,3,2,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Z algorithm: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on \"\" returns []. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"\" → []"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const z = Array(s.length).fill(0);\n  let l = 0, r = 0;\n  for (let i = 1; i < s.length; i++) {\n    if (i < r) z[i] = Math.min(r - i, z[i - l]);\n    while (i + z[i] < s.length && s[z[i]] === s[i + z[i]]) z[i]++;\n    if (i + z[i] > r) {\n      l = i;\n      r = i + z[i];\n    }\n    e(\"Extend prefix match\", { text: s, z, left: l, right: r, index: i }, [i]);\n  }\n  return z;\n};\nconst input = \"\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/120/08",
+      "options": [
+        "[]",
+        "[0,3,2,1]",
+        "[0,0,0]",
+        "[0,0,3,0,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Z algorithm: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on \"abc\" returns [0,0,0]. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"abc\" → [0,0,0]"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const z = Array(s.length).fill(0);\n  let l = 0, r = 0;\n  for (let i = 1; i < s.length; i++) {\n    if (i < r) z[i] = Math.min(r - i, z[i - l]);\n    while (i + z[i] < s.length && s[z[i]] === s[i + z[i]]) z[i]++;\n    if (i + z[i] > r) {\n      l = i;\n      r = i + z[i];\n    }\n    e(\"Extend prefix match\", { text: s, z, left: l, right: r, index: i }, [i]);\n  }\n  return z;\n};\nconst input = \"abc\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/120/09",
+      "options": [
+        "[0,0,0]",
+        "[0,3,2,1]",
+        "[0,0,3,0,1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Z algorithm: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on \"ababa\" returns [0,0,3,0,1]. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"ababa\" → [0,0,3,0,1]"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const z = Array(s.length).fill(0);\n  let l = 0, r = 0;\n  for (let i = 1; i < s.length; i++) {\n    if (i < r) z[i] = Math.min(r - i, z[i - l]);\n    while (i + z[i] < s.length && s[z[i]] === s[i + z[i]]) z[i]++;\n    if (i + z[i] > r) {\n      l = i;\n      r = i + z[i];\n    }\n    e(\"Extend prefix match\", { text: s, z, left: l, right: r, index: i }, [i]);\n  }\n  return z;\n};\nconst input = \"ababa\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/120/10",
+      "options": [
+        "[0,3,2,1]",
+        "[]",
+        "[0,0,3,0,1]",
+        "[0,0,0]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Z algorithm: For example 1 with input \"aaaa\", at animated step 2 (“Extend prefix match”), what is z?",
+      "explanation": "Step 2 records z = [0,3,0,0]. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: z = [0,3,0,0]"
+      },
+      "id": "DSA-JavaScript/120/11",
+      "options": [
+        "[0,3,0,0]",
+        "[0,0,3,0]",
+        "[0,3,2,1]",
+        "[0,3,2,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Z algorithm: For example 1 with input \"aaaa\", at animated step 2 (“Extend prefix match”), what is left?",
+      "explanation": "Step 2 records left = 1. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 1"
+      },
+      "id": "DSA-JavaScript/120/12",
+      "options": [
+        "The function throws an error",
+        "1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Z algorithm: For example 3 with input \"abc\", at animated step 2 (“Extend prefix match”), what is right?",
+      "explanation": "Step 2 records right = 1. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/120/13",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Z algorithm: For example 4 with input \"ababa\", at animated step 2 (“Extend prefix match”), what is index?",
+      "explanation": "Step 2 records index = 1. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/120/14",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Z algorithm: For example 4 with input \"ababa\", at animated step 3 (“Extend prefix match”), what is index?",
+      "explanation": "Step 3 records index = 2. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 2"
+      },
+      "id": "DSA-JavaScript/120/15",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Z algorithm: For example 3 with input \"abc\", at animated step 3 (“Extend prefix match”), what is right?",
+      "explanation": "Step 3 records right = 2. For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/120/16",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Z algorithm: Evaluate both proposed answers.\nA. What does Z[i] measure? Proposed: Longest prefix matching at position i\nB. What is benefit of reuse interval? Proposed: Skip known comparisons\nWhich proposed answers are correct?",
+      "explanation": "A: Longest prefix matching at position i. B: Skip known comparisons. Z[0] convention here is 0; choose a separator not present in either input when using for search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary."
+      },
+      "id": "DSA-JavaScript/120/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Z algorithm: Evaluate both proposed answers.\nA. What is benefit of reuse interval? Proposed: Sort suffixes\nB. What convention for Z[0] here? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: Skip known comparisons. B: 0. Z[0] convention here is 0; choose a separator not present in either input when using for search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary."
+      },
+      "id": "DSA-JavaScript/120/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Z algorithm: Evaluate both proposed answers.\nA. What convention for Z[0] here? Proposed: 0\nB. What separator is safe for pattern search? Proposed: Always letter a\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: A symbol absent from text and pattern. Z[0] convention here is 0; choose a separator not present in either input when using for search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary."
+      },
+      "id": "DSA-JavaScript/120/19",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Z algorithm: Evaluate both proposed answers.\nA. What separator is safe for pattern search? Proposed: Any repeated pattern symbol\nB. What does Z[i] measure? Proposed: Index of minimum element\nWhich proposed answers are correct?",
+      "explanation": "A: A symbol absent from text and pattern. B: Longest prefix matching at position i. Z[0] convention here is 0; choose a separator not present in either input when using for search.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/120-z-algorithm.html",
+        "section": "Concept and worked example",
+        "evidence": "For i inside [l,r), previously computed Z values give a safe lower bound, then extend beyond known matching boundary."
+      },
+      "id": "DSA-JavaScript/120/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

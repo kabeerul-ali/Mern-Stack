@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/93",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 93,
+  "title": "Floyd-Warshall all-pairs shortest paths",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/93-floyd-warshall.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/93-floyd-warshall.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What does k represent?",
+      "explanation": "Correct: Allowed intermediate vertex. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j]."
+      },
+      "id": "DSA-JavaScript/93/01",
+      "options": [
+        "Number of components",
+        "Allowed intermediate vertex",
+        "Current source only",
+        "Maximum edge cost"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What is transition?",
+      "explanation": "Correct: min(d[i][j],d[i][k]+d[k][j]). Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j]."
+      },
+      "id": "DSA-JavaScript/93/02",
+      "options": [
+        "max(d[i][j],w)",
+        "d[k][k] only",
+        "min(d[i][j],d[i][k]+d[k][j])",
+        "d[i][j]+k"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What signals negative cycle?",
+      "explanation": "Correct: Negative diagonal entry. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j]."
+      },
+      "id": "DSA-JavaScript/93/03",
+      "options": [
+        "Zero diagonal always",
+        "Positive edge",
+        "Missing edge",
+        "Negative diagonal entry"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: When choose Floyd-Warshall?",
+      "explanation": "Correct: All-pairs distances on manageable vertex count. Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Dynamic programming expands allowed intermediate vertices. Initialize direct edge distances and diagonal zeros. For each k, improve d[i][j] via d[i][k]+d[k][j]."
+      },
+      "id": "DSA-JavaScript/93/04",
+      "options": [
+        "All-pairs distances on manageable vertex count",
+        "Single huge sparse graph by default",
+        "String matching",
+        "Only unweighted tree traversal"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V³). After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V³)"
+      },
+      "id": "DSA-JavaScript/93/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(V³)",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V²) distance matrix. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V²) distance matrix"
+      },
+      "id": "DSA-JavaScript/93/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy",
+        "O(V²) distance matrix"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]} returns [[0,2,5],[null,0,3],[null,null,0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]} → [[0,2,5],[null,0,3],[null,null,0]]"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const d = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_2, j) => i === j ? 0 : Infinity));\n  for (const [u, v, w] of edges) d[u][v] = Math.min(d[u][v], w);\n  for (let k = 0; k < n; k++) {\n    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) d[i][j] = Math.min(d[i][j], d[i][k] + d[k][j]);\n    e(\"Allow intermediate \" + k, { matrix: d.map((r) => r.map((x) => Number.isFinite(x) ? x : null)), intermediate: k });\n  }\n  return d.map((r) => r.map((x) => Number.isFinite(x) ? x : null));\n};\nconst input = {\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/93/07",
+      "options": [
+        "[[0,-1],[null,0]]",
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[[0]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"edges\":[]} returns [[0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"edges\":[]} → [[0]]"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const d = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_2, j) => i === j ? 0 : Infinity));\n  for (const [u, v, w] of edges) d[u][v] = Math.min(d[u][v], w);\n  for (let k = 0; k < n; k++) {\n    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) d[i][j] = Math.min(d[i][j], d[i][k] + d[k][j]);\n    e(\"Allow intermediate \" + k, { matrix: d.map((r) => r.map((x) => Number.isFinite(x) ? x : null)), intermediate: k });\n  }\n  return d.map((r) => r.map((x) => Number.isFinite(x) ? x : null));\n};\nconst input = {\"n\":1,\"edges\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/93/08",
+      "options": [
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[[0,-1],[null,0]]",
+        "[[0]]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":0,\"edges\":[]} returns []. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":0,\"edges\":[]} → []"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const d = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_2, j) => i === j ? 0 : Infinity));\n  for (const [u, v, w] of edges) d[u][v] = Math.min(d[u][v], w);\n  for (let k = 0; k < n; k++) {\n    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) d[i][j] = Math.min(d[i][j], d[i][k] + d[k][j]);\n    e(\"Allow intermediate \" + k, { matrix: d.map((r) => r.map((x) => Number.isFinite(x) ? x : null)), intermediate: k });\n  }\n  return d.map((r) => r.map((x) => Number.isFinite(x) ? x : null));\n};\nconst input = {\"n\":0,\"edges\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/93/09",
+      "options": [
+        "[[0]]",
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[]",
+        "[[0,-1],[null,0]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"edges\":[[0,1,-1]]} returns [[0,-1],[null,0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"edges\":[[0,1,-1]]} → [[0,-1],[null,0]]"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const d = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_2, j) => i === j ? 0 : Infinity));\n  for (const [u, v, w] of edges) d[u][v] = Math.min(d[u][v], w);\n  for (let k = 0; k < n; k++) {\n    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) d[i][j] = Math.min(d[i][j], d[i][k] + d[k][j]);\n    e(\"Allow intermediate \" + k, { matrix: d.map((r) => r.map((x) => Number.isFinite(x) ? x : null)), intermediate: k });\n  }\n  return d.map((r) => r.map((x) => Number.isFinite(x) ? x : null));\n};\nconst input = {\"n\":2,\"edges\":[[0,1,-1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/93/10",
+      "options": [
+        "[[0]]",
+        "[]",
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[[0,-1],[null,0]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: For example 1 with input {\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]}, at animated step 2 (“Allow intermediate 0”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,2,9],[null,0,3],[null,null,0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,2,9],[null,0,3],[null,null,0]]"
+      },
+      "id": "DSA-JavaScript/93/11",
+      "options": [
+        "[[null,null,0],[null,0,3],[0,2,9]]",
+        "[[0,2,9],[null,0,3],[null,null,0]]",
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[[0,2,9],[null,0,3]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: For example 1 with input {\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]}, at animated step 3 (“Allow intermediate 1”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[0,2,5],[null,0,3],[null,null,0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,2,5],[null,0,3],[null,null,0]]"
+      },
+      "id": "DSA-JavaScript/93/12",
+      "options": [
+        "[[0,2,5],[null,0,3],[null,null,0]]",
+        "[[null,null,0],[null,0,3],[0,2,5]]",
+        "[[0,2,9],[null,0,3],[null,null,0]]",
+        "[[0,2,5],[null,0,3]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: For example 2 with input {\"n\":1,\"edges\":[]}, at animated step 2 (“Allow intermediate 0”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0]]"
+      },
+      "id": "DSA-JavaScript/93/13",
+      "options": [
+        "[[0],null]",
+        "[]",
+        "[[0]]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: For example 4 with input {\"n\":2,\"edges\":[[0,1,-1]]}, at animated step 2 (“Allow intermediate 0”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,-1],[null,0]]. After k iteration shortest paths using intermediate vertices up to k have been considered.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,-1],[null,0]]"
+      },
+      "id": "DSA-JavaScript/93/14",
+      "options": [
+        "[[null,0],[0,-1]]",
+        "[[0,-1],[null,0]]",
+        "[[0,-1]]",
+        "[null,[null,0]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"n\":3,\"edges\":[[0,1,2],[1,2,3],[0,2,9]]})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/93/15",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"n\":1,\"edges\":[]})?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/93/16",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Evaluate both proposed answers.\nA. What does k represent? Proposed: Allowed intermediate vertex\nB. What is transition? Proposed: min(d[i][j],d[i][k]+d[k][j])\nWhich proposed answers are correct?",
+      "explanation": "A: Allowed intermediate vertex. B: min(d[i][j],d[i][k]+d[k][j]). Negative edges allowed; negative diagonal after completion signals a negative cycle. This implementation assumes no negative cycles.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "After k iteration shortest paths using intermediate vertices up to k have been considered."
+      },
+      "id": "DSA-JavaScript/93/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Evaluate both proposed answers.\nA. What is transition? Proposed: max(d[i][j],w)\nB. What signals negative cycle? Proposed: Negative diagonal entry\nWhich proposed answers are correct?",
+      "explanation": "A: min(d[i][j],d[i][k]+d[k][j]). B: Negative diagonal entry. Negative edges allowed; negative diagonal after completion signals a negative cycle. This implementation assumes no negative cycles.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "After k iteration shortest paths using intermediate vertices up to k have been considered."
+      },
+      "id": "DSA-JavaScript/93/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Evaluate both proposed answers.\nA. What signals negative cycle? Proposed: Negative diagonal entry\nB. When choose Floyd-Warshall? Proposed: Only unweighted tree traversal\nWhich proposed answers are correct?",
+      "explanation": "A: Negative diagonal entry. B: All-pairs distances on manageable vertex count. Negative edges allowed; negative diagonal after completion signals a negative cycle. This implementation assumes no negative cycles.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "After k iteration shortest paths using intermediate vertices up to k have been considered."
+      },
+      "id": "DSA-JavaScript/93/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Floyd-Warshall all-pairs shortest paths: Evaluate both proposed answers.\nA. When choose Floyd-Warshall? Proposed: Single huge sparse graph by default\nB. What does k represent? Proposed: Maximum edge cost\nWhich proposed answers are correct?",
+      "explanation": "A: All-pairs distances on manageable vertex count. B: Allowed intermediate vertex. Negative edges allowed; negative diagonal after completion signals a negative cycle. This implementation assumes no negative cycles.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/93-floyd-warshall.html",
+        "section": "Concept and worked example",
+        "evidence": "After k iteration shortest paths using intermediate vertices up to k have been considered."
+      },
+      "id": "DSA-JavaScript/93/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

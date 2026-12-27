@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/08",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 8,
+  "title": "Insertion and deletion in arrays",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/08-array-insert-delete.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/08-array-insert-delete.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Insertion and deletion in arrays: Which method mutates its array receiver?",
+      "explanation": "Correct: splice. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source."
+      },
+      "id": "DSA-JavaScript/08/01",
+      "options": [
+        "map",
+        "slice",
+        "splice",
+        "filter"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Why copy before splice?",
+      "explanation": "Correct: Do not mutate caller's array. Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source."
+      },
+      "id": "DSA-JavaScript/08/02",
+      "options": [
+        "Do not mutate caller's array",
+        "Make insertion constant-time",
+        "Force a deep clone",
+        "Remove the first index"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Why may middle insertion take linear time?",
+      "explanation": "Correct: Later elements shift. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source."
+      },
+      "id": "DSA-JavaScript/08/03",
+      "options": [
+        "Insertion invokes binary search",
+        "Arrays have no indexes",
+        "Later elements shift",
+        "Every element must be recursively hashed"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Which parameter is deleteCount?",
+      "explanation": "Correct: The number of elements to remove. Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Inserting or deleting in the middle of a dense array shifts later elements. This example creates a copy and uses splice to replace a range; splice mutates its receiver, not the original copy source."
+      },
+      "id": "DSA-JavaScript/08/04",
+      "options": [
+        "Ending array index always",
+        "The number of elements to remove",
+        "The new element",
+        "The length of input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — copy and shifting can touch n elements. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — copy and shifting can touch n elements"
+      },
+      "id": "DSA-JavaScript/08/05",
+      "options": [
+        "O(n) — copy and shifting can touch n elements",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — copied array returned. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — copied array returned"
+      },
+      "id": "DSA-JavaScript/08/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy",
+        "O(n) — copied array returned"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"index\":1,\"remove\":1,\"value\":9} returns [1,9,3]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"index\":1,\"remove\":1,\"value\":9} → [1,9,3]"
+      },
+      "code": "const solve = ({ a, index, remove, value }, emit = () => {\n}) => {\n  const b = [...a];\n  emit(\"Copy input\", { array: b, index });\n  b.splice(index, remove, value);\n  emit(\"Shift and insert\", { array: b, index }, [index]);\n  return b;\n};\nconst input = {\"a\":[1,2,3],\"index\":1,\"remove\":1,\"value\":9};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/08/07",
+      "options": [
+        "[7]",
+        "[1,4]",
+        "[5,1,2]",
+        "[1,9,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2],\"index\":0,\"remove\":0,\"value\":5} returns [5,1,2]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2],\"index\":0,\"remove\":0,\"value\":5} → [5,1,2]"
+      },
+      "code": "const solve = ({ a, index, remove, value }, emit = () => {\n}) => {\n  const b = [...a];\n  emit(\"Copy input\", { array: b, index });\n  b.splice(index, remove, value);\n  emit(\"Shift and insert\", { array: b, index }, [index]);\n  return b;\n};\nconst input = {\"a\":[1,2],\"index\":0,\"remove\":0,\"value\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/08/08",
+      "options": [
+        "[1,4]",
+        "[5,1,2]",
+        "[1,9,3]",
+        "[7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"index\":0,\"remove\":0,\"value\":7} returns [7]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"index\":0,\"remove\":0,\"value\":7} → [7]"
+      },
+      "code": "const solve = ({ a, index, remove, value }, emit = () => {\n}) => {\n  const b = [...a];\n  emit(\"Copy input\", { array: b, index });\n  b.splice(index, remove, value);\n  emit(\"Shift and insert\", { array: b, index }, [index]);\n  return b;\n};\nconst input = {\"a\":[],\"index\":0,\"remove\":0,\"value\":7};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/08/09",
+      "options": [
+        "[1,4]",
+        "[7]",
+        "[1,9,3]",
+        "[5,1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"index\":1,\"remove\":2,\"value\":4} returns [1,4]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"index\":1,\"remove\":2,\"value\":4} → [1,4]"
+      },
+      "code": "const solve = ({ a, index, remove, value }, emit = () => {\n}) => {\n  const b = [...a];\n  emit(\"Copy input\", { array: b, index });\n  b.splice(index, remove, value);\n  emit(\"Shift and insert\", { array: b, index }, [index]);\n  return b;\n};\nconst input = {\"a\":[1,2,3],\"index\":1,\"remove\":2,\"value\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/08/10",
+      "options": [
+        "[7]",
+        "[1,9,3]",
+        "[1,4]",
+        "[5,1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 1 with input {\"a\":[1,2,3],\"index\":1,\"remove\":1,\"value\":9}, at animated step 2 (“Copy input”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/08/11",
+      "options": [
+        "[1,2,3]",
+        "[1,9,3]",
+        "[3,2,1]",
+        "[1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 1 with input {\"a\":[1,2,3],\"index\":1,\"remove\":1,\"value\":9}, at animated step 2 (“Copy input”), what is index?",
+      "explanation": "Step 2 records index = 1. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/08/12",
+      "options": [
+        "0",
+        "2",
+        "The function throws an error",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 2 with input {\"a\":[1,2],\"index\":0,\"remove\":0,\"value\":5}, at animated step 2 (“Copy input”), what is index?",
+      "explanation": "Step 2 records index = 0. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/08/13",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 3 with input {\"a\":[],\"index\":0,\"remove\":0,\"value\":7}, at animated step 2 (“Copy input”), what is array?",
+      "explanation": "Step 2 records array = []. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = []"
+      },
+      "id": "DSA-JavaScript/08/14",
+      "options": [
+        "[null]",
+        "[7]",
+        "[0]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 4 with input {\"a\":[1,2,3],\"index\":1,\"remove\":2,\"value\":4}, at animated step 2 (“Copy input”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/08/15",
+      "options": [
+        "[1,2]",
+        "[1,2,3]",
+        "[3,2,1]",
+        "[1,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: For example 4 with input {\"a\":[1,2,3],\"index\":1,\"remove\":2,\"value\":4}, at animated step 2 (“Copy input”), what is index?",
+      "explanation": "Step 2 records index = 1. Values before start remain unchanged; the selected range is removed and item is inserted at start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/08/16",
+      "options": [
+        "The function throws an error",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Evaluate both proposed answers.\nA. Which method mutates its array receiver? Proposed: splice\nB. Why copy before splice? Proposed: Do not mutate caller's array\nWhich proposed answers are correct?",
+      "explanation": "A: splice. B: Do not mutate caller's array. Validate indexes and distinguish splice(start, deleteCount, item) from slice(start, end), which does not mutate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Values before start remain unchanged; the selected range is removed and item is inserted at start."
+      },
+      "id": "DSA-JavaScript/08/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Evaluate both proposed answers.\nA. Why copy before splice? Proposed: Make insertion constant-time\nB. Why may middle insertion take linear time? Proposed: Later elements shift\nWhich proposed answers are correct?",
+      "explanation": "A: Do not mutate caller's array. B: Later elements shift. Validate indexes and distinguish splice(start, deleteCount, item) from slice(start, end), which does not mutate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Values before start remain unchanged; the selected range is removed and item is inserted at start."
+      },
+      "id": "DSA-JavaScript/08/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Evaluate both proposed answers.\nA. Why may middle insertion take linear time? Proposed: Later elements shift\nB. Which parameter is deleteCount? Proposed: The new element\nWhich proposed answers are correct?",
+      "explanation": "A: Later elements shift. B: The number of elements to remove. Validate indexes and distinguish splice(start, deleteCount, item) from slice(start, end), which does not mutate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Values before start remain unchanged; the selected range is removed and item is inserted at start."
+      },
+      "id": "DSA-JavaScript/08/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion and deletion in arrays: Evaluate both proposed answers.\nA. Which parameter is deleteCount? Proposed: Ending array index always\nB. Which method mutates its array receiver? Proposed: map\nWhich proposed answers are correct?",
+      "explanation": "A: The number of elements to remove. B: splice. Validate indexes and distinguish splice(start, deleteCount, item) from slice(start, end), which does not mutate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/08-array-insert-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Values before start remain unchanged; the selected range is removed and item is inserted at start."
+      },
+      "id": "DSA-JavaScript/08/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

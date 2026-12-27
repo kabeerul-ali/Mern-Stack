@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/104",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 104,
+  "title": "Tabulation and space optimization",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/104-tabulation.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/104-tabulation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Tabulation and space optimization: What defines tabulation?",
+      "explanation": "Correct: Compute smaller dependencies before larger states. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table."
+      },
+      "id": "DSA-JavaScript/104/01",
+      "options": [
+        "Compute smaller dependencies before larger states",
+        "Randomly solve states",
+        "Always recursive calls",
+        "No base cases"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tabulation and space optimization: Why keep only two states here?",
+      "explanation": "Correct: Recurrence depends only on prior two. Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table."
+      },
+      "id": "DSA-JavaScript/104/02",
+      "options": [
+        "Fibonacci is always zero",
+        "Array length always two",
+        "Recurrence depends only on prior two",
+        "Cache cannot store numbers"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tabulation and space optimization: What is a danger in general space optimization?",
+      "explanation": "Correct: Discard a state needed later. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table."
+      },
+      "id": "DSA-JavaScript/104/03",
+      "options": [
+        "Make code stable sort",
+        "Store too many comments",
+        "Discard a state needed later",
+        "Change arithmetic operator"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tabulation and space optimization: What is recursion stack in this version?",
+      "explanation": "Correct: None beyond function frame. Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Bottom-up tabulation computes states in dependency order. Fibonacci uses previous two states, so retain only those instead of full table."
+      },
+      "id": "DSA-JavaScript/104/04",
+      "options": [
+        "O(n²)",
+        "None beyond function frame",
+        "O(log n) recursion",
+        "O(n) recursive calls"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tabulation and space optimization: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n). At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n)"
+      },
+      "id": "DSA-JavaScript/104/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(n)",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tabulation and space optimization: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) Number-valued working state. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) Number-valued working state"
+      },
+      "id": "DSA-JavaScript/104/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) Number-valued working state",
+        "O(n²) — full square table",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tabulation and space optimization: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 7 returns 13. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 7 → 13"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let a = 0, b = 1;\n  for (let i = 0; i < n; i++) {\n    [a, b] = [b, a + b];\n    e(\"Advance recurrence\", { index: i + 1, current: a, next: b });\n  }\n  return a;\n};\nconst input = 7;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/104/07",
+      "options": [
+        "13",
+        "1",
+        "14",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tabulation and space optimization: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns 0. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let a = 0, b = 1;\n  for (let i = 0; i < n; i++) {\n    [a, b] = [b, a + b];\n    e(\"Advance recurrence\", { index: i + 1, current: a, next: b });\n  }\n  return a;\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/104/08",
+      "options": [
+        "13",
+        "-1",
+        "1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tabulation and space optimization: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let a = 0, b = 1;\n  for (let i = 0; i < n; i++) {\n    [a, b] = [b, a + b];\n    e(\"Advance recurrence\", { index: i + 1, current: a, next: b });\n  }\n  return a;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/104/09",
+      "options": [
+        "2",
+        "13",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tabulation and space optimization: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 2 returns 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 2 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let a = 0, b = 1;\n  for (let i = 0; i < n; i++) {\n    [a, b] = [b, a + b];\n    e(\"Advance recurrence\", { index: i + 1, current: a, next: b });\n  }\n  return a;\n};\nconst input = 2;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/104/10",
+      "options": [
+        "1",
+        "0",
+        "13",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 1 with input 7, at animated step 2 (“Advance recurrence”), what is index?",
+      "explanation": "Step 2 records index = 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/104/11",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 1 with input 7, at animated step 2 (“Advance recurrence”), what is current?",
+      "explanation": "Step 2 records current = 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/104/12",
+      "options": [
+        "1",
+        "5",
+        "2",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 3 with input 1, at animated step 2 (“Advance recurrence”), what is current?",
+      "explanation": "Step 2 records current = 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/104/13",
+      "options": [
+        "The function throws an error",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 4 with input 2, at animated step 2 (“Advance recurrence”), what is index?",
+      "explanation": "Step 2 records index = 1. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/104/14",
+      "options": [
+        "0",
+        "1",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 4 with input 2, at animated step 3 (“Advance recurrence”), what is index?",
+      "explanation": "Step 3 records index = 2. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 2"
+      },
+      "id": "DSA-JavaScript/104/15",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tabulation and space optimization: For example 1 with input 7, at animated step 4 (“Advance recurrence”), what is current?",
+      "explanation": "Step 4 records current = 2. At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/104/16",
+      "options": [
+        "5",
+        "1",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tabulation and space optimization: Evaluate both proposed answers.\nA. What defines tabulation? Proposed: Compute smaller dependencies before larger states\nB. Why keep only two states here? Proposed: Recurrence depends only on prior two\nWhich proposed answers are correct?",
+      "explanation": "A: Compute smaller dependencies before larger states. B: Recurrence depends only on prior two. Only discard old states when all future transitions no longer need them; safe integer limits still apply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values."
+      },
+      "id": "DSA-JavaScript/104/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tabulation and space optimization: Evaluate both proposed answers.\nA. Why keep only two states here? Proposed: Fibonacci is always zero\nB. What is a danger in general space optimization? Proposed: Discard a state needed later\nWhich proposed answers are correct?",
+      "explanation": "A: Recurrence depends only on prior two. B: Discard a state needed later. Only discard old states when all future transitions no longer need them; safe integer limits still apply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values."
+      },
+      "id": "DSA-JavaScript/104/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tabulation and space optimization: Evaluate both proposed answers.\nA. What is a danger in general space optimization? Proposed: Discard a state needed later\nB. What is recursion stack in this version? Proposed: O(n²)\nWhich proposed answers are correct?",
+      "explanation": "A: Discard a state needed later. B: None beyond function frame. Only discard old states when all future transitions no longer need them; safe integer limits still apply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values."
+      },
+      "id": "DSA-JavaScript/104/19",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tabulation and space optimization: Evaluate both proposed answers.\nA. What is recursion stack in this version? Proposed: O(n) recursive calls\nB. What defines tabulation? Proposed: Randomly solve states\nWhich proposed answers are correct?",
+      "explanation": "A: None beyond function frame. B: Compute smaller dependencies before larger states. Only discard old states when all future transitions no longer need them; safe integer limits still apply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/104-tabulation.html",
+        "section": "Concept and worked example",
+        "evidence": "At iteration i, a=F(i-1), b=F(i) after update; recurrence uses two preceding values."
+      },
+      "id": "DSA-JavaScript/104/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

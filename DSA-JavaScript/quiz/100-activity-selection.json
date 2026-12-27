@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/100",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 100,
+  "title": "Greedy choice and activity selection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/100-activity-selection.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/100-activity-selection.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Greedy choice and activity selection: Which activity is preferred?",
+      "explanation": "Correct: Earliest finish among compatible choices. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility."
+      },
+      "id": "DSA-JavaScript/100/01",
+      "options": [
+        "Longest duration",
+        "Largest weight always",
+        "Earliest start regardless of finish",
+        "Earliest finish among compatible choices"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Why exchange argument?",
+      "explanation": "Correct: Show greedy choice can replace an optimal first choice. Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility."
+      },
+      "id": "DSA-JavaScript/100/02",
+      "options": [
+        "Assume all greedy algorithms work",
+        "Show greedy choice can replace an optimal first choice",
+        "Avoid proof",
+        "Change problem"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What convention permits start equal to previous end?",
+      "explanation": "Correct: Half-open intervals. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility."
+      },
+      "id": "DSA-JavaScript/100/03",
+      "options": [
+        "Half-open intervals",
+        "Closed touching intervals always conflict",
+        "Every interval overlaps",
+        "No time order"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What variant needs different solution?",
+      "explanation": "Correct: Weighted interval scheduling. Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort activities by finishing time and choose earliest finishing compatible activity. For maximizing number of nonoverlapping half-open intervals, exchange argument replaces first optimal activity with greedy choice without reducing feasibility."
+      },
+      "id": "DSA-JavaScript/100/04",
+      "options": [
+        "One activity",
+        "Unweighted activity count",
+        "Weighted interval scheduling",
+        "Empty input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) typical sorting plus linear scan. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) typical sorting plus linear scan"
+      },
+      "id": "DSA-JavaScript/100/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(n log n) typical sorting plus linear scan",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) sorted copy and result. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) sorted copy and result"
+      },
+      "id": "DSA-JavaScript/100/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) sorted copy and result",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1,3],[2,4],[3,5],[0,6],[5,7]] returns [[1,3],[3,5],[5,7]]. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,3],[2,4],[3,5],[0,6],[5,7]] → [[1,3],[3,5],[5,7]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[1] - y[1] || x[0] - y[0]), out = [];\n  let end = -Infinity;\n  for (const x of b) {\n    if (x[0] >= end) {\n      out.push(x);\n      end = x[1];\n    }\n    e(\"Check earliest finishing activity\", { intervals: b, selected: out, end: Number.isFinite(end) ? end : null });\n  }\n  return out;\n};\nconst input = [[1,3],[2,4],[3,5],[0,6],[5,7]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/100/07",
+      "options": [
+        "[[0,2],[2,4]]",
+        "[[1,3],[3,5],[5,7]]",
+        "[]",
+        "[[2,3]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[1] - y[1] || x[0] - y[0]), out = [];\n  let end = -Infinity;\n  for (const x of b) {\n    if (x[0] >= end) {\n      out.push(x);\n      end = x[1];\n    }\n    e(\"Check earliest finishing activity\", { intervals: b, selected: out, end: Number.isFinite(end) ? end : null });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/100/08",
+      "options": [
+        "[[0,2],[2,4]]",
+        "[[1,3],[3,5],[5,7]]",
+        "[]",
+        "[[2,3]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[2,3]] returns [[2,3]]. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[2,3]] → [[2,3]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[1] - y[1] || x[0] - y[0]), out = [];\n  let end = -Infinity;\n  for (const x of b) {\n    if (x[0] >= end) {\n      out.push(x);\n      end = x[1];\n    }\n    e(\"Check earliest finishing activity\", { intervals: b, selected: out, end: Number.isFinite(end) ? end : null });\n  }\n  return out;\n};\nconst input = [[2,3]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/100/09",
+      "options": [
+        "[[2,3]]",
+        "[[1,3],[3,5],[5,7]]",
+        "[[0,2],[2,4]]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Greedy choice and activity selection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[0,2],[1,2],[2,4]] returns [[0,2],[2,4]]. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[0,2],[1,2],[2,4]] → [[0,2],[2,4]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[1] - y[1] || x[0] - y[0]), out = [];\n  let end = -Infinity;\n  for (const x of b) {\n    if (x[0] >= end) {\n      out.push(x);\n      end = x[1];\n    }\n    e(\"Check earliest finishing activity\", { intervals: b, selected: out, end: Number.isFinite(end) ? end : null });\n  }\n  return out;\n};\nconst input = [[0,2],[1,2],[2,4]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/100/10",
+      "options": [
+        "[[2,3]]",
+        "[[0,2],[2,4]]",
+        "[]",
+        "[[1,3],[3,5],[5,7]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Greedy choice and activity selection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([[1,3],[2,4],[3,5],[0,6],[5,7]])?",
+      "explanation": "The executed fixture records 5 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 5"
+      },
+      "id": "DSA-JavaScript/100/11",
+      "options": [
+        "3",
+        "0",
+        "5",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Greedy choice and activity selection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/100/12",
+      "options": [
+        "0",
+        "5",
+        "1",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Greedy choice and activity selection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([[2,3]])?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/100/13",
+      "options": [
+        "5",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Greedy choice and activity selection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([[0,2],[1,2],[2,4]])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/100/14",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Immediately after the first recorded step after initialization in example 1 (“Check earliest finishing activity”), what is intervals?",
+      "explanation": "The actual frame records intervals = [[1,3],[2,4],[3,5],[0,6],[5,7]]. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [[1,3],[2,4],[3,5],[0,6],[5,7]]"
+      },
+      "id": "DSA-JavaScript/100/15",
+      "options": [
+        "[[1,3],[2,4],[3,5],[0,6],[5,7]]",
+        "[null,[2,4],[3,5],[0,6],[5,7]]",
+        "[[1,3],[2,4],[3,5],[0,6]]",
+        "[[5,7],[0,6],[3,5],[2,4],[1,3]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/100/16",
+      "options": [
+        "[]",
+        "The function throws an error",
+        "[0]",
+        "[null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Evaluate both proposed answers.\nA. Which activity is preferred? Proposed: Earliest finish among compatible choices\nB. Why exchange argument? Proposed: Show greedy choice can replace an optimal first choice\nWhich proposed answers are correct?",
+      "explanation": "A: Earliest finish among compatible choices. B: Show greedy choice can replace an optimal first choice. Greedy choice depends on objective: earliest finish does not solve arbitrary weighted interval scheduling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices."
+      },
+      "id": "DSA-JavaScript/100/17",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Evaluate both proposed answers.\nA. Why exchange argument? Proposed: Assume all greedy algorithms work\nB. What convention permits start equal to previous end? Proposed: Half-open intervals\nWhich proposed answers are correct?",
+      "explanation": "A: Show greedy choice can replace an optimal first choice. B: Half-open intervals. Greedy choice depends on objective: earliest finish does not solve arbitrary weighted interval scheduling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices."
+      },
+      "id": "DSA-JavaScript/100/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Evaluate both proposed answers.\nA. What convention permits start equal to previous end? Proposed: Half-open intervals\nB. What variant needs different solution? Proposed: Empty input\nWhich proposed answers are correct?",
+      "explanation": "A: Half-open intervals. B: Weighted interval scheduling. Greedy choice depends on objective: earliest finish does not solve arbitrary weighted interval scheduling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices."
+      },
+      "id": "DSA-JavaScript/100/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Greedy choice and activity selection: Evaluate both proposed answers.\nA. What variant needs different solution? Proposed: Unweighted activity count\nB. Which activity is preferred? Proposed: Longest duration\nWhich proposed answers are correct?",
+      "explanation": "A: Weighted interval scheduling. B: Earliest finish among compatible choices. Greedy choice depends on objective: earliest finish does not solve arbitrary weighted interval scheduling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/100-activity-selection.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen intervals are compatible; earliest finishing remaining choice leaves maximal time for future choices."
+      },
+      "id": "DSA-JavaScript/100/20",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

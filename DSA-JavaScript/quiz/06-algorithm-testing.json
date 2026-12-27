@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/06",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 6,
+  "title": "Testing algorithms: edge cases and dry runs",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/06-algorithm-testing.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/06-algorithm-testing.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Which case exposes initializing a maximum to zero?",
+      "explanation": "Correct: All-negative input. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal."
+      },
+      "id": "DSA-JavaScript/06/01",
+      "options": [
+        "A single positive number",
+        "Sorted ascending positives",
+        "All-negative input",
+        "Only positive values"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What is a dry run?",
+      "explanation": "Correct: Manually track state for selected input. Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal."
+      },
+      "id": "DSA-JavaScript/06/02",
+      "options": [
+        "Deploy the program",
+        "Manually track state for selected input",
+        "Skip the loop",
+        "Delete tests"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What does this contract return for empty input?",
+      "explanation": "Correct: null. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal."
+      },
+      "id": "DSA-JavaScript/06/03",
+      "options": [
+        "An arbitrary index",
+        "0",
+        "-Infinity",
+        "null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Which property should each returned nonempty maximum satisfy?",
+      "explanation": "Correct: It is at least every input value and belongs to the input. Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Test the smallest legal input, ordinary input, repeated values, boundary values, and cases that expose assumptions. For a maximum function return null on empty input; never initialize the maximum to zero when negatives are legal."
+      },
+      "id": "DSA-JavaScript/06/04",
+      "options": [
+        "It is always unique",
+        "It is always positive",
+        "It is at least every input value and belongs to the input",
+        "It is always the last value"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — one comparison per value. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — one comparison per value"
+      },
+      "id": "DSA-JavaScript/06/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n) — one comparison per value",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — single best value. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — single best value"
+      },
+      "id": "DSA-JavaScript/06/06",
+      "options": [
+        "O(1) — single best value",
+        "O(n²) — full square table",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [-9,-2,-6] returns -2. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-9,-2,-6] → -2"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let best = null;\n  for (let i = 0; i < a.length; i++) {\n    if (best === null || a[i] > best) best = a[i];\n    emit(\"Update maximum if larger\", { array: a, best }, [i]);\n  }\n  return best;\n};\nconst input = [-9,-2,-6];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/06/07",
+      "options": [
+        "9",
+        "null",
+        "2",
+        "-2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns null. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → null"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let best = null;\n  for (let i = 0; i < a.length; i++) {\n    if (best === null || a[i] > best) best = a[i];\n    emit(\"Update maximum if larger\", { array: a, best }, [i]);\n  }\n  return best;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/06/08",
+      "options": [
+        "null",
+        "-2",
+        "9",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,2,2] returns 2. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,2,2] → 2"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let best = null;\n  for (let i = 0; i < a.length; i++) {\n    if (best === null || a[i] > best) best = a[i];\n    emit(\"Update maximum if larger\", { array: a, best }, [i]);\n  }\n  return best;\n};\nconst input = [2,2,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/06/09",
+      "options": [
+        "9",
+        "null",
+        "-2",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [4,9,1] returns 9. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,9,1] → 9"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let best = null;\n  for (let i = 0; i < a.length; i++) {\n    if (best === null || a[i] > best) best = a[i];\n    emit(\"Update maximum if larger\", { array: a, best }, [i]);\n  }\n  return best;\n};\nconst input = [4,9,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/06/10",
+      "options": [
+        "-2",
+        "9",
+        "null",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 1 with input [-9,-2,-6], at animated step 2 (“Update maximum if larger”), what is array?",
+      "explanation": "Step 2 records array = [-9,-2,-6]. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-9,-2,-6]"
+      },
+      "id": "DSA-JavaScript/06/11",
+      "options": [
+        "[-9,-2]",
+        "[-8,-2,-6]",
+        "[-9,-2,-6]",
+        "[-6,-2,-9]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 1 with input [-9,-2,-6], at animated step 2 (“Update maximum if larger”), what is best?",
+      "explanation": "Step 2 records best = -9. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = -9"
+      },
+      "id": "DSA-JavaScript/06/12",
+      "options": [
+        "-9",
+        "-2",
+        "-8",
+        "-10"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 3 with input [2,2,2], at animated step 2 (“Update maximum if larger”), what is best?",
+      "explanation": "Step 2 records best = 2. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 2"
+      },
+      "id": "DSA-JavaScript/06/13",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 4 with input [4,9,1], at animated step 2 (“Update maximum if larger”), what is array?",
+      "explanation": "Step 2 records array = [4,9,1]. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,9,1]"
+      },
+      "id": "DSA-JavaScript/06/14",
+      "options": [
+        "[4,9,1]",
+        "[1,9,4]",
+        "[4,9]",
+        "[5,9,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 4 with input [4,9,1], at animated step 2 (“Update maximum if larger”), what is best?",
+      "explanation": "Step 2 records best = 4. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 4"
+      },
+      "id": "DSA-JavaScript/06/15",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "9"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: For example 3 with input [2,2,2], at animated step 2 (“Update maximum if larger”), what is array?",
+      "explanation": "Step 2 records array = [2,2,2]. After each visit, best is the greatest value in the processed prefix or null if no value has been visited.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,2,2]"
+      },
+      "id": "DSA-JavaScript/06/16",
+      "options": [
+        "[]",
+        "[2,2]",
+        "[3,2,2]",
+        "[2,2,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Evaluate both proposed answers.\nA. Which case exposes initializing a maximum to zero? Proposed: All-negative input\nB. What is a dry run? Proposed: Manually track state for selected input\nWhich proposed answers are correct?",
+      "explanation": "A: All-negative input. B: Manually track state for selected input. An example that works for positive numbers does not establish correctness for negative arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "After each visit, best is the greatest value in the processed prefix or null if no value has been visited."
+      },
+      "id": "DSA-JavaScript/06/17",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Evaluate both proposed answers.\nA. What is a dry run? Proposed: Deploy the program\nB. What does this contract return for empty input? Proposed: null\nWhich proposed answers are correct?",
+      "explanation": "A: Manually track state for selected input. B: null. An example that works for positive numbers does not establish correctness for negative arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "After each visit, best is the greatest value in the processed prefix or null if no value has been visited."
+      },
+      "id": "DSA-JavaScript/06/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Evaluate both proposed answers.\nA. What does this contract return for empty input? Proposed: null\nB. Which property should each returned nonempty maximum satisfy? Proposed: It is always the last value\nWhich proposed answers are correct?",
+      "explanation": "A: null. B: It is at least every input value and belongs to the input. An example that works for positive numbers does not establish correctness for negative arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "After each visit, best is the greatest value in the processed prefix or null if no value has been visited."
+      },
+      "id": "DSA-JavaScript/06/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Testing algorithms: edge cases and dry runs: Evaluate both proposed answers.\nA. Which property should each returned nonempty maximum satisfy? Proposed: It is always positive\nB. Which case exposes initializing a maximum to zero? Proposed: Sorted ascending positives\nWhich proposed answers are correct?",
+      "explanation": "A: It is at least every input value and belongs to the input. B: All-negative input. An example that works for positive numbers does not establish correctness for negative arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/06-algorithm-testing.html",
+        "section": "Concept and worked example",
+        "evidence": "After each visit, best is the greatest value in the processed prefix or null if no value has been visited."
+      },
+      "id": "DSA-JavaScript/06/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/99",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 99,
+  "title": "Articulation points (cut vertices)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/99-articulation-points.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/99-articulation-points.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Articulation points (cut vertices): Root articulation condition?",
+      "explanation": "Correct: More than one DFS child. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child."
+      },
+      "id": "DSA-JavaScript/99/01",
+      "options": [
+        "Any one child",
+        "Has parent",
+        "Degree always zero",
+        "More than one DFS child"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Nonroot condition?",
+      "explanation": "Correct: Some child low >= discovery of u. An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child."
+      },
+      "id": "DSA-JavaScript/99/02",
+      "options": [
+        "Vertex key largest",
+        "All child low < discovery",
+        "Some child low >= discovery of u",
+        "Low equals zero always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Articulation points (cut vertices): What is removed to test articulation?",
+      "explanation": "Correct: Vertex and incident edges. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child."
+      },
+      "id": "DSA-JavaScript/99/03",
+      "options": [
+        "A graph label",
+        "Vertex and incident edges",
+        "Only weight",
+        "One arbitrary edge"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Articulation points (cut vertices): How differs from bridge condition?",
+      "explanation": "Correct: Uses >= for nonroot instead of >. An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "An articulation vertex disconnects some component if removed. DFS low-link test for nonroot u: some child v has low[v]>=tin[u]. Root is articulation iff it has more than one DFS child."
+      },
+      "id": "DSA-JavaScript/99/04",
+      "options": [
+        "Exactly same for all roots",
+        "Uses only degree",
+        "Uses no DFS",
+        "Uses >= for nonroot instead of >"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E). Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E)"
+      },
+      "id": "DSA-JavaScript/99/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(V+E)",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) arrays and DFS stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) arrays and DFS stack"
+      },
+      "id": "DSA-JavaScript/99/06",
+      "options": [
+        "O(V) arrays and DFS stack",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Articulation points (cut vertices): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1],[0,2,3],[1],[1]] returns [1]. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0,2,3],[1],[1]] → [1]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), cut = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function f(u, p) {\n    tin[u] = low[u] = time++;\n    let children = 0;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        children++;\n        f(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (p !== -1 && low[v] >= tin[u]) cut.add(u);\n      }\n      e(\"Inspect cut condition\", { nodes: n, edges, current: u, tin, low, cut: [...cut] });\n    }\n    if (p === -1 && children > 1) cut.add(u);\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) f(i, -1);\n  return [...cut].sort((a, b) => a - b);\n};\nconst input = [[1],[0,2,3],[1],[1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/99/07",
+      "options": [
+        "[0]",
+        "[]",
+        "[1]",
+        "[2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Articulation points (cut vertices): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1,2],[0,2],[0,1]] returns []. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[0,2],[0,1]] → []"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), cut = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function f(u, p) {\n    tin[u] = low[u] = time++;\n    let children = 0;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        children++;\n        f(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (p !== -1 && low[v] >= tin[u]) cut.add(u);\n      }\n      e(\"Inspect cut condition\", { nodes: n, edges, current: u, tin, low, cut: [...cut] });\n    }\n    if (p === -1 && children > 1) cut.add(u);\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) f(i, -1);\n  return [...cut].sort((a, b) => a - b);\n};\nconst input = [[1,2],[0,2],[0,1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/99/08",
+      "options": [
+        "[]",
+        "[1]",
+        "[null]",
+        "[0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Articulation points (cut vertices): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns []. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), cut = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function f(u, p) {\n    tin[u] = low[u] = time++;\n    let children = 0;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        children++;\n        f(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (p !== -1 && low[v] >= tin[u]) cut.add(u);\n      }\n      e(\"Inspect cut condition\", { nodes: n, edges, current: u, tin, low, cut: [...cut] });\n    }\n    if (p === -1 && children > 1) cut.add(u);\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) f(i, -1);\n  return [...cut].sort((a, b) => a - b);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/99/09",
+      "options": [
+        "[null]",
+        "[1]",
+        "[0]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Articulation points (cut vertices): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[1,2],[0],[0]] returns [0]. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[0],[0]] → [0]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), cut = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function f(u, p) {\n    tin[u] = low[u] = time++;\n    let children = 0;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        children++;\n        f(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (p !== -1 && low[v] >= tin[u]) cut.add(u);\n      }\n      e(\"Inspect cut condition\", { nodes: n, edges, current: u, tin, low, cut: [...cut] });\n    }\n    if (p === -1 && children > 1) cut.add(u);\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) f(i, -1);\n  return [...cut].sort((a, b) => a - b);\n};\nconst input = [[1,2],[0],[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/99/10",
+      "options": [
+        "[0]",
+        "[0,null]",
+        "[1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 1 with input [[1],[0,2,3],[1],[1]], at animated step 2 (“Inspect cut condition”), what is current?",
+      "explanation": "Step 2 records current = 1. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/99/11",
+      "options": [
+        "The function throws an error",
+        "1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 1 with input [[1],[0,2,3],[1],[1]], at animated step 2 (“Inspect cut condition”), what is low?",
+      "explanation": "Step 2 records low = [0,1,2,0]. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1,2,0]"
+      },
+      "id": "DSA-JavaScript/99/12",
+      "options": [
+        "[0,2,1,0]",
+        "[0,1,2,3]",
+        "[0,1,2,0]",
+        "[0,1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 2 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Inspect cut condition”), what is low?",
+      "explanation": "Step 2 records low = [0,1,0]. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1,0]"
+      },
+      "id": "DSA-JavaScript/99/13",
+      "options": [
+        "[0,1,0]",
+        "[0,1]",
+        "[1,1,0]",
+        "[0,0,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 4 with input [[1,2],[0],[0]], at animated step 2 (“Inspect cut condition”), what is current?",
+      "explanation": "Step 2 records current = 0. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/99/14",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 4 with input [[1,2],[0],[0]], at animated step 2 (“Inspect cut condition”), what is low?",
+      "explanation": "Step 2 records low = [0,1,0]. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1,0]"
+      },
+      "id": "DSA-JavaScript/99/15",
+      "options": [
+        "[0,1]",
+        "[0,1,2]",
+        "[1,1,0]",
+        "[0,1,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Articulation points (cut vertices): For example 2 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Inspect cut condition”), what is current?",
+      "explanation": "Step 2 records current = 2. Without a back edge from child subtree to a strict ancestor of u, removing u separates that child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/99/16",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Evaluate both proposed answers.\nA. Root articulation condition? Proposed: More than one DFS child\nB. Nonroot condition? Proposed: Some child low >= discovery of u\nWhich proposed answers are correct?",
+      "explanation": "A: More than one DFS child. B: Some child low >= discovery of u. Root is special; bridge condition uses strict >, whereas nonroot articulation uses >=.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Without a back edge from child subtree to a strict ancestor of u, removing u separates that child."
+      },
+      "id": "DSA-JavaScript/99/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Evaluate both proposed answers.\nA. Nonroot condition? Proposed: All child low < discovery\nB. What is removed to test articulation? Proposed: Vertex and incident edges\nWhich proposed answers are correct?",
+      "explanation": "A: Some child low >= discovery of u. B: Vertex and incident edges. Root is special; bridge condition uses strict >, whereas nonroot articulation uses >=.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Without a back edge from child subtree to a strict ancestor of u, removing u separates that child."
+      },
+      "id": "DSA-JavaScript/99/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Evaluate both proposed answers.\nA. What is removed to test articulation? Proposed: Vertex and incident edges\nB. How differs from bridge condition? Proposed: Uses only degree\nWhich proposed answers are correct?",
+      "explanation": "A: Vertex and incident edges. B: Uses >= for nonroot instead of >. Root is special; bridge condition uses strict >, whereas nonroot articulation uses >=.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Without a back edge from child subtree to a strict ancestor of u, removing u separates that child."
+      },
+      "id": "DSA-JavaScript/99/19",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Articulation points (cut vertices): Evaluate both proposed answers.\nA. How differs from bridge condition? Proposed: Exactly same for all roots\nB. Root articulation condition? Proposed: Has parent\nWhich proposed answers are correct?",
+      "explanation": "A: Uses >= for nonroot instead of >. B: More than one DFS child. Root is special; bridge condition uses strict >, whereas nonroot articulation uses >=.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/99-articulation-points.html",
+        "section": "Concept and worked example",
+        "evidence": "Without a back edge from child subtree to a strict ancestor of u, removing u separates that child."
+      },
+      "id": "DSA-JavaScript/99/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

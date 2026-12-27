@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/72",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 72,
+  "title": "Lowest common ancestor in a binary tree",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/72-lca.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/72-lca.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Lowest common ancestor in a binary tree: When left and right return different targets?",
+      "explanation": "Correct: Current node is LCA. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder."
+      },
+      "id": "DSA-JavaScript/72/01",
+      "options": [
+        "Return null",
+        "Always left target",
+        "Current node is LCA",
+        "Always right target"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Can an ancestor be one target itself?",
+      "explanation": "Correct: Yes. The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder."
+      },
+      "id": "DSA-JavaScript/72/02",
+      "options": [
+        "Yes",
+        "No",
+        "Only if root absent",
+        "Only if leaf"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What assumption is made about target keys?",
+      "explanation": "Correct: Both exist and are distinct. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder."
+      },
+      "id": "DSA-JavaScript/72/03",
+      "options": [
+        "They must be adjacent",
+        "They never exist",
+        "They are random indexes only",
+        "Both exist and are distinct"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What type of traversal combines subtree findings?",
+      "explanation": "Correct: Postorder-style recursion. The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "The lowest common ancestor of two existing nodes is the deepest node that is ancestor of both, allowing a node to be its own ancestor. This example uses unique keys and recursive postorder."
+      },
+      "id": "DSA-JavaScript/72/04",
+      "options": [
+        "Queue pop only",
+        "Array default sort",
+        "Hash collision",
+        "Postorder-style recursion"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) worst — may visit all nodes. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) worst — may visit all nodes"
+      },
+      "id": "DSA-JavaScript/72/05",
+      "options": [
+        "O(n) worst — may visit all nodes",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) recursive stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) recursive stack"
+      },
+      "id": "DSA-JavaScript/72/06",
+      "options": [
+        "O(h) recursive stack",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[3,5,1,6,2,0,8],\"p\":6,\"q\":2} returns 5. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[3,5,1,6,2,0,8],\"p\":6,\"q\":2} → 5"
+      },
+      "code": "const solve = ({ a, p, q }, e = () => {\n}) => {\n  function f(i) {\n    if (i >= a.length || a[i] === null) return null;\n    const v = a[i];\n    e(\"Inspect ancestor candidate\", { tree: a, node: v, p, q }, [i]);\n    if (v === p || v === q) return v;\n    const l = f(2 * i + 1), r = f(2 * i + 2);\n    return l !== null && r !== null ? v : l ?? r;\n  }\n  return f(0);\n};\nconst input = {\"a\":[3,5,1,6,2,0,8],\"p\":6,\"q\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/72/07",
+      "options": [
+        "4",
+        "1",
+        "6",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"p\":2,\"q\":3} returns 1. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"p\":2,\"q\":3} → 1"
+      },
+      "code": "const solve = ({ a, p, q }, e = () => {\n}) => {\n  function f(i) {\n    if (i >= a.length || a[i] === null) return null;\n    const v = a[i];\n    e(\"Inspect ancestor candidate\", { tree: a, node: v, p, q }, [i]);\n    if (v === p || v === q) return v;\n    const l = f(2 * i + 1), r = f(2 * i + 2);\n    return l !== null && r !== null ? v : l ?? r;\n  }\n  return f(0);\n};\nconst input = {\"a\":[1,2,3],\"p\":2,\"q\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/72/08",
+      "options": [
+        "5",
+        "1",
+        "4",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"p\":1,\"q\":3} returns 1. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"p\":1,\"q\":3} → 1"
+      },
+      "code": "const solve = ({ a, p, q }, e = () => {\n}) => {\n  function f(i) {\n    if (i >= a.length || a[i] === null) return null;\n    const v = a[i];\n    e(\"Inspect ancestor candidate\", { tree: a, node: v, p, q }, [i]);\n    if (v === p || v === q) return v;\n    const l = f(2 * i + 1), r = f(2 * i + 2);\n    return l !== null && r !== null ? v : l ?? r;\n  }\n  return f(0);\n};\nconst input = {\"a\":[1,2,3],\"p\":1,\"q\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/72/09",
+      "options": [
+        "5",
+        "1",
+        "2",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[4,2,6,1,3],\"p\":1,\"q\":6} returns 4. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4,2,6,1,3],\"p\":1,\"q\":6} → 4"
+      },
+      "code": "const solve = ({ a, p, q }, e = () => {\n}) => {\n  function f(i) {\n    if (i >= a.length || a[i] === null) return null;\n    const v = a[i];\n    e(\"Inspect ancestor candidate\", { tree: a, node: v, p, q }, [i]);\n    if (v === p || v === q) return v;\n    const l = f(2 * i + 1), r = f(2 * i + 2);\n    return l !== null && r !== null ? v : l ?? r;\n  }\n  return f(0);\n};\nconst input = {\"a\":[4,2,6,1,3],\"p\":1,\"q\":6};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/72/10",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: For example 1 with input {\"a\":[3,5,1,6,2,0,8],\"p\":6,\"q\":2}, at animated step 2 (“Inspect ancestor candidate”), what is tree?",
+      "explanation": "Step 2 records tree = [3,5,1,6,2,0,8]. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [3,5,1,6,2,0,8]"
+      },
+      "id": "DSA-JavaScript/72/11",
+      "options": [
+        "[3,5,1,6,2,0]",
+        "[3,5,1,6,2,0,8]",
+        "[4,5,1,6,2,0,8]",
+        "[8,0,2,6,1,5,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: For example 2 with input {\"a\":[1,2,3],\"p\":2,\"q\":3}, at animated step 2 (“Inspect ancestor candidate”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3]. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/72/12",
+      "options": [
+        "[3,2,1]",
+        "[1,2]",
+        "[2,2,3]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: For example 3 with input {\"a\":[1,2,3],\"p\":1,\"q\":3}, at animated step 2 (“Inspect ancestor candidate”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3]. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/72/13",
+      "options": [
+        "[3,2,1]",
+        "[1,2,3]",
+        "[2,2,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: For example 4 with input {\"a\":[4,2,6,1,3],\"p\":1,\"q\":6}, at animated step 2 (“Inspect ancestor candidate”), what is tree?",
+      "explanation": "Step 2 records tree = [4,2,6,1,3]. A subtree returns null, one found target, or the LCA when both targets are present.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [4,2,6,1,3]"
+      },
+      "id": "DSA-JavaScript/72/14",
+      "options": [
+        "[3,1,6,2,4]",
+        "[4,2,6,1]",
+        "[4,2,6,1,3]",
+        "[5,2,6,1,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"a\":[3,5,1,6,2,0,8],\"p\":6,\"q\":2})?",
+      "explanation": "The executed fixture records 7 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 7"
+      },
+      "id": "DSA-JavaScript/72/15",
+      "options": [
+        "1",
+        "3",
+        "7",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"a\":[1,2,3],\"p\":2,\"q\":3})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/72/16",
+      "options": [
+        "7",
+        "3",
+        "1",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Evaluate both proposed answers.\nA. When left and right return different targets? Proposed: Current node is LCA\nB. Can an ancestor be one target itself? Proposed: Yes\nWhich proposed answers are correct?",
+      "explanation": "A: Current node is LCA. B: Yes. This simple version assumes both keys exist and are distinct; otherwise verify existence separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "A subtree returns null, one found target, or the LCA when both targets are present."
+      },
+      "id": "DSA-JavaScript/72/17",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Evaluate both proposed answers.\nA. Can an ancestor be one target itself? Proposed: No\nB. What assumption is made about target keys? Proposed: Both exist and are distinct\nWhich proposed answers are correct?",
+      "explanation": "A: Yes. B: Both exist and are distinct. This simple version assumes both keys exist and are distinct; otherwise verify existence separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "A subtree returns null, one found target, or the LCA when both targets are present."
+      },
+      "id": "DSA-JavaScript/72/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Evaluate both proposed answers.\nA. What assumption is made about target keys? Proposed: Both exist and are distinct\nB. What type of traversal combines subtree findings? Proposed: Queue pop only\nWhich proposed answers are correct?",
+      "explanation": "A: Both exist and are distinct. B: Postorder-style recursion. This simple version assumes both keys exist and are distinct; otherwise verify existence separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "A subtree returns null, one found target, or the LCA when both targets are present."
+      },
+      "id": "DSA-JavaScript/72/19",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lowest common ancestor in a binary tree: Evaluate both proposed answers.\nA. What type of traversal combines subtree findings? Proposed: Array default sort\nB. When left and right return different targets? Proposed: Always right target\nWhich proposed answers are correct?",
+      "explanation": "A: Postorder-style recursion. B: Current node is LCA. This simple version assumes both keys exist and are distinct; otherwise verify existence separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/72-lca.html",
+        "section": "Concept and worked example",
+        "evidence": "A subtree returns null, one found target, or the LCA when both targets are present."
+      },
+      "id": "DSA-JavaScript/72/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/15",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 15,
+  "title": "Palindrome detection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/15-palindrome.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/15-palindrome.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Palindrome detection: When can the algorithm return false?",
+      "explanation": "Correct: First unequal mirrored pair. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy."
+      },
+      "id": "DSA-JavaScript/15/01",
+      "options": [
+        "Before reading input always",
+        "Any equal mirrored pair",
+        "Only after sorting",
+        "First unequal mirrored pair"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Palindrome detection: Why is empty string a palindrome under this contract?",
+      "explanation": "Correct: No mirrored pair violates equality. A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy."
+      },
+      "id": "DSA-JavaScript/15/02",
+      "options": [
+        "No mirrored pair violates equality",
+        "Its length is negative",
+        "It is always numeric",
+        "It contains a hidden letter"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Palindrome detection: Does Aa match here?",
+      "explanation": "Correct: No, comparison is case-sensitive. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy."
+      },
+      "id": "DSA-JavaScript/15/03",
+      "options": [
+        "No, comparison is case-sensitive",
+        "Only if sorted",
+        "Throws an error",
+        "Yes, automatically lowercases"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Palindrome detection: What must be specified before ignoring punctuation?",
+      "explanation": "Correct: Normalization and comparison contract. A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "A palindrome reads identically in both directions under the chosen comparison contract. This version compares code points exactly and is case-sensitive. Use two pointers rather than generating a reverse copy."
+      },
+      "id": "DSA-JavaScript/15/04",
+      "options": [
+        "Matrix dimensions",
+        "HTTP method",
+        "Heap size",
+        "Normalization and comparison contract"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Palindrome detection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — at most half of the code-point pairs. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — at most half of the code-point pairs"
+      },
+      "id": "DSA-JavaScript/15/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n) — at most half of the code-point pairs",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Palindrome detection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — Array.from code-point copy; O(1) pointer workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — Array.from code-point copy; O(1) pointer workspace"
+      },
+      "id": "DSA-JavaScript/15/06",
+      "options": [
+        "O(n) — Array.from code-point copy; O(1) pointer workspace",
+        "O(log n) — only logarithmic stack",
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Palindrome detection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on \"racecar\" returns true. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"racecar\" → true"
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const a = Array.from(s);\n  for (let l = 0, r = a.length - 1; l < r; l++, r--) {\n    emit(\"Compare \" + a[l] + \" with \" + a[r], { array: a, left: l, right: r }, [l, r]);\n    if (a[l] !== a[r]) return false;\n  }\n  return true;\n};\nconst input = \"racecar\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/15/07",
+      "options": [
+        "null",
+        "0",
+        "false",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Palindrome detection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on \"abc\" returns false. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"abc\" → false"
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const a = Array.from(s);\n  for (let l = 0, r = a.length - 1; l < r; l++, r--) {\n    emit(\"Compare \" + a[l] + \" with \" + a[r], { array: a, left: l, right: r }, [l, r]);\n    if (a[l] !== a[r]) return false;\n  }\n  return true;\n};\nconst input = \"abc\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/15/08",
+      "options": [
+        "false",
+        "null",
+        "true",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Palindrome detection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on \"\" returns true. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"\" → true"
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const a = Array.from(s);\n  for (let l = 0, r = a.length - 1; l < r; l++, r--) {\n    emit(\"Compare \" + a[l] + \" with \" + a[r], { array: a, left: l, right: r }, [l, r]);\n    if (a[l] !== a[r]) return false;\n  }\n  return true;\n};\nconst input = \"\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/15/09",
+      "options": [
+        "false",
+        "true",
+        "0",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Palindrome detection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on \"Aa\" returns false. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"Aa\" → false"
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const a = Array.from(s);\n  for (let l = 0, r = a.length - 1; l < r; l++, r--) {\n    emit(\"Compare \" + a[l] + \" with \" + a[r], { array: a, left: l, right: r }, [l, r]);\n    if (a[l] !== a[r]) return false;\n  }\n  return true;\n};\nconst input = \"Aa\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/15/10",
+      "options": [
+        "true",
+        "0",
+        "null",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Palindrome detection: For example 1 with input \"racecar\", at animated step 2 (“Compare r with r”), what is array?",
+      "explanation": "Step 2 records array = [\"r\",\"a\",\"c\",\"e\",\"c\",\"a\",\"r\"]. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [\"r\",\"a\",\"c\",\"e\",\"c\",\"a\",\"r\"]"
+      },
+      "id": "DSA-JavaScript/15/11",
+      "options": [
+        "[]",
+        "[\"r\",\"a\",\"c\",\"e\",\"c\",\"a\"]",
+        "[\"r\",\"a\",\"c\",\"e\",\"c\",\"a\",\"r\"]",
+        "[null,\"a\",\"c\",\"e\",\"c\",\"a\",\"r\"]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Palindrome detection: For example 1 with input \"racecar\", at animated step 2 (“Compare r with r”), what is left?",
+      "explanation": "Step 2 records left = 0. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/15/12",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Palindrome detection: For example 2 with input \"abc\", at animated step 2 (“Compare a with c”), what is right?",
+      "explanation": "Step 2 records right = 2. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/15/13",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Palindrome detection: For example 4 with input \"Aa\", at animated step 2 (“Compare A with a”), what is right?",
+      "explanation": "Step 2 records right = 1. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/15/14",
+      "options": [
+        "0",
+        "1",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Palindrome detection: For example 4 with input \"Aa\", at animated step 2 (“Compare A with a”), what is left?",
+      "explanation": "Step 2 records left = 0. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/15/15",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Palindrome detection: For example 2 with input \"abc\", at animated step 2 (“Compare a with c”), what is array?",
+      "explanation": "Step 2 records array = [\"a\",\"b\",\"c\"]. All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [\"a\",\"b\",\"c\"]"
+      },
+      "id": "DSA-JavaScript/15/16",
+      "options": [
+        "[\"c\",\"b\",\"a\"]",
+        "[\"a\",\"b\"]",
+        "[\"a\",\"b\",\"c\"]",
+        "[null,\"b\",\"c\"]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Palindrome detection: Evaluate both proposed answers.\nA. When can the algorithm return false? Proposed: First unequal mirrored pair\nB. Why is empty string a palindrome under this contract? Proposed: No mirrored pair violates equality\nWhich proposed answers are correct?",
+      "explanation": "A: First unequal mirrored pair. B: No mirrored pair violates equality. Decide whether case, punctuation and normalization should be ignored before applying the algorithm.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome."
+      },
+      "id": "DSA-JavaScript/15/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Palindrome detection: Evaluate both proposed answers.\nA. Why is empty string a palindrome under this contract? Proposed: It contains a hidden letter\nB. Does Aa match here? Proposed: No, comparison is case-sensitive\nWhich proposed answers are correct?",
+      "explanation": "A: No mirrored pair violates equality. B: No, comparison is case-sensitive. Decide whether case, punctuation and normalization should be ignored before applying the algorithm.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome."
+      },
+      "id": "DSA-JavaScript/15/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Palindrome detection: Evaluate both proposed answers.\nA. Does Aa match here? Proposed: No, comparison is case-sensitive\nB. What must be specified before ignoring punctuation? Proposed: Matrix dimensions\nWhich proposed answers are correct?",
+      "explanation": "A: No, comparison is case-sensitive. B: Normalization and comparison contract. Decide whether case, punctuation and normalization should be ignored before applying the algorithm.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome."
+      },
+      "id": "DSA-JavaScript/15/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Palindrome detection: Evaluate both proposed answers.\nA. What must be specified before ignoring punctuation? Proposed: HTTP method\nB. When can the algorithm return false? Proposed: Before reading input always\nWhich proposed answers are correct?",
+      "explanation": "A: Normalization and comparison contract. B: First unequal mirrored pair. Decide whether case, punctuation and normalization should be ignored before applying the algorithm.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/15-palindrome.html",
+        "section": "Concept and worked example",
+        "evidence": "All pairs outside the current pointers have matched; any mismatch proves the string is not a palindrome."
+      },
+      "id": "DSA-JavaScript/15/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

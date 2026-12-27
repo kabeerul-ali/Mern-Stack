@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/113",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 113,
+  "title": "Grid path counting",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/113-grid-dp.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/113-grid-dp.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Grid path counting: Which states determine current open cell?",
+      "explanation": "Correct: Top and left. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero."
+      },
+      "id": "DSA-JavaScript/113/01",
+      "options": [
+        "Top and left",
+        "Bottom and right future states",
+        "All cells randomly",
+        "Only diagonal"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Grid path counting: What is obstacle state?",
+      "explanation": "Correct: 0. Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero."
+      },
+      "id": "DSA-JavaScript/113/02",
+      "options": [
+        "Infinity",
+        "A negative count",
+        "1 always",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Grid path counting: Why add both counts?",
+      "explanation": "Correct: Last moves are disjoint. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero."
+      },
+      "id": "DSA-JavaScript/113/03",
+      "options": [
+        "All paths same",
+        "Sort first",
+        "Last moves are disjoint",
+        "They always overlap"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Grid path counting: What if start blocked?",
+      "explanation": "Correct: Zero paths. Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Count right/down paths from top-left to bottom-right through open grid cells. dp[r][c] combines top and left states; obstacles force zero."
+      },
+      "id": "DSA-JavaScript/113/04",
+      "options": [
+        "One empty valid route always",
+        "Zero paths",
+        "Ignore obstacle",
+        "Throw always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Grid path counting: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(R×C). Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "O(R×C)"
+      },
+      "id": "DSA-JavaScript/113/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(R×C)",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Grid path counting: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(R×C) table; one row possible. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "O(R×C) table; one row possible"
+      },
+      "id": "DSA-JavaScript/113/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(R×C) table; one row possible",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Grid path counting: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[0,0,0],[0,1,0],[0,0,0]] returns 2. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[0,0,0],[0,1,0],[0,0,0]] → 2"
+      },
+      "code": "const solve = (grid, e = () => {\n}) => {\n  const R = grid.length, C = grid[0]?.length ?? 0;\n  if (!R || !C) return 0;\n  const d = Array.from({ length: R }, () => Array(C).fill(0));\n  for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) {\n    if (!grid[i][j]) d[i][j] = i === 0 && j === 0 ? 1 : (i ? d[i - 1][j] : 0) + (j ? d[i][j - 1] : 0);\n    e(\"Count paths into cell\", { matrix: d, row: i, column: j });\n  }\n  return d[R - 1][C - 1];\n};\nconst input = [[0,0,0],[0,1,0],[0,0,0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/113/07",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Grid path counting: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[0]] returns 1. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[0]] → 1"
+      },
+      "code": "const solve = (grid, e = () => {\n}) => {\n  const R = grid.length, C = grid[0]?.length ?? 0;\n  if (!R || !C) return 0;\n  const d = Array.from({ length: R }, () => Array(C).fill(0));\n  for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) {\n    if (!grid[i][j]) d[i][j] = i === 0 && j === 0 ? 1 : (i ? d[i - 1][j] : 0) + (j ? d[i][j - 1] : 0);\n    e(\"Count paths into cell\", { matrix: d, row: i, column: j });\n  }\n  return d[R - 1][C - 1];\n};\nconst input = [[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/113/08",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Grid path counting: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[1]] returns 0. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1]] → 0"
+      },
+      "code": "const solve = (grid, e = () => {\n}) => {\n  const R = grid.length, C = grid[0]?.length ?? 0;\n  if (!R || !C) return 0;\n  const d = Array.from({ length: R }, () => Array(C).fill(0));\n  for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) {\n    if (!grid[i][j]) d[i][j] = i === 0 && j === 0 ? 1 : (i ? d[i - 1][j] : 0) + (j ? d[i][j - 1] : 0);\n    e(\"Count paths into cell\", { matrix: d, row: i, column: j });\n  }\n  return d[R - 1][C - 1];\n};\nconst input = [[1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/113/09",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Grid path counting: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [] returns 0. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (grid, e = () => {\n}) => {\n  const R = grid.length, C = grid[0]?.length ?? 0;\n  if (!R || !C) return 0;\n  const d = Array.from({ length: R }, () => Array(C).fill(0));\n  for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) {\n    if (!grid[i][j]) d[i][j] = i === 0 && j === 0 ? 1 : (i ? d[i - 1][j] : 0) + (j ? d[i][j - 1] : 0);\n    e(\"Count paths into cell\", { matrix: d, row: i, column: j });\n  }\n  return d[R - 1][C - 1];\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/113/10",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Grid path counting: For example 1 with input [[0,0,0],[0,1,0],[0,0,0]], at animated step 2 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[1,0,0],[0,0,0],[0,0,0]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,0,0],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/113/11",
+      "options": [
+        "[[1,1,1],[1,0,0],[0,0,0]]",
+        "[[1,1,1],[0,0,0],[0,0,0]]",
+        "[[1,0,0],[0,0,0],[0,0,0]]",
+        "[[1,1,0],[0,0,0],[0,0,0]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Grid path counting: For example 1 with input [[0,0,0],[0,1,0],[0,0,0]], at animated step 3 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[1,1,0],[0,0,0],[0,0,0]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,1,0],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/113/12",
+      "options": [
+        "[[1,1,0],[0,0,0],[0,0,0]]",
+        "[[1,1,1],[0,0,0],[0,0,0]]",
+        "[[1,1,1],[1,0,0],[0,0,0]]",
+        "[[1,0,0],[0,0,0],[0,0,0]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Grid path counting: For example 2 with input [[0]], at animated step 2 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[1]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1]]"
+      },
+      "id": "DSA-JavaScript/113/13",
+      "options": [
+        "[[1]]",
+        "[]",
+        "[null]",
+        "[[1],null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Grid path counting: For example 3 with input [[1]], at animated step 2 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0]]"
+      },
+      "id": "DSA-JavaScript/113/14",
+      "options": [
+        "[]",
+        "[[0],null]",
+        "[null]",
+        "[[0]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Grid path counting: For example 1 with input [[0,0,0],[0,1,0],[0,0,0]], at animated step 4 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 4 records matrix = [[1,1,1],[0,0,0],[0,0,0]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,1,1],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/113/15",
+      "options": [
+        "[[1,1,1],[1,0,0],[0,0,0]]",
+        "[[1,0,0],[0,0,0],[0,0,0]]",
+        "[[1,1,1],[0,0,0],[0,0,0]]",
+        "[[1,1,0],[0,0,0],[0,0,0]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Grid path counting: For example 1 with input [[0,0,0],[0,1,0],[0,0,0]], at animated step 5 (“Count paths into cell”), what is matrix?",
+      "explanation": "Step 5 records matrix = [[1,1,1],[1,0,0],[0,0,0]]. Each path into a cell has a unique last move, from above or left.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,1,1],[1,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/113/16",
+      "options": [
+        "[[1,1,1],[1,0,0],[0,0,0]]",
+        "[[1,1,1],[0,0,0],[0,0,0]]",
+        "[[1,0,0],[0,0,0],[0,0,0]]",
+        "[[1,1,0],[0,0,0],[0,0,0]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Grid path counting: Evaluate both proposed answers.\nA. Which states determine current open cell? Proposed: Top and left\nB. What is obstacle state? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: Top and left. B: 0. Initialize start only if open; blocked finish returns zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Each path into a cell has a unique last move, from above or left."
+      },
+      "id": "DSA-JavaScript/113/17",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Grid path counting: Evaluate both proposed answers.\nA. What is obstacle state? Proposed: 1 always\nB. Why add both counts? Proposed: Last moves are disjoint\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: Last moves are disjoint. Initialize start only if open; blocked finish returns zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Each path into a cell has a unique last move, from above or left."
+      },
+      "id": "DSA-JavaScript/113/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Grid path counting: Evaluate both proposed answers.\nA. Why add both counts? Proposed: Last moves are disjoint\nB. What if start blocked? Proposed: Throw always\nWhich proposed answers are correct?",
+      "explanation": "A: Last moves are disjoint. B: Zero paths. Initialize start only if open; blocked finish returns zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Each path into a cell has a unique last move, from above or left."
+      },
+      "id": "DSA-JavaScript/113/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Grid path counting: Evaluate both proposed answers.\nA. What if start blocked? Proposed: One empty valid route always\nB. Which states determine current open cell? Proposed: All cells randomly\nWhich proposed answers are correct?",
+      "explanation": "A: Zero paths. B: Top and left. Initialize start only if open; blocked finish returns zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/113-grid-dp.html",
+        "section": "Concept and worked example",
+        "evidence": "Each path into a cell has a unique last move, from above or left."
+      },
+      "id": "DSA-JavaScript/113/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

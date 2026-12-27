@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/101",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 101,
+  "title": "Fractional knapsack",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/101-fractional-knapsack.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/101-fractional-knapsack.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Fractional knapsack: Which ratio determines order?",
+      "explanation": "Correct: Value per weight. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight."
+      },
+      "id": "DSA-JavaScript/101/01",
+      "options": [
+        "Total weight only",
+        "Value per weight",
+        "Weight per index",
+        "Lowest absolute value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fractional knapsack: Can items be divided?",
+      "explanation": "Correct: Yes. Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight."
+      },
+      "id": "DSA-JavaScript/101/02",
+      "options": [
+        "Only integer halves always",
+        "No",
+        "Only if equal values",
+        "Yes"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fractional knapsack: Why not apply directly to 0/1 variant?",
+      "explanation": "Correct: Indivisible choices break exchange argument. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight."
+      },
+      "id": "DSA-JavaScript/101/03",
+      "options": [
+        "0/1 has no capacity",
+        "0/1 sorts by name",
+        "Fractional never works",
+        "Indivisible choices break exchange argument"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fractional knapsack: When stop?",
+      "explanation": "Correct: Capacity exhausted or no items remain. Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Items have positive weights and nonnegative values; fractions are allowed. Sort by value/weight ratio and fill remaining capacity greedily. Proof exchanges lower ratio weight for higher ratio weight."
+      },
+      "id": "DSA-JavaScript/101/04",
+      "options": [
+        "After lowest ratio",
+        "When item value equals zero always",
+        "After one item always",
+        "Capacity exhausted or no items remain"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fractional knapsack: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) comparison sorting plus scan. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) comparison sorting plus scan"
+      },
+      "id": "DSA-JavaScript/101/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n log n) comparison sorting plus scan",
+        "O(1) — independent of input length",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fractional knapsack: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) copied sorted array. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) copied sorted array"
+      },
+      "id": "DSA-JavaScript/101/06",
+      "options": [
+        "O(n) copied sorted array",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fractional knapsack: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50} returns 240. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50} → 240"
+      },
+      "code": "const solve = ({ items, capacity }, e = () => {\n}) => {\n  const arr = [...items].sort((a, b) => b[0] / b[1] - a[0] / a[1]);\n  let value = 0, remaining = capacity;\n  for (const [v, w] of arr) {\n    if (remaining <= 0) break;\n    const take = Math.min(remaining, w);\n    value += v * take / w;\n    remaining -= take;\n    e(\"Take best ratio fraction\", { item: [v, w], take, remaining, value });\n  }\n  return value;\n};\nconst input = {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/101/07",
+      "options": [
+        "240",
+        "0",
+        "5",
+        "14"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fractional knapsack: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"items\":[],\"capacity\":3} returns 0. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[],\"capacity\":3} → 0"
+      },
+      "code": "const solve = ({ items, capacity }, e = () => {\n}) => {\n  const arr = [...items].sort((a, b) => b[0] / b[1] - a[0] / a[1]);\n  let value = 0, remaining = capacity;\n  for (const [v, w] of arr) {\n    if (remaining <= 0) break;\n    const take = Math.min(remaining, w);\n    value += v * take / w;\n    remaining -= take;\n    e(\"Take best ratio fraction\", { item: [v, w], take, remaining, value });\n  }\n  return value;\n};\nconst input = {\"items\":[],\"capacity\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/101/08",
+      "options": [
+        "14",
+        "240",
+        "5",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fractional knapsack: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"items\":[[10,2]],\"capacity\":1} returns 5. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[10,2]],\"capacity\":1} → 5"
+      },
+      "code": "const solve = ({ items, capacity }, e = () => {\n}) => {\n  const arr = [...items].sort((a, b) => b[0] / b[1] - a[0] / a[1]);\n  let value = 0, remaining = capacity;\n  for (const [v, w] of arr) {\n    if (remaining <= 0) break;\n    const take = Math.min(remaining, w);\n    value += v * take / w;\n    remaining -= take;\n    e(\"Take best ratio fraction\", { item: [v, w], take, remaining, value });\n  }\n  return value;\n};\nconst input = {\"items\":[[10,2]],\"capacity\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/101/09",
+      "options": [
+        "240",
+        "0",
+        "14",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fractional knapsack: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"items\":[[10,2],[4,2]],\"capacity\":4} returns 14. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[10,2],[4,2]],\"capacity\":4} → 14"
+      },
+      "code": "const solve = ({ items, capacity }, e = () => {\n}) => {\n  const arr = [...items].sort((a, b) => b[0] / b[1] - a[0] / a[1]);\n  let value = 0, remaining = capacity;\n  for (const [v, w] of arr) {\n    if (remaining <= 0) break;\n    const take = Math.min(remaining, w);\n    value += v * take / w;\n    remaining -= take;\n    e(\"Take best ratio fraction\", { item: [v, w], take, remaining, value });\n  }\n  return value;\n};\nconst input = {\"items\":[[10,2],[4,2]],\"capacity\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/101/10",
+      "options": [
+        "240",
+        "5",
+        "14",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fractional knapsack: For example 1 with input {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50}, at animated step 2 (“Take best ratio fraction”), what is remaining?",
+      "explanation": "Step 2 records remaining = 40. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 40"
+      },
+      "id": "DSA-JavaScript/101/11",
+      "options": [
+        "20",
+        "0",
+        "40",
+        "41"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fractional knapsack: For example 1 with input {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50}, at animated step 2 (“Take best ratio fraction”), what is value?",
+      "explanation": "Step 2 records value = 60. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 60"
+      },
+      "id": "DSA-JavaScript/101/12",
+      "options": [
+        "160",
+        "240",
+        "60",
+        "61"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fractional knapsack: For example 3 with input {\"items\":[[10,2]],\"capacity\":1}, at animated step 2 (“Take best ratio fraction”), what is value?",
+      "explanation": "Step 2 records value = 5. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 5"
+      },
+      "id": "DSA-JavaScript/101/13",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "6"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fractional knapsack: For example 4 with input {\"items\":[[10,2],[4,2]],\"capacity\":4}, at animated step 2 (“Take best ratio fraction”), what is remaining?",
+      "explanation": "Step 2 records remaining = 2. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 2"
+      },
+      "id": "DSA-JavaScript/101/14",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fractional knapsack: For example 4 with input {\"items\":[[10,2],[4,2]],\"capacity\":4}, at animated step 3 (“Take best ratio fraction”), what is remaining?",
+      "explanation": "Step 3 records remaining = 0. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 0"
+      },
+      "id": "DSA-JavaScript/101/15",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fractional knapsack: For example 1 with input {\"items\":[[60,10],[100,20],[120,30]],\"capacity\":50}, at animated step 3 (“Take best ratio fraction”), what is value?",
+      "explanation": "Step 3 records value = 160. Every allocated unit of capacity gets highest available remaining ratio.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 160"
+      },
+      "id": "DSA-JavaScript/101/16",
+      "options": [
+        "160",
+        "161",
+        "240",
+        "60"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fractional knapsack: Evaluate both proposed answers.\nA. Which ratio determines order? Proposed: Value per weight\nB. Can items be divided? Proposed: Yes\nWhich proposed answers are correct?",
+      "explanation": "A: Value per weight. B: Yes. Ratio greedy is not generally optimal for 0/1 knapsack where items cannot be divided.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every allocated unit of capacity gets highest available remaining ratio."
+      },
+      "id": "DSA-JavaScript/101/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fractional knapsack: Evaluate both proposed answers.\nA. Can items be divided? Proposed: No\nB. Why not apply directly to 0/1 variant? Proposed: Indivisible choices break exchange argument\nWhich proposed answers are correct?",
+      "explanation": "A: Yes. B: Indivisible choices break exchange argument. Ratio greedy is not generally optimal for 0/1 knapsack where items cannot be divided.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every allocated unit of capacity gets highest available remaining ratio."
+      },
+      "id": "DSA-JavaScript/101/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fractional knapsack: Evaluate both proposed answers.\nA. Why not apply directly to 0/1 variant? Proposed: Indivisible choices break exchange argument\nB. When stop? Proposed: After lowest ratio\nWhich proposed answers are correct?",
+      "explanation": "A: Indivisible choices break exchange argument. B: Capacity exhausted or no items remain. Ratio greedy is not generally optimal for 0/1 knapsack where items cannot be divided.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every allocated unit of capacity gets highest available remaining ratio."
+      },
+      "id": "DSA-JavaScript/101/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fractional knapsack: Evaluate both proposed answers.\nA. When stop? Proposed: After one item always\nB. Which ratio determines order? Proposed: Total weight only\nWhich proposed answers are correct?",
+      "explanation": "A: Capacity exhausted or no items remain. B: Value per weight. Ratio greedy is not generally optimal for 0/1 knapsack where items cannot be divided.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/101-fractional-knapsack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every allocated unit of capacity gets highest available remaining ratio."
+      },
+      "id": "DSA-JavaScript/101/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

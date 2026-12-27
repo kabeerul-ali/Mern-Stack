@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/67",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 67,
+  "title": "Binary search tree insertion and search",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/67-bst-search.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/67-bst-search.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Binary search tree insertion and search: Which subtree contains keys smaller than node?",
+      "explanation": "Correct: Left. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target."
+      },
+      "id": "DSA-JavaScript/67/01",
+      "options": [
+        "Right",
+        "Left",
+        "Neither",
+        "Both always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Which input order can skew plain BST?",
+      "explanation": "Correct: Already sorted keys. BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target."
+      },
+      "id": "DSA-JavaScript/67/02",
+      "options": [
+        "Only random balanced sequences",
+        "No keys",
+        "Already sorted keys",
+        "Perfect median-first order"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search tree insertion and search: What determines search time?",
+      "explanation": "Correct: Height h. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target."
+      },
+      "id": "DSA-JavaScript/67/03",
+      "options": [
+        "Height h",
+        "Array width",
+        "Number of HTML elements",
+        "Total key sum"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search tree insertion and search: How are duplicates handled here?",
+      "explanation": "Correct: Ignored. BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "BST stores keys smaller on left and larger on right. This version ignores duplicates. Build from insertion order, then follow comparisons to find target."
+      },
+      "id": "DSA-JavaScript/67/04",
+      "options": [
+        "Rejected with throw",
+        "Counted in node",
+        "Always placed right",
+        "Ignored"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(h) search; build O(nh), worst O(n²) on skewed insertion. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) search; build O(nh), worst O(n²) on skewed insertion"
+      },
+      "id": "DSA-JavaScript/67/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(h) search; build O(nh), worst O(n²) on skewed insertion"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) tree and O(1) iterative search workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) tree and O(1) iterative search workspace"
+      },
+      "id": "DSA-JavaScript/67/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(V+E) — adjacency graph storage",
+        "O(n) tree and O(1) iterative search workspace",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search tree insertion and search: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[8,3,10,1,6,14],\"target\":6} returns true. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[8,3,10,1,6,14],\"target\":6} → true"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  let root = null;\n  for (const v of a) {\n    const node = { v, left: null, right: null };\n    if (!root) {\n      root = node;\n      continue;\n    }\n    let p2 = root;\n    while (true) {\n      if (v === p2.v) break;\n      const k = v < p2.v ? \"left\" : \"right\";\n      if (!p2[k]) {\n        p2[k] = node;\n        break;\n      }\n      p2 = p2[k];\n    }\n  }\n  let p = root;\n  while (p) {\n    e(\"Compare BST node\", { keys: a, node: p.v, target });\n    if (p.v === target) return true;\n    p = target < p.v ? p.left : p.right;\n  }\n  return false;\n};\nconst input = {\"a\":[8,3,10,1,6,14],\"target\":6};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/67/07",
+      "options": [
+        "false",
+        "null",
+        "true",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search tree insertion and search: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":1} returns false. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":1} → false"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  let root = null;\n  for (const v of a) {\n    const node = { v, left: null, right: null };\n    if (!root) {\n      root = node;\n      continue;\n    }\n    let p2 = root;\n    while (true) {\n      if (v === p2.v) break;\n      const k = v < p2.v ? \"left\" : \"right\";\n      if (!p2[k]) {\n        p2[k] = node;\n        break;\n      }\n      p2 = p2[k];\n    }\n  }\n  let p = root;\n  while (p) {\n    e(\"Compare BST node\", { keys: a, node: p.v, target });\n    if (p.v === target) return true;\n    p = target < p.v ? p.left : p.right;\n  }\n  return false;\n};\nconst input = {\"a\":[],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/67/08",
+      "options": [
+        "true",
+        "null",
+        "0",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search tree insertion and search: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"target\":4} returns false. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"target\":4} → false"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  let root = null;\n  for (const v of a) {\n    const node = { v, left: null, right: null };\n    if (!root) {\n      root = node;\n      continue;\n    }\n    let p2 = root;\n    while (true) {\n      if (v === p2.v) break;\n      const k = v < p2.v ? \"left\" : \"right\";\n      if (!p2[k]) {\n        p2[k] = node;\n        break;\n      }\n      p2 = p2[k];\n    }\n  }\n  let p = root;\n  while (p) {\n    e(\"Compare BST node\", { keys: a, node: p.v, target });\n    if (p.v === target) return true;\n    p = target < p.v ? p.left : p.right;\n  }\n  return false;\n};\nconst input = {\"a\":[1,2,3],\"target\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/67/09",
+      "options": [
+        "true",
+        "false",
+        "0",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search tree insertion and search: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[5,5],\"target\":5} returns true. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[5,5],\"target\":5} → true"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  let root = null;\n  for (const v of a) {\n    const node = { v, left: null, right: null };\n    if (!root) {\n      root = node;\n      continue;\n    }\n    let p2 = root;\n    while (true) {\n      if (v === p2.v) break;\n      const k = v < p2.v ? \"left\" : \"right\";\n      if (!p2[k]) {\n        p2[k] = node;\n        break;\n      }\n      p2 = p2[k];\n    }\n  }\n  let p = root;\n  while (p) {\n    e(\"Compare BST node\", { keys: a, node: p.v, target });\n    if (p.v === target) return true;\n    p = target < p.v ? p.left : p.right;\n  }\n  return false;\n};\nconst input = {\"a\":[5,5],\"target\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/67/10",
+      "options": [
+        "false",
+        "null",
+        "0",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search tree insertion and search: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"a\":[8,3,10,1,6,14],\"target\":6})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/67/11",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search tree insertion and search: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"a\":[],\"target\":1})?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/67/12",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search tree insertion and search: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"a\":[1,2,3],\"target\":4})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/67/13",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search tree insertion and search: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ({\"a\":[5,5],\"target\":5})?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/67/14",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Immediately after the first recorded step after initialization in example 1 (“Compare BST node”), what is keys?",
+      "explanation": "The actual frame records keys = [8,3,10,1,6,14]. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [8,3,10,1,6,14]"
+      },
+      "id": "DSA-JavaScript/67/15",
+      "options": [
+        "[8,3,10,1,6,14]",
+        "[9,3,10,1,6,14]",
+        "[14,6,1,10,3,8]",
+        "[8,3,10,1,6]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = false. At each search node target can lie in only one subtree under global BST ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: false"
+      },
+      "id": "DSA-JavaScript/67/16",
+      "options": [
+        "null",
+        "true",
+        "false",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Evaluate both proposed answers.\nA. Which subtree contains keys smaller than node? Proposed: Left\nB. Which input order can skew plain BST? Proposed: Already sorted keys\nWhich proposed answers are correct?",
+      "explanation": "A: Left. B: Already sorted keys. Balanced trees give logarithmic height; plain BST does not guarantee balance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "At each search node target can lie in only one subtree under global BST ordering."
+      },
+      "id": "DSA-JavaScript/67/17",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Evaluate both proposed answers.\nA. Which input order can skew plain BST? Proposed: Perfect median-first order\nB. What determines search time? Proposed: Height h\nWhich proposed answers are correct?",
+      "explanation": "A: Already sorted keys. B: Height h. Balanced trees give logarithmic height; plain BST does not guarantee balance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "At each search node target can lie in only one subtree under global BST ordering."
+      },
+      "id": "DSA-JavaScript/67/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Evaluate both proposed answers.\nA. What determines search time? Proposed: Height h\nB. How are duplicates handled here? Proposed: Counted in node\nWhich proposed answers are correct?",
+      "explanation": "A: Height h. B: Ignored. Balanced trees give logarithmic height; plain BST does not guarantee balance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "At each search node target can lie in only one subtree under global BST ordering."
+      },
+      "id": "DSA-JavaScript/67/19",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search tree insertion and search: Evaluate both proposed answers.\nA. How are duplicates handled here? Proposed: Always placed right\nB. Which subtree contains keys smaller than node? Proposed: Both always\nWhich proposed answers are correct?",
+      "explanation": "A: Ignored. B: Left. Balanced trees give logarithmic height; plain BST does not guarantee balance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/67-bst-search.html",
+        "section": "Concept and worked example",
+        "evidence": "At each search node target can lie in only one subtree under global BST ordering."
+      },
+      "id": "DSA-JavaScript/67/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

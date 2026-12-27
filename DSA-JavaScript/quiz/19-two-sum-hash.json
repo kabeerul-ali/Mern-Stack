@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/19",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 19,
+  "title": "Two sum using a hash map",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/19-two-sum-hash.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/19-two-sum-hash.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Two sum using a hash map: What complement is looked up?",
+      "explanation": "Correct: target-current. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup."
+      },
+      "id": "DSA-JavaScript/19/01",
+      "options": [
+        "target-current",
+        "current squared",
+        "current-target",
+        "target+current"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two sum using a hash map: Why check before insert?",
+      "explanation": "Correct: Avoid using current index twice. For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup."
+      },
+      "id": "DSA-JavaScript/19/02",
+      "options": [
+        "Make Map empty",
+        "Skip repeated values always",
+        "Avoid using current index twice",
+        "Ensure sorted array"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two sum using a hash map: Does input need sorting?",
+      "explanation": "Correct: No. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup."
+      },
+      "id": "DSA-JavaScript/19/03",
+      "options": [
+        "No",
+        "Yes ascending",
+        "Yes descending",
+        "Only negative numbers"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two sum using a hash map: What does Map store?",
+      "explanation": "Correct: Value to earlier index. For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "For an unsorted array, scan and look for complement target-current among prior values. Return the first found pair of distinct positions; store current index only after lookup."
+      },
+      "id": "DSA-JavaScript/19/04",
+      "options": [
+        "Only target",
+        "Value to earlier index",
+        "Index to sorted rank always",
+        "All pair sums"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two sum using a hash map: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) expected with typical Map access. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) expected with typical Map access"
+      },
+      "id": "DSA-JavaScript/19/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(n) expected with typical Map access"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two sum using a hash map: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — value to index map. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — value to index map"
+      },
+      "id": "DSA-JavaScript/19/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — value to index map"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two sum using a hash map: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,7,11,15],\"target\":9} returns [0,1]. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,7,11,15],\"target\":9} → [0,1]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (let i = 0; i < a.length; i++) {\n    const need = target - a[i];\n    e(\"Look up complement\", { array: a, index: i, need, seen: [...m] }, [i]);\n    if (m.has(need)) return [m.get(need), i];\n    m.set(a[i], i);\n  }\n  return [];\n};\nconst input = {\"a\":[2,7,11,15],\"target\":9};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/19/07",
+      "options": [
+        "[1,0]",
+        "[]",
+        "[0]",
+        "[0,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two sum using a hash map: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[3,3],\"target\":6} returns [0,1]. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[3,3],\"target\":6} → [0,1]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (let i = 0; i < a.length; i++) {\n    const need = target - a[i];\n    e(\"Look up complement\", { array: a, index: i, need, seen: [...m] }, [i]);\n    if (m.has(need)) return [m.get(need), i];\n    m.set(a[i], i);\n  }\n  return [];\n};\nconst input = {\"a\":[3,3],\"target\":6};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/19/08",
+      "options": [
+        "[1,0]",
+        "[0,1]",
+        "[]",
+        "[0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two sum using a hash map: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1],\"target\":2} returns []. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1],\"target\":2} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (let i = 0; i < a.length; i++) {\n    const need = target - a[i];\n    e(\"Look up complement\", { array: a, index: i, need, seen: [...m] }, [i]);\n    if (m.has(need)) return [m.get(need), i];\n    m.set(a[i], i);\n  }\n  return [];\n};\nconst input = {\"a\":[1],\"target\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/19/09",
+      "options": [
+        "[0,1]",
+        "[0]",
+        "[]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two sum using a hash map: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":0} returns []. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":0} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (let i = 0; i < a.length; i++) {\n    const need = target - a[i];\n    e(\"Look up complement\", { array: a, index: i, need, seen: [...m] }, [i]);\n    if (m.has(need)) return [m.get(need), i];\n    m.set(a[i], i);\n  }\n  return [];\n};\nconst input = {\"a\":[],\"target\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/19/10",
+      "options": [
+        "[null]",
+        "[]",
+        "[0]",
+        "[0,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 1 with input {\"a\":[2,7,11,15],\"target\":9}, at animated step 2 (“Look up complement”), what is array?",
+      "explanation": "Step 2 records array = [2,7,11,15]. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,7,11,15]"
+      },
+      "id": "DSA-JavaScript/19/11",
+      "options": [
+        "[2,7,11]",
+        "[15,11,7,2]",
+        "[3,7,11,15]",
+        "[2,7,11,15]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 1 with input {\"a\":[2,7,11,15],\"target\":9}, at animated step 2 (“Look up complement”), what is index?",
+      "explanation": "Step 2 records index = 0. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/19/12",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 2 with input {\"a\":[3,3],\"target\":6}, at animated step 2 (“Look up complement”), what is index?",
+      "explanation": "Step 2 records index = 0. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/19/13",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 3 with input {\"a\":[1],\"target\":2}, at animated step 2 (“Look up complement”), what is array?",
+      "explanation": "Step 2 records array = [1]. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1]"
+      },
+      "id": "DSA-JavaScript/19/14",
+      "options": [
+        "[1]",
+        "[1,null]",
+        "[2]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 3 with input {\"a\":[1],\"target\":2}, at animated step 2 (“Look up complement”), what is index?",
+      "explanation": "Step 2 records index = 0. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/19/15",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two sum using a hash map: For example 2 with input {\"a\":[3,3],\"target\":6}, at animated step 2 (“Look up complement”), what is array?",
+      "explanation": "Step 2 records array = [3,3]. Map contains previously visited values and their latest index; any detected complement is a distinct earlier position.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,3]"
+      },
+      "id": "DSA-JavaScript/19/16",
+      "options": [
+        "[3]",
+        "[3,3]",
+        "[4,3]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two sum using a hash map: Evaluate both proposed answers.\nA. What complement is looked up? Proposed: target-current\nB. Why check before insert? Proposed: Avoid using current index twice\nWhich proposed answers are correct?",
+      "explanation": "A: target-current. B: Avoid using current index twice. Do not insert before lookup or reuse same index; return [] if absent.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Map contains previously visited values and their latest index; any detected complement is a distinct earlier position."
+      },
+      "id": "DSA-JavaScript/19/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two sum using a hash map: Evaluate both proposed answers.\nA. Why check before insert? Proposed: Ensure sorted array\nB. Does input need sorting? Proposed: No\nWhich proposed answers are correct?",
+      "explanation": "A: Avoid using current index twice. B: No. Do not insert before lookup or reuse same index; return [] if absent.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Map contains previously visited values and their latest index; any detected complement is a distinct earlier position."
+      },
+      "id": "DSA-JavaScript/19/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two sum using a hash map: Evaluate both proposed answers.\nA. Does input need sorting? Proposed: No\nB. What does Map store? Proposed: All pair sums\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Value to earlier index. Do not insert before lookup or reuse same index; return [] if absent.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Map contains previously visited values and their latest index; any detected complement is a distinct earlier position."
+      },
+      "id": "DSA-JavaScript/19/19",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two sum using a hash map: Evaluate both proposed answers.\nA. What does Map store? Proposed: Index to sorted rank always\nB. What complement is looked up? Proposed: target+current\nWhich proposed answers are correct?",
+      "explanation": "A: Value to earlier index. B: target-current. Do not insert before lookup or reuse same index; return [] if absent.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/19-two-sum-hash.html",
+        "section": "Concept and worked example",
+        "evidence": "Map contains previously visited values and their latest index; any detected complement is a distinct earlier position."
+      },
+      "id": "DSA-JavaScript/19/20",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

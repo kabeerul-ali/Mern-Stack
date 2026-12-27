@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/61",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 61,
+  "title": "Min stack: constant-time minimum",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/61-min-stack.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/61-min-stack.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Min stack: constant-time minimum: How restore previous minimum on pop?",
+      "explanation": "Correct: Store min with each entry. Top entry min equals minimum of all live values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima."
+      },
+      "id": "DSA-JavaScript/61/01",
+      "options": [
+        "Set min to Infinity every pop",
+        "Store min with each entry",
+        "Ignore old minimum",
+        "Recompute all values always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What is minimum operation time?",
+      "explanation": "Correct: O(1). Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima."
+      },
+      "id": "DSA-JavaScript/61/02",
+      "options": [
+        "O(n²)",
+        "O(log n) here",
+        "O(n) here",
+        "O(1)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What about duplicate minima?",
+      "explanation": "Correct: Each entry carries its own min. Top entry min equals minimum of all live values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima."
+      },
+      "id": "DSA-JavaScript/61/03",
+      "options": [
+        "Minimum becomes invalid",
+        "Never push same value",
+        "Each entry carries its own min",
+        "Drop duplicates always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What is empty minimum here?",
+      "explanation": "Correct: null. Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Store each stack entry together with minimum at or below that entry. Push derives new min from old top; pop removes associated min. Supports repeated minima."
+      },
+      "id": "DSA-JavaScript/61/04",
+      "options": [
+        "null",
+        "Infinity as returned answer",
+        "First input",
+        "0 always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(1) each command; O(m) for m commands. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) each command; O(m) for m commands"
+      },
+      "id": "DSA-JavaScript/61/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) each command; O(m) for m commands",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(m) stack and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(m) stack and output"
+      },
+      "id": "DSA-JavaScript/61/06",
+      "options": [
+        "O(m) stack and output",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]] returns [1,1,3]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]] → [1,1,3]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const s = [], out = [];\n  for (const [op, v] of ops) {\n    if (op === \"push\") s.push({ v, min: Math.min(v, s.at(-1)?.min ?? Infinity) });\n    else if (op === \"pop\") out.push(s.pop()?.v ?? null);\n    else out.push(s.at(-1)?.min ?? null);\n    e(op, { stack: s.map((x) => x.v), mins: s.map((x) => x.min), output: out });\n  }\n  return out;\n};\nconst input = [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/61/07",
+      "options": [
+        "[2,2]",
+        "[]",
+        "[1,1,3]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[\"min\"]] returns [null]. Top entry min equals minimum of all live values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"min\"]] → [null]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const s = [], out = [];\n  for (const [op, v] of ops) {\n    if (op === \"push\") s.push({ v, min: Math.min(v, s.at(-1)?.min ?? Infinity) });\n    else if (op === \"pop\") out.push(s.pop()?.v ?? null);\n    else out.push(s.at(-1)?.min ?? null);\n    e(op, { stack: s.map((x) => x.v), mins: s.map((x) => x.min), output: out });\n  }\n  return out;\n};\nconst input = [[\"min\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/61/08",
+      "options": [
+        "[2,2]",
+        "[1,1,3]",
+        "[]",
+        "[null]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[\"push\",2],[\"push\",2],[\"pop\"],[\"min\"]] returns [2,2]. Top entry min equals minimum of all live values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"push\",2],[\"push\",2],[\"pop\"],[\"min\"]] → [2,2]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const s = [], out = [];\n  for (const [op, v] of ops) {\n    if (op === \"push\") s.push({ v, min: Math.min(v, s.at(-1)?.min ?? Infinity) });\n    else if (op === \"pop\") out.push(s.pop()?.v ?? null);\n    else out.push(s.at(-1)?.min ?? null);\n    e(op, { stack: s.map((x) => x.v), mins: s.map((x) => x.min), output: out });\n  }\n  return out;\n};\nconst input = [[\"push\",2],[\"push\",2],[\"pop\"],[\"min\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/61/09",
+      "options": [
+        "[null]",
+        "[1,1,3]",
+        "[]",
+        "[2,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [] returns []. Top entry min equals minimum of all live values.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const s = [], out = [];\n  for (const [op, v] of ops) {\n    if (op === \"push\") s.push({ v, min: Math.min(v, s.at(-1)?.min ?? Infinity) });\n    else if (op === \"pop\") out.push(s.pop()?.v ?? null);\n    else out.push(s.at(-1)?.min ?? null);\n    e(op, { stack: s.map((x) => x.v), mins: s.map((x) => x.min), output: out });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/61/10",
+      "options": [
+        "[]",
+        "[1,1,3]",
+        "[2,2]",
+        "[null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 1 with input [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]], at animated step 2 (“push”), what is stack?",
+      "explanation": "Step 2 records stack = [3]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [3]"
+      },
+      "id": "DSA-JavaScript/61/11",
+      "options": [
+        "[4]",
+        "[]",
+        "[3]",
+        "[3,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 1 with input [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]], at animated step 2 (“push”), what is output?",
+      "explanation": "Step 2 records output = []. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = []"
+      },
+      "id": "DSA-JavaScript/61/12",
+      "options": [
+        "[1,1,3]",
+        "[1,1]",
+        "[1]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 2 with input [[\"min\"]], at animated step 2 (“min”), what is output?",
+      "explanation": "Step 2 records output = [null]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [null]"
+      },
+      "id": "DSA-JavaScript/61/13",
+      "options": [
+        "[]",
+        "[0]",
+        "[null,null]",
+        "[null]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 3 with input [[\"push\",2],[\"push\",2],[\"pop\"],[\"min\"]], at animated step 2 (“push”), what is stack?",
+      "explanation": "Step 2 records stack = [2]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [2]"
+      },
+      "id": "DSA-JavaScript/61/14",
+      "options": [
+        "[3]",
+        "[2]",
+        "[2,2]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 3 with input [[\"push\",2],[\"push\",2],[\"pop\"],[\"min\"]], at animated step 3 (“push”), what is stack?",
+      "explanation": "Step 3 records stack = [2,2]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [2,2]"
+      },
+      "id": "DSA-JavaScript/61/15",
+      "options": [
+        "[]",
+        "[2,2]",
+        "[2]",
+        "[3,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: For example 1 with input [[\"push\",3],[\"push\",1],[\"min\"],[\"pop\"],[\"min\"]], at animated step 4 (“min”), what is output?",
+      "explanation": "Step 4 records output = [1]. Top entry min equals minimum of all live values.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [1]"
+      },
+      "id": "DSA-JavaScript/61/16",
+      "options": [
+        "[1,1,3]",
+        "[]",
+        "[1]",
+        "[1,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Evaluate both proposed answers.\nA. How restore previous minimum on pop? Proposed: Store min with each entry\nB. What is minimum operation time? Proposed: O(1)\nWhich proposed answers are correct?",
+      "explanation": "A: Store min with each entry. B: O(1). Empty pop/min returns null by contract; do not use one scalar min without restoring history.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Top entry min equals minimum of all live values."
+      },
+      "id": "DSA-JavaScript/61/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Evaluate both proposed answers.\nA. What is minimum operation time? Proposed: O(n) here\nB. What about duplicate minima? Proposed: Each entry carries its own min\nWhich proposed answers are correct?",
+      "explanation": "A: O(1). B: Each entry carries its own min. Empty pop/min returns null by contract; do not use one scalar min without restoring history.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Top entry min equals minimum of all live values."
+      },
+      "id": "DSA-JavaScript/61/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Evaluate both proposed answers.\nA. What about duplicate minima? Proposed: Each entry carries its own min\nB. What is empty minimum here? Proposed: Infinity as returned answer\nWhich proposed answers are correct?",
+      "explanation": "A: Each entry carries its own min. B: null. Empty pop/min returns null by contract; do not use one scalar min without restoring history.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Top entry min equals minimum of all live values."
+      },
+      "id": "DSA-JavaScript/61/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min stack: constant-time minimum: Evaluate both proposed answers.\nA. What is empty minimum here? Proposed: 0 always\nB. How restore previous minimum on pop? Proposed: Set min to Infinity every pop\nWhich proposed answers are correct?",
+      "explanation": "A: null. B: Store min with each entry. Empty pop/min returns null by contract; do not use one scalar min without restoring history.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/61-min-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Top entry min equals minimum of all live values."
+      },
+      "id": "DSA-JavaScript/61/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

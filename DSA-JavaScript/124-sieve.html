@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sieve of Eratosthenes</title><style>:root{color-scheme:light;--ink:#192c31;--muted:#536d66;--line:#dce7e1;--accent:#12675b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;min-width:0}body{font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;color:var(--ink);background:#fff}main,article{min-width:0;max-width:100%}article.content{max-width:1150px;margin:auto;padding:20px clamp(12px,3vw,28px) 36px;width:100%}
+h2,h3,h4{line-height:1.3;letter-spacing:-.025em;overflow-wrap:anywhere}h2{font-size:clamp(22px,3vw,29px);margin:32px 0 12px}h2:first-child{margin-top:0}h3{font-size:19px;margin:22px 0 8px}p{margin:9px 0}ol,ul{padding-left:24px}li+li{margin-top:5px}a{color:var(--accent);overflow-wrap:anywhere}button,select{font:inherit}button{cursor:pointer;border:1px solid #c9dcd3;border-radius:8px;background:white;color:#21574c;padding:8px 11px;min-height:40px;font-weight:650;font-size:13px}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,select:focus-visible,summary:focus-visible,pre:focus-visible{outline:2px solid #42af96;outline-offset:2px}
+.concept,.practice,.interview{background:#f5faf7;border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}.concept h3{margin:0 0 6px}.practice h3{margin-top:0}.visual{padding:16px;border:1px solid #cfe2d8;border-radius:13px;margin:17px 0;min-width:0}.visual h3{margin-top:0}.visual canvas{display:block;width:100%;height:230px;background:#f6faf8;border-radius:9px;min-width:0}.controls{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.visual select{max-width:100%;width:100%;min-height:42px;border:1px solid #c8ddd3;border-radius:8px;background:#fff;padding:7px;color:#244b40}.canvas-note{font-size:14px;color:#295b4e;font-weight:650;line-height:1.6;overflow-wrap:anywhere}.trace-state,.trace-output{background:#f4f8f6;border-radius:8px;padding:10px;color:#2c4d42;white-space:pre-wrap;overflow-wrap:anywhere;max-height:230px;overflow:auto;font:12.5px/1.55 ui-monospace,Consolas,monospace;margin:8px 0}.trace-output{background:#eaf5ee}
+code{font:.92em ui-monospace,Consolas,monospace;background:#eef3f1;border-radius:4px;padding:2px 4px;overflow-wrap:anywhere}pre{min-width:0;max-width:100%;overflow:auto;white-space:pre;font:13px/1.6 ui-monospace,Consolas,monospace;tab-size:2}pre code{background:none;padding:0;color:inherit;white-space:inherit}
+.codeblock{margin:14px 0;background:#192f35;color:#e1f3ed;border-radius:10px;overflow:hidden}.codebar{background:#26483f;padding:9px 12px;color:#dfefe8;font-size:12px;font-weight:700}.codeblock pre{padding:14px;margin:0}.table-wrap{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:9px;margin:12px 0}table{width:100%;min-width:420px;border-collapse:collapse;font-size:14px}th,td{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}th{background:#eaf4ef;color:#245247}tr:last-child td{border-bottom:0}summary{cursor:pointer;font-weight:700;color:#245b4c}details{padding:11px 0;border-bottom:1px solid var(--line)}details:last-child{border-bottom:0}.status-ok{color:#146d45;font-weight:700}
+@media(max-width:600px){article.content{padding:12px 0 20px}.visual{padding:10px}.controls button{flex:1 1 95px;min-height:44px}.visual select{font-size:16px}h2{font-size:23px}pre{font-size:12px}.concept,.practice,.interview{padding:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main><article class="content" aria-label="Sieve of Eratosthenes"><h2>Sieve of Eratosthenes</h2><p><strong>Module:</strong> Mathematics</p><h2>1. Definition and intuition</h2><p>To find all primes &lt;=n, mark 0 and 1 composite, then for each unmarked p with p²&lt;=n mark multiples from p². Smaller multiples already have a smaller prime factor.</p><div class="concept"><h3>Prerequisites</h3><p>Safe integers, remainder, multiplication and complexity.</p><h3>Core invariant / correctness</h3><p>Unmarked integers below current prime² have been correctly classified.</p></div><h2>2. Understand the algorithm step by step</h2><div class="visual" id="diagram"><h3>Interactive execution trace</h3><p>Select an example, run the actual function, then step through its recorded operations.</p><label for="example">Example input</label><select id="example"><option value="0">Example 1 — 10</option><option value="1">Example 2 — 0</option><option value="2">Example 3 — 2</option><option value="3">Example 4 — 20</option></select><div class="controls"><button class="primary" type="button" data-action="run">Run example</button><button type="button" data-action="play">Play</button><button type="button" data-action="pause">Pause</button><button type="button" data-action="prev">Previous Step</button><button type="button" data-action="next">Next Step</button><button type="button" data-action="reset">Reset</button></div><canvas aria-label="Algorithm state visualization" role="img"></canvas><p role="status" class="canvas-note"></p><pre class="trace-state" aria-label="Current complete state" tabindex="0"></pre><pre class="trace-output" aria-label="Example execution result" tabindex="0"></pre></div><p>Worked input: <code>10</code>. Expected result: <code>[2,3,5,7]</code>. The following is a recorded dry run of the same executable function; animated controls expose every frame.</p><div class="table-wrap"><table><thead><tr><th>Step</th><th>Operation</th><th>State immediately after operation</th></tr></thead><tbody><tr><td>1</td><td>Initial input</td><td><code>{&quot;input&quot;:10}</code></td></tr><tr><td>2</td><td>Mark multiples of 2</td><td><code>{&quot;prime&quot;:2,&quot;composite&quot;:[true,true,false,false,true,false,true,false,true,false,true]}</code></td></tr><tr><td>3</td><td>Mark multiples of 3</td><td><code>{&quot;prime&quot;:3,&quot;composite&quot;:[true,true,false,false,true,false,true,false,true,true,true]}</code></td></tr><tr><td>4</td><td>Algorithm completed</td><td><code>{&quot;result&quot;:[2,3,5,7]}</code></td></tr></tbody></table></div><h2>3. Modern JavaScript implementation</h2><p>The function accepts one input argument. Its optional second argument is a tracing callback; omit it in normal code. Copy the entire example into Node.js or a browser console. All sample cases were executed with Node.js; the visualizer runs this same algorithm.</p><div class="codeblock"><div class="codebar">javascript</div><pre tabindex="0"><code>const solve = (n, e = () =&gt; {
+}) =&gt; {
+  const composite = Array(n + 1).fill(false);
+  composite[0] = true;
+  if (n &gt;= 1) composite[1] = true;
+  for (let p = 2; p * p &lt;= n; p++) if (!composite[p]) {
+    for (let k = p * p; k &lt;= n; k += p) composite[k] = true;
+    e(&quot;Mark multiples of &quot; + p, { prime: p, composite });
+  }
+  return Array.from({ length: n + 1 }, (_, i) =&gt; i).filter((i) =&gt; !composite[i]);
+};
+
+const input = 10;
+console.log(JSON.stringify(solve(input)));</code></pre></div><h2>4. Complexity and trade-offs</h2><div class="concept"><h3>Time complexity</h3><p>O(n log log n) typical sieve marking</p><h3>Space complexity</h3><p>O(n) boolean table and result</p><p>Complexities refer to the algorithm, excluding animation snapshots, debug printing and fixture validation. Examples use small bounded inputs; production code should validate input size, numeric range and stated preconditions.</p></div><h2>5. Edge cases and common mistakes</h2><p>Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges.</p><div class="table-wrap"><table><thead><tr><th>Example</th><th>Input</th><th>Expected output</th><th>Executed</th></tr></thead><tbody><tr><td>1</td><td><code>10</code></td><td><code>[2,3,5,7]</code></td><td class="status-ok">Pass</td></tr><tr><td>2</td><td><code>0</code></td><td><code>[]</code></td><td class="status-ok">Pass</td></tr><tr><td>3</td><td><code>2</code></td><td><code>[2]</code></td><td class="status-ok">Pass</td></tr><tr><td>4</td><td><code>20</code></td><td><code>[2,3,5,7,11,13,17,19]</code></td><td class="status-ok">Pass</td></tr></tbody></table></div><h2>6. Interview practice</h2><div class="interview"><details><summary>Where start marking multiples of prime p?</summary><p>p². Unmarked integers below current prime² have been correctly classified.</p><p><strong>Avoid this misconception:</strong> p itself.</p></details><details><summary>Why can smaller multiples be skipped?</summary><p>Already marked by a smaller prime factor. Unmarked integers below current prime² have been correctly classified.</p><p><strong>Avoid this misconception:</strong> They are all primes.</p></details><details><summary>Which integers are not prime initially?</summary><p>0 and 1. Unmarked integers below current prime² have been correctly classified.</p><p><strong>Avoid this misconception:</strong> 2 and 3.</p></details><details><summary>What is useful workload?</summary><p>Many primality results up to bound. Unmarked integers below current prime² have been correctly classified.</p><p><strong>Avoid this misconception:</strong> Single enormous integer with limited memory.</p></details></div><h2>7. Coding practice</h2><div class="practice"><h3>Try without looking at code</h3><ol><li>Predict all four example outputs by hand; explain each update using the invariant.</li><li>Reimplement the function without the tracing callback and verify the four fixtures.</li><li>Construct a new nontrivial valid input and an edge case for the stated contract, then compare against a straightforward baseline or hand calculation.</li><li>Explain Include endpoint n; mark starting at p*p; use a typed array for memory-efficient large ranges. and analyze the time and space costs before proposing an optimization.</li></ol></div><p><a href="qa/124-sieve.html">Interview Q&amp;A</a> · <a href="ROADMAP.html">DSA roadmap</a></p></article></main><script type="application/json" id="lesson-data">{"cases":[[10,[2,3,5,7]],[0,[]],[2,[2]],[20,[2,3,5,7,11,13,17,19]]]}</script><script>const solve = (n, e = () => {
+}) => {
+  const composite = Array(n + 1).fill(false);
+  composite[0] = true;
+  if (n >= 1) composite[1] = true;
+  for (let p = 2; p * p <= n; p++) if (!composite[p]) {
+    for (let k = p * p; k <= n; k += p) composite[k] = true;
+    e("Mark multiples of " + p, { prime: p, composite });
+  }
+  return Array.from({ length: n + 1 }, (_, i) => i).filter((i) => !composite[i]);
+};
+/* Executed only in the isolated lesson document. The algorithm and test cases are
+   embedded by the generator; no network, eval, or external scripts are needed. */
+(() => {
+ const root=document.getElementById('diagram');
+ const dataNode=document.getElementById('lesson-data');
+ if(!root||!dataNode)return;
+ const data=JSON.parse(dataNode.textContent);
+ const canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d');
+ const select=root.querySelector('select'),stateLine=root.querySelector('.trace-state'),note=root.querySelector('.canvas-note'),output=root.querySelector('.trace-output');
+ const prev=root.querySelector('[data-action=prev]'),next=root.querySelector('[data-action=next]'),play=root.querySelector('[data-action=play]'),pause=root.querySelector('[data-action=pause]');
+ let frames=[],index=0,timer=null,currentInput=null;
+ const stringify=x=>JSON.stringify(x);
+ function clone(v){return JSON.parse(JSON.stringify(v));}
+ function trace(caseIndex){
+   stop();const [input,expected]=data.cases[caseIndex];currentInput=clone(input);
+   frames=[{note:'Initial input',state:{input:clone(input)},focus:[]}];
+   try{
+     const result=solve(clone(input),(message,state,focus=[])=>{
+       frames.push({note:message,state:clone(state),focus:Array.isArray(focus)?focus:[]});
+     });
+     frames.push({note:'Algorithm completed',state:{result:clone(result)},focus:[]});
+     output.textContent='Output: '+stringify(result)+'\nExpected: '+stringify(expected)+'\n'+(stringify(result)===stringify(expected)?'PASS — example matches expected result.':'Unexpected result — review the code.');
+   }catch(err){output.textContent='Execution error: '+err.message;}
+   index=0;render();
+ }
+ function stop(){if(timer!==null){clearInterval(timer);timer=null;}play.disabled=false;pause.disabled=true;}
+ function go(i){index=Math.max(0,Math.min(i,frames.length-1));if(index===frames.length-1)stop();render();}
+ function drawText(text,x,y,size=13,color='#29463f',align='left',weight=600){
+   ctx.fillStyle=color;ctx.font=weight+' '+size+'px system-ui,sans-serif';ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(String(text),x,y);
+ }
+ function ellipsis(v,max=15){let s=typeof v==='string'?v:stringify(v);if(s===undefined)s='undefined';return s.length>max?s.slice(0,max-1)+'…':s;}
+ function rect(x,y,w,h,fill,stroke='#c9ddd6',radius=8){ctx.beginPath();ctx.roundRect(x,y,w,h,radius);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke();}
+ function line(a,b,color='#9fbeb3',width=1.5){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
+ function node(x,y,v,active=false,r=17){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=active?'#12675b':'#e7f3ed';ctx.fill();ctx.strokeStyle=active?'#12574d':'#b7d9cc';ctx.lineWidth=1.2;ctx.stroke();drawText(ellipsis(v,8),x,y,Math.min(13,r*.9),active?'#fff':'#21443a','center',700);}
+ function graph(s,w,h,focus){
+   const n=s.nodes,edges=s.edges;if(!Number.isInteger(n)||!Array.isArray(edges)||n<=0||n>20)return false;
+   const cx=w/2,cy=h/2+4,rx=Math.max(20,w/2-35),ry=Math.max(25,h/2-38);
+   const pts=Array.from({length:n},(_,i)=>({x:cx+Math.cos(-Math.PI/2+i*2*Math.PI/n)*rx,y:cy+Math.sin(-Math.PI/2+i*2*Math.PI/n)*ry}));
+   for(const [u,v,weight] of edges){if(!pts[u]||!pts[v])continue;const a=pts[u],b=pts[v];if(u===v){ctx.beginPath();ctx.arc(a.x+12,a.y-12,12,0,Math.PI*2);ctx.strokeStyle='#9fbeb3';ctx.stroke();continue;}line(a,b);
+      if(!edges.some(edge=>edge[0]===v&&edge[1]===u)){const ang=Math.atan2(b.y-a.y,b.x-a.x),tip={x:b.x-19*Math.cos(ang),y:b.y-19*Math.sin(ang)};line(tip,{x:tip.x-8*Math.cos(ang-.55),y:tip.y-8*Math.sin(ang-.55)});line(tip,{x:tip.x-8*Math.cos(ang+.55),y:tip.y-8*Math.sin(ang+.55)});}
+      if(weight!==undefined)drawText(weight,(a.x+b.x)/2+3,(a.y+b.y)/2-8,11,'#425f55','center');
+   }
+   const active=Array.isArray(s.current)?s.current:[s.current];
+   for(let i=0;i<n;i++)node(pts[i].x,pts[i].y,i,active.includes(i)||focus.includes(i),Math.min(19,Math.max(11,w/(n+4))));
+   if(Array.isArray(s.distance)){drawText('Distances: '+s.distance.map(x=>x===null?'∞':x).join('  '),12,h-13,11,'#48655c');}
+   return true;
+ }
+ function tree(s,w,h,focus){
+   const a=s.tree;if(!Array.isArray(a)||a.length<1||a.length>31||a.some(x=>x!==null&&typeof x==='object'))return false;
+   const levels=Math.floor(Math.log2(a.length))+1;
+   const pts=a.map((v,i)=>{const d=Math.floor(Math.log2(i+1)),first=2**d-1,pos=i-first;return{x:(pos+.5)*w/(2**d),y:27+d*(h-54)/Math.max(1,levels-1)}});
+   for(let i=1;i<a.length;i++){const p=Math.floor((i-1)/2);if(a[i]!==null&&a[p]!==null)line(pts[p],pts[i]);}
+   for(let i=0;i<a.length;i++)if(a[i]!==null)node(pts[i].x,pts[i].y,a[i],focus.includes(i),Math.max(10,Math.min(18,w/(2**(levels-1)*2.3))));
+   return true;
+ }
+ function chess(s,w,h){
+   if(!Array.isArray(s.queens)||!Number.isInteger(currentInput)||currentInput<1||currentInput>12)return false;
+   const n=currentInput,side=Math.min(w-24,h-24),cell=side/n,x=(w-side)/2,y=(h-side)/2;
+   for(let i=0;i<n;i++)for(let j=0;j<n;j++){ctx.fillStyle=(i+j)%2?'#d1e6dc':'#f2f8f4';ctx.fillRect(x+j*cell,y+i*cell,cell,cell);if(s.queens.some(([r,c])=>r===i&&c===j))drawText('Q',x+(j+.5)*cell,y+(i+.5)*cell,Math.min(22,cell*.7),'#125a4e','center',800);}
+   return true;
+ }
+ function matrix(s,w,h){
+   let a=s.matrix;if(!Array.isArray(a)||!a.length||!a.every(Array.isArray))return false;
+   const cols=Math.max(1,...a.map(row=>row.length)),rows=a.length;
+   if(cols>18||rows>18)return false;
+   const dim=Math.min((w-30)/cols,(h-24)/rows,48),x=(w-cols*dim)/2,y=(h-rows*dim)/2;
+   a.forEach((row,r)=>row.forEach((v,c)=>{
+     const active=r===s.row&&c===s.column;rect(x+c*dim+1,y+r*dim+1,dim-2,dim-2,active?'#12675b':'#e9f4ee',active?'#12675b':'#c6dfd3',4);drawText(ellipsis(v===null?'·':v,6),x+(c+.5)*dim,y+(r+.5)*dim,Math.max(9,Math.min(13,dim*.42)),active?'white':'#244b40','center');
+   }));return true;
+ }
+ function arrayRows(s,w,h,focus){
+   // Prioritize algorithm arrays; additional state is printed under the canvas.
+   const preferred=['array','heap','stack','queue','deque','dp','prefix','tails','z','lps','bit','buffer','difference','left','right','less','equal','greater','output','path','visited','order','parent','counts','result','input','list','values','points','factors'];
+   const entries=[];
+   for(const key of [...preferred,...Object.keys(s)])if(!entries.some(x=>x[0]===key)&&Array.isArray(s[key])&&s[key].length<=36)entries.push([key,s[key]]);
+   if(!entries.length)return false;
+   const rows=entries.slice(0,3),rh=Math.min(72,(h-15)/rows.length);
+   rows.forEach(([key,values],j)=>{
+     const y=11+j*rh;drawText(key,y?12:12,y+9,12,'#5d796f');
+     if(!values.length){drawText('empty',12,y+34,12,'#648078');return;}
+     const maxCells=Math.max(3,Math.floor((w-24)/34));
+     let display=values.map((v,i)=>({v,i}));
+     if(display.length>maxCells){const f=focus.find(i=>i>=0&&i<values.length);const start=Math.max(0,Math.min(values.length-maxCells,(f??0)-Math.floor(maxCells/2)));display=display.slice(start,start+maxCells);}
+     const cell=Math.min(67,(w-24)/display.length),cw=cell-4;
+     display.forEach(({v,i},col)=>{const x=12+col*cell,active=focus.includes(i)||(key==='array'&&[s.mid,s.index,s.left,s.right].includes(i));rect(x,y+20,cw,31,active?'#12675b':'#e9f4ee',active?'#12675b':'#c3ddd0',6);drawText(ellipsis(v,Math.floor(cw/7)),x+cw/2,y+35,Math.max(10,Math.min(13,cw*.32)),active?'white':'#225046','center',700);drawText(i,x+cw/2,y+58,10,'#6c8379','center');});
+   });return true;
+ }
+ function cards(s,w,h){
+   const entries=Object.entries(s).slice(0,8);
+   const cols=w<420?2:3,gap=8,cw=(w-24-gap*(cols-1))/cols,rows=Math.max(1,Math.ceil(entries.length/cols)),ch=Math.min(64,(h-24-gap*(rows-1))/rows);
+   entries.forEach(([key,v],i)=>{const x=12+(i%cols)*(cw+gap),y=12+Math.floor(i/cols)*(ch+gap);rect(x,y,cw,ch,'#eaf5ef');drawText(ellipsis(key,Math.floor(cw/7)),x+8,y+Math.min(17,ch*.28),11,'#57796b');drawText(ellipsis(v,Math.floor(cw/7.5)),x+8,y+ch*.67,12,'#1c5547','left',750);});
+ }
+ function render(){
+   const f=frames[index];if(!f)return;
+   const w=Math.max(1,Math.floor(canvas.getBoundingClientRect().width)),h=230,dpr=Math.min(2,devicePixelRatio||1);
+   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#f6faf8';ctx.fillRect(0,0,w,h);
+   const s=f.state||{};
+   if(!graph(s,w,h,f.focus)&&!tree(s,w,h,f.focus)&&!chess(s,w,h)&&!matrix(s,w,h)&&!arrayRows(s,w,h,f.focus))cards(s,w,h);
+   note.textContent=(index+1)+' / '+frames.length+' — '+f.note;
+   stateLine.textContent=JSON.stringify(s,null,2);
+   prev.disabled=index===0;next.disabled=index>=frames.length-1;
+ }
+ root.querySelector('[data-action=run]').addEventListener('click',()=>trace(Number(select.value)));
+ select.addEventListener('change',()=>trace(Number(select.value)));
+ prev.addEventListener('click',()=>{stop();go(index-1);});
+ next.addEventListener('click',()=>{stop();go(index+1);});
+ root.querySelector('[data-action=reset]').addEventListener('click',()=>{stop();go(0);});
+ play.addEventListener('click',()=>{if(index===frames.length-1)go(0);stop();play.disabled=true;pause.disabled=false;timer=setInterval(()=>go(index+1),850);});
+ pause.addEventListener('click',stop);
+ if(typeof ResizeObserver==='function')new ResizeObserver(render).observe(canvas);
+ else window.addEventListener('resize',render);
+ trace(0);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+})();
+</script></body></html>

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/05",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 5,
+  "title": "Integer precision, BigInt and safe arithmetic",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/05-integer-precision.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/05-integer-precision.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Which type preserves arbitrary-size integer arithmetic?",
+      "explanation": "Correct: BigInt. Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs."
+      },
+      "id": "DSA-JavaScript/05/01",
+      "options": [
+        "BigInt",
+        "Boolean",
+        "Number for every integer",
+        "String without conversion"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Why return a decimal string here?",
+      "explanation": "Correct: JSON serialization does not directly support BigInt. Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs."
+      },
+      "id": "DSA-JavaScript/05/02",
+      "options": [
+        "Strings are always faster",
+        "BigInt cannot multiply",
+        "Number automatically recovers lost precision",
+        "JSON serialization does not directly support BigInt"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: What happens when adding 1n and 1 directly?",
+      "explanation": "Correct: TypeError. Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs."
+      },
+      "id": "DSA-JavaScript/05/03",
+      "options": [
+        "NaN",
+        "2n",
+        "TypeError",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Which complexity detail matters for huge BigInt values?",
+      "explanation": "Correct: Operand bit length. Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Number uses floating-point representation and can represent integers exactly only through Number.MAX_SAFE_INTEGER within the safe range. BigInt handles arbitrarily large integers subject to memory limits. Use decimal strings for large integer JSON inputs."
+      },
+      "id": "DSA-JavaScript/05/04",
+      "options": [
+        "Operand bit length",
+        "Only browser width",
+        "Only value count",
+        "CSS specificity"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) multiplications — arithmetic cost also grows with operand bit length. Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) multiplications — arithmetic cost also grows with operand bit length"
+      },
+      "id": "DSA-JavaScript/05/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) multiplications — arithmetic cost also grows with operand bit length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(log(n!)) bits — result itself grows; BigInt is not fixed-size. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log(n!)) bits — result itself grows; BigInt is not fixed-size"
+      },
+      "id": "DSA-JavaScript/05/06",
+      "options": [
+        "O(log(n!)) bits — result itself grows; BigInt is not fixed-size",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 5 returns \"120\". Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 5 → \"120\""
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let product = 1n;\n  for (let i = 2; i <= n; i++) {\n    product *= BigInt(i);\n    emit(\"Multiply by \" + i, { i, product: String(product) });\n  }\n  return String(product);\n};\nconst input = 5;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/05/07",
+      "options": [
+        "\"120\"",
+        "\"1200\"",
+        "\"2432902008176640000\"",
+        "\"1\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns \"1\". Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → \"1\""
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let product = 1n;\n  for (let i = 2; i <= n; i++) {\n    product *= BigInt(i);\n    emit(\"Multiply by \" + i, { i, product: String(product) });\n  }\n  return String(product);\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/05/08",
+      "options": [
+        "\"10\"",
+        "\"120\"",
+        "\"1\"",
+        "\"2432902008176640000\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns \"1\". Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → \"1\""
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let product = 1n;\n  for (let i = 2; i <= n; i++) {\n    product *= BigInt(i);\n    emit(\"Multiply by \" + i, { i, product: String(product) });\n  }\n  return String(product);\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/05/09",
+      "options": [
+        "\"120\"",
+        "\"2432902008176640000\"",
+        "\"10\"",
+        "\"1\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 20 returns \"2432902008176640000\". Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 20 → \"2432902008176640000\""
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let product = 1n;\n  for (let i = 2; i <= n; i++) {\n    product *= BigInt(i);\n    emit(\"Multiply by \" + i, { i, product: String(product) });\n  }\n  return String(product);\n};\nconst input = 20;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/05/10",
+      "options": [
+        "\"2432902008176640000\"",
+        "\"24329020081766400000\"",
+        "\"1\"",
+        "\"120\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 (5)?",
+      "explanation": "The executed fixture records 4 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 4"
+      },
+      "id": "DSA-JavaScript/05/11",
+      "options": [
+        "0",
+        "19",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 (0)?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/05/12",
+      "options": [
+        "19",
+        "0",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 (1)?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/05/13",
+      "options": [
+        "1",
+        "0",
+        "19",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 (20)?",
+      "explanation": "The executed fixture records 19 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 19"
+      },
+      "id": "DSA-JavaScript/05/14",
+      "options": [
+        "4",
+        "0",
+        "19",
+        "20"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Immediately after the first recorded step after initialization in example 1 (“Multiply by 2”), what is i?",
+      "explanation": "The actual frame records i = 2. Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: 2"
+      },
+      "id": "DSA-JavaScript/05/15",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = \"1\". Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: \"1\""
+      },
+      "id": "DSA-JavaScript/05/16",
+      "options": [
+        "null",
+        "\"1\"",
+        "\"10\"",
+        "\"\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Evaluate both proposed answers.\nA. Which type preserves arbitrary-size integer arithmetic? Proposed: BigInt\nB. Why return a decimal string here? Proposed: JSON serialization does not directly support BigInt\nWhich proposed answers are correct?",
+      "explanation": "A: BigInt. B: JSON serialization does not directly support BigInt. Do not mix BigInt and Number in arithmetic; JSON.stringify cannot serialize a BigInt directly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display."
+      },
+      "id": "DSA-JavaScript/05/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Evaluate both proposed answers.\nA. Why return a decimal string here? Proposed: BigInt cannot multiply\nB. What happens when adding 1n and 1 directly? Proposed: TypeError\nWhich proposed answers are correct?",
+      "explanation": "A: JSON serialization does not directly support BigInt. B: TypeError. Do not mix BigInt and Number in arithmetic; JSON.stringify cannot serialize a BigInt directly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display."
+      },
+      "id": "DSA-JavaScript/05/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Evaluate both proposed answers.\nA. What happens when adding 1n and 1 directly? Proposed: TypeError\nB. Which complexity detail matters for huge BigInt values? Proposed: Only browser width\nWhich proposed answers are correct?",
+      "explanation": "A: TypeError. B: Operand bit length. Do not mix BigInt and Number in arithmetic; JSON.stringify cannot serialize a BigInt directly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display."
+      },
+      "id": "DSA-JavaScript/05/19",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Integer precision, BigInt and safe arithmetic: Evaluate both proposed answers.\nA. Which complexity detail matters for huge BigInt values? Proposed: Only value count\nB. Which type preserves arbitrary-size integer arithmetic? Proposed: Boolean\nWhich proposed answers are correct?",
+      "explanation": "A: Operand bit length. B: BigInt. Do not mix BigInt and Number in arithmetic; JSON.stringify cannot serialize a BigInt directly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/05-integer-precision.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration multiplies the exact BigInt product by the next integer; the result is converted to a string for JSON display."
+      },
+      "id": "DSA-JavaScript/05/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

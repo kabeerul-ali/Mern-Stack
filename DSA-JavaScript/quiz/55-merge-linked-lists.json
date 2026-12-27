@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/55",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 55,
+  "title": "Merge sorted linked lists",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/55-merge-linked-lists.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/55-merge-linked-lists.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Merge sorted linked lists: Why dummy head?",
+      "explanation": "Correct: Uniform attachment including first node. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory."
+      },
+      "id": "DSA-JavaScript/55/01",
+      "options": [
+        "Sort all values",
+        "Uniform attachment including first node",
+        "Add extra value to result",
+        "Avoid following links"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sorted linked lists: Which node attaches next?",
+      "explanation": "Correct: Smaller head of remaining lists. Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory."
+      },
+      "id": "DSA-JavaScript/55/02",
+      "options": [
+        "Largest remaining tail",
+        "Random node",
+        "Both simultaneous",
+        "Smaller head of remaining lists"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sorted linked lists: What if one list is empty?",
+      "explanation": "Correct: Attach remaining other list. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory."
+      },
+      "id": "DSA-JavaScript/55/03",
+      "options": [
+        "Attach remaining other list",
+        "Return dummy only",
+        "Discard other",
+        "Throw"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sorted linked lists: What makes merging stable across runs?",
+      "explanation": "Correct: Left chosen on ties. Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merge two ascending lists by choosing smaller head, attaching it to a dummy tail, and advancing one pointer. Then attach rest. This works with existing nodes and constant extra pointer memory."
+      },
+      "id": "DSA-JavaScript/55/04",
+      "options": [
+        "Right chosen randomly",
+        "Left chosen on ties",
+        "Equal nodes removed",
+        "Sort by pointer address"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sorted linked lists: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+m). Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m)"
+      },
+      "id": "DSA-JavaScript/55/05",
+      "options": [
+        "O(n+m)",
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sorted linked lists: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+m) constructed nodes/output; O(1) merge pointer space. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m) constructed nodes/output; O(1) merge pointer space"
+      },
+      "id": "DSA-JavaScript/55/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(n+m) constructed nodes/output; O(1) merge pointer space"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sorted linked lists: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,3,5],\"b\":[2,4]} returns [1,2,3,4,5]. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,3,5],\"b\":[2,4]} → [1,2,3,4,5]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  function build(x) {\n    let h = null;\n    for (let i = x.length - 1; i >= 0; i--) h = { v: x[i], next: h };\n    return h;\n  }\n  let l = build(a), r = build(b);\n  const dummy = { next: null };\n  let t = dummy;\n  while (l && r) {\n    if (l.v <= r.v) {\n      t.next = l;\n      l = l.next;\n    } else {\n      t.next = r;\n      r = r.next;\n    }\n    t = t.next;\n    e(\"Attach smaller node\", { left: l?.v ?? null, right: r?.v ?? null, attached: t.v });\n  }\n  t.next = l || r;\n  const out = [];\n  for (let p = dummy.next; p; p = p.next) out.push(p.v);\n  return out;\n};\nconst input = {\"a\":[1,3,5],\"b\":[2,4]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/55/07",
+      "options": [
+        "[1,2,3,4,5]",
+        "[]",
+        "[1]",
+        "[2,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sorted linked lists: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"b\":[1]} returns [1]. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"b\":[1]} → [1]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  function build(x) {\n    let h = null;\n    for (let i = x.length - 1; i >= 0; i--) h = { v: x[i], next: h };\n    return h;\n  }\n  let l = build(a), r = build(b);\n  const dummy = { next: null };\n  let t = dummy;\n  while (l && r) {\n    if (l.v <= r.v) {\n      t.next = l;\n      l = l.next;\n    } else {\n      t.next = r;\n      r = r.next;\n    }\n    t = t.next;\n    e(\"Attach smaller node\", { left: l?.v ?? null, right: r?.v ?? null, attached: t.v });\n  }\n  t.next = l || r;\n  const out = [];\n  for (let p = dummy.next; p; p = p.next) out.push(p.v);\n  return out;\n};\nconst input = {\"a\":[],\"b\":[1]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/55/08",
+      "options": [
+        "[2,2]",
+        "[1]",
+        "[1,2,3,4,5]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sorted linked lists: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"b\":[]} returns []. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"b\":[]} → []"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  function build(x) {\n    let h = null;\n    for (let i = x.length - 1; i >= 0; i--) h = { v: x[i], next: h };\n    return h;\n  }\n  let l = build(a), r = build(b);\n  const dummy = { next: null };\n  let t = dummy;\n  while (l && r) {\n    if (l.v <= r.v) {\n      t.next = l;\n      l = l.next;\n    } else {\n      t.next = r;\n      r = r.next;\n    }\n    t = t.next;\n    e(\"Attach smaller node\", { left: l?.v ?? null, right: r?.v ?? null, attached: t.v });\n  }\n  t.next = l || r;\n  const out = [];\n  for (let p = dummy.next; p; p = p.next) out.push(p.v);\n  return out;\n};\nconst input = {\"a\":[],\"b\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/55/09",
+      "options": [
+        "[2,2]",
+        "[1,2,3,4,5]",
+        "[]",
+        "[1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sorted linked lists: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[2],\"b\":[2]} returns [2,2]. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2],\"b\":[2]} → [2,2]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  function build(x) {\n    let h = null;\n    for (let i = x.length - 1; i >= 0; i--) h = { v: x[i], next: h };\n    return h;\n  }\n  let l = build(a), r = build(b);\n  const dummy = { next: null };\n  let t = dummy;\n  while (l && r) {\n    if (l.v <= r.v) {\n      t.next = l;\n      l = l.next;\n    } else {\n      t.next = r;\n      r = r.next;\n    }\n    t = t.next;\n    e(\"Attach smaller node\", { left: l?.v ?? null, right: r?.v ?? null, attached: t.v });\n  }\n  t.next = l || r;\n  const out = [];\n  for (let p = dummy.next; p; p = p.next) out.push(p.v);\n  return out;\n};\nconst input = {\"a\":[2],\"b\":[2]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/55/10",
+      "options": [
+        "[1,2,3,4,5]",
+        "[1]",
+        "[]",
+        "[2,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 1 with input {\"a\":[1,3,5],\"b\":[2,4]}, at animated step 2 (“Attach smaller node”), what is left?",
+      "explanation": "Step 2 records left = 3. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 3"
+      },
+      "id": "DSA-JavaScript/55/11",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 1 with input {\"a\":[1,3,5],\"b\":[2,4]}, at animated step 2 (“Attach smaller node”), what is right?",
+      "explanation": "Step 2 records right = 2. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/55/12",
+      "options": [
+        "3",
+        "null",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 4 with input {\"a\":[2],\"b\":[2]}, at animated step 2 (“Attach smaller node”), what is right?",
+      "explanation": "Step 2 records right = 2. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/55/13",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 4 with input {\"a\":[2],\"b\":[2]}, at animated step 2 (“Attach smaller node”), what is left?",
+      "explanation": "Step 2 records left = null. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = null"
+      },
+      "id": "DSA-JavaScript/55/14",
+      "options": [
+        "-1",
+        "0",
+        "null",
+        "false"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 1 with input {\"a\":[1,3,5],\"b\":[2,4]}, at animated step 4 (“Attach smaller node”), what is left?",
+      "explanation": "Step 4 records left = 5. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 5"
+      },
+      "id": "DSA-JavaScript/55/15",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sorted linked lists: For example 1 with input {\"a\":[1,3,5],\"b\":[2,4]}, at animated step 3 (“Attach smaller node”), what is right?",
+      "explanation": "Step 3 records right = 4. Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 4"
+      },
+      "id": "DSA-JavaScript/55/16",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "null"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sorted linked lists: Evaluate both proposed answers.\nA. Why dummy head? Proposed: Uniform attachment including first node\nB. Which node attaches next? Proposed: Smaller head of remaining lists\nWhich proposed answers are correct?",
+      "explanation": "A: Uniform attachment including first node. B: Smaller head of remaining lists. Save next before re-linking; inputs should be disjoint acyclic sorted lists if reusing nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists."
+      },
+      "id": "DSA-JavaScript/55/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge sorted linked lists: Evaluate both proposed answers.\nA. Which node attaches next? Proposed: Largest remaining tail\nB. What if one list is empty? Proposed: Attach remaining other list\nWhich proposed answers are correct?",
+      "explanation": "A: Smaller head of remaining lists. B: Attach remaining other list. Save next before re-linking; inputs should be disjoint acyclic sorted lists if reusing nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists."
+      },
+      "id": "DSA-JavaScript/55/18",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge sorted linked lists: Evaluate both proposed answers.\nA. What if one list is empty? Proposed: Attach remaining other list\nB. What makes merging stable across runs? Proposed: Equal nodes removed\nWhich proposed answers are correct?",
+      "explanation": "A: Attach remaining other list. B: Left chosen on ties. Save next before re-linking; inputs should be disjoint acyclic sorted lists if reusing nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists."
+      },
+      "id": "DSA-JavaScript/55/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge sorted linked lists: Evaluate both proposed answers.\nA. What makes merging stable across runs? Proposed: Right chosen randomly\nB. Why dummy head? Proposed: Avoid following links\nWhich proposed answers are correct?",
+      "explanation": "A: Left chosen on ties. B: Uniform attachment including first node. Save next before re-linking; inputs should be disjoint acyclic sorted lists if reusing nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/55-merge-linked-lists.html",
+        "section": "Concept and worked example",
+        "evidence": "Merged list contains exactly consumed nodes in sorted order; unconsumed heads are minima of remaining lists."
+      },
+      "id": "DSA-JavaScript/55/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

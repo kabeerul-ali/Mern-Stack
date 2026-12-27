@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/116",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 116,
+  "title": "Interval DP: matrix chain multiplication",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/116-matrix-chain.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/116-matrix-chain.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Which freedom exists?",
+      "explanation": "Correct: Change parenthesization, not order. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k."
+      },
+      "id": "DSA-JavaScript/116/01",
+      "options": [
+        "Reorder all matrices arbitrarily",
+        "Change dimensions",
+        "Change parenthesization, not order",
+        "Drop matrices"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What does dp[i][i] equal?",
+      "explanation": "Correct: 0. Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k."
+      },
+      "id": "DSA-JavaScript/116/02",
+      "options": [
+        "0",
+        "One multiplication",
+        "Dimension p[i]",
+        "Infinity"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What is split cost term?",
+      "explanation": "Correct: p[i]×p[k+1]×p[j+1]. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k."
+      },
+      "id": "DSA-JavaScript/116/03",
+      "options": [
+        "n squared",
+        "p[i]×p[k+1]×p[j+1]",
+        "p[i]+p[j]",
+        "p[k] only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Why fill shorter intervals first?",
+      "explanation": "Correct: Longer transitions need solved subintervals. Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Given compatible matrix dimensions p0..pn, minimize scalar multiplication cost by choosing parenthesization. State dp[i][j] for matrices i..j tries last split k."
+      },
+      "id": "DSA-JavaScript/116/04",
+      "options": [
+        "Avoid all loops",
+        "Sort dimensions",
+        "Matrices commute",
+        "Longer transitions need solved subintervals"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n³) — interval lengths, starts and splits. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n³) — interval lengths, starts and splits"
+      },
+      "id": "DSA-JavaScript/116/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n³) — interval lengths, starts and splits",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n²) table. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n²) table"
+      },
+      "id": "DSA-JavaScript/116/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(n²) table"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [10,30,5,60] returns 4500. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [10,30,5,60] → 4500"
+      },
+      "code": "const solve = (p, e = () => {\n}) => {\n  const n = p.length - 1;\n  if (n <= 0) return 0;\n  const d = Array.from({ length: n }, () => Array(n).fill(0));\n  for (let len = 2; len <= n; len++) for (let i = 0; i + len <= n; i++) {\n    const j = i + len - 1;\n    let best = Infinity;\n    for (let k = i; k < j; k++) {\n      best = Math.min(best, d[i][k] + d[k + 1][j] + p[i] * p[k + 1] * p[j + 1]);\n      e(\"Try last split\", { matrix: d, left: i, right: j, split: k, best });\n    }\n    d[i][j] = best;\n  }\n  return d[0][n - 1];\n};\nconst input = [10,30,5,60];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/116/07",
+      "options": [
+        "24",
+        "0",
+        "18",
+        "4500"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [7,8] returns 0. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7,8] → 0"
+      },
+      "code": "const solve = (p, e = () => {\n}) => {\n  const n = p.length - 1;\n  if (n <= 0) return 0;\n  const d = Array.from({ length: n }, () => Array(n).fill(0));\n  for (let len = 2; len <= n; len++) for (let i = 0; i + len <= n; i++) {\n    const j = i + len - 1;\n    let best = Infinity;\n    for (let k = i; k < j; k++) {\n      best = Math.min(best, d[i][k] + d[k + 1][j] + p[i] * p[k + 1] * p[j + 1]);\n      e(\"Try last split\", { matrix: d, left: i, right: j, split: k, best });\n    }\n    d[i][j] = best;\n  }\n  return d[0][n - 1];\n};\nconst input = [7,8];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/116/08",
+      "options": [
+        "24",
+        "4500",
+        "0",
+        "18"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,3,4] returns 24. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,3,4] → 24"
+      },
+      "code": "const solve = (p, e = () => {\n}) => {\n  const n = p.length - 1;\n  if (n <= 0) return 0;\n  const d = Array.from({ length: n }, () => Array(n).fill(0));\n  for (let len = 2; len <= n; len++) for (let i = 0; i + len <= n; i++) {\n    const j = i + len - 1;\n    let best = Infinity;\n    for (let k = i; k < j; k++) {\n      best = Math.min(best, d[i][k] + d[k + 1][j] + p[i] * p[k + 1] * p[j + 1]);\n      e(\"Try last split\", { matrix: d, left: i, right: j, split: k, best });\n    }\n    d[i][j] = best;\n  }\n  return d[0][n - 1];\n};\nconst input = [2,3,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/116/09",
+      "options": [
+        "24",
+        "4500",
+        "18",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,2,3,4] returns 18. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4] → 18"
+      },
+      "code": "const solve = (p, e = () => {\n}) => {\n  const n = p.length - 1;\n  if (n <= 0) return 0;\n  const d = Array.from({ length: n }, () => Array(n).fill(0));\n  for (let len = 2; len <= n; len++) for (let i = 0; i + len <= n; i++) {\n    const j = i + len - 1;\n    let best = Infinity;\n    for (let k = i; k < j; k++) {\n      best = Math.min(best, d[i][k] + d[k + 1][j] + p[i] * p[k + 1] * p[j + 1]);\n      e(\"Try last split\", { matrix: d, left: i, right: j, split: k, best });\n    }\n    d[i][j] = best;\n  }\n  return d[0][n - 1];\n};\nconst input = [1,2,3,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/116/10",
+      "options": [
+        "4500",
+        "18",
+        "0",
+        "24"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 1 with input [10,30,5,60], at animated step 2 (“Try last split”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,0,0],[0,0,0],[0,0,0]]. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,0,0],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/116/11",
+      "options": [
+        "[[0,1500,0],[0,0,0],[0,0,0]]",
+        "[[0,0,0],[0,0,0],[0,0,0]]",
+        "[[0,1500,0],[0,0,9000],[0,0,0]]",
+        "[[0,0,0],[0,0,0]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 1 with input [10,30,5,60], at animated step 2 (“Try last split”), what is left?",
+      "explanation": "Step 2 records left = 0. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/116/12",
+      "options": [
+        "-1",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 3 with input [2,3,4], at animated step 2 (“Try last split”), what is right?",
+      "explanation": "Step 2 records right = 1. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/116/13",
+      "options": [
+        "0",
+        "1",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 4 with input [1,2,3,4], at animated step 2 (“Try last split”), what is best?",
+      "explanation": "Step 2 records best = 6. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 6"
+      },
+      "id": "DSA-JavaScript/116/14",
+      "options": [
+        "18",
+        "6",
+        "24",
+        "32"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 4 with input [1,2,3,4], at animated step 3 (“Try last split”), what is best?",
+      "explanation": "Step 3 records best = 24. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 24"
+      },
+      "id": "DSA-JavaScript/116/15",
+      "options": [
+        "24",
+        "6",
+        "32",
+        "18"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: For example 1 with input [10,30,5,60], at animated step 2 (“Try last split”), what is right?",
+      "explanation": "Step 2 records right = 1. Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/116/16",
+      "options": [
+        "The function throws an error",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Evaluate both proposed answers.\nA. Which freedom exists? Proposed: Change parenthesization, not order\nB. What does dp[i][i] equal? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: Change parenthesization, not order. B: 0. Do not reorder matrices; only alter parentheses. One matrix needs zero multiplications.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1]."
+      },
+      "id": "DSA-JavaScript/116/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Evaluate both proposed answers.\nA. What does dp[i][i] equal? Proposed: One multiplication\nB. What is split cost term? Proposed: p[i]×p[k+1]×p[j+1]\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: p[i]×p[k+1]×p[j+1]. Do not reorder matrices; only alter parentheses. One matrix needs zero multiplications.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1]."
+      },
+      "id": "DSA-JavaScript/116/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Evaluate both proposed answers.\nA. What is split cost term? Proposed: p[i]×p[k+1]×p[j+1]\nB. Why fill shorter intervals first? Proposed: Avoid all loops\nWhich proposed answers are correct?",
+      "explanation": "A: p[i]×p[k+1]×p[j+1]. B: Longer transitions need solved subintervals. Do not reorder matrices; only alter parentheses. One matrix needs zero multiplications.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1]."
+      },
+      "id": "DSA-JavaScript/116/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval DP: matrix chain multiplication: Evaluate both proposed answers.\nA. Why fill shorter intervals first? Proposed: Sort dimensions\nB. Which freedom exists? Proposed: Change dimensions\nWhich proposed answers are correct?",
+      "explanation": "A: Longer transitions need solved subintervals. B: Change parenthesization, not order. Do not reorder matrices; only alter parentheses. One matrix needs zero multiplications.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/116-matrix-chain.html",
+        "section": "Concept and worked example",
+        "evidence": "Both smaller intervals are optimal before combining cost p[i]×p[k+1]×p[j+1]."
+      },
+      "id": "DSA-JavaScript/116/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

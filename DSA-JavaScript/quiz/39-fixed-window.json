@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/39",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 39,
+  "title": "Fixed-size sliding window",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/39-fixed-window.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/39-fixed-window.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Fixed-size sliding window: What is removed when right index r>=k?",
+      "explanation": "Correct: a[r-k]. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch."
+      },
+      "id": "DSA-JavaScript/39/01",
+      "options": [
+        "a[r]",
+        "a[r-1] always",
+        "The maximum value",
+        "a[r-k]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fixed-size sliding window: What is contiguous window?",
+      "explanation": "Correct: Consecutive positions. Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch."
+      },
+      "id": "DSA-JavaScript/39/02",
+      "options": [
+        "Consecutive positions",
+        "An unordered Set",
+        "Only sorted values",
+        "Any subset"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fixed-size sliding window: Why initialize from a complete window?",
+      "explanation": "Correct: All windows may have negative sums. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch."
+      },
+      "id": "DSA-JavaScript/39/03",
+      "options": [
+        "To skip the first value",
+        "To sort first",
+        "All windows may have negative sums",
+        "To always return zero"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fixed-size sliding window: When is k invalid?",
+      "explanation": "Correct: k < 1 or k > length. Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain a rolling sum over k consecutive values. When moving right, add the entering value and subtract the leaving value. Avoid recalculating each window from scratch."
+      },
+      "id": "DSA-JavaScript/39/04",
+      "options": [
+        "k equals length",
+        "k is odd",
+        "k < 1 or k > length",
+        "k equals 1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fixed-size sliding window: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — each value enters/leaves at most once. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — each value enters/leaves at most once"
+      },
+      "id": "DSA-JavaScript/39/05",
+      "options": [
+        "O(n) — each value enters/leaves at most once",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fixed-size sliding window: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — rolling sum and maximum. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — rolling sum and maximum"
+      },
+      "id": "DSA-JavaScript/39/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — rolling sum and maximum",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fixed-size sliding window: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,1,5,1,3,2],\"k\":3} returns 9. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,1,5,1,3,2],\"k\":3} → 9"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k < 1 || k > a.length) return null;\n  let s = 0, best = -Infinity;\n  for (let r = 0; r < a.length; r++) {\n    s += a[r];\n    if (r >= k) s -= a[r - k];\n    if (r >= k - 1) best = Math.max(best, s);\n    e(\"Slide window\", { array: a, left: Math.max(0, r - k + 1), right: r, sum: s, best: best === -Infinity ? null : best }, [r]);\n  }\n  return best;\n};\nconst input = {\"a\":[2,1,5,1,3,2],\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/39/07",
+      "options": [
+        "5",
+        "9",
+        "null",
+        "-3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fixed-size sliding window: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[-3,-2,-1],\"k\":2} returns -3. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[-3,-2,-1],\"k\":2} → -3"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k < 1 || k > a.length) return null;\n  let s = 0, best = -Infinity;\n  for (let r = 0; r < a.length; r++) {\n    s += a[r];\n    if (r >= k) s -= a[r - k];\n    if (r >= k - 1) best = Math.max(best, s);\n    e(\"Slide window\", { array: a, left: Math.max(0, r - k + 1), right: r, sum: s, best: best === -Infinity ? null : best }, [r]);\n  }\n  return best;\n};\nconst input = {\"a\":[-3,-2,-1],\"k\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/39/08",
+      "options": [
+        "-3",
+        "null",
+        "5",
+        "9"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fixed-size sliding window: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[2],\"k\":2} returns null. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2],\"k\":2} → null"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k < 1 || k > a.length) return null;\n  let s = 0, best = -Infinity;\n  for (let r = 0; r < a.length; r++) {\n    s += a[r];\n    if (r >= k) s -= a[r - k];\n    if (r >= k - 1) best = Math.max(best, s);\n    e(\"Slide window\", { array: a, left: Math.max(0, r - k + 1), right: r, sum: s, best: best === -Infinity ? null : best }, [r]);\n  }\n  return best;\n};\nconst input = {\"a\":[2],\"k\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/39/09",
+      "options": [
+        "9",
+        "5",
+        "-3",
+        "null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fixed-size sliding window: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[5],\"k\":1} returns 5. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[5],\"k\":1} → 5"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k < 1 || k > a.length) return null;\n  let s = 0, best = -Infinity;\n  for (let r = 0; r < a.length; r++) {\n    s += a[r];\n    if (r >= k) s -= a[r - k];\n    if (r >= k - 1) best = Math.max(best, s);\n    e(\"Slide window\", { array: a, left: Math.max(0, r - k + 1), right: r, sum: s, best: best === -Infinity ? null : best }, [r]);\n  }\n  return best;\n};\nconst input = {\"a\":[5],\"k\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/39/10",
+      "options": [
+        "5",
+        "-3",
+        "9",
+        "null"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 1 with input {\"a\":[2,1,5,1,3,2],\"k\":3}, at animated step 2 (“Slide window”), what is array?",
+      "explanation": "Step 2 records array = [2,1,5,1,3,2]. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,1,5,1,3,2]"
+      },
+      "id": "DSA-JavaScript/39/11",
+      "options": [
+        "[2,1,5,1,3,2]",
+        "[3,1,5,1,3,2]",
+        "[2,1,5,1,3]",
+        "[2,3,1,5,1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 1 with input {\"a\":[2,1,5,1,3,2],\"k\":3}, at animated step 2 (“Slide window”), what is left?",
+      "explanation": "Step 2 records left = 0. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/39/12",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 2 with input {\"a\":[-3,-2,-1],\"k\":2}, at animated step 2 (“Slide window”), what is right?",
+      "explanation": "Step 2 records right = 0. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 0"
+      },
+      "id": "DSA-JavaScript/39/13",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 4 with input {\"a\":[5],\"k\":1}, at animated step 2 (“Slide window”), what is sum?",
+      "explanation": "Step 2 records sum = 5. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 5"
+      },
+      "id": "DSA-JavaScript/39/14",
+      "options": [
+        "6",
+        "4",
+        "0",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 4 with input {\"a\":[5],\"k\":1}, at animated step 2 (“Slide window”), what is best?",
+      "explanation": "Step 2 records best = 5. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 5"
+      },
+      "id": "DSA-JavaScript/39/15",
+      "options": [
+        "0",
+        "5",
+        "4",
+        "6"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fixed-size sliding window: For example 2 with input {\"a\":[-3,-2,-1],\"k\":2}, at animated step 2 (“Slide window”), what is best?",
+      "explanation": "Step 2 records best = null. After processing r>=k-1, sum equals the sum of the last k contiguous elements.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = null"
+      },
+      "id": "DSA-JavaScript/39/16",
+      "options": [
+        "-1",
+        "-3",
+        "-5",
+        "null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fixed-size sliding window: Evaluate both proposed answers.\nA. What is removed when right index r>=k? Proposed: a[r-k]\nB. What is contiguous window? Proposed: Consecutive positions\nWhich proposed answers are correct?",
+      "explanation": "A: a[r-k]. B: Consecutive positions. Return null for invalid k; initialize max from first complete window, not zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing r>=k-1, sum equals the sum of the last k contiguous elements."
+      },
+      "id": "DSA-JavaScript/39/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fixed-size sliding window: Evaluate both proposed answers.\nA. What is contiguous window? Proposed: Any subset\nB. Why initialize from a complete window? Proposed: All windows may have negative sums\nWhich proposed answers are correct?",
+      "explanation": "A: Consecutive positions. B: All windows may have negative sums. Return null for invalid k; initialize max from first complete window, not zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing r>=k-1, sum equals the sum of the last k contiguous elements."
+      },
+      "id": "DSA-JavaScript/39/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fixed-size sliding window: Evaluate both proposed answers.\nA. Why initialize from a complete window? Proposed: All windows may have negative sums\nB. When is k invalid? Proposed: k equals 1\nWhich proposed answers are correct?",
+      "explanation": "A: All windows may have negative sums. B: k < 1 or k > length. Return null for invalid k; initialize max from first complete window, not zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing r>=k-1, sum equals the sum of the last k contiguous elements."
+      },
+      "id": "DSA-JavaScript/39/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fixed-size sliding window: Evaluate both proposed answers.\nA. When is k invalid? Proposed: k equals length\nB. What is removed when right index r>=k? Proposed: a[r-1] always\nWhich proposed answers are correct?",
+      "explanation": "A: k < 1 or k > length. B: a[r-k]. Return null for invalid k; initialize max from first complete window, not zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/39-fixed-window.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing r>=k-1, sum equals the sum of the last k contiguous elements."
+      },
+      "id": "DSA-JavaScript/39/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

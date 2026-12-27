@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/47",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 47,
+  "title": "Permutations",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/47-permutations.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/47-permutations.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Permutations: How many permutations of n distinct items?",
+      "explanation": "Correct: n!. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values."
+      },
+      "id": "DSA-JavaScript/47/01",
+      "options": [
+        "n²",
+        "n!",
+        "n",
+        "2^n"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Permutations: Why use used flags?",
+      "explanation": "Correct: Avoid reusing a position within a path. A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values."
+      },
+      "id": "DSA-JavaScript/47/02",
+      "options": [
+        "Count only duplicates",
+        "Keep input sorted",
+        "Avoid reusing a position within a path",
+        "Store hash collision rates"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Permutations: When is a path complete?",
+      "explanation": "Correct: Length n. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values."
+      },
+      "id": "DSA-JavaScript/47/03",
+      "options": [
+        "Length 1 always",
+        "When sorted",
+        "Length n",
+        "When empty always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Permutations: What is undone after recursion?",
+      "explanation": "Correct: Path last value and used flag. A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "A permutation orders every input item. Select one unused position at each depth, recurse, then restore its availability. This lesson assumes distinct values."
+      },
+      "id": "DSA-JavaScript/47/04",
+      "options": [
+        "The result list",
+        "All previous branches",
+        "Path last value and used flag",
+        "Entire source array"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Permutations: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n×n!) including copies. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n×n!) including copies"
+      },
+      "id": "DSA-JavaScript/47/05",
+      "options": [
+        "O(n×n!) including copies",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Permutations: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) stack/used/path plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) stack/used/path plus output"
+      },
+      "id": "DSA-JavaScript/47/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) stack/used/path plus output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Permutations: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2] returns [[1,2],[2,1]]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2] → [[1,2],[2,1]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [], used = Array(a.length).fill(false);\n  function dfs() {\n    e(\"Choose unused position\", { array: a, path: p, used });\n    if (p.length === a.length) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = 0; i < a.length; i++) {\n      if (used[i]) continue;\n      used[i] = true;\n      p.push(a[i]);\n      dfs();\n      p.pop();\n      used[i] = false;\n    }\n  }\n  dfs();\n  return out;\n};\nconst input = [1,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/47/07",
+      "options": [
+        "[[]]",
+        "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]",
+        "[[1,2],[2,1]]",
+        "[[3]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Permutations: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns [[]]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → [[]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [], used = Array(a.length).fill(false);\n  function dfs() {\n    e(\"Choose unused position\", { array: a, path: p, used });\n    if (p.length === a.length) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = 0; i < a.length; i++) {\n      if (used[i]) continue;\n      used[i] = true;\n      p.push(a[i]);\n      dfs();\n      p.pop();\n      used[i] = false;\n    }\n  }\n  dfs();\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/47/08",
+      "options": [
+        "[[]]",
+        "[[1,2],[2,1]]",
+        "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]",
+        "[[3]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Permutations: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [3] returns [[3]]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3] → [[3]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [], used = Array(a.length).fill(false);\n  function dfs() {\n    e(\"Choose unused position\", { array: a, path: p, used });\n    if (p.length === a.length) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = 0; i < a.length; i++) {\n      if (used[i]) continue;\n      used[i] = true;\n      p.push(a[i]);\n      dfs();\n      p.pop();\n      used[i] = false;\n    }\n  }\n  dfs();\n  return out;\n};\nconst input = [3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/47/09",
+      "options": [
+        "[[3]]",
+        "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]",
+        "[[1,2],[2,1]]",
+        "[[]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Permutations: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [], used = Array(a.length).fill(false);\n  function dfs() {\n    e(\"Choose unused position\", { array: a, path: p, used });\n    if (p.length === a.length) {\n      out.push([...p]);\n      return;\n    }\n    for (let i = 0; i < a.length; i++) {\n      if (used[i]) continue;\n      used[i] = true;\n      p.push(a[i]);\n      dfs();\n      p.pop();\n      used[i] = false;\n    }\n  }\n  dfs();\n  return out;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/47/10",
+      "options": [
+        "[[1,2],[2,1]]",
+        "[[3]]",
+        "[[]]",
+        "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Permutations: For example 1 with input [1,2], at animated step 2 (“Choose unused position”), what is array?",
+      "explanation": "Step 2 records array = [1,2]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2]"
+      },
+      "id": "DSA-JavaScript/47/11",
+      "options": [
+        "[1]",
+        "[2,2]",
+        "[1,2]",
+        "[2,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Permutations: For example 1 with input [1,2], at animated step 2 (“Choose unused position”), what is path?",
+      "explanation": "Step 2 records path = []. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/47/12",
+      "options": [
+        "[2]",
+        "[]",
+        "[1]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Permutations: For example 2 with input [], at animated step 2 (“Choose unused position”), what is path?",
+      "explanation": "Step 2 records path = []. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/47/13",
+      "options": [
+        "[0]",
+        "[]",
+        "[null]",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Permutations: For example 3 with input [3], at animated step 2 (“Choose unused position”), what is array?",
+      "explanation": "Step 2 records array = [3]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3]"
+      },
+      "id": "DSA-JavaScript/47/14",
+      "options": [
+        "[3]",
+        "[]",
+        "[3,null]",
+        "[4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Permutations: For example 4 with input [1,2,3], at animated step 2 (“Choose unused position”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/47/15",
+      "options": [
+        "[1,2]",
+        "[1,2,3]",
+        "[3,2,1]",
+        "[2,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Permutations: For example 4 with input [1,2,3], at animated step 2 (“Choose unused position”), what is path?",
+      "explanation": "Step 2 records path = []. Used flags match exactly the indices in the current path; a completed path contains n positions.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/47/16",
+      "options": [
+        "[1,2,3]",
+        "[1]",
+        "[1,2]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Permutations: Evaluate both proposed answers.\nA. How many permutations of n distinct items? Proposed: n!\nB. Why use used flags? Proposed: Avoid reusing a position within a path\nWhich proposed answers are correct?",
+      "explanation": "A: n!. B: Avoid reusing a position within a path. Do not confuse combinations with arrangements; duplicates require duplicate-skipping logic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Used flags match exactly the indices in the current path; a completed path contains n positions."
+      },
+      "id": "DSA-JavaScript/47/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Permutations: Evaluate both proposed answers.\nA. Why use used flags? Proposed: Keep input sorted\nB. When is a path complete? Proposed: Length n\nWhich proposed answers are correct?",
+      "explanation": "A: Avoid reusing a position within a path. B: Length n. Do not confuse combinations with arrangements; duplicates require duplicate-skipping logic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Used flags match exactly the indices in the current path; a completed path contains n positions."
+      },
+      "id": "DSA-JavaScript/47/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Permutations: Evaluate both proposed answers.\nA. When is a path complete? Proposed: Length n\nB. What is undone after recursion? Proposed: The result list\nWhich proposed answers are correct?",
+      "explanation": "A: Length n. B: Path last value and used flag. Do not confuse combinations with arrangements; duplicates require duplicate-skipping logic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Used flags match exactly the indices in the current path; a completed path contains n positions."
+      },
+      "id": "DSA-JavaScript/47/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Permutations: Evaluate both proposed answers.\nA. What is undone after recursion? Proposed: Entire source array\nB. How many permutations of n distinct items? Proposed: n²\nWhich proposed answers are correct?",
+      "explanation": "A: Path last value and used flag. B: n!. Do not confuse combinations with arrangements; duplicates require duplicate-skipping logic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/47-permutations.html",
+        "section": "Concept and worked example",
+        "evidence": "Used flags match exactly the indices in the current path; a completed path contains n positions."
+      },
+      "id": "DSA-JavaScript/47/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/30",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 30,
+  "title": "Quick sort and three-way partition",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/30-quick-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/30-quick-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Quick sort and three-way partition: What is the pivot used for?",
+      "explanation": "Correct: Partition relative values. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets."
+      },
+      "id": "DSA-JavaScript/30/01",
+      "options": [
+        "Find array length",
+        "Compute a hash",
+        "Always the final answer",
+        "Partition relative values"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Why keep an equal bucket?",
+      "explanation": "Correct: Do not recurse on values equal to pivot. Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets."
+      },
+      "id": "DSA-JavaScript/30/02",
+      "options": [
+        "Do not recurse on values equal to pivot",
+        "Remove repeated values from output",
+        "Guarantee no memory use",
+        "Force descending order"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What causes worst-case quadratic work?",
+      "explanation": "Correct: Repeated highly unbalanced partitions. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets."
+      },
+      "id": "DSA-JavaScript/30/03",
+      "options": [
+        "Repeated highly unbalanced partitions",
+        "All elements equal in three-way version",
+        "An empty array",
+        "Always balanced halves"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What is different from in-place partition?",
+      "explanation": "Correct: This example allocates buckets. Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose a pivot and partition values into less, equal, and greater buckets; recursively sort the unequal buckets. Three-way partition handles duplicate-heavy arrays well. This educational version allocates buckets."
+      },
+      "id": "DSA-JavaScript/30/04",
+      "options": [
+        "It requires sorted input",
+        "It changes pivot into a string",
+        "This example allocates buckets",
+        "It has no recursion"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) expected with balanced/random-like partitions; O(n²) worst. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) expected with balanced/random-like partitions; O(n²) worst"
+      },
+      "id": "DSA-JavaScript/30/05",
+      "options": [
+        "O(n log n) expected with balanced/random-like partitions; O(n²) worst",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n log n) possible cumulative allocations, O(n²) worst peak for skewed recursion with retained arrays; in-place partition variants use less. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) possible cumulative allocations, O(n²) worst peak for skewed recursion with retained arrays; in-place partition variants use less"
+      },
+      "id": "DSA-JavaScript/30/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n log n) possible cumulative allocations, O(n²) worst peak for skewed recursion with retained arrays; in-place partition variants use less",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,1,4,3,2] returns [1,2,3,4,4]. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,1,4,3,2] → [1,2,3,4,4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const p = b[Math.floor(b.length / 2)], l = [], eq = [], r = [];\n    for (const x of b) {\n      (x < p ? l : x > p ? r : eq).push(x);\n      e(\"Partition around \" + p, { less: l, equal: eq, greater: r });\n    }\n    return [...sort(l), ...eq, ...sort(r)];\n  }\n  return sort([...a]);\n};\nconst input = [4,1,4,3,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/30/07",
+      "options": [
+        "[]",
+        "[1,2,3]",
+        "[8]",
+        "[1,2,3,4,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const p = b[Math.floor(b.length / 2)], l = [], eq = [], r = [];\n    for (const x of b) {\n      (x < p ? l : x > p ? r : eq).push(x);\n      e(\"Partition around \" + p, { less: l, equal: eq, greater: r });\n    }\n    return [...sort(l), ...eq, ...sort(r)];\n  }\n  return sort([...a]);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/30/08",
+      "options": [
+        "[8]",
+        "[1,2,3]",
+        "[]",
+        "[1,2,3,4,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [8] returns [8]. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [8] → [8]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const p = b[Math.floor(b.length / 2)], l = [], eq = [], r = [];\n    for (const x of b) {\n      (x < p ? l : x > p ? r : eq).push(x);\n      e(\"Partition around \" + p, { less: l, equal: eq, greater: r });\n    }\n    return [...sort(l), ...eq, ...sort(r)];\n  }\n  return sort([...a]);\n};\nconst input = [8];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/30/09",
+      "options": [
+        "[1,2,3]",
+        "[8]",
+        "[]",
+        "[1,2,3,4,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Quick sort and three-way partition: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [3,2,1] returns [1,2,3]. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,2,1] → [1,2,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function sort(b) {\n    if (b.length <= 1) return b;\n    const p = b[Math.floor(b.length / 2)], l = [], eq = [], r = [];\n    for (const x of b) {\n      (x < p ? l : x > p ? r : eq).push(x);\n      e(\"Partition around \" + p, { less: l, equal: eq, greater: r });\n    }\n    return [...sort(l), ...eq, ...sort(r)];\n  }\n  return sort([...a]);\n};\nconst input = [3,2,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/30/10",
+      "options": [
+        "[8]",
+        "[]",
+        "[1,2,3,4,4]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Quick sort and three-way partition: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([4,1,4,3,2])?",
+      "explanation": "The executed fixture records 10 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 10"
+      },
+      "id": "DSA-JavaScript/30/11",
+      "options": [
+        "0",
+        "3",
+        "11",
+        "10"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Quick sort and three-way partition: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/30/12",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "10"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Quick sort and three-way partition: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([8])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/30/13",
+      "options": [
+        "3",
+        "0",
+        "10",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Quick sort and three-way partition: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([3,2,1])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/30/14",
+      "options": [
+        "10",
+        "4",
+        "0",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Immediately after the first recorded step after initialization in example 1 (“Partition around 4”), what is less?",
+      "explanation": "The actual frame records less = []. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/30/15",
+      "options": [
+        "[]",
+        "[0]",
+        "[null]",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/30/16",
+      "options": [
+        "[]",
+        "The function throws an error",
+        "[0]",
+        "[null]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Evaluate both proposed answers.\nA. What is the pivot used for? Proposed: Partition relative values\nB. Why keep an equal bucket? Proposed: Do not recurse on values equal to pivot\nWhich proposed answers are correct?",
+      "explanation": "A: Partition relative values. B: Do not recurse on values equal to pivot. Pivot choice matters. This is not the in-place Lomuto/Hoare variant.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater."
+      },
+      "id": "DSA-JavaScript/30/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Evaluate both proposed answers.\nA. Why keep an equal bucket? Proposed: Remove repeated values from output\nB. What causes worst-case quadratic work? Proposed: Repeated highly unbalanced partitions\nWhich proposed answers are correct?",
+      "explanation": "A: Do not recurse on values equal to pivot. B: Repeated highly unbalanced partitions. Pivot choice matters. This is not the in-place Lomuto/Hoare variant.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater."
+      },
+      "id": "DSA-JavaScript/30/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Evaluate both proposed answers.\nA. What causes worst-case quadratic work? Proposed: Repeated highly unbalanced partitions\nB. What is different from in-place partition? Proposed: It requires sorted input\nWhich proposed answers are correct?",
+      "explanation": "A: Repeated highly unbalanced partitions. B: This example allocates buckets. Pivot choice matters. This is not the in-place Lomuto/Hoare variant.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater."
+      },
+      "id": "DSA-JavaScript/30/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Quick sort and three-way partition: Evaluate both proposed answers.\nA. What is different from in-place partition? Proposed: It has no recursion\nB. What is the pivot used for? Proposed: Find array length\nWhich proposed answers are correct?",
+      "explanation": "A: This example allocates buckets. B: Partition relative values. Pivot choice matters. This is not the in-place Lomuto/Hoare variant.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/30-quick-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Each partition is exhaustive and preserves all input occurrences; every element in less precedes equal, which precedes greater."
+      },
+      "id": "DSA-JavaScript/30/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

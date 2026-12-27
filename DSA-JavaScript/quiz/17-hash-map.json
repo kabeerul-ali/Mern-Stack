@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/17",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 17,
+  "title": "Hash maps, frequency tables and collisions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/17-hash-map.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/17-hash-map.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Which structure associates arbitrary keys with values?",
+      "explanation": "Correct: Map. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case."
+      },
+      "id": "DSA-JavaScript/17/01",
+      "options": [
+        "Stack",
+        "Queue",
+        "Map",
+        "String"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: How are hash collisions handled conceptually?",
+      "explanation": "Correct: Resolve them while preserving distinct keys. Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case."
+      },
+      "id": "DSA-JavaScript/17/02",
+      "options": [
+        "Sort every key on lookup",
+        "Treat matching hash as equality",
+        "Resolve them while preserving distinct keys",
+        "Discard colliding keys always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: What is retained for each distinct key here?",
+      "explanation": "Correct: Its frequency. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case."
+      },
+      "id": "DSA-JavaScript/17/03",
+      "options": [
+        "Only its first index",
+        "Its last CSS class",
+        "A random value",
+        "Its frequency"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Which Map key comparison distinguishes two different object references?",
+      "explanation": "Correct: Identity. Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Hash-based maps associate keys with values and enable membership/counting. JavaScript Map preserves insertion order and accepts arbitrary keys. Typical hash-based implementation gives efficient lookup; ECMAScript requires average sublinear access rather than promising O(1) worst case."
+      },
+      "id": "DSA-JavaScript/17/04",
+      "options": [
+        "JSON text automatically",
+        "Identity",
+        "Array length",
+        "Structural deep equality"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) expected with typical Map access. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) expected with typical Map access"
+      },
+      "id": "DSA-JavaScript/17/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(n) expected with typical Map access",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(k) — distinct keys. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k) — distinct keys"
+      },
+      "id": "DSA-JavaScript/17/06",
+      "options": [
+        "O(k) — distinct keys",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [3,1,3,2] returns [[3,2],[1,1],[2,1]]. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,1,3,2] → [[3,2],[1,1],[2,1]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const x of a) {\n    m.set(x, (m.get(x) || 0) + 1);\n    emit(\"Count \" + x, { entries: [...m] });\n  }\n  return [...m];\n};\nconst input = [3,1,3,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/17/07",
+      "options": [
+        "[[3,2],[1,1],[2,1]]",
+        "[[2,2]]",
+        "[[0,2],[-1,1]]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const x of a) {\n    m.set(x, (m.get(x) || 0) + 1);\n    emit(\"Count \" + x, { entries: [...m] });\n  }\n  return [...m];\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/17/08",
+      "options": [
+        "[]",
+        "[[3,2],[1,1],[2,1]]",
+        "[[2,2]]",
+        "[[0,2],[-1,1]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,2] returns [[2,2]]. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,2] → [[2,2]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const x of a) {\n    m.set(x, (m.get(x) || 0) + 1);\n    emit(\"Count \" + x, { entries: [...m] });\n  }\n  return [...m];\n};\nconst input = [2,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/17/09",
+      "options": [
+        "[[2,2]]",
+        "[]",
+        "[[3,2],[1,1],[2,1]]",
+        "[[0,2],[-1,1]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0,-1,0] returns [[0,2],[-1,1]]. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,-1,0] → [[0,2],[-1,1]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const x of a) {\n    m.set(x, (m.get(x) || 0) + 1);\n    emit(\"Count \" + x, { entries: [...m] });\n  }\n  return [...m];\n};\nconst input = [0,-1,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/17/10",
+      "options": [
+        "[[3,2],[1,1],[2,1]]",
+        "[[2,2]]",
+        "[]",
+        "[[0,2],[-1,1]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([3,1,3,2])?",
+      "explanation": "The executed fixture records 4 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 4"
+      },
+      "id": "DSA-JavaScript/17/11",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/17/12",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([2,2])?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/17/13",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([0,-1,0])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/17/14",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Immediately after the first recorded step after initialization in example 1 (“Count 3”), what is entries?",
+      "explanation": "The actual frame records entries = [[3,1]]. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [[3,1]]"
+      },
+      "id": "DSA-JavaScript/17/15",
+      "options": [
+        "[]",
+        "[[3,1],null]",
+        "[[3,1]]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/17/16",
+      "options": [
+        "[null]",
+        "[0]",
+        "[]",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Evaluate both proposed answers.\nA. Which structure associates arbitrary keys with values? Proposed: Map\nB. How are hash collisions handled conceptually? Proposed: Resolve them while preserving distinct keys\nWhich proposed answers are correct?",
+      "explanation": "A: Map. B: Resolve them while preserving distinct keys. Objects with identical properties but different identities are different Map keys. Do not rely on a guaranteed worst-case O(1).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order."
+      },
+      "id": "DSA-JavaScript/17/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Evaluate both proposed answers.\nA. How are hash collisions handled conceptually? Proposed: Discard colliding keys always\nB. What is retained for each distinct key here? Proposed: Its frequency\nWhich proposed answers are correct?",
+      "explanation": "A: Resolve them while preserving distinct keys. B: Its frequency. Objects with identical properties but different identities are different Map keys. Do not rely on a guaranteed worst-case O(1).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order."
+      },
+      "id": "DSA-JavaScript/17/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Evaluate both proposed answers.\nA. What is retained for each distinct key here? Proposed: Its frequency\nB. Which Map key comparison distinguishes two different object references? Proposed: JSON text automatically\nWhich proposed answers are correct?",
+      "explanation": "A: Its frequency. B: Identity. Objects with identical properties but different identities are different Map keys. Do not rely on a guaranteed worst-case O(1).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order."
+      },
+      "id": "DSA-JavaScript/17/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Hash maps, frequency tables and collisions: Evaluate both proposed answers.\nA. Which Map key comparison distinguishes two different object references? Proposed: Structural deep equality\nB. Which structure associates arbitrary keys with values? Proposed: Queue\nWhich proposed answers are correct?",
+      "explanation": "A: Identity. B: Map. Objects with identical properties but different identities are different Map keys. Do not rely on a guaranteed worst-case O(1).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/17-hash-map.html",
+        "section": "Concept and worked example",
+        "evidence": "Each consumed value increments its count precisely once. Returning entries preserves first-occurrence order."
+      },
+      "id": "DSA-JavaScript/17/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

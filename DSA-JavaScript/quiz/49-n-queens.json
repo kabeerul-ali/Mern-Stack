@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/49",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 49,
+  "title": "N-Queens",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/49-n-queens.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/49-n-queens.html"
+  ],
+  "questions": [
+    {
+      "prompt": "N-Queens: Which conflict keys must be checked?",
+      "explanation": "Correct: Column, row-col and row+col. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements."
+      },
+      "id": "DSA-JavaScript/49/01",
+      "options": [
+        "Column, row-col and row+col",
+        "Only chessboard color",
+        "Only column parity",
+        "Only row number"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "N-Queens: Why one queen per recursive row?",
+      "explanation": "Correct: Rows are automatically distinct. Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements."
+      },
+      "id": "DSA-JavaScript/49/02",
+      "options": [
+        "Diagonal checks are unnecessary",
+        "Queens cannot move horizontally",
+        "Columns become irrelevant",
+        "Rows are automatically distinct"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "N-Queens: When is a solution counted?",
+      "explanation": "Correct: All n rows have a valid queen. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements."
+      },
+      "id": "DSA-JavaScript/49/03",
+      "options": [
+        "First valid cell",
+        "Every failed branch",
+        "Only middle row",
+        "All n rows have a valid queen"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "N-Queens: What must undo remove?",
+      "explanation": "Correct: Column and both diagonals plus path. Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Place one queen per row so no queen shares a column or diagonal. Use Sets for used columns, row-col and row+col diagonal keys. Count valid placements."
+      },
+      "id": "DSA-JavaScript/49/04",
+      "options": [
+        "Every board cell",
+        "Column and both diagonals plus path",
+        "Only row",
+        "All solutions"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "N-Queens: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n!) upper search-tree scale, plus bookkeeping. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n!) upper search-tree scale, plus bookkeeping"
+      },
+      "id": "DSA-JavaScript/49/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(n!) upper search-tree scale, plus bookkeeping",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "N-Queens: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — recursive placement and sets. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — recursive placement and sets"
+      },
+      "id": "DSA-JavaScript/49/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — recursive placement and sets"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "N-Queens: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 4 returns 2. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 4 → 2"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const c = /* @__PURE__ */ new Set(), d1 = /* @__PURE__ */ new Set(), d2 = /* @__PURE__ */ new Set(), p = [];\n  let count = 0;\n  function dfs(r) {\n    if (r === n) {\n      count++;\n      e(\"Found solution\", { queens: p, count });\n      return;\n    }\n    for (let j = 0; j < n; j++) {\n      if (c.has(j) || d1.has(r - j) || d2.has(r + j)) continue;\n      c.add(j);\n      d1.add(r - j);\n      d2.add(r + j);\n      p.push([r, j]);\n      e(\"Place queen\", { queens: p, row: r, column: j });\n      dfs(r + 1);\n      p.pop();\n      c.delete(j);\n      d1.delete(r - j);\n      d2.delete(r + j);\n    }\n  }\n  dfs(0);\n  return count;\n};\nconst input = 4;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/49/07",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "N-Queens: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 1 returns 1. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const c = /* @__PURE__ */ new Set(), d1 = /* @__PURE__ */ new Set(), d2 = /* @__PURE__ */ new Set(), p = [];\n  let count = 0;\n  function dfs(r) {\n    if (r === n) {\n      count++;\n      e(\"Found solution\", { queens: p, count });\n      return;\n    }\n    for (let j = 0; j < n; j++) {\n      if (c.has(j) || d1.has(r - j) || d2.has(r + j)) continue;\n      c.add(j);\n      d1.add(r - j);\n      d2.add(r + j);\n      p.push([r, j]);\n      e(\"Place queen\", { queens: p, row: r, column: j });\n      dfs(r + 1);\n      p.pop();\n      c.delete(j);\n      d1.delete(r - j);\n      d2.delete(r + j);\n    }\n  }\n  dfs(0);\n  return count;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/49/08",
+      "options": [
+        "The function throws an error",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "N-Queens: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 2 returns 0. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 2 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const c = /* @__PURE__ */ new Set(), d1 = /* @__PURE__ */ new Set(), d2 = /* @__PURE__ */ new Set(), p = [];\n  let count = 0;\n  function dfs(r) {\n    if (r === n) {\n      count++;\n      e(\"Found solution\", { queens: p, count });\n      return;\n    }\n    for (let j = 0; j < n; j++) {\n      if (c.has(j) || d1.has(r - j) || d2.has(r + j)) continue;\n      c.add(j);\n      d1.add(r - j);\n      d2.add(r + j);\n      p.push([r, j]);\n      e(\"Place queen\", { queens: p, row: r, column: j });\n      dfs(r + 1);\n      p.pop();\n      c.delete(j);\n      d1.delete(r - j);\n      d2.delete(r + j);\n    }\n  }\n  dfs(0);\n  return count;\n};\nconst input = 2;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/49/09",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "N-Queens: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 3 returns 0. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 3 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const c = /* @__PURE__ */ new Set(), d1 = /* @__PURE__ */ new Set(), d2 = /* @__PURE__ */ new Set(), p = [];\n  let count = 0;\n  function dfs(r) {\n    if (r === n) {\n      count++;\n      e(\"Found solution\", { queens: p, count });\n      return;\n    }\n    for (let j = 0; j < n; j++) {\n      if (c.has(j) || d1.has(r - j) || d2.has(r + j)) continue;\n      c.add(j);\n      d1.add(r - j);\n      d2.add(r + j);\n      p.push([r, j]);\n      e(\"Place queen\", { queens: p, row: r, column: j });\n      dfs(r + 1);\n      p.pop();\n      c.delete(j);\n      d1.delete(r - j);\n      d2.delete(r + j);\n    }\n  }\n  dfs(0);\n  return count;\n};\nconst input = 3;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/49/10",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "N-Queens: For example 1 with input 4, at animated step 10 (“Found solution”), what is count?",
+      "explanation": "Step 10 records count = 1. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/49/11",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "N-Queens: For example 1 with input 4, at animated step 15 (“Found solution”), what is count?",
+      "explanation": "Step 15 records count = 2. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 2"
+      },
+      "id": "DSA-JavaScript/49/12",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "N-Queens: For example 2 with input 1, at animated step 3 (“Found solution”), what is count?",
+      "explanation": "Step 3 records count = 1. Every partial placement contains nonattacking queens in earlier rows.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/49/13",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "N-Queens: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 (4)?",
+      "explanation": "The executed fixture records 18 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 18"
+      },
+      "id": "DSA-JavaScript/49/14",
+      "options": [
+        "5",
+        "18",
+        "19",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "N-Queens: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 (1)?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/49/15",
+      "options": [
+        "18",
+        "2",
+        "5",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "N-Queens: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 (2)?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/49/16",
+      "options": [
+        "3",
+        "2",
+        "18",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "N-Queens: Evaluate both proposed answers.\nA. Which conflict keys must be checked? Proposed: Column, row-col and row+col\nB. Why one queen per recursive row? Proposed: Rows are automatically distinct\nWhich proposed answers are correct?",
+      "explanation": "A: Column, row-col and row+col. B: Rows are automatically distinct. Remove all three conflict keys when backtracking; represent diagonals consistently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Every partial placement contains nonattacking queens in earlier rows."
+      },
+      "id": "DSA-JavaScript/49/17",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "N-Queens: Evaluate both proposed answers.\nA. Why one queen per recursive row? Proposed: Queens cannot move horizontally\nB. When is a solution counted? Proposed: All n rows have a valid queen\nWhich proposed answers are correct?",
+      "explanation": "A: Rows are automatically distinct. B: All n rows have a valid queen. Remove all three conflict keys when backtracking; represent diagonals consistently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Every partial placement contains nonattacking queens in earlier rows."
+      },
+      "id": "DSA-JavaScript/49/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "N-Queens: Evaluate both proposed answers.\nA. When is a solution counted? Proposed: All n rows have a valid queen\nB. What must undo remove? Proposed: All solutions\nWhich proposed answers are correct?",
+      "explanation": "A: All n rows have a valid queen. B: Column and both diagonals plus path. Remove all three conflict keys when backtracking; represent diagonals consistently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Every partial placement contains nonattacking queens in earlier rows."
+      },
+      "id": "DSA-JavaScript/49/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "N-Queens: Evaluate both proposed answers.\nA. What must undo remove? Proposed: Only row\nB. Which conflict keys must be checked? Proposed: Only column parity\nWhich proposed answers are correct?",
+      "explanation": "A: Column and both diagonals plus path. B: Column, row-col and row+col. Remove all three conflict keys when backtracking; represent diagonals consistently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/49-n-queens.html",
+        "section": "Concept and worked example",
+        "evidence": "Every partial placement contains nonattacking queens in earlier rows."
+      },
+      "id": "DSA-JavaScript/49/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

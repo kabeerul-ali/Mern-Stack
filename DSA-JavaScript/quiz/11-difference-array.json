@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/11",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 11,
+  "title": "Difference arrays and range updates",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/11-difference-array.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/11-difference-array.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Difference arrays and range updates: What marks the end of an inclusive update?",
+      "explanation": "Correct: Subtract delta at r+1. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values."
+      },
+      "id": "DSA-JavaScript/11/01",
+      "options": [
+        "Add delta at r+1",
+        "Subtract delta at r+1",
+        "Clear the full array",
+        "Subtract at r"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Difference arrays and range updates: How do you reconstruct values?",
+      "explanation": "Correct: Prefix sum of differences. A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values."
+      },
+      "id": "DSA-JavaScript/11/02",
+      "options": [
+        "Binary search directly",
+        "Reverse the input",
+        "Hash all indexes",
+        "Prefix sum of differences"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Difference arrays and range updates: What size handles an update ending at n-1?",
+      "explanation": "Correct: n+1. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values."
+      },
+      "id": "DSA-JavaScript/11/03",
+      "options": [
+        "1",
+        "n-1",
+        "n+1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Difference arrays and range updates: Which workload fits difference arrays?",
+      "explanation": "Correct: Batch range additions then final values. A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "A difference array stores changes at range boundaries. Add delta at l, subtract delta at r+1; a prefix scan reconstructs the result. Useful when many range additions are applied before reading final values."
+      },
+      "id": "DSA-JavaScript/11/04",
+      "options": [
+        "Batch range additions then final values",
+        "Frequent interleaved arbitrary queries",
+        "Graph shortest paths",
+        "String matching"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Difference arrays and range updates: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+q) — boundary updates and a reconstruction pass. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+q) — boundary updates and a reconstruction pass"
+      },
+      "id": "DSA-JavaScript/11/05",
+      "options": [
+        "O(n+q) — boundary updates and a reconstruction pass",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Difference arrays and range updates: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — difference and output storage. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — difference and output storage"
+      },
+      "id": "DSA-JavaScript/11/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) — difference and output storage",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Difference arrays and range updates: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":5,\"updates\":[[1,3,2],[2,4,1]]} returns [0,2,3,3,1]. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":5,\"updates\":[[1,3,2],[2,4,1]]} → [0,2,3,3,1]"
+      },
+      "code": "const solve = ({ n, updates }, emit = () => {\n}) => {\n  const d = Array(n + 1).fill(0);\n  for (const [l, r, v] of updates) {\n    d[l] += v;\n    d[r + 1] -= v;\n    emit(\"Mark update boundaries\", { difference: [...d], left: l, right: r });\n  }\n  let s = 0;\n  return d.slice(0, n).map((v, i) => {\n    s += v;\n    emit(\"Reconstruct position \" + i, { difference: d, current: s }, [i]);\n    return s;\n  });\n};\nconst input = {\"n\":5,\"updates\":[[1,3,2],[2,4,1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/11/07",
+      "options": [
+        "[5]",
+        "[0,2,3,3,1]",
+        "[-1,-1,-1]",
+        "[0,0,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Difference arrays and range updates: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"updates\":[[0,0,5]]} returns [5]. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"updates\":[[0,0,5]]} → [5]"
+      },
+      "code": "const solve = ({ n, updates }, emit = () => {\n}) => {\n  const d = Array(n + 1).fill(0);\n  for (const [l, r, v] of updates) {\n    d[l] += v;\n    d[r + 1] -= v;\n    emit(\"Mark update boundaries\", { difference: [...d], left: l, right: r });\n  }\n  let s = 0;\n  return d.slice(0, n).map((v, i) => {\n    s += v;\n    emit(\"Reconstruct position \" + i, { difference: d, current: s }, [i]);\n    return s;\n  });\n};\nconst input = {\"n\":1,\"updates\":[[0,0,5]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/11/08",
+      "options": [
+        "[5]",
+        "[0,2,3,3,1]",
+        "[-1,-1,-1]",
+        "[0,0,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Difference arrays and range updates: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"updates\":[]} returns [0,0,0]. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"updates\":[]} → [0,0,0]"
+      },
+      "code": "const solve = ({ n, updates }, emit = () => {\n}) => {\n  const d = Array(n + 1).fill(0);\n  for (const [l, r, v] of updates) {\n    d[l] += v;\n    d[r + 1] -= v;\n    emit(\"Mark update boundaries\", { difference: [...d], left: l, right: r });\n  }\n  let s = 0;\n  return d.slice(0, n).map((v, i) => {\n    s += v;\n    emit(\"Reconstruct position \" + i, { difference: d, current: s }, [i]);\n    return s;\n  });\n};\nconst input = {\"n\":3,\"updates\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/11/09",
+      "options": [
+        "[0,0,0]",
+        "[0,2,3,3,1]",
+        "[-1,-1,-1]",
+        "[5]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Difference arrays and range updates: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"updates\":[[0,2,-1]]} returns [-1,-1,-1]. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"updates\":[[0,2,-1]]} → [-1,-1,-1]"
+      },
+      "code": "const solve = ({ n, updates }, emit = () => {\n}) => {\n  const d = Array(n + 1).fill(0);\n  for (const [l, r, v] of updates) {\n    d[l] += v;\n    d[r + 1] -= v;\n    emit(\"Mark update boundaries\", { difference: [...d], left: l, right: r });\n  }\n  let s = 0;\n  return d.slice(0, n).map((v, i) => {\n    s += v;\n    emit(\"Reconstruct position \" + i, { difference: d, current: s }, [i]);\n    return s;\n  });\n};\nconst input = {\"n\":3,\"updates\":[[0,2,-1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/11/10",
+      "options": [
+        "[0,2,3,3,1]",
+        "[5]",
+        "[0,0,0]",
+        "[-1,-1,-1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 1 with input {\"n\":5,\"updates\":[[1,3,2],[2,4,1]]}, at animated step 2 (“Mark update boundaries”), what is difference?",
+      "explanation": "Step 2 records difference = [0,2,0,0,-2,0]. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: difference = [0,2,0,0,-2,0]"
+      },
+      "id": "DSA-JavaScript/11/11",
+      "options": [
+        "[0,2,1,0,-2,-1]",
+        "[0,2,0,0,-2]",
+        "[0,-2,0,0,2,0]",
+        "[0,2,0,0,-2,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 1 with input {\"n\":5,\"updates\":[[1,3,2],[2,4,1]]}, at animated step 2 (“Mark update boundaries”), what is left?",
+      "explanation": "Step 2 records left = 1. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 1"
+      },
+      "id": "DSA-JavaScript/11/12",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 2 with input {\"n\":1,\"updates\":[[0,0,5]]}, at animated step 2 (“Mark update boundaries”), what is right?",
+      "explanation": "Step 2 records right = 0. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 0"
+      },
+      "id": "DSA-JavaScript/11/13",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 3 with input {\"n\":3,\"updates\":[]}, at animated step 2 (“Reconstruct position 0”), what is current?",
+      "explanation": "Step 2 records current = 0. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/11/14",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 4 with input {\"n\":3,\"updates\":[[0,2,-1]]}, at animated step 3 (“Reconstruct position 0”), what is current?",
+      "explanation": "Step 3 records current = -1. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = -1"
+      },
+      "id": "DSA-JavaScript/11/15",
+      "options": [
+        "-2",
+        "0",
+        "-1",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Difference arrays and range updates: For example 4 with input {\"n\":3,\"updates\":[[0,2,-1]]}, at animated step 2 (“Mark update boundaries”), what is right?",
+      "explanation": "Step 2 records right = 2. The running difference sum equals the net update affecting the current index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 2"
+      },
+      "id": "DSA-JavaScript/11/16",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Difference arrays and range updates: Evaluate both proposed answers.\nA. What marks the end of an inclusive update? Proposed: Subtract delta at r+1\nB. How do you reconstruct values? Proposed: Prefix sum of differences\nWhich proposed answers are correct?",
+      "explanation": "A: Subtract delta at r+1. B: Prefix sum of differences. Allocate n+1 to allow r+1 when r is the final index; this technique does not answer interleaved sum queries by itself.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "The running difference sum equals the net update affecting the current index."
+      },
+      "id": "DSA-JavaScript/11/17",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Difference arrays and range updates: Evaluate both proposed answers.\nA. How do you reconstruct values? Proposed: Binary search directly\nB. What size handles an update ending at n-1? Proposed: n+1\nWhich proposed answers are correct?",
+      "explanation": "A: Prefix sum of differences. B: n+1. Allocate n+1 to allow r+1 when r is the final index; this technique does not answer interleaved sum queries by itself.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "The running difference sum equals the net update affecting the current index."
+      },
+      "id": "DSA-JavaScript/11/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Difference arrays and range updates: Evaluate both proposed answers.\nA. What size handles an update ending at n-1? Proposed: n+1\nB. Which workload fits difference arrays? Proposed: Graph shortest paths\nWhich proposed answers are correct?",
+      "explanation": "A: n+1. B: Batch range additions then final values. Allocate n+1 to allow r+1 when r is the final index; this technique does not answer interleaved sum queries by itself.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "The running difference sum equals the net update affecting the current index."
+      },
+      "id": "DSA-JavaScript/11/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Difference arrays and range updates: Evaluate both proposed answers.\nA. Which workload fits difference arrays? Proposed: Frequent interleaved arbitrary queries\nB. What marks the end of an inclusive update? Proposed: Add delta at r+1\nWhich proposed answers are correct?",
+      "explanation": "A: Batch range additions then final values. B: Subtract delta at r+1. Allocate n+1 to allow r+1 when r is the final index; this technique does not answer interleaved sum queries by itself.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/11-difference-array.html",
+        "section": "Concept and worked example",
+        "evidence": "The running difference sum equals the net update affecting the current index."
+      },
+      "id": "DSA-JavaScript/11/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

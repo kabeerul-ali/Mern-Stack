@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/68",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 68,
+  "title": "BST deletion: leaf, one child, two children",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/68-bst-delete.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/68-bst-delete.html"
+  ],
+  "questions": [
+    {
+      "prompt": "BST deletion: leaf, one child, two children: How delete a leaf?",
+      "explanation": "Correct: Replace its reference with null. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root."
+      },
+      "id": "DSA-JavaScript/68/01",
+      "options": [
+        "Insert another node",
+        "Keep node and delete parent",
+        "Reverse tree",
+        "Replace its reference with null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: What is inorder successor?",
+      "explanation": "Correct: Minimum key in right subtree. Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root."
+      },
+      "id": "DSA-JavaScript/68/02",
+      "options": [
+        "First inserted key",
+        "Maximum key in right subtree",
+        "Root always",
+        "Minimum key in right subtree"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: How delete one-child node?",
+      "explanation": "Correct: Promote its child. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root."
+      },
+      "id": "DSA-JavaScript/68/03",
+      "options": [
+        "Make root null always",
+        "Duplicate node",
+        "Remove child too",
+        "Promote its child"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Why return updated root?",
+      "explanation": "Correct: Deletion may replace subtree root. Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Delete leaf by returning null, one-child node by promoting child, two-child node by replacing with inorder successor (minimum of right subtree) then removing successor. Return updated root."
+      },
+      "id": "DSA-JavaScript/68/04",
+      "options": [
+        "JavaScript cannot assign references",
+        "Recursive calls cannot return objects",
+        "Values always sorted arrays",
+        "Deletion may replace subtree root"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(h) deletion; build O(nh); final traversal O(n). Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) deletion; build O(nh); final traversal O(n)"
+      },
+      "id": "DSA-JavaScript/68/05",
+      "options": [
+        "O(h) deletion; build O(nh); final traversal O(n)",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) tree/output plus O(h) recursive stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) tree/output plus O(h) recursive stack"
+      },
+      "id": "DSA-JavaScript/68/06",
+      "options": [
+        "O(n) tree/output plus O(h) recursive stack",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[8,3,10,1,6,14],\"target\":8} returns [1,3,6,10,14]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[8,3,10,1,6,14],\"target\":8} → [1,3,6,10,14]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  function ins(p, v) {\n    if (!p) return { v, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    return p;\n  }\n  function del(p, v) {\n    if (!p) return null;\n    e(\"Inspect deletion candidate\", { node: p.v, target: v });\n    if (v < p.v) p.l = del(p.l, v);\n    else if (v > p.v) p.r = del(p.r, v);\n    else {\n      if (!p.l) return p.r;\n      if (!p.r) return p.l;\n      let s = p.r;\n      while (s.l) s = s.l;\n      p.v = s.v;\n      p.r = del(p.r, s.v);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  root = del(root, target);\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  e(\"Inorder after deletion\", { array: out });\n  return out;\n};\nconst input = {\"a\":[8,3,10,1,6,14],\"target\":8};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/68/07",
+      "options": [
+        "[1,3,6,10,14]",
+        "[2]",
+        "[2,4,6]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[1],\"target\":1} returns []. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1],\"target\":1} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  function ins(p, v) {\n    if (!p) return { v, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    return p;\n  }\n  function del(p, v) {\n    if (!p) return null;\n    e(\"Inspect deletion candidate\", { node: p.v, target: v });\n    if (v < p.v) p.l = del(p.l, v);\n    else if (v > p.v) p.r = del(p.r, v);\n    else {\n      if (!p.l) return p.r;\n      if (!p.r) return p.l;\n      let s = p.r;\n      while (s.l) s = s.l;\n      p.v = s.v;\n      p.r = del(p.r, s.v);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  root = del(root, target);\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  e(\"Inorder after deletion\", { array: out });\n  return out;\n};\nconst input = {\"a\":[1],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/68/08",
+      "options": [
+        "[1,3,6,10,14]",
+        "[]",
+        "[2]",
+        "[2,4,6]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2],\"target\":1} returns [2]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2],\"target\":1} → [2]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  function ins(p, v) {\n    if (!p) return { v, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    return p;\n  }\n  function del(p, v) {\n    if (!p) return null;\n    e(\"Inspect deletion candidate\", { node: p.v, target: v });\n    if (v < p.v) p.l = del(p.l, v);\n    else if (v > p.v) p.r = del(p.r, v);\n    else {\n      if (!p.l) return p.r;\n      if (!p.r) return p.l;\n      let s = p.r;\n      while (s.l) s = s.l;\n      p.v = s.v;\n      p.r = del(p.r, s.v);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  root = del(root, target);\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  e(\"Inorder after deletion\", { array: out });\n  return out;\n};\nconst input = {\"a\":[1,2],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/68/09",
+      "options": [
+        "[1,3,6,10,14]",
+        "[2]",
+        "[2,4,6]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[4,2,6],\"target\":9} returns [2,4,6]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4,2,6],\"target\":9} → [2,4,6]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  function ins(p, v) {\n    if (!p) return { v, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    return p;\n  }\n  function del(p, v) {\n    if (!p) return null;\n    e(\"Inspect deletion candidate\", { node: p.v, target: v });\n    if (v < p.v) p.l = del(p.l, v);\n    else if (v > p.v) p.r = del(p.r, v);\n    else {\n      if (!p.l) return p.r;\n      if (!p.r) return p.l;\n      let s = p.r;\n      while (s.l) s = s.l;\n      p.v = s.v;\n      p.r = del(p.r, s.v);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  root = del(root, target);\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  e(\"Inorder after deletion\", { array: out });\n  return out;\n};\nconst input = {\"a\":[4,2,6],\"target\":9};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/68/10",
+      "options": [
+        "[2]",
+        "[2,4,6]",
+        "[1,3,6,10,14]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: For example 1 with input {\"a\":[8,3,10,1,6,14],\"target\":8}, at animated step 4 (“Inorder after deletion”), what is array?",
+      "explanation": "Step 4 records array = [1,3,6,10,14]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,3,6,10,14]"
+      },
+      "id": "DSA-JavaScript/68/11",
+      "options": [
+        "[1,3,6,10]",
+        "[1,3,6,10,14]",
+        "[14,10,6,3,1]",
+        "[2,3,6,10,14]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: For example 2 with input {\"a\":[1],\"target\":1}, at animated step 3 (“Inorder after deletion”), what is array?",
+      "explanation": "Step 3 records array = []. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = []"
+      },
+      "id": "DSA-JavaScript/68/12",
+      "options": [
+        "[0]",
+        "[null]",
+        "[]",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: For example 3 with input {\"a\":[1,2],\"target\":1}, at animated step 3 (“Inorder after deletion”), what is array?",
+      "explanation": "Step 3 records array = [2]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2]"
+      },
+      "id": "DSA-JavaScript/68/13",
+      "options": [
+        "[2]",
+        "[]",
+        "[2,null]",
+        "[3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: For example 4 with input {\"a\":[4,2,6],\"target\":9}, at animated step 4 (“Inorder after deletion”), what is array?",
+      "explanation": "Step 4 records array = [2,4,6]. Every retained subtree remains a valid BST and contains all remaining distinct keys.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,4,6]"
+      },
+      "id": "DSA-JavaScript/68/14",
+      "options": [
+        "[2,4,6]",
+        "[3,4,6]",
+        "[2,4]",
+        "[6,4,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"a\":[8,3,10,1,6,14],\"target\":8})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/68/15",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"a\":[1],\"target\":1})?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/68/16",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Evaluate both proposed answers.\nA. How delete a leaf? Proposed: Replace its reference with null\nB. What is inorder successor? Proposed: Minimum key in right subtree\nWhich proposed answers are correct?",
+      "explanation": "A: Replace its reference with null. B: Minimum key in right subtree. Return replacement roots from recursive calls; deleting root needs updating the top-level variable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Every retained subtree remains a valid BST and contains all remaining distinct keys."
+      },
+      "id": "DSA-JavaScript/68/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Evaluate both proposed answers.\nA. What is inorder successor? Proposed: Maximum key in right subtree\nB. How delete one-child node? Proposed: Promote its child\nWhich proposed answers are correct?",
+      "explanation": "A: Minimum key in right subtree. B: Promote its child. Return replacement roots from recursive calls; deleting root needs updating the top-level variable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Every retained subtree remains a valid BST and contains all remaining distinct keys."
+      },
+      "id": "DSA-JavaScript/68/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Evaluate both proposed answers.\nA. How delete one-child node? Proposed: Promote its child\nB. Why return updated root? Proposed: Recursive calls cannot return objects\nWhich proposed answers are correct?",
+      "explanation": "A: Promote its child. B: Deletion may replace subtree root. Return replacement roots from recursive calls; deleting root needs updating the top-level variable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Every retained subtree remains a valid BST and contains all remaining distinct keys."
+      },
+      "id": "DSA-JavaScript/68/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "BST deletion: leaf, one child, two children: Evaluate both proposed answers.\nA. Why return updated root? Proposed: Values always sorted arrays\nB. How delete a leaf? Proposed: Insert another node\nWhich proposed answers are correct?",
+      "explanation": "A: Deletion may replace subtree root. B: Replace its reference with null. Return replacement roots from recursive calls; deleting root needs updating the top-level variable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/68-bst-delete.html",
+        "section": "Concept and worked example",
+        "evidence": "Every retained subtree remains a valid BST and contains all remaining distinct keys."
+      },
+      "id": "DSA-JavaScript/68/20",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

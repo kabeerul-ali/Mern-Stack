@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/115",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 115,
+  "title": "Subset sum and partition decision",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/115-subset-sum.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/115-subset-sum.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Subset sum and partition decision: What type of state is dp[s]?",
+      "explanation": "Correct: Boolean reachability. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even."
+      },
+      "id": "DSA-JavaScript/115/01",
+      "options": [
+        "Boolean reachability",
+        "Character frequency",
+        "Maximum profit",
+        "Minimum number of edges"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subset sum and partition decision: Why descend s?",
+      "explanation": "Correct: Avoid using current item twice. Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even."
+      },
+      "id": "DSA-JavaScript/115/02",
+      "options": [
+        "Sort values",
+        "Avoid using current item twice",
+        "Remove all duplicates",
+        "Allow unlimited items"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subset sum and partition decision: What is dp[0]?",
+      "explanation": "Correct: true. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even."
+      },
+      "id": "DSA-JavaScript/115/03",
+      "options": [
+        "undefined",
+        "false",
+        "true",
+        "Infinity"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subset sum and partition decision: What target for equal partition?",
+      "explanation": "Correct: Half total if total even. Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Determine whether positive/nonnegative integer items can form target exactly, each used at most once. Boolean dp[s] tracks reachability; iterate sums descending. Equal partition reduces to target total/2 if sum is even."
+      },
+      "id": "DSA-JavaScript/115/04",
+      "options": [
+        "Largest number",
+        "Total sum",
+        "Always zero",
+        "Half total if total even"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subset sum and partition decision: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(nT) pseudo-polynomial for target T. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "O(nT) pseudo-polynomial for target T"
+      },
+      "id": "DSA-JavaScript/115/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(nT) pseudo-polynomial for target T",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subset sum and partition decision: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(T) boolean table. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "O(T) boolean table"
+      },
+      "id": "DSA-JavaScript/115/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(T) boolean table",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subset sum and partition decision: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[3,34,4,12,5,2],\"target\":9} returns true. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[3,34,4,12,5,2],\"target\":9} → true"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const d = Array(target + 1).fill(false);\n  d[0] = true;\n  for (const x of a) for (let s = target; s >= x; s--) {\n    d[s] = d[s] || d[s - x];\n    e(\"Try including \" + x, { array: a, dp: d, sum: s }, [s]);\n  }\n  return d[target];\n};\nconst input = {\"a\":[3,34,4,12,5,2],\"target\":9};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/115/07",
+      "options": [
+        "false",
+        "true",
+        "0",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subset sum and partition decision: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[2],\"target\":4} returns false. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2],\"target\":4} → false"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const d = Array(target + 1).fill(false);\n  d[0] = true;\n  for (const x of a) for (let s = target; s >= x; s--) {\n    d[s] = d[s] || d[s - x];\n    e(\"Try including \" + x, { array: a, dp: d, sum: s }, [s]);\n  }\n  return d[target];\n};\nconst input = {\"a\":[2],\"target\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/115/08",
+      "options": [
+        "false",
+        "true",
+        "null",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subset sum and partition decision: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":0} returns true. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":0} → true"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const d = Array(target + 1).fill(false);\n  d[0] = true;\n  for (const x of a) for (let s = target; s >= x; s--) {\n    d[s] = d[s] || d[s - x];\n    e(\"Try including \" + x, { array: a, dp: d, sum: s }, [s]);\n  }\n  return d[target];\n};\nconst input = {\"a\":[],\"target\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/115/09",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subset sum and partition decision: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2],\"target\":5} returns false. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2],\"target\":5} → false"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const d = Array(target + 1).fill(false);\n  d[0] = true;\n  for (const x of a) for (let s = target; s >= x; s--) {\n    d[s] = d[s] || d[s - x];\n    e(\"Try including \" + x, { array: a, dp: d, sum: s }, [s]);\n  }\n  return d[target];\n};\nconst input = {\"a\":[1,2],\"target\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/115/10",
+      "options": [
+        "true",
+        "false",
+        "0",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 1 with input {\"a\":[3,34,4,12,5,2],\"target\":9}, at animated step 2 (“Try including 3”), what is array?",
+      "explanation": "Step 2 records array = [3,34,4,12,5,2]. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,34,4,12,5,2]"
+      },
+      "id": "DSA-JavaScript/115/11",
+      "options": [
+        "[3,34,4,12,5,2]",
+        "[3,34,4,12,5]",
+        "[2,5,12,4,34,3]",
+        "[4,34,4,12,5,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 1 with input {\"a\":[3,34,4,12,5,2],\"target\":9}, at animated step 2 (“Try including 3”), what is dp?",
+      "explanation": "Step 2 records dp = [true,false,false,false,false,false,false,false,false,false]. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [true,false,false,false,false,false,false,false,false,false]"
+      },
+      "id": "DSA-JavaScript/115/12",
+      "options": [
+        "[true,false,false,false,false,false,false,false,false,false]",
+        "[true,false,false,true,true,false,false,true,false,false]",
+        "[true,false,false,true,false,false,false,true,false,false]",
+        "[true,false,false,true,false,false,false,false,false,false]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 2 with input {\"a\":[2],\"target\":4}, at animated step 2 (“Try including 2”), what is sum?",
+      "explanation": "Step 2 records sum = 4. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 4"
+      },
+      "id": "DSA-JavaScript/115/13",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 4 with input {\"a\":[1,2],\"target\":5}, at animated step 2 (“Try including 1”), what is sum?",
+      "explanation": "Step 2 records sum = 5. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 5"
+      },
+      "id": "DSA-JavaScript/115/14",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 4 with input {\"a\":[1,2],\"target\":5}, at animated step 2 (“Try including 1”), what is dp?",
+      "explanation": "Step 2 records dp = [true,false,false,false,false,false]. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [true,false,false,false,false,false]"
+      },
+      "id": "DSA-JavaScript/115/15",
+      "options": [
+        "[true,true,false,false,false,false]",
+        "[true,true,true,true,false,false]",
+        "[true,false,false,false,false,false]",
+        "[true,true,false,true,false,false]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subset sum and partition decision: For example 2 with input {\"a\":[2],\"target\":4}, at animated step 2 (“Try including 2”), what is array?",
+      "explanation": "Step 2 records array = [2]. After processing items, dp[s] true iff some subset of processed positions sums to s.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2]"
+      },
+      "id": "DSA-JavaScript/115/16",
+      "options": [
+        "[2,null]",
+        "[]",
+        "[3]",
+        "[2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subset sum and partition decision: Evaluate both proposed answers.\nA. What type of state is dp[s]? Proposed: Boolean reachability\nB. Why descend s? Proposed: Avoid using current item twice\nWhich proposed answers are correct?",
+      "explanation": "A: Boolean reachability. B: Avoid using current item twice. Ascending loop permits reuse unintentionally; negative values need another state representation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing items, dp[s] true iff some subset of processed positions sums to s."
+      },
+      "id": "DSA-JavaScript/115/17",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subset sum and partition decision: Evaluate both proposed answers.\nA. Why descend s? Proposed: Allow unlimited items\nB. What is dp[0]? Proposed: true\nWhich proposed answers are correct?",
+      "explanation": "A: Avoid using current item twice. B: true. Ascending loop permits reuse unintentionally; negative values need another state representation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing items, dp[s] true iff some subset of processed positions sums to s."
+      },
+      "id": "DSA-JavaScript/115/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subset sum and partition decision: Evaluate both proposed answers.\nA. What is dp[0]? Proposed: true\nB. What target for equal partition? Proposed: Largest number\nWhich proposed answers are correct?",
+      "explanation": "A: true. B: Half total if total even. Ascending loop permits reuse unintentionally; negative values need another state representation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing items, dp[s] true iff some subset of processed positions sums to s."
+      },
+      "id": "DSA-JavaScript/115/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subset sum and partition decision: Evaluate both proposed answers.\nA. What target for equal partition? Proposed: Total sum\nB. What type of state is dp[s]? Proposed: Minimum number of edges\nWhich proposed answers are correct?",
+      "explanation": "A: Half total if total even. B: Boolean reachability. Ascending loop permits reuse unintentionally; negative values need another state representation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/115-subset-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing items, dp[s] true iff some subset of processed positions sums to s."
+      },
+      "id": "DSA-JavaScript/115/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/46",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 46,
+  "title": "Subsets and power set",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/46-subsets.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/46-subsets.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Subsets and power set: How many position subsets exist for n elements?",
+      "explanation": "Correct: 2^n. At index i the path records choices for positions [0,i).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set."
+      },
+      "id": "DSA-JavaScript/46/01",
+      "options": [
+        "n!",
+        "n²",
+        "n+1",
+        "2^n"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subsets and power set: Which subset must be included?",
+      "explanation": "Correct: Empty subset. Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set."
+      },
+      "id": "DSA-JavaScript/46/02",
+      "options": [
+        "Only full array",
+        "Only even-size subsets",
+        "Empty subset",
+        "Only nonempty subsets"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subsets and power set: What distinguishes subset from permutation?",
+      "explanation": "Correct: Order of chosen positions is not rearranged. At index i the path records choices for positions [0,i).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set."
+      },
+      "id": "DSA-JavaScript/46/03",
+      "options": [
+        "Always sorted by value",
+        "Order of chosen positions is not rearranged",
+        "Always length n",
+        "Every element must be used"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subsets and power set: What does a leaf represent?",
+      "explanation": "Correct: All include/exclude decisions complete. Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Every item has two choices: include or exclude. Explore both to generate all 2^n position-based subsets, including the empty set."
+      },
+      "id": "DSA-JavaScript/46/04",
+      "options": [
+        "A queue operation",
+        "Only first decision",
+        "All include/exclude decisions complete",
+        "An invalid path always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subsets and power set: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n×2^n) including output copies. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n×2^n) including output copies"
+      },
+      "id": "DSA-JavaScript/46/05",
+      "options": [
+        "O(n×2^n) including output copies",
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subsets and power set: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) stack/path plus O(n×2^n) output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) stack/path plus O(n×2^n) output"
+      },
+      "id": "DSA-JavaScript/46/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table",
+        "O(n) stack/path plus O(n×2^n) output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subsets and power set: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2] returns [[],[2],[1],[1,2]]. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2] → [[],[2],[1],[1,2]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i) {\n    e(\"Decide item \" + i, { array: a, path: p, index: i });\n    if (i === a.length) {\n      out.push([...p]);\n      return;\n    }\n    dfs(i + 1);\n    p.push(a[i]);\n    dfs(i + 1);\n    p.pop();\n  }\n  dfs(0);\n  return out;\n};\nconst input = [1,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/46/07",
+      "options": [
+        "[[],[5]]",
+        "[[],[2],[1],[1,2]]",
+        "[[],[1],[1],[1,1]]",
+        "[[]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subsets and power set: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns [[]]. At index i the path records choices for positions [0,i).",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → [[]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i) {\n    e(\"Decide item \" + i, { array: a, path: p, index: i });\n    if (i === a.length) {\n      out.push([...p]);\n      return;\n    }\n    dfs(i + 1);\n    p.push(a[i]);\n    dfs(i + 1);\n    p.pop();\n  }\n  dfs(0);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/46/08",
+      "options": [
+        "[[],[1],[1],[1,1]]",
+        "[[],[2],[1],[1,2]]",
+        "[[]]",
+        "[[],[5]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subsets and power set: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns [[],[5]]. At index i the path records choices for positions [0,i).",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → [[],[5]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i) {\n    e(\"Decide item \" + i, { array: a, path: p, index: i });\n    if (i === a.length) {\n      out.push([...p]);\n      return;\n    }\n    dfs(i + 1);\n    p.push(a[i]);\n    dfs(i + 1);\n    p.pop();\n  }\n  dfs(0);\n  return out;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/46/09",
+      "options": [
+        "[[],[5]]",
+        "[[]]",
+        "[[],[1],[1],[1,1]]",
+        "[[],[2],[1],[1,2]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subsets and power set: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,1] returns [[],[1],[1],[1,1]]. At index i the path records choices for positions [0,i).",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,1] → [[],[1],[1],[1,1]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i) {\n    e(\"Decide item \" + i, { array: a, path: p, index: i });\n    if (i === a.length) {\n      out.push([...p]);\n      return;\n    }\n    dfs(i + 1);\n    p.push(a[i]);\n    dfs(i + 1);\n    p.pop();\n  }\n  dfs(0);\n  return out;\n};\nconst input = [1,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/46/10",
+      "options": [
+        "[[],[2],[1],[1,2]]",
+        "[[]]",
+        "[[],[5]]",
+        "[[],[1],[1],[1,1]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subsets and power set: For example 1 with input [1,2], at animated step 2 (“Decide item 0”), what is array?",
+      "explanation": "Step 2 records array = [1,2]. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2]"
+      },
+      "id": "DSA-JavaScript/46/11",
+      "options": [
+        "[1]",
+        "[2,2]",
+        "[1,2]",
+        "[2,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subsets and power set: For example 1 with input [1,2], at animated step 2 (“Decide item 0”), what is path?",
+      "explanation": "Step 2 records path = []. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/46/12",
+      "options": [
+        "[2]",
+        "[1,2]",
+        "[]",
+        "[1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Subsets and power set: For example 2 with input [], at animated step 2 (“Decide item 0”), what is index?",
+      "explanation": "Step 2 records index = 0. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/46/13",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subsets and power set: For example 3 with input [5], at animated step 2 (“Decide item 0”), what is index?",
+      "explanation": "Step 2 records index = 0. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/46/14",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subsets and power set: For example 4 with input [1,1], at animated step 2 (“Decide item 0”), what is path?",
+      "explanation": "Step 2 records path = []. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/46/15",
+      "options": [
+        "[null]",
+        "[1]",
+        "[1,1]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subsets and power set: For example 4 with input [1,1], at animated step 2 (“Decide item 0”), what is array?",
+      "explanation": "Step 2 records array = [1,1]. At index i the path records choices for positions [0,i).",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,1]"
+      },
+      "id": "DSA-JavaScript/46/16",
+      "options": [
+        "[2,1]",
+        "[]",
+        "[1]",
+        "[1,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Subsets and power set: Evaluate both proposed answers.\nA. How many position subsets exist for n elements? Proposed: 2^n\nB. Which subset must be included? Proposed: Empty subset\nWhich proposed answers are correct?",
+      "explanation": "A: 2^n. B: Empty subset. Duplicate values yield duplicate value-subsets unless the contract asks for unique combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "At index i the path records choices for positions [0,i)."
+      },
+      "id": "DSA-JavaScript/46/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subsets and power set: Evaluate both proposed answers.\nA. Which subset must be included? Proposed: Only full array\nB. What distinguishes subset from permutation? Proposed: Order of chosen positions is not rearranged\nWhich proposed answers are correct?",
+      "explanation": "A: Empty subset. B: Order of chosen positions is not rearranged. Duplicate values yield duplicate value-subsets unless the contract asks for unique combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "At index i the path records choices for positions [0,i)."
+      },
+      "id": "DSA-JavaScript/46/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Subsets and power set: Evaluate both proposed answers.\nA. What distinguishes subset from permutation? Proposed: Order of chosen positions is not rearranged\nB. What does a leaf represent? Proposed: An invalid path always\nWhich proposed answers are correct?",
+      "explanation": "A: Order of chosen positions is not rearranged. B: All include/exclude decisions complete. Duplicate values yield duplicate value-subsets unless the contract asks for unique combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "At index i the path records choices for positions [0,i)."
+      },
+      "id": "DSA-JavaScript/46/19",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Subsets and power set: Evaluate both proposed answers.\nA. What does a leaf represent? Proposed: Only first decision\nB. How many position subsets exist for n elements? Proposed: n²\nWhich proposed answers are correct?",
+      "explanation": "A: All include/exclude decisions complete. B: 2^n. Duplicate values yield duplicate value-subsets unless the contract asks for unique combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/46-subsets.html",
+        "section": "Concept and worked example",
+        "evidence": "At index i the path records choices for positions [0,i)."
+      },
+      "id": "DSA-JavaScript/46/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

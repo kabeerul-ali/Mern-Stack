@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/28",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 28,
+  "title": "Insertion sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/28-insertion-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/28-insertion-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Insertion sort: What is maintained?",
+      "explanation": "Correct: Sorted prefix. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs."
+      },
+      "id": "DSA-JavaScript/28/01",
+      "options": [
+        "Heap property",
+        "Sorted prefix",
+        "A hash table",
+        "Sorted suffix only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion sort: Which values shift?",
+      "explanation": "Correct: Strictly greater than key. Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs."
+      },
+      "id": "DSA-JavaScript/28/02",
+      "options": [
+        "Only smaller values",
+        "Every equal key necessarily",
+        "The final index",
+        "Strictly greater than key"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion sort: Why save key first?",
+      "explanation": "Correct: Shifts may overwrite its original position. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs."
+      },
+      "id": "DSA-JavaScript/28/03",
+      "options": [
+        "Key must be randomized",
+        "Shifts may overwrite its original position",
+        "JavaScript requires a class",
+        "Key is always null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion sort: Which input is favorable?",
+      "explanation": "Correct: Nearly sorted. Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a sorted prefix by taking the next key, shifting strictly greater prefix values right, then inserting the key in its gap. Good for small or almost sorted inputs."
+      },
+      "id": "DSA-JavaScript/28/04",
+      "options": [
+        "Reverse sorted always",
+        "Random strings only",
+        "Nearly sorted",
+        "A graph"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n²) worst, O(n) best for already sorted input. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n²) worst, O(n) best for already sorted input"
+      },
+      "id": "DSA-JavaScript/28/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n²) worst, O(n) best for already sorted input",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) returned copy, O(1) working space. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) returned copy, O(1) working space"
+      },
+      "id": "DSA-JavaScript/28/06",
+      "options": [
+        "O(n) returned copy, O(1) working space",
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [5,3,4,1] returns [1,3,4,5]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5,3,4,1] → [1,3,4,5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 1; i < b.length; i++) {\n    const key = b[i];\n    let j = i - 1;\n    while (j >= 0 && b[j] > key) {\n      b[j + 1] = b[j];\n      e(\"Shift larger value\", { array: b, key }, [j, j + 1]);\n      j--;\n    }\n    b[j + 1] = key;\n    e(\"Insert key\", { array: b, key }, [j + 1]);\n  }\n  return b;\n};\nconst input = [5,3,4,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/28/07",
+      "options": [
+        "[]",
+        "[1,3,4,5]",
+        "[2,4,4]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 1; i < b.length; i++) {\n    const key = b[i];\n    let j = i - 1;\n    while (j >= 0 && b[j] > key) {\n      b[j + 1] = b[j];\n      e(\"Shift larger value\", { array: b, key }, [j, j + 1]);\n      j--;\n    }\n    b[j + 1] = key;\n    e(\"Insert key\", { array: b, key }, [j + 1]);\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/28/08",
+      "options": [
+        "[]",
+        "[1,3,4,5]",
+        "[1,2,3]",
+        "[2,4,4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns [1,2,3]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → [1,2,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 1; i < b.length; i++) {\n    const key = b[i];\n    let j = i - 1;\n    while (j >= 0 && b[j] > key) {\n      b[j + 1] = b[j];\n      e(\"Shift larger value\", { array: b, key }, [j, j + 1]);\n      j--;\n    }\n    b[j + 1] = key;\n    e(\"Insert key\", { array: b, key }, [j + 1]);\n  }\n  return b;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/28/09",
+      "options": [
+        "[2,4,4]",
+        "[1,3,4,5]",
+        "[]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [4,4,2] returns [2,4,4]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,4,2] → [2,4,4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 1; i < b.length; i++) {\n    const key = b[i];\n    let j = i - 1;\n    while (j >= 0 && b[j] > key) {\n      b[j + 1] = b[j];\n      e(\"Shift larger value\", { array: b, key }, [j, j + 1]);\n      j--;\n    }\n    b[j + 1] = key;\n    e(\"Insert key\", { array: b, key }, [j + 1]);\n  }\n  return b;\n};\nconst input = [4,4,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/28/10",
+      "options": [
+        "[]",
+        "[1,2,3]",
+        "[2,4,4]",
+        "[1,3,4,5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion sort: For example 1 with input [5,3,4,1], at animated step 2 (“Shift larger value”), what is array?",
+      "explanation": "Step 2 records array = [5,5,4,1]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [5,5,4,1]"
+      },
+      "id": "DSA-JavaScript/28/11",
+      "options": [
+        "[5,5,4,1]",
+        "[3,5,5,1]",
+        "[3,4,5,1]",
+        "[3,5,4,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion sort: For example 1 with input [5,3,4,1], at animated step 3 (“Insert key”), what is array?",
+      "explanation": "Step 3 records array = [3,5,4,1]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,5,4,1]"
+      },
+      "id": "DSA-JavaScript/28/12",
+      "options": [
+        "[3,5,5,1]",
+        "[3,4,5,1]",
+        "[5,5,4,1]",
+        "[3,5,4,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion sort: For example 3 with input [1,2,3], at animated step 2 (“Insert key”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/28/13",
+      "options": [
+        "[1,2]",
+        "[1,2,3]",
+        "[3,2,1]",
+        "[2,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion sort: For example 4 with input [4,4,2], at animated step 2 (“Insert key”), what is array?",
+      "explanation": "Step 2 records array = [4,4,2]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,4,2]"
+      },
+      "id": "DSA-JavaScript/28/14",
+      "options": [
+        "[4,4]",
+        "[4,4,4]",
+        "[4,4,2]",
+        "[2,4,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion sort: For example 4 with input [4,4,2], at animated step 3 (“Shift larger value”), what is array?",
+      "explanation": "Step 3 records array = [4,4,4]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,4,4]"
+      },
+      "id": "DSA-JavaScript/28/15",
+      "options": [
+        "[4,4,4]",
+        "[4,4,2]",
+        "[2,4,4]",
+        "[4,4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion sort: For example 1 with input [5,3,4,1], at animated step 4 (“Shift larger value”), what is array?",
+      "explanation": "Step 4 records array = [3,5,5,1]. Prefix before the next key is sorted and contains exactly the prior items.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,5,5,1]"
+      },
+      "id": "DSA-JavaScript/28/16",
+      "options": [
+        "[3,5,5,1]",
+        "[3,4,5,1]",
+        "[3,5,4,1]",
+        "[5,5,4,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Insertion sort: Evaluate both proposed answers.\nA. What is maintained? Proposed: Sorted prefix\nB. Which values shift? Proposed: Strictly greater than key\nWhich proposed answers are correct?",
+      "explanation": "A: Sorted prefix. B: Strictly greater than key. Save the key before shifting; shifting >= instead of > can destroy stability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Prefix before the next key is sorted and contains exactly the prior items."
+      },
+      "id": "DSA-JavaScript/28/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Insertion sort: Evaluate both proposed answers.\nA. Which values shift? Proposed: Every equal key necessarily\nB. Why save key first? Proposed: Shifts may overwrite its original position\nWhich proposed answers are correct?",
+      "explanation": "A: Strictly greater than key. B: Shifts may overwrite its original position. Save the key before shifting; shifting >= instead of > can destroy stability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Prefix before the next key is sorted and contains exactly the prior items."
+      },
+      "id": "DSA-JavaScript/28/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Insertion sort: Evaluate both proposed answers.\nA. Why save key first? Proposed: Shifts may overwrite its original position\nB. Which input is favorable? Proposed: Random strings only\nWhich proposed answers are correct?",
+      "explanation": "A: Shifts may overwrite its original position. B: Nearly sorted. Save the key before shifting; shifting >= instead of > can destroy stability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Prefix before the next key is sorted and contains exactly the prior items."
+      },
+      "id": "DSA-JavaScript/28/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Insertion sort: Evaluate both proposed answers.\nA. Which input is favorable? Proposed: Reverse sorted always\nB. What is maintained? Proposed: A hash table\nWhich proposed answers are correct?",
+      "explanation": "A: Nearly sorted. B: Sorted prefix. Save the key before shifting; shifting >= instead of > can destroy stability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/28-insertion-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Prefix before the next key is sorted and contains exactly the prior items."
+      },
+      "id": "DSA-JavaScript/28/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

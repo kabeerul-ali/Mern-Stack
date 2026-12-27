@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/106",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 106,
+  "title": "0/1 knapsack",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/106-knapsack-01.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/106-knapsack-01.html"
+  ],
+  "questions": [
+    {
+      "prompt": "0/1 knapsack: Why iterate capacity downward?",
+      "explanation": "Correct: Do not reuse current item. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value."
+      },
+      "id": "DSA-JavaScript/106/01",
+      "options": [
+        "Allow unlimited copies",
+        "Sort item values",
+        "Do not reuse current item",
+        "Avoid considering each weight"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "0/1 knapsack: What does dp[c] represent?",
+      "explanation": "Correct: Best value within capacity c. Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value."
+      },
+      "id": "DSA-JavaScript/106/02",
+      "options": [
+        "Best value within capacity c",
+        "Minimum weight only",
+        "Number of items always",
+        "The largest item value"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "0/1 knapsack: Why pseudo-polynomial?",
+      "explanation": "Correct: Runtime depends on numeric capacity W, not just its bit length. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value."
+      },
+      "id": "DSA-JavaScript/106/03",
+      "options": [
+        "No input constraints",
+        "Always exponential n!",
+        "Runtime depends on numeric capacity W, not just its bit length",
+        "Runtime always polynomial in bits"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "0/1 knapsack: Is ratio greedy enough?",
+      "explanation": "Correct: No, indivisible items require other reasoning. Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Choose each item at most once to maximize value under integer capacity. For each item update a 1D table in descending capacity order so an item cannot use its own newly updated value."
+      },
+      "id": "DSA-JavaScript/106/04",
+      "options": [
+        "Only if values sorted",
+        "Yes always",
+        "No, indivisible items require other reasoning",
+        "Only negative weights"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "0/1 knapsack: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(nW) — n items × capacity W (pseudo-polynomial). dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "O(nW) — n items × capacity W (pseudo-polynomial)"
+      },
+      "id": "DSA-JavaScript/106/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(nW) — n items × capacity W (pseudo-polynomial)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "0/1 knapsack: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(W) — one table. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "O(W) — one table"
+      },
+      "id": "DSA-JavaScript/106/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(W) — one table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "0/1 knapsack: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"items\":[[2,3],[3,4],[4,5]],\"W\":5} returns 7. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[2,3],[3,4],[4,5]],\"W\":5} → 7"
+      },
+      "code": "const solve = ({ items, W }, e = () => {\n}) => {\n  const dp = Array(W + 1).fill(0);\n  for (const [w, v] of items) {\n    for (let c = W; c >= w; c--) {\n      dp[c] = Math.max(dp[c], dp[c - w] + v);\n      e(\"Try item once\", { item: [w, v], capacity: c, dp }, [c]);\n    }\n  }\n  return dp[W];\n};\nconst input = {\"items\":[[2,3],[3,4],[4,5]],\"W\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/106/07",
+      "options": [
+        "0",
+        "3",
+        "7",
+        "8"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "0/1 knapsack: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"items\":[[2,3]],\"W\":4} returns 3. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[2,3]],\"W\":4} → 3"
+      },
+      "code": "const solve = ({ items, W }, e = () => {\n}) => {\n  const dp = Array(W + 1).fill(0);\n  for (const [w, v] of items) {\n    for (let c = W; c >= w; c--) {\n      dp[c] = Math.max(dp[c], dp[c - w] + v);\n      e(\"Try item once\", { item: [w, v], capacity: c, dp }, [c]);\n    }\n  }\n  return dp[W];\n};\nconst input = {\"items\":[[2,3]],\"W\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/106/08",
+      "options": [
+        "0",
+        "3",
+        "7",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "0/1 knapsack: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"items\":[],\"W\":4} returns 0. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[],\"W\":4} → 0"
+      },
+      "code": "const solve = ({ items, W }, e = () => {\n}) => {\n  const dp = Array(W + 1).fill(0);\n  for (const [w, v] of items) {\n    for (let c = W; c >= w; c--) {\n      dp[c] = Math.max(dp[c], dp[c - w] + v);\n      e(\"Try item once\", { item: [w, v], capacity: c, dp }, [c]);\n    }\n  }\n  return dp[W];\n};\nconst input = {\"items\":[],\"W\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/106/09",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "7"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "0/1 knapsack: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"items\":[[1,9]],\"W\":0} returns 0. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"items\":[[1,9]],\"W\":0} → 0"
+      },
+      "code": "const solve = ({ items, W }, e = () => {\n}) => {\n  const dp = Array(W + 1).fill(0);\n  for (const [w, v] of items) {\n    for (let c = W; c >= w; c--) {\n      dp[c] = Math.max(dp[c], dp[c - w] + v);\n      e(\"Try item once\", { item: [w, v], capacity: c, dp }, [c]);\n    }\n  }\n  return dp[W];\n};\nconst input = {\"items\":[[1,9]],\"W\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/106/10",
+      "options": [
+        "0",
+        "7",
+        "1",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "0/1 knapsack: For example 1 with input {\"items\":[[2,3],[3,4],[4,5]],\"W\":5}, at animated step 2 (“Try item once”), what is capacity?",
+      "explanation": "Step 2 records capacity = 5. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: capacity = 5"
+      },
+      "id": "DSA-JavaScript/106/11",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "0/1 knapsack: For example 1 with input {\"items\":[[2,3],[3,4],[4,5]],\"W\":5}, at animated step 2 (“Try item once”), what is dp?",
+      "explanation": "Step 2 records dp = [0,0,0,0,0,3]. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [0,0,0,0,0,3]"
+      },
+      "id": "DSA-JavaScript/106/12",
+      "options": [
+        "[0,0,0,0,3,3]",
+        "[0,0,0,0,0,3]",
+        "[0,0,3,3,3,3]",
+        "[0,0,0,3,3,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "0/1 knapsack: For example 2 with input {\"items\":[[2,3]],\"W\":4}, at animated step 2 (“Try item once”), what is dp?",
+      "explanation": "Step 2 records dp = [0,0,0,0,3]. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [0,0,0,0,3]"
+      },
+      "id": "DSA-JavaScript/106/13",
+      "options": [
+        "[3,0,0,0,0]",
+        "[0,0,0,3,3]",
+        "[0,0,3,3,3]",
+        "[0,0,0,0,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "0/1 knapsack: For example 2 with input {\"items\":[[2,3]],\"W\":4}, at animated step 2 (“Try item once”), what is capacity?",
+      "explanation": "Step 2 records capacity = 4. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: capacity = 4"
+      },
+      "id": "DSA-JavaScript/106/14",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "0/1 knapsack: For example 1 with input {\"items\":[[2,3],[3,4],[4,5]],\"W\":5}, at animated step 3 (“Try item once”), what is capacity?",
+      "explanation": "Step 3 records capacity = 4. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: capacity = 4"
+      },
+      "id": "DSA-JavaScript/106/15",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "0/1 knapsack: For example 1 with input {\"items\":[[2,3],[3,4],[4,5]],\"W\":5}, at animated step 3 (“Try item once”), what is dp?",
+      "explanation": "Step 3 records dp = [0,0,0,0,3,3]. dp[c] after each item is maximum value using processed items within capacity c.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [0,0,0,0,3,3]"
+      },
+      "id": "DSA-JavaScript/106/16",
+      "options": [
+        "[0,0,3,3,3,3]",
+        "[0,0,0,0,0,3]",
+        "[0,0,0,3,3,3]",
+        "[0,0,0,0,3,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "0/1 knapsack: Evaluate both proposed answers.\nA. Why iterate capacity downward? Proposed: Do not reuse current item\nB. What does dp[c] represent? Proposed: Best value within capacity c\nWhich proposed answers are correct?",
+      "explanation": "A: Do not reuse current item. B: Best value within capacity c. Ascending capacity accidentally turns this into unbounded-style reuse. Weights must be positive integers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[c] after each item is maximum value using processed items within capacity c."
+      },
+      "id": "DSA-JavaScript/106/17",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "0/1 knapsack: Evaluate both proposed answers.\nA. What does dp[c] represent? Proposed: Number of items always\nB. Why pseudo-polynomial? Proposed: Runtime depends on numeric capacity W, not just its bit length\nWhich proposed answers are correct?",
+      "explanation": "A: Best value within capacity c. B: Runtime depends on numeric capacity W, not just its bit length. Ascending capacity accidentally turns this into unbounded-style reuse. Weights must be positive integers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[c] after each item is maximum value using processed items within capacity c."
+      },
+      "id": "DSA-JavaScript/106/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "0/1 knapsack: Evaluate both proposed answers.\nA. Why pseudo-polynomial? Proposed: Runtime depends on numeric capacity W, not just its bit length\nB. Is ratio greedy enough? Proposed: Only if values sorted\nWhich proposed answers are correct?",
+      "explanation": "A: Runtime depends on numeric capacity W, not just its bit length. B: No, indivisible items require other reasoning. Ascending capacity accidentally turns this into unbounded-style reuse. Weights must be positive integers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[c] after each item is maximum value using processed items within capacity c."
+      },
+      "id": "DSA-JavaScript/106/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "0/1 knapsack: Evaluate both proposed answers.\nA. Is ratio greedy enough? Proposed: Yes always\nB. Why iterate capacity downward? Proposed: Sort item values\nWhich proposed answers are correct?",
+      "explanation": "A: No, indivisible items require other reasoning. B: Do not reuse current item. Ascending capacity accidentally turns this into unbounded-style reuse. Weights must be positive integers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/106-knapsack-01.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[c] after each item is maximum value using processed items within capacity c."
+      },
+      "id": "DSA-JavaScript/106/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

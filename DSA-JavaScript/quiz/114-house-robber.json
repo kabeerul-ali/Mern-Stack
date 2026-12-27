@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/114",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 114,
+  "title": "House robber: take or skip",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/114-house-robber.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/114-house-robber.html"
+  ],
+  "questions": [
+    {
+      "prompt": "House robber: take or skip: What does take add?",
+      "explanation": "Correct: Current value plus best two positions back. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back."
+      },
+      "id": "DSA-JavaScript/114/01",
+      "options": [
+        "Current value plus best two positions back",
+        "Every prefix item",
+        "Only current index",
+        "Current plus previous value"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "House robber: take or skip: What does skip retain?",
+      "explanation": "Correct: Best previous prefix. Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back."
+      },
+      "id": "DSA-JavaScript/114/02",
+      "options": [
+        "Second largest",
+        "Best previous prefix",
+        "Current item always",
+        "Zero always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "House robber: take or skip: Why two states sufficient?",
+      "explanation": "Correct: Recurrence depends on previous two prefix results. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back."
+      },
+      "id": "DSA-JavaScript/114/03",
+      "options": [
+        "No dependencies",
+        "Graph complete",
+        "Recurrence depends on previous two prefix results",
+        "All items sorted"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "House robber: take or skip: Which selection is forbidden?",
+      "explanation": "Correct: Adjacent indexes. Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Select maximum sum of nonadjacent nonnegative values. For each index decide skip (previous best) or take current plus best two positions back."
+      },
+      "id": "DSA-JavaScript/114/04",
+      "options": [
+        "Adjacent indexes",
+        "Empty selection",
+        "Single item",
+        "Nonadjacent indexes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "House robber: take or skip: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n). best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n)"
+      },
+      "id": "DSA-JavaScript/114/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(n)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "House robber: take or skip: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — two previous values. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — two previous values"
+      },
+      "id": "DSA-JavaScript/114/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1) — two previous values",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "House robber: take or skip: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [2,7,9,3,1] returns 12. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,7,9,3,1] → 12"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let prev2 = 0, prev = 0;\n  for (let i = 0; i < a.length; i++) {\n    const current = Math.max(prev, prev2 + a[i]);\n    e(\"Choose take versus skip\", { array: a, take: prev2 + a[i], skip: prev, best: current }, [i]);\n    prev2 = prev;\n    prev = current;\n  }\n  return prev;\n};\nconst input = [2,7,9,3,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/114/07",
+      "options": [
+        "5",
+        "12",
+        "4",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "House robber: take or skip: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let prev2 = 0, prev = 0;\n  for (let i = 0; i < a.length; i++) {\n    const current = Math.max(prev, prev2 + a[i]);\n    e(\"Choose take versus skip\", { array: a, take: prev2 + a[i], skip: prev, best: current }, [i]);\n    prev2 = prev;\n    prev = current;\n  }\n  return prev;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/114/08",
+      "options": [
+        "0",
+        "12",
+        "5",
+        "4"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "House robber: take or skip: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns 5. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → 5"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let prev2 = 0, prev = 0;\n  for (let i = 0; i < a.length; i++) {\n    const current = Math.max(prev, prev2 + a[i]);\n    e(\"Choose take versus skip\", { array: a, take: prev2 + a[i], skip: prev, best: current }, [i]);\n    prev2 = prev;\n    prev = current;\n  }\n  return prev;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/114/09",
+      "options": [
+        "0",
+        "4",
+        "12",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "House robber: take or skip: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [2,1,1,2] returns 4. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,1,1,2] → 4"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let prev2 = 0, prev = 0;\n  for (let i = 0; i < a.length; i++) {\n    const current = Math.max(prev, prev2 + a[i]);\n    e(\"Choose take versus skip\", { array: a, take: prev2 + a[i], skip: prev, best: current }, [i]);\n    prev2 = prev;\n    prev = current;\n  }\n  return prev;\n};\nconst input = [2,1,1,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/114/10",
+      "options": [
+        "0",
+        "5",
+        "4",
+        "12"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "House robber: take or skip: For example 1 with input [2,7,9,3,1], at animated step 2 (“Choose take versus skip”), what is array?",
+      "explanation": "Step 2 records array = [2,7,9,3,1]. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,7,9,3,1]"
+      },
+      "id": "DSA-JavaScript/114/11",
+      "options": [
+        "[1,3,9,7,2]",
+        "[2,7,9,3,1]",
+        "[3,7,9,3,1]",
+        "[2,7,9,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "House robber: take or skip: For example 1 with input [2,7,9,3,1], at animated step 2 (“Choose take versus skip”), what is best?",
+      "explanation": "Step 2 records best = 2. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 2"
+      },
+      "id": "DSA-JavaScript/114/12",
+      "options": [
+        "12",
+        "11",
+        "7",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "House robber: take or skip: For example 3 with input [5], at animated step 2 (“Choose take versus skip”), what is best?",
+      "explanation": "Step 2 records best = 5. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 5"
+      },
+      "id": "DSA-JavaScript/114/13",
+      "options": [
+        "4",
+        "5",
+        "0",
+        "6"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "House robber: take or skip: For example 4 with input [2,1,1,2], at animated step 2 (“Choose take versus skip”), what is array?",
+      "explanation": "Step 2 records array = [2,1,1,2]. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,1,1,2]"
+      },
+      "id": "DSA-JavaScript/114/14",
+      "options": [
+        "[2,1,1,2]",
+        "[2,1,1]",
+        "[]",
+        "[3,1,1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "House robber: take or skip: For example 4 with input [2,1,1,2], at animated step 2 (“Choose take versus skip”), what is best?",
+      "explanation": "Step 2 records best = 2. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 2"
+      },
+      "id": "DSA-JavaScript/114/15",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "House robber: take or skip: For example 3 with input [5], at animated step 2 (“Choose take versus skip”), what is array?",
+      "explanation": "Step 2 records array = [5]. best for each prefix either excludes last item or includes it with previous item excluded.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [5]"
+      },
+      "id": "DSA-JavaScript/114/16",
+      "options": [
+        "[5,null]",
+        "[]",
+        "[6]",
+        "[5]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "House robber: take or skip: Evaluate both proposed answers.\nA. What does take add? Proposed: Current value plus best two positions back\nB. What does skip retain? Proposed: Best previous prefix\nWhich proposed answers are correct?",
+      "explanation": "A: Current value plus best two positions back. B: Best previous prefix. This contract permits selecting nothing; do not accidentally include adjacent values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "best for each prefix either excludes last item or includes it with previous item excluded."
+      },
+      "id": "DSA-JavaScript/114/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "House robber: take or skip: Evaluate both proposed answers.\nA. What does skip retain? Proposed: Zero always\nB. Why two states sufficient? Proposed: Recurrence depends on previous two prefix results\nWhich proposed answers are correct?",
+      "explanation": "A: Best previous prefix. B: Recurrence depends on previous two prefix results. This contract permits selecting nothing; do not accidentally include adjacent values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "best for each prefix either excludes last item or includes it with previous item excluded."
+      },
+      "id": "DSA-JavaScript/114/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "House robber: take or skip: Evaluate both proposed answers.\nA. Why two states sufficient? Proposed: Recurrence depends on previous two prefix results\nB. Which selection is forbidden? Proposed: Empty selection\nWhich proposed answers are correct?",
+      "explanation": "A: Recurrence depends on previous two prefix results. B: Adjacent indexes. This contract permits selecting nothing; do not accidentally include adjacent values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "best for each prefix either excludes last item or includes it with previous item excluded."
+      },
+      "id": "DSA-JavaScript/114/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "House robber: take or skip: Evaluate both proposed answers.\nA. Which selection is forbidden? Proposed: Nonadjacent indexes\nB. What does take add? Proposed: Every prefix item\nWhich proposed answers are correct?",
+      "explanation": "A: Adjacent indexes. B: Current value plus best two positions back. This contract permits selecting nothing; do not accidentally include adjacent values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/114-house-robber.html",
+        "section": "Concept and worked example",
+        "evidence": "best for each prefix either excludes last item or includes it with previous item excluded."
+      },
+      "id": "DSA-JavaScript/114/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

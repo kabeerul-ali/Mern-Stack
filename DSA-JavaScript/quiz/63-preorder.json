@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/63",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 63,
+  "title": "Preorder traversal",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/63-preorder.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/63-preorder.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Preorder traversal: Which order is preorder?",
+      "explanation": "Correct: Root, left, right. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation."
+      },
+      "id": "DSA-JavaScript/63/01",
+      "options": [
+        "Left, root, right",
+        "Root, left, right",
+        "Left, right, root",
+        "Level by level"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Preorder traversal: What occurs before visiting both children?",
+      "explanation": "Correct: Emit current root. Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation."
+      },
+      "id": "DSA-JavaScript/63/02",
+      "options": [
+        "Emit current root",
+        "Delete root",
+        "Visit last leaf",
+        "Sort subtree"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Preorder traversal: What helps reconstruct serialized tree structure?",
+      "explanation": "Correct: Null markers or other structural information. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation."
+      },
+      "id": "DSA-JavaScript/63/03",
+      "options": [
+        "Only length",
+        "Only sorted values",
+        "Null markers or other structural information",
+        "Only last value"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Preorder traversal: What determines recursive space?",
+      "explanation": "Correct: Tree height. Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Preorder visits root, left subtree, then right subtree. It is useful for serializing structure with explicit null markers and recursive copy. Example uses indexed binary-tree representation."
+      },
+      "id": "DSA-JavaScript/63/04",
+      "options": [
+        "Tree height",
+        "Array data type",
+        "Largest node value",
+        "Number of duplicate keys"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Preorder traversal: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — visit each reachable node. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — visit each reachable node"
+      },
+      "id": "DSA-JavaScript/63/05",
+      "options": [
+        "O(n) — visit each reachable node",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Preorder traversal: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) stack plus O(n) output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) stack plus O(n) output"
+      },
+      "id": "DSA-JavaScript/63/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(h) stack plus O(n) output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Preorder traversal: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,4,5] returns [1,2,4,5,3]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4,5] → [1,2,4,5,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    out.push(a[i]);\n    e(\"Visit root first\", { tree: a, order: out }, [i]);\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [1,2,3,4,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/63/07",
+      "options": [
+        "[7]",
+        "[1,3]",
+        "[1,2,4,5,3]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Preorder traversal: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    out.push(a[i]);\n    e(\"Visit root first\", { tree: a, order: out }, [i]);\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/63/08",
+      "options": [
+        "[1,2,4,5,3]",
+        "[7]",
+        "[1,3]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Preorder traversal: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns [7]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → [7]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    out.push(a[i]);\n    e(\"Visit root first\", { tree: a, order: out }, [i]);\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/63/09",
+      "options": [
+        "[1,2,4,5,3]",
+        "[1,3]",
+        "[7]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Preorder traversal: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,null,3] returns [1,3]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,null,3] → [1,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    out.push(a[i]);\n    e(\"Visit root first\", { tree: a, order: out }, [i]);\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [1,null,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/63/10",
+      "options": [
+        "[]",
+        "[1,3]",
+        "[7]",
+        "[1,2,4,5,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Preorder traversal: For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit root first”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3,4,5]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3,4,5]"
+      },
+      "id": "DSA-JavaScript/63/11",
+      "options": [
+        "[5,4,3,2,1]",
+        "[1,2,3,4,5]",
+        "[2,2,3,4,5]",
+        "[1,2,3,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Preorder traversal: For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit root first”), what is order?",
+      "explanation": "Step 2 records order = [1]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [1]"
+      },
+      "id": "DSA-JavaScript/63/12",
+      "options": [
+        "[1,2]",
+        "[1,2,4]",
+        "[1,2,4,5]",
+        "[1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Preorder traversal: For example 3 with input [7], at animated step 2 (“Visit root first”), what is order?",
+      "explanation": "Step 2 records order = [7]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [7]"
+      },
+      "id": "DSA-JavaScript/63/13",
+      "options": [
+        "[7,null]",
+        "[8]",
+        "[]",
+        "[7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Preorder traversal: For example 4 with input [1,null,3], at animated step 2 (“Visit root first”), what is tree?",
+      "explanation": "Step 2 records tree = [1,null,3]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,null,3]"
+      },
+      "id": "DSA-JavaScript/63/14",
+      "options": [
+        "[3,null,1]",
+        "[1,null,3]",
+        "[2,null,3]",
+        "[1,null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Preorder traversal: For example 4 with input [1,null,3], at animated step 2 (“Visit root first”), what is order?",
+      "explanation": "Step 2 records order = [1]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [1]"
+      },
+      "id": "DSA-JavaScript/63/15",
+      "options": [
+        "[1]",
+        "[2]",
+        "[1,3]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Preorder traversal: For example 3 with input [7], at animated step 2 (“Visit root first”), what is tree?",
+      "explanation": "Step 2 records tree = [7]. When visit starts, root of that subtree is emitted before either child.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [7]"
+      },
+      "id": "DSA-JavaScript/63/16",
+      "options": [
+        "[7,null]",
+        "[]",
+        "[7]",
+        "[8]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Preorder traversal: Evaluate both proposed answers.\nA. Which order is preorder? Proposed: Root, left, right\nB. What occurs before visiting both children? Proposed: Emit current root\nWhich proposed answers are correct?",
+      "explanation": "A: Root, left, right. B: Emit current root. Do not confuse preorder with breadth-first; a preorder values list alone may not uniquely reconstruct arbitrary tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "When visit starts, root of that subtree is emitted before either child."
+      },
+      "id": "DSA-JavaScript/63/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Preorder traversal: Evaluate both proposed answers.\nA. What occurs before visiting both children? Proposed: Sort subtree\nB. What helps reconstruct serialized tree structure? Proposed: Null markers or other structural information\nWhich proposed answers are correct?",
+      "explanation": "A: Emit current root. B: Null markers or other structural information. Do not confuse preorder with breadth-first; a preorder values list alone may not uniquely reconstruct arbitrary tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "When visit starts, root of that subtree is emitted before either child."
+      },
+      "id": "DSA-JavaScript/63/18",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Preorder traversal: Evaluate both proposed answers.\nA. What helps reconstruct serialized tree structure? Proposed: Null markers or other structural information\nB. What determines recursive space? Proposed: Number of duplicate keys\nWhich proposed answers are correct?",
+      "explanation": "A: Null markers or other structural information. B: Tree height. Do not confuse preorder with breadth-first; a preorder values list alone may not uniquely reconstruct arbitrary tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "When visit starts, root of that subtree is emitted before either child."
+      },
+      "id": "DSA-JavaScript/63/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Preorder traversal: Evaluate both proposed answers.\nA. What determines recursive space? Proposed: Largest node value\nB. Which order is preorder? Proposed: Left, right, root\nWhich proposed answers are correct?",
+      "explanation": "A: Tree height. B: Root, left, right. Do not confuse preorder with breadth-first; a preorder values list alone may not uniquely reconstruct arbitrary tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/63-preorder.html",
+        "section": "Concept and worked example",
+        "evidence": "When visit starts, root of that subtree is emitted before either child."
+      },
+      "id": "DSA-JavaScript/63/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

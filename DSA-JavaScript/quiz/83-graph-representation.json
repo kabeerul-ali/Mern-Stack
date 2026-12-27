@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/83",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 83,
+  "title": "Graph representation: adjacency list and matrix",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/83-graph-representation.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/83-graph-representation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Which representation is efficient for sparse graphs?",
+      "explanation": "Correct: Adjacency list. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices."
+      },
+      "id": "DSA-JavaScript/83/01",
+      "options": [
+        "Sorted string of all labels",
+        "Adjacency list",
+        "Stack only",
+        "Dense V² matrix always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: How represent undirected edge?",
+      "explanation": "Correct: Add both directions. A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices."
+      },
+      "id": "DSA-JavaScript/83/02",
+      "options": [
+        "Add both directions",
+        "Add only source",
+        "Discard destination",
+        "Make every vertex adjacent"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What does E denote?",
+      "explanation": "Correct: Number of edges. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices."
+      },
+      "id": "DSA-JavaScript/83/03",
+      "options": [
+        "Number of edges",
+        "Array length of values only",
+        "Maximum depth always",
+        "Number of vertices"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What is matrix space complexity?",
+      "explanation": "Correct: O(V²). A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "A graph consists of vertices and edges. Directed edges have direction; undirected edges are recorded both ways. Weighted edges also carry cost. Build adjacency lists for integer vertices."
+      },
+      "id": "DSA-JavaScript/83/04",
+      "options": [
+        "O(1)",
+        "O(E) always",
+        "O(V²)",
+        "O(log V)"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E) — initialize lists and process edges. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) — initialize lists and process edges"
+      },
+      "id": "DSA-JavaScript/83/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(V+E) — initialize lists and process edges"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V+E) — adjacency list. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) — adjacency list"
+      },
+      "id": "DSA-JavaScript/83/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(V+E) — adjacency list",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false} returns [[1],[0,2],[1]]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false} → [[1],[0,2],[1]]"
+      },
+      "code": "const solve = ({ n, edges, directed }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v] of edges) {\n    adj[u].push(v);\n    if (!directed) adj[v].push(u);\n    e(\"Add adjacency edge\", { nodes: n, edges, adjacency: adj, current: [u, v] });\n  }\n  return adj;\n};\nconst input = {\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/83/07",
+      "options": [
+        "[]",
+        "[[1],[]]",
+        "[[]]",
+        "[[1],[0,2],[1]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"edges\":[[0,1]],\"directed\":true} returns [[1],[]]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"edges\":[[0,1]],\"directed\":true} → [[1],[]]"
+      },
+      "code": "const solve = ({ n, edges, directed }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v] of edges) {\n    adj[u].push(v);\n    if (!directed) adj[v].push(u);\n    e(\"Add adjacency edge\", { nodes: n, edges, adjacency: adj, current: [u, v] });\n  }\n  return adj;\n};\nconst input = {\"n\":2,\"edges\":[[0,1]],\"directed\":true};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/83/08",
+      "options": [
+        "[[1],[]]",
+        "[]",
+        "[[]]",
+        "[[1],[0,2],[1]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"edges\":[],\"directed\":true} returns [[]]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"edges\":[],\"directed\":true} → [[]]"
+      },
+      "code": "const solve = ({ n, edges, directed }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v] of edges) {\n    adj[u].push(v);\n    if (!directed) adj[v].push(u);\n    e(\"Add adjacency edge\", { nodes: n, edges, adjacency: adj, current: [u, v] });\n  }\n  return adj;\n};\nconst input = {\"n\":1,\"edges\":[],\"directed\":true};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/83/09",
+      "options": [
+        "[[1],[0,2],[1]]",
+        "[[]]",
+        "[]",
+        "[[1],[]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":0,\"edges\":[],\"directed\":false} returns []. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":0,\"edges\":[],\"directed\":false} → []"
+      },
+      "code": "const solve = ({ n, edges, directed }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v] of edges) {\n    adj[u].push(v);\n    if (!directed) adj[v].push(u);\n    e(\"Add adjacency edge\", { nodes: n, edges, adjacency: adj, current: [u, v] });\n  }\n  return adj;\n};\nconst input = {\"n\":0,\"edges\":[],\"directed\":false};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/83/10",
+      "options": [
+        "[[1],[]]",
+        "[[1],[0,2],[1]]",
+        "[]",
+        "[[]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: For example 1 with input {\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false}, at animated step 2 (“Add adjacency edge”), what is current?",
+      "explanation": "Step 2 records current = [0,1]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [0,1]"
+      },
+      "id": "DSA-JavaScript/83/11",
+      "options": [
+        "[0]",
+        "[0,1]",
+        "[1,0]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: For example 1 with input {\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false}, at animated step 3 (“Add adjacency edge”), what is current?",
+      "explanation": "Step 3 records current = [1,2]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [1,2]"
+      },
+      "id": "DSA-JavaScript/83/12",
+      "options": [
+        "[1]",
+        "[2,1]",
+        "[0,1]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: For example 2 with input {\"n\":2,\"edges\":[[0,1]],\"directed\":true}, at animated step 2 (“Add adjacency edge”), what is current?",
+      "explanation": "Step 2 records current = [0,1]. Each edge produces the appropriate directed adjacency entry, or two for undirected edges.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [0,1]"
+      },
+      "id": "DSA-JavaScript/83/13",
+      "options": [
+        "[1,0]",
+        "[0,1]",
+        "[1,1]",
+        "[0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"n\":3,\"edges\":[[0,1],[1,2]],\"directed\":false})?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/83/14",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"n\":2,\"edges\":[[0,1]],\"directed\":true})?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/83/15",
+      "options": [
+        "1",
+        "0",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"n\":1,\"edges\":[],\"directed\":true})?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/83/16",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Evaluate both proposed answers.\nA. Which representation is efficient for sparse graphs? Proposed: Adjacency list\nB. How represent undirected edge? Proposed: Add both directions\nWhich proposed answers are correct?",
+      "explanation": "A: Adjacency list. B: Add both directions. Adjacency matrix requires O(V²) space but constant-time edge lookup; parallel edges need explicit policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge produces the appropriate directed adjacency entry, or two for undirected edges."
+      },
+      "id": "DSA-JavaScript/83/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Evaluate both proposed answers.\nA. How represent undirected edge? Proposed: Add only source\nB. What does E denote? Proposed: Number of edges\nWhich proposed answers are correct?",
+      "explanation": "A: Add both directions. B: Number of edges. Adjacency matrix requires O(V²) space but constant-time edge lookup; parallel edges need explicit policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge produces the appropriate directed adjacency entry, or two for undirected edges."
+      },
+      "id": "DSA-JavaScript/83/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Evaluate both proposed answers.\nA. What does E denote? Proposed: Number of edges\nB. What is matrix space complexity? Proposed: O(log V)\nWhich proposed answers are correct?",
+      "explanation": "A: Number of edges. B: O(V²). Adjacency matrix requires O(V²) space but constant-time edge lookup; parallel edges need explicit policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge produces the appropriate directed adjacency entry, or two for undirected edges."
+      },
+      "id": "DSA-JavaScript/83/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Graph representation: adjacency list and matrix: Evaluate both proposed answers.\nA. What is matrix space complexity? Proposed: O(1)\nB. Which representation is efficient for sparse graphs? Proposed: Sorted string of all labels\nWhich proposed answers are correct?",
+      "explanation": "A: O(V²). B: Adjacency list. Adjacency matrix requires O(V²) space but constant-time edge lookup; parallel edges need explicit policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/83-graph-representation.html",
+        "section": "Concept and worked example",
+        "evidence": "Each edge produces the appropriate directed adjacency entry, or two for undirected edges."
+      },
+      "id": "DSA-JavaScript/83/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

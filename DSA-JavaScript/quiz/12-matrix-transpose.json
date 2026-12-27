@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/12",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 12,
+  "title": "Two-dimensional arrays and matrix transpose",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/12-matrix-transpose.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/12-matrix-transpose.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Which output index receives input[i][j]?",
+      "explanation": "Correct: output[j][i]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r."
+      },
+      "id": "DSA-JavaScript/12/01",
+      "options": [
+        "output[j][i+1]",
+        "output[i][j]",
+        "output[i+1][j]",
+        "output[j][i]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What shape follows transpose of 2×3?",
+      "explanation": "Correct: 3×2. A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r."
+      },
+      "id": "DSA-JavaScript/12/02",
+      "options": [
+        "6×6",
+        "1×6",
+        "3×2",
+        "2×3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Why use an Array.from row factory?",
+      "explanation": "Correct: Creates independent rows. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r."
+      },
+      "id": "DSA-JavaScript/12/03",
+      "options": [
+        "Forces a square matrix",
+        "Creates independent rows",
+        "Sorts each row",
+        "Eliminates all memory"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What is the contract here?",
+      "explanation": "Correct: Rectangular input. A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "A rectangular matrix has rows and columns. The transpose swaps row and column indices. For an r×c input the output is c×r."
+      },
+      "id": "DSA-JavaScript/12/04",
+      "options": [
+        "Only sorted arrays",
+        "Only graph edges",
+        "Only prime values",
+        "Rectangular input"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(r×c) — each cell is copied once. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "O(r×c) — each cell is copied once"
+      },
+      "id": "DSA-JavaScript/12/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(r×c) — each cell is copied once"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(r×c) — output matrix. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "O(r×c) — output matrix"
+      },
+      "id": "DSA-JavaScript/12/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(r×c) — output matrix",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1,2,3],[4,5,6]] returns [[1,4],[2,5],[3,6]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2,3],[4,5,6]] → [[1,4],[2,5],[3,6]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  if (!a.length) return [];\n  const b = Array.from({ length: a[0].length }, () => Array(a.length).fill(null));\n  for (let i = 0; i < a.length; i++) for (let j = 0; j < a[i].length; j++) {\n    b[j][i] = a[i][j];\n    emit(\"Copy [\" + i + \",\" + j + \"] to [\" + j + \",\" + i + \"]\", { matrix: b, row: i, column: j });\n  }\n  return b;\n};\nconst input = [[1,2,3],[4,5,6]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/12/07",
+      "options": [
+        "[[7]]",
+        "[]",
+        "[[1,4],[2,5],[3,6]]",
+        "[[1,2]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  if (!a.length) return [];\n  const b = Array.from({ length: a[0].length }, () => Array(a.length).fill(null));\n  for (let i = 0; i < a.length; i++) for (let j = 0; j < a[i].length; j++) {\n    b[j][i] = a[i][j];\n    emit(\"Copy [\" + i + \",\" + j + \"] to [\" + j + \",\" + i + \"]\", { matrix: b, row: i, column: j });\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/12/08",
+      "options": [
+        "[[1,4],[2,5],[3,6]]",
+        "[[1,2]]",
+        "[]",
+        "[[7]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[7]] returns [[7]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[7]] → [[7]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  if (!a.length) return [];\n  const b = Array.from({ length: a[0].length }, () => Array(a.length).fill(null));\n  for (let i = 0; i < a.length; i++) for (let j = 0; j < a[i].length; j++) {\n    b[j][i] = a[i][j];\n    emit(\"Copy [\" + i + \",\" + j + \"] to [\" + j + \",\" + i + \"]\", { matrix: b, row: i, column: j });\n  }\n  return b;\n};\nconst input = [[7]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/12/09",
+      "options": [
+        "[[7]]",
+        "[[1,2]]",
+        "[[1,4],[2,5],[3,6]]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[1],[2]] returns [[1,2]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[2]] → [[1,2]]"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  if (!a.length) return [];\n  const b = Array.from({ length: a[0].length }, () => Array(a.length).fill(null));\n  for (let i = 0; i < a.length; i++) for (let j = 0; j < a[i].length; j++) {\n    b[j][i] = a[i][j];\n    emit(\"Copy [\" + i + \",\" + j + \"] to [\" + j + \",\" + i + \"]\", { matrix: b, row: i, column: j });\n  }\n  return b;\n};\nconst input = [[1],[2]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/12/10",
+      "options": [
+        "[[1,2]]",
+        "[[7]]",
+        "[]",
+        "[[1,4],[2,5],[3,6]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 1 with input [[1,2,3],[4,5,6]], at animated step 2 (“Copy [0,0] to [0,0]”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[1,null],[null,null],[null,null]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,null],[null,null],[null,null]]"
+      },
+      "id": "DSA-JavaScript/12/11",
+      "options": [
+        "[[1,null],[2,null],[3,null]]",
+        "[[1,null],[2,null],[null,null]]",
+        "[[1,4],[2,null],[3,null]]",
+        "[[1,null],[null,null],[null,null]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 1 with input [[1,2,3],[4,5,6]], at animated step 3 (“Copy [0,1] to [1,0]”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[1,null],[2,null],[null,null]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,null],[2,null],[null,null]]"
+      },
+      "id": "DSA-JavaScript/12/12",
+      "options": [
+        "[[1,null],[2,null],[null,null]]",
+        "[[1,null],[null,null],[null,null]]",
+        "[[1,null],[2,null],[3,null]]",
+        "[[1,4],[2,null],[3,null]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 3 with input [[7]], at animated step 2 (“Copy [0,0] to [0,0]”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[7]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[7]]"
+      },
+      "id": "DSA-JavaScript/12/13",
+      "options": [
+        "[]",
+        "[[7],null]",
+        "[[7]]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 4 with input [[1],[2]], at animated step 2 (“Copy [0,0] to [0,0]”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[1,null]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,null]]"
+      },
+      "id": "DSA-JavaScript/12/14",
+      "options": [
+        "[null]",
+        "[[1,null]]",
+        "[[1,2]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 4 with input [[1],[2]], at animated step 3 (“Copy [1,0] to [0,1]”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[1,2]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,2]]"
+      },
+      "id": "DSA-JavaScript/12/15",
+      "options": [
+        "[null]",
+        "[]",
+        "[[1,null]]",
+        "[[1,2]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: For example 1 with input [[1,2,3],[4,5,6]], at animated step 4 (“Copy [0,2] to [2,0]”), what is matrix?",
+      "explanation": "Step 4 records matrix = [[1,null],[2,null],[3,null]]. Every input cell at [i][j] is assigned to exactly one output cell [j][i].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[1,null],[2,null],[3,null]]"
+      },
+      "id": "DSA-JavaScript/12/16",
+      "options": [
+        "[[1,null],[null,null],[null,null]]",
+        "[[1,null],[2,null],[3,null]]",
+        "[[1,null],[2,null],[null,null]]",
+        "[[1,4],[2,null],[3,null]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Evaluate both proposed answers.\nA. Which output index receives input[i][j]? Proposed: output[j][i]\nB. What shape follows transpose of 2×3? Proposed: 3×2\nWhich proposed answers are correct?",
+      "explanation": "A: output[j][i]. B: 3×2. Avoid Array(rows).fill(Array(cols).fill(0)): all rows would share one array. Use Array.from with a factory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Every input cell at [i][j] is assigned to exactly one output cell [j][i]."
+      },
+      "id": "DSA-JavaScript/12/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Evaluate both proposed answers.\nA. What shape follows transpose of 2×3? Proposed: 2×3\nB. Why use an Array.from row factory? Proposed: Creates independent rows\nWhich proposed answers are correct?",
+      "explanation": "A: 3×2. B: Creates independent rows. Avoid Array(rows).fill(Array(cols).fill(0)): all rows would share one array. Use Array.from with a factory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Every input cell at [i][j] is assigned to exactly one output cell [j][i]."
+      },
+      "id": "DSA-JavaScript/12/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Evaluate both proposed answers.\nA. Why use an Array.from row factory? Proposed: Creates independent rows\nB. What is the contract here? Proposed: Only graph edges\nWhich proposed answers are correct?",
+      "explanation": "A: Creates independent rows. B: Rectangular input. Avoid Array(rows).fill(Array(cols).fill(0)): all rows would share one array. Use Array.from with a factory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Every input cell at [i][j] is assigned to exactly one output cell [j][i]."
+      },
+      "id": "DSA-JavaScript/12/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Two-dimensional arrays and matrix transpose: Evaluate both proposed answers.\nA. What is the contract here? Proposed: Only sorted arrays\nB. Which output index receives input[i][j]? Proposed: output[i+1][j]\nWhich proposed answers are correct?",
+      "explanation": "A: Rectangular input. B: output[j][i]. Avoid Array(rows).fill(Array(cols).fill(0)): all rows would share one array. Use Array.from with a factory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/12-matrix-transpose.html",
+        "section": "Concept and worked example",
+        "evidence": "Every input cell at [i][j] is assigned to exactly one output cell [j][i]."
+      },
+      "id": "DSA-JavaScript/12/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

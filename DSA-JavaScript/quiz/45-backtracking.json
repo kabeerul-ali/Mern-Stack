@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/45",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 45,
+  "title": "Backtracking: choose, explore, undo",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/45-backtracking.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/45-backtracking.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Backtracking: choose, explore, undo: What must happen after exploring a choice?",
+      "explanation": "Correct: Undo that choice. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning."
+      },
+      "id": "DSA-JavaScript/45/01",
+      "options": [
+        "Clear all unrelated results",
+        "Sort every recursive call",
+        "Undo that choice",
+        "Change the target"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Why copy path when saving?",
+      "explanation": "Correct: Later backtracking mutates the path. Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning."
+      },
+      "id": "DSA-JavaScript/45/02",
+      "options": [
+        "Duplicate each element",
+        "Array identity never changes",
+        "Avoid all memory allocation",
+        "Later backtracking mutates the path"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: When is sum>target pruning safe here?",
+      "explanation": "Correct: All remaining values are nonnegative. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning."
+      },
+      "id": "DSA-JavaScript/45/03",
+      "options": [
+        "All remaining values are nonnegative",
+        "Every item is a string",
+        "Always regardless of contract",
+        "Negative values are permitted"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: What defines a branch?",
+      "explanation": "Correct: A partial sequence of decisions. Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Backtracking explores candidate decisions and abandons invalid branches. Restore the partial state after recursive exploration. Example generates subsets whose sum equals a target, with nonnegative integers to permit pruning."
+      },
+      "id": "DSA-JavaScript/45/04",
+      "options": [
+        "Only final output",
+        "A CSS class",
+        "A hash collision",
+        "A partial sequence of decisions"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(2^n × n) worst including result copies. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "O(2^n × n) worst including result copies"
+      },
+      "id": "DSA-JavaScript/45/05",
+      "options": [
+        "O(2^n × n) worst including result copies",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) active path/stack plus result storage. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) active path/stack plus result storage"
+      },
+      "id": "DSA-JavaScript/45/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) active path/stack plus result storage",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"target\":3} returns [[1,2],[3]]. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"target\":3} → [[1,2],[3]]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i, s) {\n    e(\"Explore decision\", { array: a, index: i, path: p, sum: s });\n    if (s > target) return;\n    if (i === a.length) {\n      if (s === target) out.push([...p]);\n      return;\n    }\n    p.push(a[i]);\n    dfs(i + 1, s + a[i]);\n    p.pop();\n    dfs(i + 1, s);\n  }\n  dfs(0, 0);\n  return out;\n};\nconst input = {\"a\":[1,2,3],\"target\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/45/07",
+      "options": [
+        "[[]]",
+        "[[1,2],[3]]",
+        "[[2,2]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":0} returns [[]]. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":0} → [[]]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i, s) {\n    e(\"Explore decision\", { array: a, index: i, path: p, sum: s });\n    if (s > target) return;\n    if (i === a.length) {\n      if (s === target) out.push([...p]);\n      return;\n    }\n    p.push(a[i]);\n    dfs(i + 1, s + a[i]);\n    p.pop();\n    dfs(i + 1, s);\n  }\n  dfs(0, 0);\n  return out;\n};\nconst input = {\"a\":[],\"target\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/45/08",
+      "options": [
+        "[[2,2]]",
+        "[[]]",
+        "[[1,2],[3]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[4],\"target\":2} returns []. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4],\"target\":2} → []"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i, s) {\n    e(\"Explore decision\", { array: a, index: i, path: p, sum: s });\n    if (s > target) return;\n    if (i === a.length) {\n      if (s === target) out.push([...p]);\n      return;\n    }\n    p.push(a[i]);\n    dfs(i + 1, s + a[i]);\n    p.pop();\n    dfs(i + 1, s);\n  }\n  dfs(0, 0);\n  return out;\n};\nconst input = {\"a\":[4],\"target\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/45/09",
+      "options": [
+        "[[]]",
+        "[[1,2],[3]]",
+        "[[2,2]]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,2],\"target\":4} returns [[2,2]]. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,2],\"target\":4} → [[2,2]]"
+      },
+      "code": "const solve = ({ a, target }, e = () => {\n}) => {\n  const out = [], p = [];\n  function dfs(i, s) {\n    e(\"Explore decision\", { array: a, index: i, path: p, sum: s });\n    if (s > target) return;\n    if (i === a.length) {\n      if (s === target) out.push([...p]);\n      return;\n    }\n    p.push(a[i]);\n    dfs(i + 1, s + a[i]);\n    p.pop();\n    dfs(i + 1, s);\n  }\n  dfs(0, 0);\n  return out;\n};\nconst input = {\"a\":[2,2],\"target\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/45/10",
+      "options": [
+        "[[1,2],[3]]",
+        "[]",
+        "[[2,2]]",
+        "[[]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 1 with input {\"a\":[1,2,3],\"target\":3}, at animated step 2 (“Explore decision”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/45/11",
+      "options": [
+        "[3,2,1]",
+        "[1,2,3]",
+        "[1,2]",
+        "[2,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 1 with input {\"a\":[1,2,3],\"target\":3}, at animated step 2 (“Explore decision”), what is index?",
+      "explanation": "Step 2 records index = 0. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/45/12",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 2 with input {\"a\":[],\"target\":0}, at animated step 2 (“Explore decision”), what is path?",
+      "explanation": "Step 2 records path = []. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/45/13",
+      "options": [
+        "[]",
+        "[0]",
+        "[null]",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 3 with input {\"a\":[4],\"target\":2}, at animated step 2 (“Explore decision”), what is sum?",
+      "explanation": "Step 2 records sum = 0. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 0"
+      },
+      "id": "DSA-JavaScript/45/14",
+      "options": [
+        "-1",
+        "4",
+        "1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 4 with input {\"a\":[2,2],\"target\":4}, at animated step 2 (“Explore decision”), what is sum?",
+      "explanation": "Step 2 records sum = 0. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 0"
+      },
+      "id": "DSA-JavaScript/45/15",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: For example 4 with input {\"a\":[2,2],\"target\":4}, at animated step 2 (“Explore decision”), what is path?",
+      "explanation": "Step 2 records path = []. The selected path contains exactly the chosen prefix elements; undo restores the parent state.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: path = []"
+      },
+      "id": "DSA-JavaScript/45/16",
+      "options": [
+        "[2,2]",
+        "[null]",
+        "[2]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Evaluate both proposed answers.\nA. What must happen after exploring a choice? Proposed: Undo that choice\nB. Why copy path when saving? Proposed: Later backtracking mutates the path\nWhich proposed answers are correct?",
+      "explanation": "A: Undo that choice. B: Later backtracking mutates the path. Pruning by sum>target is invalid when negative numbers are allowed; duplicate positions can yield repeated value combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "The selected path contains exactly the chosen prefix elements; undo restores the parent state."
+      },
+      "id": "DSA-JavaScript/45/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Evaluate both proposed answers.\nA. Why copy path when saving? Proposed: Array identity never changes\nB. When is sum>target pruning safe here? Proposed: All remaining values are nonnegative\nWhich proposed answers are correct?",
+      "explanation": "A: Later backtracking mutates the path. B: All remaining values are nonnegative. Pruning by sum>target is invalid when negative numbers are allowed; duplicate positions can yield repeated value combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "The selected path contains exactly the chosen prefix elements; undo restores the parent state."
+      },
+      "id": "DSA-JavaScript/45/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Evaluate both proposed answers.\nA. When is sum>target pruning safe here? Proposed: All remaining values are nonnegative\nB. What defines a branch? Proposed: Only final output\nWhich proposed answers are correct?",
+      "explanation": "A: All remaining values are nonnegative. B: A partial sequence of decisions. Pruning by sum>target is invalid when negative numbers are allowed; duplicate positions can yield repeated value combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "The selected path contains exactly the chosen prefix elements; undo restores the parent state."
+      },
+      "id": "DSA-JavaScript/45/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Backtracking: choose, explore, undo: Evaluate both proposed answers.\nA. What defines a branch? Proposed: A CSS class\nB. What must happen after exploring a choice? Proposed: Change the target\nWhich proposed answers are correct?",
+      "explanation": "A: A partial sequence of decisions. B: Undo that choice. Pruning by sum>target is invalid when negative numbers are allowed; duplicate positions can yield repeated value combinations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/45-backtracking.html",
+        "section": "Concept and worked example",
+        "evidence": "The selected path contains exactly the chosen prefix elements; undo restores the parent state."
+      },
+      "id": "DSA-JavaScript/45/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

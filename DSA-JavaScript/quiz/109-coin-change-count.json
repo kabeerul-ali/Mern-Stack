@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/109",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 109,
+  "title": "Coin change: count combinations",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/109-coin-change-count.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/109-coin-change-count.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Coin change: count combinations: Why outer loop over coins?",
+      "explanation": "Correct: Count combinations, not permutations. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct."
+      },
+      "id": "DSA-JavaScript/109/01",
+      "options": [
+        "Avoid recurrence",
+        "Count combinations, not permutations",
+        "Prevent use of any coin twice",
+        "Sort all outputs lexically"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Coin change: count combinations: What does dp[0]=1 mean?",
+      "explanation": "Correct: One empty combination. Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct."
+      },
+      "id": "DSA-JavaScript/109/02",
+      "options": [
+        "One empty combination",
+        "Invalid amount",
+        "No ways",
+        "One coin of zero value"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Coin change: count combinations: What if reverse loop nesting to amount outer?",
+      "explanation": "Correct: May count ordered sequences instead. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct."
+      },
+      "id": "DSA-JavaScript/109/03",
+      "options": [
+        "May count ordered sequences instead",
+        "Forces no duplicates",
+        "Always same result",
+        "Makes amount negative"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Coin change: count combinations: What does output count?",
+      "explanation": "Correct: Exact amount combinations. Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Count unordered combinations for an amount using unlimited distinct denomination types. Loop denominations outermost and amounts ascending; updating counts this way prevents counting different orders as distinct."
+      },
+      "id": "DSA-JavaScript/109/04",
+      "options": [
+        "Minimum coins",
+        "Maximum value",
+        "Number of denominations",
+        "Exact amount combinations"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Coin change: count combinations: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(amount×coin types). After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "O(amount×coin types)"
+      },
+      "id": "DSA-JavaScript/109/05",
+      "options": [
+        "O(amount×coin types)",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Coin change: count combinations: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(amount). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "O(amount)"
+      },
+      "id": "DSA-JavaScript/109/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(amount)",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Coin change: count combinations: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"coins\":[1,2,5],\"amount\":5} returns 4. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"coins\":[1,2,5],\"amount\":5} → 4"
+      },
+      "code": "const solve = ({ coins, amount }, e = () => {\n}) => {\n  const dp = Array(amount + 1).fill(0);\n  dp[0] = 1;\n  for (const c of coins) {\n    for (let s = c; s <= amount; s++) {\n      dp[s] += dp[s - c];\n      e(\"Add combinations with coin \" + c, { dp, amount: s }, [s]);\n    }\n  }\n  return dp[amount];\n};\nconst input = {\"coins\":[1,2,5],\"amount\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/109/07",
+      "options": [
+        "5",
+        "4",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Coin change: count combinations: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"coins\":[2],\"amount\":3} returns 0. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"coins\":[2],\"amount\":3} → 0"
+      },
+      "code": "const solve = ({ coins, amount }, e = () => {\n}) => {\n  const dp = Array(amount + 1).fill(0);\n  dp[0] = 1;\n  for (const c of coins) {\n    for (let s = c; s <= amount; s++) {\n      dp[s] += dp[s - c];\n      e(\"Add combinations with coin \" + c, { dp, amount: s }, [s]);\n    }\n  }\n  return dp[amount];\n};\nconst input = {\"coins\":[2],\"amount\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/109/08",
+      "options": [
+        "4",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Coin change: count combinations: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"coins\":[1,2],\"amount\":0} returns 1. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"coins\":[1,2],\"amount\":0} → 1"
+      },
+      "code": "const solve = ({ coins, amount }, e = () => {\n}) => {\n  const dp = Array(amount + 1).fill(0);\n  dp[0] = 1;\n  for (const c of coins) {\n    for (let s = c; s <= amount; s++) {\n      dp[s] += dp[s - c];\n      e(\"Add combinations with coin \" + c, { dp, amount: s }, [s]);\n    }\n  }\n  return dp[amount];\n};\nconst input = {\"coins\":[1,2],\"amount\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/109/09",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Coin change: count combinations: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"coins\":[2,3],\"amount\":7} returns 1. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"coins\":[2,3],\"amount\":7} → 1"
+      },
+      "code": "const solve = ({ coins, amount }, e = () => {\n}) => {\n  const dp = Array(amount + 1).fill(0);\n  dp[0] = 1;\n  for (const c of coins) {\n    for (let s = c; s <= amount; s++) {\n      dp[s] += dp[s - c];\n      e(\"Add combinations with coin \" + c, { dp, amount: s }, [s]);\n    }\n  }\n  return dp[amount];\n};\nconst input = {\"coins\":[2,3],\"amount\":7};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/109/10",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 1 with input {\"coins\":[1,2,5],\"amount\":5}, at animated step 2 (“Add combinations with coin 1”), what is dp?",
+      "explanation": "Step 2 records dp = [1,1,0,0,0,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,1,0,0,0,0]"
+      },
+      "id": "DSA-JavaScript/109/11",
+      "options": [
+        "[1,1,1,1,0,0]",
+        "[1,1,0,0,0,0]",
+        "[1,1,1,1,1,0]",
+        "[1,1,1,0,0,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 1 with input {\"coins\":[1,2,5],\"amount\":5}, at animated step 3 (“Add combinations with coin 1”), what is dp?",
+      "explanation": "Step 3 records dp = [1,1,1,0,0,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,1,1,0,0,0]"
+      },
+      "id": "DSA-JavaScript/109/12",
+      "options": [
+        "[1,1,0,0,0,0]",
+        "[1,1,1,1,1,0]",
+        "[1,1,1,1,0,0]",
+        "[1,1,1,0,0,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 2 with input {\"coins\":[2],\"amount\":3}, at animated step 2 (“Add combinations with coin 2”), what is dp?",
+      "explanation": "Step 2 records dp = [1,0,1,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,0,1,0]"
+      },
+      "id": "DSA-JavaScript/109/13",
+      "options": [
+        "[1,0,1,0]",
+        "[0,1,0,1]",
+        "[1,0,1]",
+        "[2,0,1,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 4 with input {\"coins\":[2,3],\"amount\":7}, at animated step 2 (“Add combinations with coin 2”), what is dp?",
+      "explanation": "Step 2 records dp = [1,0,1,0,0,0,0,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,0,1,0,0,0,0,0]"
+      },
+      "id": "DSA-JavaScript/109/14",
+      "options": [
+        "[1,0,1,0,0,0,0,0]",
+        "[1,0,1,0,1,0,0,0]",
+        "[1,0,1,0,1,0,1,0]",
+        "[1,0,1,1,1,0,1,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 4 with input {\"coins\":[2,3],\"amount\":7}, at animated step 4 (“Add combinations with coin 2”), what is dp?",
+      "explanation": "Step 4 records dp = [1,0,1,0,1,0,0,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,0,1,0,1,0,0,0]"
+      },
+      "id": "DSA-JavaScript/109/15",
+      "options": [
+        "[1,0,1,1,1,0,1,0]",
+        "[1,0,1,0,0,0,0,0]",
+        "[1,0,1,0,1,0,0,0]",
+        "[1,0,1,0,1,0,1,0]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Coin change: count combinations: For example 1 with input {\"coins\":[1,2,5],\"amount\":5}, at animated step 4 (“Add combinations with coin 1”), what is dp?",
+      "explanation": "Step 4 records dp = [1,1,1,1,0,0]. After processing each denomination, dp[s] counts combinations using only processed types.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: dp = [1,1,1,1,0,0]"
+      },
+      "id": "DSA-JavaScript/109/16",
+      "options": [
+        "[1,1,1,1,1,0]",
+        "[1,1,0,0,0,0]",
+        "[1,1,1,0,0,0]",
+        "[1,1,1,1,0,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Coin change: count combinations: Evaluate both proposed answers.\nA. Why outer loop over coins? Proposed: Count combinations, not permutations\nB. What does dp[0]=1 mean? Proposed: One empty combination\nWhich proposed answers are correct?",
+      "explanation": "A: Count combinations, not permutations. B: One empty combination. Denominations must be positive and distinct; large counts may exceed safe integer range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing each denomination, dp[s] counts combinations using only processed types."
+      },
+      "id": "DSA-JavaScript/109/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Coin change: count combinations: Evaluate both proposed answers.\nA. What does dp[0]=1 mean? Proposed: One coin of zero value\nB. What if reverse loop nesting to amount outer? Proposed: May count ordered sequences instead\nWhich proposed answers are correct?",
+      "explanation": "A: One empty combination. B: May count ordered sequences instead. Denominations must be positive and distinct; large counts may exceed safe integer range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing each denomination, dp[s] counts combinations using only processed types."
+      },
+      "id": "DSA-JavaScript/109/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Coin change: count combinations: Evaluate both proposed answers.\nA. What if reverse loop nesting to amount outer? Proposed: May count ordered sequences instead\nB. What does output count? Proposed: Maximum value\nWhich proposed answers are correct?",
+      "explanation": "A: May count ordered sequences instead. B: Exact amount combinations. Denominations must be positive and distinct; large counts may exceed safe integer range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing each denomination, dp[s] counts combinations using only processed types."
+      },
+      "id": "DSA-JavaScript/109/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Coin change: count combinations: Evaluate both proposed answers.\nA. What does output count? Proposed: Minimum coins\nB. Why outer loop over coins? Proposed: Prevent use of any coin twice\nWhich proposed answers are correct?",
+      "explanation": "A: Exact amount combinations. B: Count combinations, not permutations. Denominations must be positive and distinct; large counts may exceed safe integer range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/109-coin-change-count.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing each denomination, dp[s] counts combinations using only processed types."
+      },
+      "id": "DSA-JavaScript/109/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

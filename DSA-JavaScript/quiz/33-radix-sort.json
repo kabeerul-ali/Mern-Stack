@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/33",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 33,
+  "title": "Radix sort (LSD)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/33-radix-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/33-radix-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Radix sort (LSD): Which digit is processed first in LSD radix?",
+      "explanation": "Correct: Least significant. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric."
+      },
+      "id": "DSA-JavaScript/33/01",
+      "options": [
+        "Sign bit only",
+        "Least significant",
+        "Most significant",
+        "Random digit"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Radix sort (LSD): Why must each pass be stable?",
+      "explanation": "Correct: Preserve ordering by previously processed digits. Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric."
+      },
+      "id": "DSA-JavaScript/33/02",
+      "options": [
+        "Skip equal digit values",
+        "Guarantee no allocation",
+        "Preserve ordering by previously processed digits",
+        "Make base equal n"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Radix sort (LSD): What does d denote?",
+      "explanation": "Correct: Number of digit positions. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric."
+      },
+      "id": "DSA-JavaScript/33/03",
+      "options": [
+        "Number of digit positions",
+        "Graph depth",
+        "Number of duplicates",
+        "Number of edges"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Radix sort (LSD): Which contract applies here?",
+      "explanation": "Correct: Nonnegative safe integers. Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Least-significant-digit radix sort stably buckets nonnegative integers by each decimal digit. After processing units, tens, hundreds, the final order is numeric."
+      },
+      "id": "DSA-JavaScript/33/04",
+      "options": [
+        "Negative keys without adaptation",
+        "Arbitrary floating point",
+        "Any string locale order",
+        "Nonnegative safe integers"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Radix sort (LSD): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(d(n+b)) — d digits, base b=10. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(d(n+b)) — d digits, base b=10"
+      },
+      "id": "DSA-JavaScript/33/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(d(n+b)) — d digits, base b=10"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Radix sort (LSD): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+b) — buckets and copies. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+b) — buckets and copies"
+      },
+      "id": "DSA-JavaScript/33/06",
+      "options": [
+        "O(n+b) — buckets and copies",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Radix sort (LSD): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [170,45,75,90,802,24,2,66] returns [2,24,45,66,75,90,170,802]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [170,45,75,90,802,24,2,66] → [2,24,45,66,75,90,170,802]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let b = [...a];\n  const max = Math.max(0, ...b);\n  for (let p = 1; p <= max; p *= 10) {\n    const buckets = Array.from({ length: 10 }, () => []);\n    for (const x of b) {\n      buckets[Math.floor(x / p) % 10].push(x);\n      e(\"Bucket digit at \" + p, { array: b, buckets, place: p });\n    }\n    b = buckets.flat();\n    e(\"Collect stable digit pass\", { array: b, place: p });\n  }\n  return b;\n};\nconst input = [170,45,75,90,802,24,2,66];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/33/07",
+      "options": [
+        "[]",
+        "[0,0]",
+        "[2,11,12]",
+        "[2,24,45,66,75,90,170,802]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Radix sort (LSD): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let b = [...a];\n  const max = Math.max(0, ...b);\n  for (let p = 1; p <= max; p *= 10) {\n    const buckets = Array.from({ length: 10 }, () => []);\n    for (const x of b) {\n      buckets[Math.floor(x / p) % 10].push(x);\n      e(\"Bucket digit at \" + p, { array: b, buckets, place: p });\n    }\n    b = buckets.flat();\n    e(\"Collect stable digit pass\", { array: b, place: p });\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/33/08",
+      "options": [
+        "[2,11,12]",
+        "[0,0]",
+        "[]",
+        "[2,24,45,66,75,90,170,802]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Radix sort (LSD): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [0,0] returns [0,0]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,0] → [0,0]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let b = [...a];\n  const max = Math.max(0, ...b);\n  for (let p = 1; p <= max; p *= 10) {\n    const buckets = Array.from({ length: 10 }, () => []);\n    for (const x of b) {\n      buckets[Math.floor(x / p) % 10].push(x);\n      e(\"Bucket digit at \" + p, { array: b, buckets, place: p });\n    }\n    b = buckets.flat();\n    e(\"Collect stable digit pass\", { array: b, place: p });\n  }\n  return b;\n};\nconst input = [0,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/33/09",
+      "options": [
+        "[2,24,45,66,75,90,170,802]",
+        "[]",
+        "[0,0]",
+        "[2,11,12]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Radix sort (LSD): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [12,11,2] returns [2,11,12]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [12,11,2] → [2,11,12]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let b = [...a];\n  const max = Math.max(0, ...b);\n  for (let p = 1; p <= max; p *= 10) {\n    const buckets = Array.from({ length: 10 }, () => []);\n    for (const x of b) {\n      buckets[Math.floor(x / p) % 10].push(x);\n      e(\"Bucket digit at \" + p, { array: b, buckets, place: p });\n    }\n    b = buckets.flat();\n    e(\"Collect stable digit pass\", { array: b, place: p });\n  }\n  return b;\n};\nconst input = [12,11,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/33/10",
+      "options": [
+        "[0,0]",
+        "[2,11,12]",
+        "[2,24,45,66,75,90,170,802]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 1 with input [170,45,75,90,802,24,2,66], at animated step 2 (“Bucket digit at 1”), what is array?",
+      "explanation": "Step 2 records array = [170,45,75,90,802,24,2,66]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [170,45,75,90,802,24,2,66]"
+      },
+      "id": "DSA-JavaScript/33/11",
+      "options": [
+        "[170,45,75,90,802,24,2,66]",
+        "[170,90,802,2,24,45,75,66]",
+        "[2,24,45,66,75,90,170,802]",
+        "[802,2,24,45,66,170,75,90]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 1 with input [170,45,75,90,802,24,2,66], at animated step 10 (“Collect stable digit pass”), what is array?",
+      "explanation": "Step 10 records array = [170,90,802,2,24,45,75,66]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [170,90,802,2,24,45,75,66]"
+      },
+      "id": "DSA-JavaScript/33/12",
+      "options": [
+        "[802,2,24,45,66,170,75,90]",
+        "[170,45,75,90,802,24,2,66]",
+        "[170,90,802,2,24,45,75,66]",
+        "[2,24,45,66,75,90,170,802]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 4 with input [12,11,2], at animated step 2 (“Bucket digit at 1”), what is array?",
+      "explanation": "Step 2 records array = [12,11,2]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [12,11,2]"
+      },
+      "id": "DSA-JavaScript/33/13",
+      "options": [
+        "[12,11]",
+        "[12,11,2]",
+        "[2,11,12]",
+        "[11,12,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 4 with input [12,11,2], at animated step 5 (“Collect stable digit pass”), what is array?",
+      "explanation": "Step 5 records array = [11,12,2]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [11,12,2]"
+      },
+      "id": "DSA-JavaScript/33/14",
+      "options": [
+        "[2,11,12]",
+        "[11,12,2]",
+        "[2,12,11]",
+        "[12,11,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 1 with input [170,45,75,90,802,24,2,66], at animated step 19 (“Collect stable digit pass”), what is array?",
+      "explanation": "Step 19 records array = [802,2,24,45,66,170,75,90]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [802,2,24,45,66,170,75,90]"
+      },
+      "id": "DSA-JavaScript/33/15",
+      "options": [
+        "[2,24,45,66,75,90,170,802]",
+        "[802,2,24,45,66,170,75,90]",
+        "[170,90,802,2,24,45,75,66]",
+        "[170,45,75,90,802,24,2,66]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Radix sort (LSD): For example 1 with input [170,45,75,90,802,24,2,66], at animated step 28 (“Collect stable digit pass”), what is array?",
+      "explanation": "Step 28 records array = [2,24,45,66,75,90,170,802]. After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,24,45,66,75,90,170,802]"
+      },
+      "id": "DSA-JavaScript/33/16",
+      "options": [
+        "[2,24,45,66,75,90,170,802]",
+        "[802,2,24,45,66,170,75,90]",
+        "[170,90,802,2,24,45,75,66]",
+        "[170,45,75,90,802,24,2,66]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Radix sort (LSD): Evaluate both proposed answers.\nA. Which digit is processed first in LSD radix? Proposed: Least significant\nB. Why must each pass be stable? Proposed: Preserve ordering by previously processed digits\nWhich proposed answers are correct?",
+      "explanation": "A: Least significant. B: Preserve ordering by previously processed digits. Negative and arbitrary floating values need a separate representation strategy; do not use unstable digit passes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering."
+      },
+      "id": "DSA-JavaScript/33/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Radix sort (LSD): Evaluate both proposed answers.\nA. Why must each pass be stable? Proposed: Guarantee no allocation\nB. What does d denote? Proposed: Number of digit positions\nWhich proposed answers are correct?",
+      "explanation": "A: Preserve ordering by previously processed digits. B: Number of digit positions. Negative and arbitrary floating values need a separate representation strategy; do not use unstable digit passes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering."
+      },
+      "id": "DSA-JavaScript/33/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Radix sort (LSD): Evaluate both proposed answers.\nA. What does d denote? Proposed: Number of digit positions\nB. Which contract applies here? Proposed: Any string locale order\nWhich proposed answers are correct?",
+      "explanation": "A: Number of digit positions. B: Nonnegative safe integers. Negative and arbitrary floating values need a separate representation strategy; do not use unstable digit passes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering."
+      },
+      "id": "DSA-JavaScript/33/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Radix sort (LSD): Evaluate both proposed answers.\nA. Which contract applies here? Proposed: Arbitrary floating point\nB. Which digit is processed first in LSD radix? Proposed: Random digit\nWhich proposed answers are correct?",
+      "explanation": "A: Nonnegative safe integers. B: Least significant. Negative and arbitrary floating values need a separate representation strategy; do not use unstable digit passes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/33-radix-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After digit d, values are sorted by the d+1 least-significant digits. Stable bucket collection preserves earlier digit ordering."
+      },
+      "id": "DSA-JavaScript/33/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

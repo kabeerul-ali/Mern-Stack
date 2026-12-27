@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/52",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 52,
+  "title": "Reverse a linked list",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/52-linked-reversal.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/52-linked-reversal.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Reverse a linked list: Which reference is saved before rewriting?",
+      "explanation": "Correct: current.next. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head."
+      },
+      "id": "DSA-JavaScript/52/01",
+      "options": [
+        "Previous value only",
+        "Array length",
+        "current.next",
+        "head.value"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Reverse a linked list: What becomes new head?",
+      "explanation": "Correct: Final previous pointer. Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head."
+      },
+      "id": "DSA-JavaScript/52/02",
+      "options": [
+        "Original second node",
+        "Original head always",
+        "Null always",
+        "Final previous pointer"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Reverse a linked list: Why track current separately?",
+      "explanation": "Correct: Preserve unprocessed suffix. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head."
+      },
+      "id": "DSA-JavaScript/52/03",
+      "options": [
+        "Allocate a new heap",
+        "Count cycles",
+        "Sort node values",
+        "Preserve unprocessed suffix"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Reverse a linked list: What is reversal's extra pointer workspace?",
+      "explanation": "Correct: O(1). Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Reverse one next reference at a time with previous, current and saved next pointers. The original head becomes tail and previous becomes new head."
+      },
+      "id": "DSA-JavaScript/52/04",
+      "options": [
+        "O(n²)",
+        "O(log n)",
+        "O(n) recursive frames in this iterative version",
+        "O(1)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Reverse a linked list: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — one link per node. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — one link per node"
+      },
+      "id": "DSA-JavaScript/52/05",
+      "options": [
+        "O(n) — one link per node",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Reverse a linked list: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) constructed list/output; O(1) reversal workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) constructed list/output; O(1) reversal workspace"
+      },
+      "id": "DSA-JavaScript/52/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) constructed list/output; O(1) reversal workspace",
+        "O(n²) — full square table",
+        "O(V+E) — adjacency graph storage"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Reverse a linked list: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns [3,2,1]. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → [3,2,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null;\n  for (let i = a.length - 1; i >= 0; i--) head = { value: a[i], next: head };\n  let prev = null, cur = head;\n  while (cur) {\n    const next = cur.next;\n    cur.next = prev;\n    prev = cur;\n    cur = next;\n    const reversed = [];\n    for (let p = prev; p; p = p.next) reversed.push(p.value);\n    e(\"Reverse one next link\", { reversed, remaining: cur?.value ?? null });\n  }\n  const out = [];\n  for (let p = prev; p; p = p.next) out.push(p.value);\n  return out;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/52/07",
+      "options": [
+        "[]",
+        "[1,2,2]",
+        "[3,2,1]",
+        "[5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Reverse a linked list: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null;\n  for (let i = a.length - 1; i >= 0; i--) head = { value: a[i], next: head };\n  let prev = null, cur = head;\n  while (cur) {\n    const next = cur.next;\n    cur.next = prev;\n    prev = cur;\n    cur = next;\n    const reversed = [];\n    for (let p = prev; p; p = p.next) reversed.push(p.value);\n    e(\"Reverse one next link\", { reversed, remaining: cur?.value ?? null });\n  }\n  const out = [];\n  for (let p = prev; p; p = p.next) out.push(p.value);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/52/08",
+      "options": [
+        "[3,2,1]",
+        "[1,2,2]",
+        "[]",
+        "[5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Reverse a linked list: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns [5]. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → [5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null;\n  for (let i = a.length - 1; i >= 0; i--) head = { value: a[i], next: head };\n  let prev = null, cur = head;\n  while (cur) {\n    const next = cur.next;\n    cur.next = prev;\n    prev = cur;\n    cur = next;\n    const reversed = [];\n    for (let p = prev; p; p = p.next) reversed.push(p.value);\n    e(\"Reverse one next link\", { reversed, remaining: cur?.value ?? null });\n  }\n  const out = [];\n  for (let p = prev; p; p = p.next) out.push(p.value);\n  return out;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/52/09",
+      "options": [
+        "[3,2,1]",
+        "[5]",
+        "[1,2,2]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Reverse a linked list: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [2,2,1] returns [1,2,2]. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,2,1] → [1,2,2]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null;\n  for (let i = a.length - 1; i >= 0; i--) head = { value: a[i], next: head };\n  let prev = null, cur = head;\n  while (cur) {\n    const next = cur.next;\n    cur.next = prev;\n    prev = cur;\n    cur = next;\n    const reversed = [];\n    for (let p = prev; p; p = p.next) reversed.push(p.value);\n    e(\"Reverse one next link\", { reversed, remaining: cur?.value ?? null });\n  }\n  const out = [];\n  for (let p = prev; p; p = p.next) out.push(p.value);\n  return out;\n};\nconst input = [2,2,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/52/10",
+      "options": [
+        "[1,2,2]",
+        "[3,2,1]",
+        "[5]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Reverse a linked list: For example 1 with input [1,2,3], at animated step 2 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 2 records remaining = 2. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 2"
+      },
+      "id": "DSA-JavaScript/52/11",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "null"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Reverse a linked list: For example 1 with input [1,2,3], at animated step 3 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 3 records remaining = 3. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 3"
+      },
+      "id": "DSA-JavaScript/52/12",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Reverse a linked list: For example 3 with input [5], at animated step 2 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 2 records remaining = null. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = null"
+      },
+      "id": "DSA-JavaScript/52/13",
+      "options": [
+        "0",
+        "null",
+        "false",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Reverse a linked list: For example 4 with input [2,2,1], at animated step 2 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 2 records remaining = 2. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 2"
+      },
+      "id": "DSA-JavaScript/52/14",
+      "options": [
+        "3",
+        "null",
+        "1",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Reverse a linked list: For example 4 with input [2,2,1], at animated step 3 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 3 records remaining = 1. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 1"
+      },
+      "id": "DSA-JavaScript/52/15",
+      "options": [
+        "null",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Reverse a linked list: For example 1 with input [1,2,3], at animated step 4 (“Reverse one next link”), what is remaining?",
+      "explanation": "Step 4 records remaining = null. Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = null"
+      },
+      "id": "DSA-JavaScript/52/16",
+      "options": [
+        "-1",
+        "2",
+        "3",
+        "null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Reverse a linked list: Evaluate both proposed answers.\nA. Which reference is saved before rewriting? Proposed: current.next\nB. What becomes new head? Proposed: Final previous pointer\nWhich proposed answers are correct?",
+      "explanation": "A: current.next. B: Final previous pointer. Save next before overwriting current.next or lose the rest of the list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable."
+      },
+      "id": "DSA-JavaScript/52/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Reverse a linked list: Evaluate both proposed answers.\nA. What becomes new head? Proposed: Original head always\nB. Why track current separately? Proposed: Preserve unprocessed suffix\nWhich proposed answers are correct?",
+      "explanation": "A: Final previous pointer. B: Preserve unprocessed suffix. Save next before overwriting current.next or lose the rest of the list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable."
+      },
+      "id": "DSA-JavaScript/52/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Reverse a linked list: Evaluate both proposed answers.\nA. Why track current separately? Proposed: Preserve unprocessed suffix\nB. What is reversal's extra pointer workspace? Proposed: O(log n)\nWhich proposed answers are correct?",
+      "explanation": "A: Preserve unprocessed suffix. B: O(1). Save next before overwriting current.next or lose the rest of the list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable."
+      },
+      "id": "DSA-JavaScript/52/19",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Reverse a linked list: Evaluate both proposed answers.\nA. What is reversal's extra pointer workspace? Proposed: O(n²)\nB. Which reference is saved before rewriting? Proposed: Array length\nWhich proposed answers are correct?",
+      "explanation": "A: O(1). B: current.next. Save next before overwriting current.next or lose the rest of the list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/52-linked-reversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Previous points to reversed processed prefix; current points to unprocessed suffix, which stays reachable."
+      },
+      "id": "DSA-JavaScript/52/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

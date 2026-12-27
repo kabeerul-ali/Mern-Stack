@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/97",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 97,
+  "title": "Strongly connected components (Kosaraju)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/97-scc.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/97-scc.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Strongly connected components (Kosaraju): What characterizes an SCC?",
+      "explanation": "Correct: Mutual directed reachability. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs."
+      },
+      "id": "DSA-JavaScript/97/01",
+      "options": [
+        "Equal vertex degree",
+        "Identical edge weight",
+        "Mutual directed reachability",
+        "Only weak reachability"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What is transpose?",
+      "explanation": "Correct: Reverse every directed edge. SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs."
+      },
+      "id": "DSA-JavaScript/97/02",
+      "options": [
+        "Reverse every directed edge",
+        "Reverse node values",
+        "Sort adjacency by value",
+        "Remove all edges"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Which order guides second pass?",
+      "explanation": "Correct: Reverse DFS finishing order. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs."
+      },
+      "id": "DSA-JavaScript/97/03",
+      "options": [
+        "Random BFS order",
+        "Original insertion order",
+        "Increasing value order",
+        "Reverse DFS finishing order"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What is condensation of SCCs?",
+      "explanation": "Correct: DAG of components. SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "SCCs are maximal groups where every vertex can reach every other via directed paths. DFS finish order, transpose edges, then DFS in reverse finish order. Count SCCs."
+      },
+      "id": "DSA-JavaScript/97/04",
+      "options": [
+        "DAG of components",
+        "Always complete graph",
+        "A heap",
+        "One undirected cycle"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E) — two DFS passes and transpose. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) — two DFS passes and transpose"
+      },
+      "id": "DSA-JavaScript/97/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(V+E) — two DFS passes and transpose"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V+E) — transpose, state, recursion. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) — transpose, state, recursion"
+      },
+      "id": "DSA-JavaScript/97/06",
+      "options": [
+        "O(V+E) — transpose, state, recursion",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1],[2],[0,3],[]] returns 2. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[2],[0,3],[]] → 2"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, rev = Array.from({ length: n }, () => []), seen = Array(n).fill(false), order = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let u = 0; u < n; u++) for (const v of adj[u]) rev[v].push(u);\n  function dfs(u, g, finish) {\n    seen[u] = true;\n    for (const v of g[u]) if (!seen[v]) dfs(v, g, finish);\n    if (finish) order.push(u);\n    e(finish ? \"Finish vertex\" : \"Assign SCC\", { nodes: n, edges, current: u, order, visited: seen });\n  }\n  for (let i = 0; i < n; i++) if (!seen[i]) dfs(i, adj, true);\n  seen.fill(false);\n  let count = 0;\n  for (let i = order.length - 1; i >= 0; i--) if (!seen[order[i]]) {\n    count++;\n    dfs(order[i], rev, false);\n  }\n  return count;\n};\nconst input = [[1],[2],[0,3],[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/97/07",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1],[0]] returns 1. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0]] → 1"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, rev = Array.from({ length: n }, () => []), seen = Array(n).fill(false), order = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let u = 0; u < n; u++) for (const v of adj[u]) rev[v].push(u);\n  function dfs(u, g, finish) {\n    seen[u] = true;\n    for (const v of g[u]) if (!seen[v]) dfs(v, g, finish);\n    if (finish) order.push(u);\n    e(finish ? \"Finish vertex\" : \"Assign SCC\", { nodes: n, edges, current: u, order, visited: seen });\n  }\n  for (let i = 0; i < n; i++) if (!seen[i]) dfs(i, adj, true);\n  seen.fill(false);\n  let count = 0;\n  for (let i = order.length - 1; i >= 0; i--) if (!seen[order[i]]) {\n    count++;\n    dfs(order[i], rev, false);\n  }\n  return count;\n};\nconst input = [[1],[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/97/08",
+      "options": [
+        "The function throws an error",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns 0. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, rev = Array.from({ length: n }, () => []), seen = Array(n).fill(false), order = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let u = 0; u < n; u++) for (const v of adj[u]) rev[v].push(u);\n  function dfs(u, g, finish) {\n    seen[u] = true;\n    for (const v of g[u]) if (!seen[v]) dfs(v, g, finish);\n    if (finish) order.push(u);\n    e(finish ? \"Finish vertex\" : \"Assign SCC\", { nodes: n, edges, current: u, order, visited: seen });\n  }\n  for (let i = 0; i < n; i++) if (!seen[i]) dfs(i, adj, true);\n  seen.fill(false);\n  let count = 0;\n  for (let i = order.length - 1; i >= 0; i--) if (!seen[order[i]]) {\n    count++;\n    dfs(order[i], rev, false);\n  }\n  return count;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/97/09",
+      "options": [
+        "2",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[],[]] returns 2. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[],[]] → 2"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, rev = Array.from({ length: n }, () => []), seen = Array(n).fill(false), order = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let u = 0; u < n; u++) for (const v of adj[u]) rev[v].push(u);\n  function dfs(u, g, finish) {\n    seen[u] = true;\n    for (const v of g[u]) if (!seen[v]) dfs(v, g, finish);\n    if (finish) order.push(u);\n    e(finish ? \"Finish vertex\" : \"Assign SCC\", { nodes: n, edges, current: u, order, visited: seen });\n  }\n  for (let i = 0; i < n; i++) if (!seen[i]) dfs(i, adj, true);\n  seen.fill(false);\n  let count = 0;\n  for (let i = order.length - 1; i >= 0; i--) if (!seen[order[i]]) {\n    count++;\n    dfs(order[i], rev, false);\n  }\n  return count;\n};\nconst input = [[],[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/97/10",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 1 with input [[1],[2],[0,3],[]], at animated step 2 (“Finish vertex”), what is current?",
+      "explanation": "Step 2 records current = 3. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 3"
+      },
+      "id": "DSA-JavaScript/97/11",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 1 with input [[1],[2],[0,3],[]], at animated step 2 (“Finish vertex”), what is order?",
+      "explanation": "Step 2 records order = [3]. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [3]"
+      },
+      "id": "DSA-JavaScript/97/12",
+      "options": [
+        "[3,2]",
+        "[3]",
+        "[3,2,1]",
+        "[3,2,1,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 2 with input [[1],[0]], at animated step 2 (“Finish vertex”), what is visited?",
+      "explanation": "Step 2 records visited = [true,true]. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [true,true]"
+      },
+      "id": "DSA-JavaScript/97/13",
+      "options": [
+        "[false,true]",
+        "[true,true]",
+        "[]",
+        "[true]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 4 with input [[],[]], at animated step 2 (“Finish vertex”), what is visited?",
+      "explanation": "Step 2 records visited = [true,false]. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [true,false]"
+      },
+      "id": "DSA-JavaScript/97/14",
+      "options": [
+        "[true,true]",
+        "[true,false]",
+        "[true]",
+        "[false,true]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 4 with input [[],[]], at animated step 2 (“Finish vertex”), what is order?",
+      "explanation": "Step 2 records order = [0]. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [0]"
+      },
+      "id": "DSA-JavaScript/97/15",
+      "options": [
+        "[]",
+        "[0,1]",
+        "[1]",
+        "[0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): For example 2 with input [[1],[0]], at animated step 2 (“Finish vertex”), what is current?",
+      "explanation": "Step 2 records current = 1. In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/97/16",
+      "options": [
+        "The function throws an error",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Evaluate both proposed answers.\nA. What characterizes an SCC? Proposed: Mutual directed reachability\nB. What is transpose? Proposed: Reverse every directed edge\nWhich proposed answers are correct?",
+      "explanation": "A: Mutual directed reachability. B: Reverse every directed edge. Reversing discovery order is not sufficient; use finishing order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC."
+      },
+      "id": "DSA-JavaScript/97/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Evaluate both proposed answers.\nA. What is transpose? Proposed: Reverse node values\nB. Which order guides second pass? Proposed: Reverse DFS finishing order\nWhich proposed answers are correct?",
+      "explanation": "A: Reverse every directed edge. B: Reverse DFS finishing order. Reversing discovery order is not sufficient; use finishing order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC."
+      },
+      "id": "DSA-JavaScript/97/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Evaluate both proposed answers.\nA. Which order guides second pass? Proposed: Reverse DFS finishing order\nB. What is condensation of SCCs? Proposed: One undirected cycle\nWhich proposed answers are correct?",
+      "explanation": "A: Reverse DFS finishing order. B: DAG of components. Reversing discovery order is not sufficient; use finishing order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC."
+      },
+      "id": "DSA-JavaScript/97/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strongly connected components (Kosaraju): Evaluate both proposed answers.\nA. What is condensation of SCCs? Proposed: Always complete graph\nB. What characterizes an SCC? Proposed: Equal vertex degree\nWhich proposed answers are correct?",
+      "explanation": "A: DAG of components. B: Mutual directed reachability. Reversing discovery order is not sufficient; use finishing order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/97-scc.html",
+        "section": "Concept and worked example",
+        "evidence": "In the transpose pass, the next unvisited vertex in decreasing finish time starts one complete SCC."
+      },
+      "id": "DSA-JavaScript/97/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

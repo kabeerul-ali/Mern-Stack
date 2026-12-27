@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/22",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 22,
+  "title": "Lower bound: first value at least target",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/22-lower-bound.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/22-lower-bound.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Lower bound: first value at least target: Which result does lower bound find?",
+      "explanation": "Correct: First index with value >= target. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n."
+      },
+      "id": "DSA-JavaScript/22/01",
+      "options": [
+        "An arbitrary exact match",
+        "Last index with value <= target",
+        "First index with value >= target",
+        "Always the final index"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What is the initial exclusive high bound?",
+      "explanation": "Correct: a.length. Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n."
+      },
+      "id": "DSA-JavaScript/22/02",
+      "options": [
+        "a.length",
+        "a.length-1",
+        "0 always",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lower bound: first value at least target: If a[mid] equals target, how is high updated?",
+      "explanation": "Correct: hi = mid. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n."
+      },
+      "id": "DSA-JavaScript/22/03",
+      "options": [
+        "Return immediately",
+        "lo = mid + 1",
+        "hi = mid - 1",
+        "hi = mid"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What if every value is smaller?",
+      "explanation": "Correct: Return n. Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Lower bound answers an insertion-position query: find the first index whose value is >= target. Use a half-open interval [lo,hi), initially [0,n), and return lo even when it equals n."
+      },
+      "id": "DSA-JavaScript/22/04",
+      "options": [
+        "Return -1",
+        "Return 0",
+        "Return n",
+        "Throw"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) — binary search of the boundary. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) — binary search of the boundary"
+      },
+      "id": "DSA-JavaScript/22/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — binary search of the boundary",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — two bounds. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — two bounds"
+      },
+      "id": "DSA-JavaScript/22/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1) — two bounds"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,2,2,5],\"target\":2} returns 1. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,2,2,5],\"target\":2} → 1"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let lo = 0, hi = a.length;\n  while (lo < hi) {\n    const mid = lo + Math.floor((hi - lo) / 2);\n    emit(\"Check >= boundary\", { array: a, lo, hi, mid, target }, [mid]);\n    if (a[mid] < target) lo = mid + 1;\n    else hi = mid;\n  }\n  return lo;\n};\nconst input = {\"a\":[1,2,2,2,5],\"target\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/22/07",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":2} returns 0. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":2} → 0"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let lo = 0, hi = a.length;\n  while (lo < hi) {\n    const mid = lo + Math.floor((hi - lo) / 2);\n    emit(\"Check >= boundary\", { array: a, lo, hi, mid, target }, [mid]);\n    if (a[mid] < target) lo = mid + 1;\n    else hi = mid;\n  }\n  return lo;\n};\nconst input = {\"a\":[],\"target\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/22/08",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,3,9],\"target\":10} returns 3. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,3,9],\"target\":10} → 3"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let lo = 0, hi = a.length;\n  while (lo < hi) {\n    const mid = lo + Math.floor((hi - lo) / 2);\n    emit(\"Check >= boundary\", { array: a, lo, hi, mid, target }, [mid]);\n    if (a[mid] < target) lo = mid + 1;\n    else hi = mid;\n  }\n  return lo;\n};\nconst input = {\"a\":[1,3,9],\"target\":10};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/22/09",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lower bound: first value at least target: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,4],\"target\":1} returns 0. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,4],\"target\":1} → 0"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let lo = 0, hi = a.length;\n  while (lo < hi) {\n    const mid = lo + Math.floor((hi - lo) / 2);\n    emit(\"Check >= boundary\", { array: a, lo, hi, mid, target }, [mid]);\n    if (a[mid] < target) lo = mid + 1;\n    else hi = mid;\n  }\n  return lo;\n};\nconst input = {\"a\":[2,4],\"target\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/22/10",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 1 with input {\"a\":[1,2,2,2,5],\"target\":2}, at animated step 2 (“Check >= boundary”), what is array?",
+      "explanation": "Step 2 records array = [1,2,2,2,5]. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,2,2,5]"
+      },
+      "id": "DSA-JavaScript/22/11",
+      "options": [
+        "[2,2,2,2,5]",
+        "[1,2,2,2,5]",
+        "[5,2,2,2,1]",
+        "[1,2,2,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 1 with input {\"a\":[1,2,2,2,5],\"target\":2}, at animated step 2 (“Check >= boundary”), what is mid?",
+      "explanation": "Step 2 records mid = 2. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 2"
+      },
+      "id": "DSA-JavaScript/22/12",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 3 with input {\"a\":[1,3,9],\"target\":10}, at animated step 2 (“Check >= boundary”), what is mid?",
+      "explanation": "Step 2 records mid = 1. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 1"
+      },
+      "id": "DSA-JavaScript/22/13",
+      "options": [
+        "The function throws an error",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 4 with input {\"a\":[2,4],\"target\":1}, at animated step 2 (“Check >= boundary”), what is array?",
+      "explanation": "Step 2 records array = [2,4]. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,4]"
+      },
+      "id": "DSA-JavaScript/22/14",
+      "options": [
+        "[4,2]",
+        "[2]",
+        "[2,4]",
+        "[3,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 4 with input {\"a\":[2,4],\"target\":1}, at animated step 2 (“Check >= boundary”), what is mid?",
+      "explanation": "Step 2 records mid = 1. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 1"
+      },
+      "id": "DSA-JavaScript/22/15",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lower bound: first value at least target: For example 3 with input {\"a\":[1,3,9],\"target\":10}, at animated step 2 (“Check >= boundary”), what is array?",
+      "explanation": "Step 2 records array = [1,3,9]. Positions before lo are strictly less than target; positions at or after hi are at least target.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,3,9]"
+      },
+      "id": "DSA-JavaScript/22/16",
+      "options": [
+        "[1,3,9]",
+        "[9,3,1]",
+        "[1,3]",
+        "[2,3,9]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Evaluate both proposed answers.\nA. Which result does lower bound find? Proposed: First index with value >= target\nB. What is the initial exclusive high bound? Proposed: a.length\nWhich proposed answers are correct?",
+      "explanation": "A: First index with value >= target. B: a.length. Do not return immediately on equality: duplicates might have an earlier match. Returning n is valid.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Positions before lo are strictly less than target; positions at or after hi are at least target."
+      },
+      "id": "DSA-JavaScript/22/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Evaluate both proposed answers.\nA. What is the initial exclusive high bound? Proposed: a.length-1\nB. If a[mid] equals target, how is high updated? Proposed: hi = mid\nWhich proposed answers are correct?",
+      "explanation": "A: a.length. B: hi = mid. Do not return immediately on equality: duplicates might have an earlier match. Returning n is valid.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Positions before lo are strictly less than target; positions at or after hi are at least target."
+      },
+      "id": "DSA-JavaScript/22/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Evaluate both proposed answers.\nA. If a[mid] equals target, how is high updated? Proposed: hi = mid\nB. What if every value is smaller? Proposed: Return 0\nWhich proposed answers are correct?",
+      "explanation": "A: hi = mid. B: Return n. Do not return immediately on equality: duplicates might have an earlier match. Returning n is valid.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Positions before lo are strictly less than target; positions at or after hi are at least target."
+      },
+      "id": "DSA-JavaScript/22/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lower bound: first value at least target: Evaluate both proposed answers.\nA. What if every value is smaller? Proposed: Return -1\nB. Which result does lower bound find? Proposed: An arbitrary exact match\nWhich proposed answers are correct?",
+      "explanation": "A: Return n. B: First index with value >= target. Do not return immediately on equality: duplicates might have an earlier match. Returning n is valid.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/22-lower-bound.html",
+        "section": "Concept and worked example",
+        "evidence": "Positions before lo are strictly less than target; positions at or after hi are at least target."
+      },
+      "id": "DSA-JavaScript/22/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

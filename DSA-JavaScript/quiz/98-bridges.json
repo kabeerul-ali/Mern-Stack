@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/98",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 98,
+  "title": "Bridges and low-link values",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/98-bridges.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/98-bridges.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Bridges and low-link values: What condition identifies tree edge u-v as bridge?",
+      "explanation": "Correct: low[v] > tin[u]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent]."
+      },
+      "id": "DSA-JavaScript/98/01",
+      "options": [
+        "low[v] > tin[u]",
+        "low[v] < tin[u]",
+        "low[v] === low[u] always",
+        "tin[v] === -1 after DFS"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bridges and low-link values: What is discovery time?",
+      "explanation": "Correct: Order vertex first visited. A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent]."
+      },
+      "id": "DSA-JavaScript/98/02",
+      "options": [
+        "Edge cost",
+        "Shortest distance",
+        "Order vertex first visited",
+        "Degree"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bridges and low-link values: Why a back edge may prevent bridge?",
+      "explanation": "Correct: It gives alternate route to ancestor. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent]."
+      },
+      "id": "DSA-JavaScript/98/03",
+      "options": [
+        "It changes graph to directed",
+        "It removes vertex",
+        "It gives alternate route to ancestor",
+        "It raises weight"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bridges and low-link values: How handle parallel edges correctly?",
+      "explanation": "Correct: Track parent edge identity. A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "A bridge is an undirected edge whose removal increases component count. DFS discovery time tin and low (earliest ancestor reachable via subtree/back edge) identify bridges: low[child] > tin[parent]."
+      },
+      "id": "DSA-JavaScript/98/04",
+      "options": [
+        "Ignore low values",
+        "Track parent edge identity",
+        "Delete all duplicates always",
+        "Skip all edges to parent vertex blindly"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bridges and low-link values: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E). low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E)"
+      },
+      "id": "DSA-JavaScript/98/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(V+E)",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bridges and low-link values: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) arrays/stack plus graph and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) arrays/stack plus graph and output"
+      },
+      "id": "DSA-JavaScript/98/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(V) arrays/stack plus graph and output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bridges and low-link values: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1],[0,2],[1,3],[2]] returns [[0,1],[1,2],[2,3]]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0,2],[1,3],[2]] → [[0,1],[1,2],[2,3]]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function dfs(u, p) {\n    tin[u] = low[u] = time++;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        dfs(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (low[v] > tin[u]) out.push([Math.min(u, v), Math.max(u, v)]);\n      }\n      e(\"Update low-link\", { nodes: n, edges, current: u, tin, low, bridges: out });\n    }\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) dfs(i, -1);\n  return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n};\nconst input = [[1],[0,2],[1,3],[2]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/98/07",
+      "options": [
+        "[]",
+        "[[2,3],[1,2],[0,1]]",
+        "[[0,1],[1,2],[2,3]]",
+        "[[0,1]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bridges and low-link values: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1,2],[0,2],[0,1]] returns []. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[0,2],[0,1]] → []"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function dfs(u, p) {\n    tin[u] = low[u] = time++;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        dfs(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (low[v] > tin[u]) out.push([Math.min(u, v), Math.max(u, v)]);\n      }\n      e(\"Update low-link\", { nodes: n, edges, current: u, tin, low, bridges: out });\n    }\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) dfs(i, -1);\n  return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n};\nconst input = [[1,2],[0,2],[0,1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/98/08",
+      "options": [
+        "[[0,1],[1,2],[2,3]]",
+        "[null]",
+        "[[0,1]]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bridges and low-link values: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns []. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function dfs(u, p) {\n    tin[u] = low[u] = time++;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        dfs(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (low[v] > tin[u]) out.push([Math.min(u, v), Math.max(u, v)]);\n      }\n      e(\"Update low-link\", { nodes: n, edges, current: u, tin, low, bridges: out });\n    }\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) dfs(i, -1);\n  return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/98/09",
+      "options": [
+        "[[0,1]]",
+        "[null]",
+        "[[0,1],[1,2],[2,3]]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bridges and low-link values: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[1],[0]] returns [[0,1]]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0]] → [[0,1]]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const n = adj.length, tin = Array(n).fill(-1), low = Array(n).fill(0), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let time = 0;\n  function dfs(u, p) {\n    tin[u] = low[u] = time++;\n    for (const v of adj[u]) {\n      if (v === p) continue;\n      if (tin[v] >= 0) low[u] = Math.min(low[u], tin[v]);\n      else {\n        dfs(v, u);\n        low[u] = Math.min(low[u], low[v]);\n        if (low[v] > tin[u]) out.push([Math.min(u, v), Math.max(u, v)]);\n      }\n      e(\"Update low-link\", { nodes: n, edges, current: u, tin, low, bridges: out });\n    }\n  }\n  for (let i = 0; i < n; i++) if (tin[i] < 0) dfs(i, -1);\n  return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]);\n};\nconst input = [[1],[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/98/10",
+      "options": [
+        "[]",
+        "[null]",
+        "[[0,1]]",
+        "[[0,1],[1,2],[2,3]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 1 with input [[1],[0,2],[1,3],[2]], at animated step 2 (“Update low-link”), what is current?",
+      "explanation": "Step 2 records current = 2. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/98/11",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 1 with input [[1],[0,2],[1,3],[2]], at animated step 2 (“Update low-link”), what is low?",
+      "explanation": "Step 2 records low = [0,1,2,3]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1,2,3]"
+      },
+      "id": "DSA-JavaScript/98/12",
+      "options": [
+        "[3,2,1,0]",
+        "[0,1,2,3]",
+        "[0,1,2]",
+        "[1,1,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 2 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Update low-link”), what is low?",
+      "explanation": "Step 2 records low = [0,1,0]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1,0]"
+      },
+      "id": "DSA-JavaScript/98/13",
+      "options": [
+        "[0,0,0]",
+        "[0,1,0]",
+        "[0,1]",
+        "[1,1,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 4 with input [[1],[0]], at animated step 2 (“Update low-link”), what is current?",
+      "explanation": "Step 2 records current = 0. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/98/14",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 4 with input [[1],[0]], at animated step 2 (“Update low-link”), what is low?",
+      "explanation": "Step 2 records low = [0,1]. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: low = [0,1]"
+      },
+      "id": "DSA-JavaScript/98/15",
+      "options": [
+        "[0]",
+        "[0,1]",
+        "[1,1]",
+        "[1,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bridges and low-link values: For example 2 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Update low-link”), what is current?",
+      "explanation": "Step 2 records current = 2. low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/98/16",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bridges and low-link values: Evaluate both proposed answers.\nA. What condition identifies tree edge u-v as bridge? Proposed: low[v] > tin[u]\nB. What is discovery time? Proposed: Order vertex first visited\nWhich proposed answers are correct?",
+      "explanation": "A: low[v] > tin[u]. B: Order vertex first visited. Simple undirected graph assumption; parallel edges require edge IDs. Articulation vertices use a related but different condition.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge."
+      },
+      "id": "DSA-JavaScript/98/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bridges and low-link values: Evaluate both proposed answers.\nA. What is discovery time? Proposed: Edge cost\nB. Why a back edge may prevent bridge? Proposed: It gives alternate route to ancestor\nWhich proposed answers are correct?",
+      "explanation": "A: Order vertex first visited. B: It gives alternate route to ancestor. Simple undirected graph assumption; parallel edges require edge IDs. Articulation vertices use a related but different condition.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge."
+      },
+      "id": "DSA-JavaScript/98/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bridges and low-link values: Evaluate both proposed answers.\nA. Why a back edge may prevent bridge? Proposed: It gives alternate route to ancestor\nB. How handle parallel edges correctly? Proposed: Delete all duplicates always\nWhich proposed answers are correct?",
+      "explanation": "A: It gives alternate route to ancestor. B: Track parent edge identity. Simple undirected graph assumption; parallel edges require edge IDs. Articulation vertices use a related but different condition.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge."
+      },
+      "id": "DSA-JavaScript/98/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bridges and low-link values: Evaluate both proposed answers.\nA. How handle parallel edges correctly? Proposed: Skip all edges to parent vertex blindly\nB. What condition identifies tree edge u-v as bridge? Proposed: tin[v] === -1 after DFS\nWhich proposed answers are correct?",
+      "explanation": "A: Track parent edge identity. B: low[v] > tin[u]. Simple undirected graph assumption; parallel edges require edge IDs. Articulation vertices use a related but different condition.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/98-bridges.html",
+        "section": "Concept and worked example",
+        "evidence": "low[u] is minimum discovery time reachable from subtree via tree edges and at most one back edge."
+      },
+      "id": "DSA-JavaScript/98/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

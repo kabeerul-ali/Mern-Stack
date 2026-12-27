@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/71",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 71,
+  "title": "Red-black tree: color invariants and insertion repair",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/71-red-black-tree.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/71-red-black-tree.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Which color must root have?",
+      "explanation": "Correct: Black. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips."
+      },
+      "id": "DSA-JavaScript/71/01",
+      "options": [
+        "Black",
+        "Transparent",
+        "Either always",
+        "Red"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Can red node have red child?",
+      "explanation": "Correct: No. Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips."
+      },
+      "id": "DSA-JavaScript/71/02",
+      "options": [
+        "Only when root red",
+        "Yes always",
+        "No",
+        "Only if both are leaves"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What must be equal along root-to-null paths?",
+      "explanation": "Correct: Number of black nodes. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips."
+      },
+      "id": "DSA-JavaScript/71/03",
+      "options": [
+        "Total number of nodes exactly",
+        "Sum of keys",
+        "Number of rotations",
+        "Number of black nodes"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What does color flip help represent?",
+      "explanation": "Correct: Splitting a temporary 4-node in left-leaning formulation. Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Red-black trees balance BSTs using red/black colors: root and null leaves black, red nodes have black children, and every downward root-to-null path has equal black count. This executable left-leaning variant uses rotations and color flips."
+      },
+      "id": "DSA-JavaScript/71/04",
+      "options": [
+        "Splitting a temporary 4-node in left-leaning formulation",
+        "Removing BST order",
+        "Deleting every leaf",
+        "Sorting numeric values by color"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) per insert; O(n log n) build. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) per insert; O(n log n) build"
+      },
+      "id": "DSA-JavaScript/71/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(n²) — quadratic growth",
+        "O(log n) per insert; O(n log n) build"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) nodes plus O(log n) recursive stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) nodes plus O(log n) recursive stack"
+      },
+      "id": "DSA-JavaScript/71/06",
+      "options": [
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table",
+        "O(n) nodes plus O(log n) recursive stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [3,2,1,4] returns [1,2,3,4]. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,2,1,4] → [1,2,3,4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const red = (p) => !!p && p.red;\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link left\", { root: q.v });\n    return q;\n  }\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link right\", { root: q.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, red: true, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    if (red(p.r) && !red(p.l)) p = L(p);\n    if (red(p.l) && red(p.l.l)) p = R(p);\n    if (red(p.l) && red(p.r)) {\n      p.red = !p.red;\n      p.l.red = !p.l.red;\n      p.r.red = !p.r.red;\n      e(\"Flip colors\", { node: p.v });\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) {\n    root = ins(root, v);\n    root.red = false;\n    e(\"Root black\", { root: root.v });\n  }\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  return out;\n};\nconst input = [3,2,1,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/71/07",
+      "options": [
+        "[]",
+        "[1,2]",
+        "[5]",
+        "[1,2,3,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const red = (p) => !!p && p.red;\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link left\", { root: q.v });\n    return q;\n  }\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link right\", { root: q.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, red: true, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    if (red(p.r) && !red(p.l)) p = L(p);\n    if (red(p.l) && red(p.l.l)) p = R(p);\n    if (red(p.l) && red(p.r)) {\n      p.red = !p.red;\n      p.l.red = !p.l.red;\n      p.r.red = !p.r.red;\n      e(\"Flip colors\", { node: p.v });\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) {\n    root = ins(root, v);\n    root.red = false;\n    e(\"Root black\", { root: root.v });\n  }\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/71/08",
+      "options": [
+        "[]",
+        "[5]",
+        "[1,2,3,4]",
+        "[1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns [5]. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → [5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const red = (p) => !!p && p.red;\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link left\", { root: q.v });\n    return q;\n  }\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link right\", { root: q.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, red: true, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    if (red(p.r) && !red(p.l)) p = L(p);\n    if (red(p.l) && red(p.l.l)) p = R(p);\n    if (red(p.l) && red(p.r)) {\n      p.red = !p.red;\n      p.l.red = !p.l.red;\n      p.r.red = !p.r.red;\n      e(\"Flip colors\", { node: p.v });\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) {\n    root = ins(root, v);\n    root.red = false;\n    e(\"Root black\", { root: root.v });\n  }\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  return out;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/71/09",
+      "options": [
+        "[1,2]",
+        "[5]",
+        "[1,2,3,4]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [2,1,2] returns [1,2]. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,1,2] → [1,2]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const red = (p) => !!p && p.red;\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link left\", { root: q.v });\n    return q;\n  }\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    q.red = p.red;\n    p.red = true;\n    e(\"Rotate red link right\", { root: q.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, red: true, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    if (red(p.r) && !red(p.l)) p = L(p);\n    if (red(p.l) && red(p.l.l)) p = R(p);\n    if (red(p.l) && red(p.r)) {\n      p.red = !p.red;\n      p.l.red = !p.l.red;\n      p.r.red = !p.r.red;\n      e(\"Flip colors\", { node: p.v });\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) {\n    root = ins(root, v);\n    root.red = false;\n    e(\"Root black\", { root: root.v });\n  }\n  const out = [];\n  function walk(p) {\n    if (p) {\n      walk(p.l);\n      out.push(p.v);\n      walk(p.r);\n    }\n  }\n  walk(root);\n  return out;\n};\nconst input = [2,1,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/71/10",
+      "options": [
+        "[1,2,3,4]",
+        "[5]",
+        "[]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([3,2,1,4])?",
+      "explanation": "The executed fixture records 7 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 7"
+      },
+      "id": "DSA-JavaScript/71/11",
+      "options": [
+        "1",
+        "0",
+        "7",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/71/12",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([5])?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/71/13",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "7"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([2,1,2])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/71/14",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "7"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Immediately after the first recorded step after initialization in example 1 (“Root black”), what is root?",
+      "explanation": "The actual frame records root = 3. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: 3"
+      },
+      "id": "DSA-JavaScript/71/15",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. No right-leaning red links, no consecutive red links, consistent black height and BST order after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/71/16",
+      "options": [
+        "[0]",
+        "[]",
+        "[null]",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Evaluate both proposed answers.\nA. Which color must root have? Proposed: Black\nB. Can red node have red child? Proposed: No\nWhich proposed answers are correct?",
+      "explanation": "A: Black. B: No. Left-leaning implementation differs from classic parent-pointer cases; deletion uses additional move-red operations not shown in this insertion lesson.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "No right-leaning red links, no consecutive red links, consistent black height and BST order after repair."
+      },
+      "id": "DSA-JavaScript/71/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Evaluate both proposed answers.\nA. Can red node have red child? Proposed: Yes always\nB. What must be equal along root-to-null paths? Proposed: Number of black nodes\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Number of black nodes. Left-leaning implementation differs from classic parent-pointer cases; deletion uses additional move-red operations not shown in this insertion lesson.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "No right-leaning red links, no consecutive red links, consistent black height and BST order after repair."
+      },
+      "id": "DSA-JavaScript/71/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Evaluate both proposed answers.\nA. What must be equal along root-to-null paths? Proposed: Number of black nodes\nB. What does color flip help represent? Proposed: Deleting every leaf\nWhich proposed answers are correct?",
+      "explanation": "A: Number of black nodes. B: Splitting a temporary 4-node in left-leaning formulation. Left-leaning implementation differs from classic parent-pointer cases; deletion uses additional move-red operations not shown in this insertion lesson.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "No right-leaning red links, no consecutive red links, consistent black height and BST order after repair."
+      },
+      "id": "DSA-JavaScript/71/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Red-black tree: color invariants and insertion repair: Evaluate both proposed answers.\nA. What does color flip help represent? Proposed: Sorting numeric values by color\nB. Which color must root have? Proposed: Transparent\nWhich proposed answers are correct?",
+      "explanation": "A: Splitting a temporary 4-node in left-leaning formulation. B: Black. Left-leaning implementation differs from classic parent-pointer cases; deletion uses additional move-red operations not shown in this insertion lesson.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/71-red-black-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "No right-leaning red links, no consecutive red links, consistent black height and BST order after repair."
+      },
+      "id": "DSA-JavaScript/71/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/43",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 43,
+  "title": "Recursion, base cases and call stack",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/43-recursion-basics.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/43-recursion-basics.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Recursion, base cases and call stack: What prevents infinite recursion?",
+      "explanation": "Correct: A reachable base case and progress. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding."
+      },
+      "id": "DSA-JavaScript/43/01",
+      "options": [
+        "A global variable",
+        "A reachable base case and progress",
+        "A larger input every call",
+        "An array copy alone"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What remains on the call stack?",
+      "explanation": "Correct: Pending invocations and return context. A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding."
+      },
+      "id": "DSA-JavaScript/43/02",
+      "options": [
+        "All browser tabs",
+        "Only source text",
+        "Pending invocations and return context",
+        "Only final output"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What is sum(0) here?",
+      "explanation": "Correct: 0. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding."
+      },
+      "id": "DSA-JavaScript/43/03",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "undefined"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Why might deep recursion fail?",
+      "explanation": "Correct: Finite stack size. A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "A recursive function reduces a problem toward a base case. Each pending invocation has its own arguments and return point. Sum integers 1..n to visualize calls and unwinding."
+      },
+      "id": "DSA-JavaScript/43/04",
+      "options": [
+        "The function is pure",
+        "Finite stack size",
+        "Number always becomes BigInt",
+        "Arrays cannot be used"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — n+1 calls. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — n+1 calls"
+      },
+      "id": "DSA-JavaScript/43/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n) — n+1 calls"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — call stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — call stack"
+      },
+      "id": "DSA-JavaScript/43/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(n) — call stack",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 4 returns 10. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 4 → 10"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  function sum(x) {\n    e(\"Enter sum(\" + x + \")\", { n: x, phase: \"call\" });\n    if (x === 0) return 0;\n    const result = x + sum(x - 1);\n    e(\"Return \" + result, { n: x, result, phase: \"return\" });\n    return result;\n  }\n  return sum(n);\n};\nconst input = 4;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/43/07",
+      "options": [
+        "10",
+        "0",
+        "1",
+        "21"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns 0. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  function sum(x) {\n    e(\"Enter sum(\" + x + \")\", { n: x, phase: \"call\" });\n    if (x === 0) return 0;\n    const result = x + sum(x - 1);\n    e(\"Return \" + result, { n: x, result, phase: \"return\" });\n    return result;\n  }\n  return sum(n);\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/43/08",
+      "options": [
+        "0",
+        "21",
+        "1",
+        "10"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns 1. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  function sum(x) {\n    e(\"Enter sum(\" + x + \")\", { n: x, phase: \"call\" });\n    if (x === 0) return 0;\n    const result = x + sum(x - 1);\n    e(\"Return \" + result, { n: x, result, phase: \"return\" });\n    return result;\n  }\n  return sum(n);\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/43/09",
+      "options": [
+        "10",
+        "21",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 6 returns 21. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 6 → 21"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  function sum(x) {\n    e(\"Enter sum(\" + x + \")\", { n: x, phase: \"call\" });\n    if (x === 0) return 0;\n    const result = x + sum(x - 1);\n    e(\"Return \" + result, { n: x, result, phase: \"return\" });\n    return result;\n  }\n  return sum(n);\n};\nconst input = 6;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/43/10",
+      "options": [
+        "21",
+        "1",
+        "10",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 1 with input 4, at animated step 7 (“Return 1”), what is result?",
+      "explanation": "Step 7 records result = 1. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 1"
+      },
+      "id": "DSA-JavaScript/43/11",
+      "options": [
+        "6",
+        "10",
+        "1",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 1 with input 4, at animated step 8 (“Return 3”), what is result?",
+      "explanation": "Step 8 records result = 3. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 3"
+      },
+      "id": "DSA-JavaScript/43/12",
+      "options": [
+        "1",
+        "10",
+        "6",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 3 with input 1, at animated step 4 (“Return 1”), what is result?",
+      "explanation": "Step 4 records result = 1. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 1"
+      },
+      "id": "DSA-JavaScript/43/13",
+      "options": [
+        "0",
+        "2",
+        "The function throws an error",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 4 with input 6, at animated step 9 (“Return 1”), what is result?",
+      "explanation": "Step 9 records result = 1. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 1"
+      },
+      "id": "DSA-JavaScript/43/14",
+      "options": [
+        "3",
+        "10",
+        "1",
+        "6"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 4 with input 6, at animated step 10 (“Return 3”), what is result?",
+      "explanation": "Step 10 records result = 3. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 3"
+      },
+      "id": "DSA-JavaScript/43/15",
+      "options": [
+        "1",
+        "3",
+        "6",
+        "10"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: For example 1 with input 4, at animated step 9 (“Return 6”), what is result?",
+      "explanation": "Step 9 records result = 6. sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 6"
+      },
+      "id": "DSA-JavaScript/43/16",
+      "options": [
+        "3",
+        "10",
+        "1",
+        "6"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Evaluate both proposed answers.\nA. What prevents infinite recursion? Proposed: A reachable base case and progress\nB. What remains on the call stack? Proposed: Pending invocations and return context\nWhich proposed answers are correct?",
+      "explanation": "A: A reachable base case and progress. B: Pending invocations and return context. JavaScript implementations may have finite call-stack limits; use iteration for very deep recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases."
+      },
+      "id": "DSA-JavaScript/43/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Evaluate both proposed answers.\nA. What remains on the call stack? Proposed: Only final output\nB. What is sum(0) here? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: Pending invocations and return context. B: 0. JavaScript implementations may have finite call-stack limits; use iteration for very deep recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases."
+      },
+      "id": "DSA-JavaScript/43/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Evaluate both proposed answers.\nA. What is sum(0) here? Proposed: 0\nB. Why might deep recursion fail? Proposed: Arrays cannot be used\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: Finite stack size. JavaScript implementations may have finite call-stack limits; use iteration for very deep recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases."
+      },
+      "id": "DSA-JavaScript/43/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Recursion, base cases and call stack: Evaluate both proposed answers.\nA. Why might deep recursion fail? Proposed: Number always becomes BigInt\nB. What prevents infinite recursion? Proposed: An array copy alone\nWhich proposed answers are correct?",
+      "explanation": "A: Finite stack size. B: A reachable base case and progress. JavaScript implementations may have finite call-stack limits; use iteration for very deep recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/43-recursion-basics.html",
+        "section": "Concept and worked example",
+        "evidence": "sum(n)=n+sum(n-1), with sum(0)=0. Nonnegative n strictly decreases."
+      },
+      "id": "DSA-JavaScript/43/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

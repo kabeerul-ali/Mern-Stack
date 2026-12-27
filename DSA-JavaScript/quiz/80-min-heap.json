@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/80",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 80,
+  "title": "Min heap: insertion and extract-min",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/80-min-heap.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/80-min-heap.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Min heap: insertion and extract-min: What is min-heap root?",
+      "explanation": "Correct: Minimum key. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down."
+      },
+      "id": "DSA-JavaScript/80/01",
+      "options": [
+        "Maximum always",
+        "Median",
+        "First inserted always",
+        "Minimum key"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: How repair insertion?",
+      "explanation": "Correct: Bubble new leaf up. A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down."
+      },
+      "id": "DSA-JavaScript/80/02",
+      "options": [
+        "Sort all nodes every time",
+        "Delete root",
+        "Bubble new leaf up",
+        "Traverse DFS"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: How repair extract?",
+      "explanation": "Correct: Move last to root and sift down. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down."
+      },
+      "id": "DSA-JavaScript/80/03",
+      "options": [
+        "Move last to root and sift down",
+        "Leave root empty",
+        "Reverse array",
+        "Swap all leaves"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Is heap array globally sorted?",
+      "explanation": "Correct: No. A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A binary min heap is a complete binary tree where each parent is <= its children. Insert at end and bubble up; extract root, move last to root and sift down."
+      },
+      "id": "DSA-JavaScript/80/04",
+      "options": [
+        "Yes always",
+        "Only complete tree",
+        "Only min heap",
+        "No"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) per insertion/extraction; O(n log n) sequence here. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) per insertion/extraction; O(n log n) sequence here"
+      },
+      "id": "DSA-JavaScript/80/05",
+      "options": [
+        "O(n²) — quadratic growth",
+        "O(log n) per insertion/extraction; O(n log n) sequence here",
+        "O(n) — linear growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) heap and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) heap and output"
+      },
+      "id": "DSA-JavaScript/80/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) heap and output",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [8,1,5,3] returns [1,3,5,8]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [8,1,5,3] → [1,3,5,8]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Insert and bubble up\", { tree: h, heap: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const last = h.pop();\n    if (h.length) {\n      h[0] = last;\n      let i = 0;\n      while (true) {\n        let m = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] < h[m]) m = l;\n        if (r < h.length && h[r] < h[m]) m = r;\n        if (m === i) break;\n        [h[i], h[m]] = [h[m], h[i]];\n        i = m;\n      }\n    }\n    e(\"Extract minimum\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [8,1,5,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/80/07",
+      "options": [
+        "[7]",
+        "[-1,3,3]",
+        "[1,3,5,8]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Insert and bubble up\", { tree: h, heap: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const last = h.pop();\n    if (h.length) {\n      h[0] = last;\n      let i = 0;\n      while (true) {\n        let m = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] < h[m]) m = l;\n        if (r < h.length && h[r] < h[m]) m = r;\n        if (m === i) break;\n        [h[i], h[m]] = [h[m], h[i]];\n        i = m;\n      }\n    }\n    e(\"Extract minimum\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/80/08",
+      "options": [
+        "[7]",
+        "[]",
+        "[-1,3,3]",
+        "[1,3,5,8]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns [7]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → [7]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Insert and bubble up\", { tree: h, heap: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const last = h.pop();\n    if (h.length) {\n      h[0] = last;\n      let i = 0;\n      while (true) {\n        let m = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] < h[m]) m = l;\n        if (r < h.length && h[r] < h[m]) m = r;\n        if (m === i) break;\n        [h[i], h[m]] = [h[m], h[i]];\n        i = m;\n      }\n    }\n    e(\"Extract minimum\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/80/09",
+      "options": [
+        "[-1,3,3]",
+        "[7]",
+        "[1,3,5,8]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [3,3,-1] returns [-1,3,3]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,3,-1] → [-1,3,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Insert and bubble up\", { tree: h, heap: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const last = h.pop();\n    if (h.length) {\n      h[0] = last;\n      let i = 0;\n      while (true) {\n        let m = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] < h[m]) m = l;\n        if (r < h.length && h[r] < h[m]) m = r;\n        if (m === i) break;\n        [h[i], h[m]] = [h[m], h[i]];\n        i = m;\n      }\n    }\n    e(\"Extract minimum\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [3,3,-1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/80/10",
+      "options": [
+        "[-1,3,3]",
+        "[1,3,5,8]",
+        "[7]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 1 with input [8,1,5,3], at animated step 2 (“Insert and bubble up”), what is tree?",
+      "explanation": "Step 2 records tree = [8]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [8]"
+      },
+      "id": "DSA-JavaScript/80/11",
+      "options": [
+        "[1,3,5,8]",
+        "[1,8,5]",
+        "[8]",
+        "[1,8]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 1 with input [8,1,5,3], at animated step 2 (“Insert and bubble up”), what is heap?",
+      "explanation": "Step 2 records heap = [8]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: heap = [8]"
+      },
+      "id": "DSA-JavaScript/80/12",
+      "options": [
+        "[8]",
+        "[1,8]",
+        "[1,3,5,8]",
+        "[1,8,5]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 3 with input [7], at animated step 3 (“Extract minimum”), what is output?",
+      "explanation": "Step 3 records output = [7]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [7]"
+      },
+      "id": "DSA-JavaScript/80/13",
+      "options": [
+        "[8]",
+        "[7,null]",
+        "[]",
+        "[7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 4 with input [3,3,-1], at animated step 5 (“Extract minimum”), what is output?",
+      "explanation": "Step 5 records output = [-1]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [-1]"
+      },
+      "id": "DSA-JavaScript/80/14",
+      "options": [
+        "[-1]",
+        "[-1,3]",
+        "[]",
+        "[-1,3,3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 4 with input [3,3,-1], at animated step 2 (“Insert and bubble up”), what is heap?",
+      "explanation": "Step 2 records heap = [3]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: heap = [3]"
+      },
+      "id": "DSA-JavaScript/80/15",
+      "options": [
+        "[3,3]",
+        "[-1,3,3]",
+        "[3]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: For example 3 with input [7], at animated step 2 (“Insert and bubble up”), what is tree?",
+      "explanation": "Step 2 records tree = [7]. The heap property holds everywhere except along the current repair path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [7]"
+      },
+      "id": "DSA-JavaScript/80/16",
+      "options": [
+        "[]",
+        "[7]",
+        "[8]",
+        "[7,null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Evaluate both proposed answers.\nA. What is min-heap root? Proposed: Minimum key\nB. How repair insertion? Proposed: Bubble new leaf up\nWhich proposed answers are correct?",
+      "explanation": "A: Minimum key. B: Bubble new leaf up. A heap is not globally sorted; extract repeatedly to obtain ordered values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "The heap property holds everywhere except along the current repair path."
+      },
+      "id": "DSA-JavaScript/80/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Evaluate both proposed answers.\nA. How repair insertion? Proposed: Delete root\nB. How repair extract? Proposed: Move last to root and sift down\nWhich proposed answers are correct?",
+      "explanation": "A: Bubble new leaf up. B: Move last to root and sift down. A heap is not globally sorted; extract repeatedly to obtain ordered values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "The heap property holds everywhere except along the current repair path."
+      },
+      "id": "DSA-JavaScript/80/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Evaluate both proposed answers.\nA. How repair extract? Proposed: Move last to root and sift down\nB. Is heap array globally sorted? Proposed: Only min heap\nWhich proposed answers are correct?",
+      "explanation": "A: Move last to root and sift down. B: No. A heap is not globally sorted; extract repeatedly to obtain ordered values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "The heap property holds everywhere except along the current repair path."
+      },
+      "id": "DSA-JavaScript/80/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Min heap: insertion and extract-min: Evaluate both proposed answers.\nA. Is heap array globally sorted? Proposed: Yes always\nB. What is min-heap root? Proposed: Median\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Minimum key. A heap is not globally sorted; extract repeatedly to obtain ordered values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/80-min-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "The heap property holds everywhere except along the current repair path."
+      },
+      "id": "DSA-JavaScript/80/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

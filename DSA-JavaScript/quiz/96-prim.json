@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/96",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 96,
+  "title": "Prim minimum spanning tree",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/96-prim.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/96-prim.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Prim minimum spanning tree: Which edge is safe to add?",
+      "explanation": "Correct: Lightest crossing current cut. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest."
+      },
+      "id": "DSA-JavaScript/96/01",
+      "options": [
+        "Lightest crossing current cut",
+        "Shortest complete path always",
+        "Largest internal edge",
+        "Any edge creating cycle"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What does key[v] represent?",
+      "explanation": "Correct: Cheapest connecting edge to current tree. Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest."
+      },
+      "id": "DSA-JavaScript/96/02",
+      "options": [
+        "Cheapest connecting edge to current tree",
+        "Number of neighbors",
+        "Full source distance",
+        "Vertex degree"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What differs from Dijkstra?",
+      "explanation": "Correct: Prim minimizes tree edge sum, not path distances. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest."
+      },
+      "id": "DSA-JavaScript/96/03",
+      "options": [
+        "Prim only accepts positive weights",
+        "Both always produce identical tree",
+        "Prim minimizes tree edge sum, not path distances",
+        "Dijkstra requires undirected MST"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What happens with disconnected graph?",
+      "explanation": "Correct: Restart to form forest. Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Grow a tree from a start vertex by selecting the lightest edge crossing from visited to unvisited. This version scans vertices for minimum key; restart for each component to produce forest."
+      },
+      "id": "DSA-JavaScript/96/04",
+      "options": [
+        "Always throws",
+        "Restart to form forest",
+        "Declare shortest paths",
+        "Create fake edges"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V²+E) linear-selection implementation; heap variant O(E log V) on connected graph. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V²+E) linear-selection implementation; heap variant O(E log V) on connected graph"
+      },
+      "id": "DSA-JavaScript/96/05",
+      "options": [
+        "O(V²+E) linear-selection implementation; heap variant O(E log V) on connected graph",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V+E) adjacency/key state. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) adjacency/key state"
+      },
+      "id": "DSA-JavaScript/96/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(V+E) adjacency/key state",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]} returns {\"cost\":6,\"chosen\":3}. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]} → {\"cost\":6,\"chosen\":3}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v, w] of edges) {\n    adj[u].push([v, w]);\n    adj[v].push([u, w]);\n  }\n  const key = Array(n).fill(Infinity), used = Array(n).fill(false);\n  let cost = 0, chosen = 0;\n  for (let k = 0; k < n; k++) {\n    let u = -1;\n    for (let i = 0; i < n; i++) if (!used[i] && (u === -1 || key[i] < key[u])) u = i;\n    if (key[u] !== Infinity) {\n      cost += key[u];\n      chosen++;\n    }\n    used[u] = true;\n    for (const [v, w] of adj[u]) if (!used[v] && w < key[v]) key[v] = w;\n    e(\"Add cheapest crossing vertex\", { nodes: n, edges, current: u, keys: key.map((x) => Number.isFinite(x) ? x : null), cost });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/96/07",
+      "options": [
+        "{\"cost\":0,\"chosen\":0}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":6,\"chosen\":3}"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"edges\":[]} returns {\"cost\":0,\"chosen\":0}. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"edges\":[]} → {\"cost\":0,\"chosen\":0}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v, w] of edges) {\n    adj[u].push([v, w]);\n    adj[v].push([u, w]);\n  }\n  const key = Array(n).fill(Infinity), used = Array(n).fill(false);\n  let cost = 0, chosen = 0;\n  for (let k = 0; k < n; k++) {\n    let u = -1;\n    for (let i = 0; i < n; i++) if (!used[i] && (u === -1 || key[i] < key[u])) u = i;\n    if (key[u] !== Infinity) {\n      cost += key[u];\n      chosen++;\n    }\n    used[u] = true;\n    for (const [v, w] of adj[u]) if (!used[v] && w < key[v]) key[v] = w;\n    e(\"Add cheapest crossing vertex\", { nodes: n, edges, current: u, keys: key.map((x) => Number.isFinite(x) ? x : null), cost });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":1,\"edges\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/96/08",
+      "options": [
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":0,\"chosen\":0}"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[0,1,4]]} returns {\"cost\":4,\"chosen\":1}. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[0,1,4]]} → {\"cost\":4,\"chosen\":1}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v, w] of edges) {\n    adj[u].push([v, w]);\n    adj[v].push([u, w]);\n  }\n  const key = Array(n).fill(Infinity), used = Array(n).fill(false);\n  let cost = 0, chosen = 0;\n  for (let k = 0; k < n; k++) {\n    let u = -1;\n    for (let i = 0; i < n; i++) if (!used[i] && (u === -1 || key[i] < key[u])) u = i;\n    if (key[u] !== Infinity) {\n      cost += key[u];\n      chosen++;\n    }\n    used[u] = true;\n    for (const [v, w] of adj[u]) if (!used[v] && w < key[v]) key[v] = w;\n    e(\"Add cheapest crossing vertex\", { nodes: n, edges, current: u, keys: key.map((x) => Number.isFinite(x) ? x : null), cost });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":3,\"edges\":[[0,1,4]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/96/09",
+      "options": [
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":0,\"chosen\":0}"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prim minimum spanning tree: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"edges\":[[0,1,-2]]} returns {\"cost\":-2,\"chosen\":1}. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"edges\":[[0,1,-2]]} → {\"cost\":-2,\"chosen\":1}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const adj = Array.from({ length: n }, () => []);\n  for (const [u, v, w] of edges) {\n    adj[u].push([v, w]);\n    adj[v].push([u, w]);\n  }\n  const key = Array(n).fill(Infinity), used = Array(n).fill(false);\n  let cost = 0, chosen = 0;\n  for (let k = 0; k < n; k++) {\n    let u = -1;\n    for (let i = 0; i < n; i++) if (!used[i] && (u === -1 || key[i] < key[u])) u = i;\n    if (key[u] !== Infinity) {\n      cost += key[u];\n      chosen++;\n    }\n    used[u] = true;\n    for (const [v, w] of adj[u]) if (!used[v] && w < key[v]) key[v] = w;\n    e(\"Add cheapest crossing vertex\", { nodes: n, edges, current: u, keys: key.map((x) => Number.isFinite(x) ? x : null), cost });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":2,\"edges\":[[0,1,-2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/96/10",
+      "options": [
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":0,\"chosen\":0}"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 1 with input {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]}, at animated step 2 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 2 records current = 0. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/96/11",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 1 with input {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]}, at animated step 3 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 3 records current = 1. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/96/12",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 2 with input {\"n\":1,\"edges\":[]}, at animated step 2 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 2 records current = 0. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/96/13",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 3 with input {\"n\":3,\"edges\":[[0,1,4]]}, at animated step 2 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 2 records current = 0. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/96/14",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 4 with input {\"n\":2,\"edges\":[[0,1,-2]]}, at animated step 2 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 2 records current = 0. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/96/15",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prim minimum spanning tree: For example 4 with input {\"n\":2,\"edges\":[[0,1,-2]]}, at animated step 3 (“Add cheapest crossing vertex”), what is current?",
+      "explanation": "Step 3 records current = 1. Each key is cheapest edge connecting that unvisited vertex to the current tree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/96/16",
+      "options": [
+        "1",
+        "The function throws an error",
+        "2",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Evaluate both proposed answers.\nA. Which edge is safe to add? Proposed: Lightest crossing current cut\nB. What does key[v] represent? Proposed: Cheapest connecting edge to current tree\nWhich proposed answers are correct?",
+      "explanation": "A: Lightest crossing current cut. B: Cheapest connecting edge to current tree. MST minimizes total selected edge weight, unlike single-source shortest-path tree; disconnected output is a forest.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Each key is cheapest edge connecting that unvisited vertex to the current tree."
+      },
+      "id": "DSA-JavaScript/96/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Evaluate both proposed answers.\nA. What does key[v] represent? Proposed: Full source distance\nB. What differs from Dijkstra? Proposed: Prim minimizes tree edge sum, not path distances\nWhich proposed answers are correct?",
+      "explanation": "A: Cheapest connecting edge to current tree. B: Prim minimizes tree edge sum, not path distances. MST minimizes total selected edge weight, unlike single-source shortest-path tree; disconnected output is a forest.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Each key is cheapest edge connecting that unvisited vertex to the current tree."
+      },
+      "id": "DSA-JavaScript/96/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Evaluate both proposed answers.\nA. What differs from Dijkstra? Proposed: Prim minimizes tree edge sum, not path distances\nB. What happens with disconnected graph? Proposed: Create fake edges\nWhich proposed answers are correct?",
+      "explanation": "A: Prim minimizes tree edge sum, not path distances. B: Restart to form forest. MST minimizes total selected edge weight, unlike single-source shortest-path tree; disconnected output is a forest.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Each key is cheapest edge connecting that unvisited vertex to the current tree."
+      },
+      "id": "DSA-JavaScript/96/19",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prim minimum spanning tree: Evaluate both proposed answers.\nA. What happens with disconnected graph? Proposed: Always throws\nB. Which edge is safe to add? Proposed: Any edge creating cycle\nWhich proposed answers are correct?",
+      "explanation": "A: Restart to form forest. B: Lightest crossing current cut. MST minimizes total selected edge weight, unlike single-source shortest-path tree; disconnected output is a forest.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/96-prim.html",
+        "section": "Concept and worked example",
+        "evidence": "Each key is cheapest edge connecting that unvisited vertex to the current tree."
+      },
+      "id": "DSA-JavaScript/96/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/78",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 78,
+  "title": "Lazy propagation: range updates",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/78-lazy-segment-tree.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/78-lazy-segment-tree.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Lazy propagation: range updates: What does a lazy tag represent?",
+      "explanation": "Correct: Update pending distribution to children. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas."
+      },
+      "id": "DSA-JavaScript/78/01",
+      "options": [
+        "A BFS parent",
+        "Leaf count only",
+        "Update pending distribution to children",
+        "A lost update"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For add d over length L how change sum?",
+      "explanation": "Correct: Add d×L. Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas."
+      },
+      "id": "DSA-JavaScript/78/02",
+      "options": [
+        "Multiply old sum by d",
+        "Add d×L",
+        "Add d only",
+        "Subtract L"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lazy propagation: range updates: When push a pending tag?",
+      "explanation": "Correct: Before partially descending into children. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas."
+      },
+      "id": "DSA-JavaScript/78/03",
+      "options": [
+        "Before partially descending into children",
+        "Never",
+        "After deleting root",
+        "Only when building"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Why avoid updating every leaf?",
+      "explanation": "Correct: Maintain logarithmic range updates. Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Lazy propagation records a pending update on a covered node rather than visiting every leaf. Push pending addition to children only when partially visiting them. Store sums and lazy deltas."
+      },
+      "id": "DSA-JavaScript/78/04",
+      "options": [
+        "Sort indexes",
+        "Create duplicates",
+        "Change sum semantics",
+        "Maintain logarithmic range updates"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) build; O(log n) per interval update/query. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) build; O(log n) per interval update/query"
+      },
+      "id": "DSA-JavaScript/78/05",
+      "options": [
+        "O(n) build; O(log n) per interval update/query",
+        "O(n log n) — linearithmic growth",
+        "O(n²) — quadratic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) tree and lazy arrays. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) tree and lazy arrays"
+      },
+      "id": "DSA-JavaScript/78/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(n) tree and lazy arrays"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lazy propagation: range updates: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3,4],\"ops\":[[\"add\",1,3,5],[\"sum\",0,3],[\"sum\",1,2]]} returns [25,15]. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3,4],\"ops\":[[\"add\",1,3,5],[\"sum\",0,3],[\"sum\",1,2]]} → [25,15]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  const n = a.length;\n  if (!n) return ops.filter((x) => x[0] === \"sum\").map(() => 0);\n  const t = Array(4 * n).fill(0), z = Array(4 * n).fill(0), out = [];\n  function build(p, l, r) {\n    if (l === r) {\n      t[p] = a[l];\n      return;\n    }\n    const m = l + r >> 1;\n    build(2 * p, l, m);\n    build(2 * p + 1, m + 1, r);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function apply(p, l, r, d) {\n    t[p] += (r - l + 1) * d;\n    z[p] += d;\n  }\n  function push(p, l, r) {\n    if (z[p] && l < r) {\n      const m = l + r >> 1;\n      apply(2 * p, l, m, z[p]);\n      apply(2 * p + 1, m + 1, r, z[p]);\n      z[p] = 0;\n    }\n  }\n  function update(p, l, r, x, y, d) {\n    if (x <= l && r <= y) {\n      apply(p, l, r, d);\n      e(\"Store pending range add\", { left: l, right: r, delta: d, sum: t[p], lazy: z[p] });\n      return;\n    }\n    push(p, l, r);\n    const m = l + r >> 1;\n    if (x <= m) update(2 * p, l, m, x, y, d);\n    if (y > m) update(2 * p + 1, m + 1, r, x, y, d);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function query(p, l, r, x, y) {\n    if (x <= l && r <= y) return t[p];\n    push(p, l, r);\n    const m = l + r >> 1;\n    return (x <= m ? query(2 * p, l, m, x, y) : 0) + (y > m ? query(2 * p + 1, m + 1, r, x, y) : 0);\n  }\n  build(1, 0, n - 1);\n  for (const [op, l, r, d] of ops) {\n    if (op === \"add\") update(1, 0, n - 1, l, r, d);\n    else {\n      const sum = query(1, 0, n - 1, l, r);\n      out.push(sum);\n      e(\"Read range sum\", { left: l, right: r, sum });\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[1,2,3,4],\"ops\":[[\"add\",1,3,5],[\"sum\",0,3],[\"sum\",1,2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/78/07",
+      "options": [
+        "[4]",
+        "[5]",
+        "[3]",
+        "[25,15]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lazy propagation: range updates: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[1],\"ops\":[[\"add\",0,0,2],[\"sum\",0,0]]} returns [3]. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1],\"ops\":[[\"add\",0,0,2],[\"sum\",0,0]]} → [3]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  const n = a.length;\n  if (!n) return ops.filter((x) => x[0] === \"sum\").map(() => 0);\n  const t = Array(4 * n).fill(0), z = Array(4 * n).fill(0), out = [];\n  function build(p, l, r) {\n    if (l === r) {\n      t[p] = a[l];\n      return;\n    }\n    const m = l + r >> 1;\n    build(2 * p, l, m);\n    build(2 * p + 1, m + 1, r);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function apply(p, l, r, d) {\n    t[p] += (r - l + 1) * d;\n    z[p] += d;\n  }\n  function push(p, l, r) {\n    if (z[p] && l < r) {\n      const m = l + r >> 1;\n      apply(2 * p, l, m, z[p]);\n      apply(2 * p + 1, m + 1, r, z[p]);\n      z[p] = 0;\n    }\n  }\n  function update(p, l, r, x, y, d) {\n    if (x <= l && r <= y) {\n      apply(p, l, r, d);\n      e(\"Store pending range add\", { left: l, right: r, delta: d, sum: t[p], lazy: z[p] });\n      return;\n    }\n    push(p, l, r);\n    const m = l + r >> 1;\n    if (x <= m) update(2 * p, l, m, x, y, d);\n    if (y > m) update(2 * p + 1, m + 1, r, x, y, d);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function query(p, l, r, x, y) {\n    if (x <= l && r <= y) return t[p];\n    push(p, l, r);\n    const m = l + r >> 1;\n    return (x <= m ? query(2 * p, l, m, x, y) : 0) + (y > m ? query(2 * p + 1, m + 1, r, x, y) : 0);\n  }\n  build(1, 0, n - 1);\n  for (const [op, l, r, d] of ops) {\n    if (op === \"add\") update(1, 0, n - 1, l, r, d);\n    else {\n      const sum = query(1, 0, n - 1, l, r);\n      out.push(sum);\n      e(\"Read range sum\", { left: l, right: r, sum });\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[1],\"ops\":[[\"add\",0,0,2],[\"sum\",0,0]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/78/08",
+      "options": [
+        "[5]",
+        "[3]",
+        "[4]",
+        "[25,15]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lazy propagation: range updates: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,2],\"ops\":[[\"sum\",0,1]]} returns [4]. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,2],\"ops\":[[\"sum\",0,1]]} → [4]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  const n = a.length;\n  if (!n) return ops.filter((x) => x[0] === \"sum\").map(() => 0);\n  const t = Array(4 * n).fill(0), z = Array(4 * n).fill(0), out = [];\n  function build(p, l, r) {\n    if (l === r) {\n      t[p] = a[l];\n      return;\n    }\n    const m = l + r >> 1;\n    build(2 * p, l, m);\n    build(2 * p + 1, m + 1, r);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function apply(p, l, r, d) {\n    t[p] += (r - l + 1) * d;\n    z[p] += d;\n  }\n  function push(p, l, r) {\n    if (z[p] && l < r) {\n      const m = l + r >> 1;\n      apply(2 * p, l, m, z[p]);\n      apply(2 * p + 1, m + 1, r, z[p]);\n      z[p] = 0;\n    }\n  }\n  function update(p, l, r, x, y, d) {\n    if (x <= l && r <= y) {\n      apply(p, l, r, d);\n      e(\"Store pending range add\", { left: l, right: r, delta: d, sum: t[p], lazy: z[p] });\n      return;\n    }\n    push(p, l, r);\n    const m = l + r >> 1;\n    if (x <= m) update(2 * p, l, m, x, y, d);\n    if (y > m) update(2 * p + 1, m + 1, r, x, y, d);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function query(p, l, r, x, y) {\n    if (x <= l && r <= y) return t[p];\n    push(p, l, r);\n    const m = l + r >> 1;\n    return (x <= m ? query(2 * p, l, m, x, y) : 0) + (y > m ? query(2 * p + 1, m + 1, r, x, y) : 0);\n  }\n  build(1, 0, n - 1);\n  for (const [op, l, r, d] of ops) {\n    if (op === \"add\") update(1, 0, n - 1, l, r, d);\n    else {\n      const sum = query(1, 0, n - 1, l, r);\n      out.push(sum);\n      e(\"Read range sum\", { left: l, right: r, sum });\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[2,2],\"ops\":[[\"sum\",0,1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/78/09",
+      "options": [
+        "[5]",
+        "[3]",
+        "[25,15]",
+        "[4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lazy propagation: range updates: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[0,0,0],\"ops\":[[\"add\",0,2,1],[\"add\",1,1,2],[\"sum\",0,2]]} returns [5]. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[0,0,0],\"ops\":[[\"add\",0,2,1],[\"add\",1,1,2],[\"sum\",0,2]]} → [5]"
+      },
+      "code": "const solve = ({ a, ops }, e = () => {\n}) => {\n  const n = a.length;\n  if (!n) return ops.filter((x) => x[0] === \"sum\").map(() => 0);\n  const t = Array(4 * n).fill(0), z = Array(4 * n).fill(0), out = [];\n  function build(p, l, r) {\n    if (l === r) {\n      t[p] = a[l];\n      return;\n    }\n    const m = l + r >> 1;\n    build(2 * p, l, m);\n    build(2 * p + 1, m + 1, r);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function apply(p, l, r, d) {\n    t[p] += (r - l + 1) * d;\n    z[p] += d;\n  }\n  function push(p, l, r) {\n    if (z[p] && l < r) {\n      const m = l + r >> 1;\n      apply(2 * p, l, m, z[p]);\n      apply(2 * p + 1, m + 1, r, z[p]);\n      z[p] = 0;\n    }\n  }\n  function update(p, l, r, x, y, d) {\n    if (x <= l && r <= y) {\n      apply(p, l, r, d);\n      e(\"Store pending range add\", { left: l, right: r, delta: d, sum: t[p], lazy: z[p] });\n      return;\n    }\n    push(p, l, r);\n    const m = l + r >> 1;\n    if (x <= m) update(2 * p, l, m, x, y, d);\n    if (y > m) update(2 * p + 1, m + 1, r, x, y, d);\n    t[p] = t[2 * p] + t[2 * p + 1];\n  }\n  function query(p, l, r, x, y) {\n    if (x <= l && r <= y) return t[p];\n    push(p, l, r);\n    const m = l + r >> 1;\n    return (x <= m ? query(2 * p, l, m, x, y) : 0) + (y > m ? query(2 * p + 1, m + 1, r, x, y) : 0);\n  }\n  build(1, 0, n - 1);\n  for (const [op, l, r, d] of ops) {\n    if (op === \"add\") update(1, 0, n - 1, l, r, d);\n    else {\n      const sum = query(1, 0, n - 1, l, r);\n      out.push(sum);\n      e(\"Read range sum\", { left: l, right: r, sum });\n    }\n  }\n  return out;\n};\nconst input = {\"a\":[0,0,0],\"ops\":[[\"add\",0,2,1],[\"add\",1,1,2],[\"sum\",0,2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/78/10",
+      "options": [
+        "[4]",
+        "[25,15]",
+        "[3]",
+        "[5]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 1 with input {\"a\":[1,2,3,4],\"ops\":[[\"add\",1,3,5],[\"sum\",0,3],[\"sum\",1,2]]}, at animated step 2 (“Store pending range add”), what is left?",
+      "explanation": "Step 2 records left = 1. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 1"
+      },
+      "id": "DSA-JavaScript/78/11",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 1 with input {\"a\":[1,2,3,4],\"ops\":[[\"add\",1,3,5],[\"sum\",0,3],[\"sum\",1,2]]}, at animated step 2 (“Store pending range add”), what is right?",
+      "explanation": "Step 2 records right = 1. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/78/12",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 2 with input {\"a\":[1],\"ops\":[[\"add\",0,0,2],[\"sum\",0,0]]}, at animated step 2 (“Store pending range add”), what is sum?",
+      "explanation": "Step 2 records sum = 3. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 3"
+      },
+      "id": "DSA-JavaScript/78/13",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 4 with input {\"a\":[0,0,0],\"ops\":[[\"add\",0,2,1],[\"add\",1,1,2],[\"sum\",0,2]]}, at animated step 2 (“Store pending range add”), what is lazy?",
+      "explanation": "Step 2 records lazy = 1. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: lazy = 1"
+      },
+      "id": "DSA-JavaScript/78/14",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 3 with input {\"a\":[2,2],\"ops\":[[\"sum\",0,1]]}, at animated step 2 (“Read range sum”), what is sum?",
+      "explanation": "Step 2 records sum = 4. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 4"
+      },
+      "id": "DSA-JavaScript/78/15",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lazy propagation: range updates: For example 3 with input {\"a\":[2,2],\"ops\":[[\"sum\",0,1]]}, at animated step 2 (“Read range sum”), what is right?",
+      "explanation": "Step 2 records right = 1. Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/78/16",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Evaluate both proposed answers.\nA. What does a lazy tag represent? Proposed: Update pending distribution to children\nB. For add d over length L how change sum? Proposed: Add d×L\nWhich proposed answers are correct?",
+      "explanation": "A: Update pending distribution to children. B: Add d×L. Scale range add by interval length for sums; push before descending; use inclusive query endpoints here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children."
+      },
+      "id": "DSA-JavaScript/78/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Evaluate both proposed answers.\nA. For add d over length L how change sum? Proposed: Add d only\nB. When push a pending tag? Proposed: Before partially descending into children\nWhich proposed answers are correct?",
+      "explanation": "A: Add d×L. B: Before partially descending into children. Scale range add by interval length for sums; push before descending; use inclusive query endpoints here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children."
+      },
+      "id": "DSA-JavaScript/78/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Evaluate both proposed answers.\nA. When push a pending tag? Proposed: Before partially descending into children\nB. Why avoid updating every leaf? Proposed: Sort indexes\nWhich proposed answers are correct?",
+      "explanation": "A: Before partially descending into children. B: Maintain logarithmic range updates. Scale range add by interval length for sums; push before descending; use inclusive query endpoints here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children."
+      },
+      "id": "DSA-JavaScript/78/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Lazy propagation: range updates: Evaluate both proposed answers.\nA. Why avoid updating every leaf? Proposed: Change sum semantics\nB. What does a lazy tag represent? Proposed: Leaf count only\nWhich proposed answers are correct?",
+      "explanation": "A: Maintain logarithmic range updates. B: Update pending distribution to children. Scale range add by interval length for sums; push before descending; use inclusive query endpoints here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/78-lazy-segment-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Node sum already reflects all updates covering it; lazy value represents pending addition not yet distributed to children."
+      },
+      "id": "DSA-JavaScript/78/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

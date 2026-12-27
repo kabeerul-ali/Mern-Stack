@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/03",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 3,
+  "title": "Big O: constant, linear, logarithmic and quadratic growth",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/03-big-o.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/03-big-o.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What does O(n²) describe?",
+      "explanation": "Correct: Quadratic asymptotic upper bound. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work."
+      },
+      "id": "DSA-JavaScript/03/01",
+      "options": [
+        "Exactly n² milliseconds",
+        "Constant space",
+        "The input data type",
+        "Quadratic asymptotic upper bound"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What happens to n² when n doubles?",
+      "explanation": "Correct: It grows by a factor of four. Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work."
+      },
+      "id": "DSA-JavaScript/03/02",
+      "options": [
+        "It becomes logarithmic",
+        "It doubles",
+        "It grows by a factor of four",
+        "It stays constant"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Which loop structure usually yields O(n²) here?",
+      "explanation": "Correct: Two full nested loops. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work."
+      },
+      "id": "DSA-JavaScript/03/03",
+      "options": [
+        "A single array access",
+        "Two full nested loops",
+        "One loop then another",
+        "One fixed comparison"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Which terms can be dropped in O(3n²+n+7)?",
+      "explanation": "Correct: Lower-order terms and constant factors. Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Big O describes an upper bound on growth, not wall-clock seconds. Count primitive-scale operations and compare behavior as n grows. The nested-loop example counts ordered pairs and illustrates quadratic work."
+      },
+      "id": "DSA-JavaScript/03/04",
+      "options": [
+        "The input size",
+        "The largest term",
+        "All variables",
+        "Lower-order terms and constant factors"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n²) — n outer iterations each perform n inner iterations. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n²) — n outer iterations each perform n inner iterations"
+      },
+      "id": "DSA-JavaScript/03/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n²) — n outer iterations each perform n inner iterations",
+        "O(n) — linear growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — counters only. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — counters only"
+      },
+      "id": "DSA-JavaScript/03/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1) — counters only",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 3 returns 9. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 3 → 9"
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < n; i++) {\n    for (let j = 0; j < n; j++) {\n      count++;\n      emit(\"Visit pair (\" + i + \",\" + j + \")\", { i, j, count });\n    }\n  }\n  return count;\n};\nconst input = 3;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/03/07",
+      "options": [
+        "9",
+        "25",
+        "1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns 0. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → 0"
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < n; i++) {\n    for (let j = 0; j < n; j++) {\n      count++;\n      emit(\"Visit pair (\" + i + \",\" + j + \")\", { i, j, count });\n    }\n  }\n  return count;\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/03/08",
+      "options": [
+        "0",
+        "25",
+        "9",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns 1. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < n; i++) {\n    for (let j = 0; j < n; j++) {\n      count++;\n      emit(\"Visit pair (\" + i + \",\" + j + \")\", { i, j, count });\n    }\n  }\n  return count;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/03/09",
+      "options": [
+        "25",
+        "1",
+        "9",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 5 returns 25. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 5 → 25"
+      },
+      "code": "const solve = (n, emit = () => {\n}) => {\n  let count = 0;\n  for (let i = 0; i < n; i++) {\n    for (let j = 0; j < n; j++) {\n      count++;\n      emit(\"Visit pair (\" + i + \",\" + j + \")\", { i, j, count });\n    }\n  }\n  return count;\n};\nconst input = 5;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/03/10",
+      "options": [
+        "1",
+        "9",
+        "0",
+        "25"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 1 with input 3, at animated step 2 (“Visit pair (0,0)”), what is count?",
+      "explanation": "Step 2 records count = 1. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/03/11",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 1 with input 3, at animated step 3 (“Visit pair (0,1)”), what is count?",
+      "explanation": "Step 3 records count = 2. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 2"
+      },
+      "id": "DSA-JavaScript/03/12",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 3 with input 1, at animated step 2 (“Visit pair (0,0)”), what is count?",
+      "explanation": "Step 2 records count = 1. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/03/13",
+      "options": [
+        "The function throws an error",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 4 with input 5, at animated step 2 (“Visit pair (0,0)”), what is count?",
+      "explanation": "Step 2 records count = 1. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/03/14",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 4 with input 5, at animated step 3 (“Visit pair (0,1)”), what is count?",
+      "explanation": "Step 3 records count = 2. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 2"
+      },
+      "id": "DSA-JavaScript/03/15",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: For example 1 with input 3, at animated step 4 (“Visit pair (0,2)”), what is count?",
+      "explanation": "Step 4 records count = 3. For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 3"
+      },
+      "id": "DSA-JavaScript/03/16",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Evaluate both proposed answers.\nA. What does O(n²) describe? Proposed: Quadratic asymptotic upper bound\nB. What happens to n² when n doubles? Proposed: It grows by a factor of four\nWhich proposed answers are correct?",
+      "explanation": "A: Quadratic asymptotic upper bound. B: It grows by a factor of four. Do not add two nested n-sized loops as O(2n). Sequential loops add; nested independent loops multiply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four."
+      },
+      "id": "DSA-JavaScript/03/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Evaluate both proposed answers.\nA. What happens to n² when n doubles? Proposed: It doubles\nB. Which loop structure usually yields O(n²) here? Proposed: Two full nested loops\nWhich proposed answers are correct?",
+      "explanation": "A: It grows by a factor of four. B: Two full nested loops. Do not add two nested n-sized loops as O(2n). Sequential loops add; nested independent loops multiply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four."
+      },
+      "id": "DSA-JavaScript/03/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Evaluate both proposed answers.\nA. Which loop structure usually yields O(n²) here? Proposed: Two full nested loops\nB. Which terms can be dropped in O(3n²+n+7)? Proposed: All variables\nWhich proposed answers are correct?",
+      "explanation": "A: Two full nested loops. B: Lower-order terms and constant factors. Do not add two nested n-sized loops as O(2n). Sequential loops add; nested independent loops multiply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four."
+      },
+      "id": "DSA-JavaScript/03/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Big O: constant, linear, logarithmic and quadratic growth: Evaluate both proposed answers.\nA. Which terms can be dropped in O(3n²+n+7)? Proposed: The largest term\nB. What does O(n²) describe? Proposed: Constant space\nWhich proposed answers are correct?",
+      "explanation": "A: Lower-order terms and constant factors. B: Quadratic asymptotic upper bound. Do not add two nested n-sized loops as O(2n). Sequential loops add; nested independent loops multiply.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/03-big-o.html",
+        "section": "Concept and worked example",
+        "evidence": "For every outer index the inner loop visits n positions. The total is n × n, so doubling n multiplies the counted work by four."
+      },
+      "id": "DSA-JavaScript/03/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

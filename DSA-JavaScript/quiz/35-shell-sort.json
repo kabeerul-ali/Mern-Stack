@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/35",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 35,
+  "title": "Shell sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/35-shell-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/35-shell-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Shell sort: What is the final gap?",
+      "explanation": "Correct: 1. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass."
+      },
+      "id": "DSA-JavaScript/35/01",
+      "options": [
+        "1",
+        "Always 2",
+        "n",
+        "0 as a sorting pass"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Shell sort: What does each gap pass sort?",
+      "explanation": "Correct: Stride-g subsequences. Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass."
+      },
+      "id": "DSA-JavaScript/35/02",
+      "options": [
+        "Stride-g subsequences",
+        "Random hash buckets",
+        "Only adjacent pairs for every gap",
+        "The largest item only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Shell sort: Why does gap 1 finish sorting?",
+      "explanation": "Correct: It becomes insertion sort on the entire array. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass."
+      },
+      "id": "DSA-JavaScript/35/03",
+      "options": [
+        "It becomes insertion sort on the entire array",
+        "It makes all elements equal",
+        "It reverses the array",
+        "It drops unsorted items"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Shell sort: Does complexity depend on gap sequence?",
+      "explanation": "Correct: Yes. Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Apply insertion sorting to elements separated by a decreasing gap. Long-distance moves reduce disorder before the final gap-1 insertion pass."
+      },
+      "id": "DSA-JavaScript/35/04",
+      "options": [
+        "No, always O(log n)",
+        "No, always O(n)",
+        "Only on value type",
+        "Yes"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Shell sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: Depends on gap sequence; halving gaps has O(n²) worst-case bound. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Depends on gap sequence; halving gaps has O(n²) worst-case bound"
+      },
+      "id": "DSA-JavaScript/35/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "Depends on gap sequence; halving gaps has O(n²) worst-case bound",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Shell sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) returned copy, O(1) working space. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) returned copy, O(1) working space"
+      },
+      "id": "DSA-JavaScript/35/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) returned copy, O(1) working space",
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Shell sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [8,5,3,1,9] returns [1,3,5,8,9]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [8,5,3,1,9] → [1,3,5,8,9]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let g = Math.floor(b.length / 2); g > 0; g = Math.floor(g / 2)) {\n    for (let i = g; i < b.length; i++) {\n      const key = b[i];\n      let j = i;\n      while (j >= g && b[j - g] > key) {\n        b[j] = b[j - g];\n        j -= g;\n      }\n      b[j] = key;\n      e(\"Gap \" + g + \" insertion\", { array: b, gap: g }, [i, j]);\n    }\n  }\n  return b;\n};\nconst input = [8,5,3,1,9];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/35/07",
+      "options": [
+        "[]",
+        "[2,4,4]",
+        "[1,2]",
+        "[1,3,5,8,9]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Shell sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let g = Math.floor(b.length / 2); g > 0; g = Math.floor(g / 2)) {\n    for (let i = g; i < b.length; i++) {\n      const key = b[i];\n      let j = i;\n      while (j >= g && b[j - g] > key) {\n        b[j] = b[j - g];\n        j -= g;\n      }\n      b[j] = key;\n      e(\"Gap \" + g + \" insertion\", { array: b, gap: g }, [i, j]);\n    }\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/35/08",
+      "options": [
+        "[]",
+        "[1,2]",
+        "[2,4,4]",
+        "[1,3,5,8,9]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Shell sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,1] returns [1,2]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,1] → [1,2]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let g = Math.floor(b.length / 2); g > 0; g = Math.floor(g / 2)) {\n    for (let i = g; i < b.length; i++) {\n      const key = b[i];\n      let j = i;\n      while (j >= g && b[j - g] > key) {\n        b[j] = b[j - g];\n        j -= g;\n      }\n      b[j] = key;\n      e(\"Gap \" + g + \" insertion\", { array: b, gap: g }, [i, j]);\n    }\n  }\n  return b;\n};\nconst input = [2,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/35/09",
+      "options": [
+        "[1,3,5,8,9]",
+        "[1,2]",
+        "[2,4,4]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Shell sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [4,4,2] returns [2,4,4]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,4,2] → [2,4,4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let g = Math.floor(b.length / 2); g > 0; g = Math.floor(g / 2)) {\n    for (let i = g; i < b.length; i++) {\n      const key = b[i];\n      let j = i;\n      while (j >= g && b[j - g] > key) {\n        b[j] = b[j - g];\n        j -= g;\n      }\n      b[j] = key;\n      e(\"Gap \" + g + \" insertion\", { array: b, gap: g }, [i, j]);\n    }\n  }\n  return b;\n};\nconst input = [4,4,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/35/10",
+      "options": [
+        "[1,2]",
+        "[]",
+        "[1,3,5,8,9]",
+        "[2,4,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Shell sort: For example 1 with input [8,5,3,1,9], at animated step 2 (“Gap 2 insertion”), what is array?",
+      "explanation": "Step 2 records array = [3,5,8,1,9]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,5,8,1,9]"
+      },
+      "id": "DSA-JavaScript/35/11",
+      "options": [
+        "[1,3,5,8,9]",
+        "[1,3,8,5,9]",
+        "[3,5,8,1,9]",
+        "[3,1,8,5,9]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Shell sort: For example 1 with input [8,5,3,1,9], at animated step 3 (“Gap 2 insertion”), what is array?",
+      "explanation": "Step 3 records array = [3,1,8,5,9]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,1,8,5,9]"
+      },
+      "id": "DSA-JavaScript/35/12",
+      "options": [
+        "[3,5,8,1,9]",
+        "[1,3,8,5,9]",
+        "[3,1,8,5,9]",
+        "[1,3,5,8,9]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Shell sort: For example 3 with input [2,1], at animated step 2 (“Gap 1 insertion”), what is array?",
+      "explanation": "Step 2 records array = [1,2]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2]"
+      },
+      "id": "DSA-JavaScript/35/13",
+      "options": [
+        "[2,2]",
+        "[1]",
+        "[1,2]",
+        "[2,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Shell sort: For example 4 with input [4,4,2], at animated step 2 (“Gap 1 insertion”), what is array?",
+      "explanation": "Step 2 records array = [4,4,2]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,4,2]"
+      },
+      "id": "DSA-JavaScript/35/14",
+      "options": [
+        "[5,4,2]",
+        "[4,4]",
+        "[4,4,2]",
+        "[2,4,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Shell sort: For example 4 with input [4,4,2], at animated step 3 (“Gap 1 insertion”), what is array?",
+      "explanation": "Step 3 records array = [2,4,4]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,4,4]"
+      },
+      "id": "DSA-JavaScript/35/15",
+      "options": [
+        "[2,4]",
+        "[3,4,4]",
+        "[4,4,2]",
+        "[2,4,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Shell sort: For example 1 with input [8,5,3,1,9], at animated step 5 (“Gap 1 insertion”), what is array?",
+      "explanation": "Step 5 records array = [1,3,8,5,9]. After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,3,8,5,9]"
+      },
+      "id": "DSA-JavaScript/35/16",
+      "options": [
+        "[1,3,8,5,9]",
+        "[1,3,5,8,9]",
+        "[3,1,8,5,9]",
+        "[3,5,8,1,9]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Shell sort: Evaluate both proposed answers.\nA. What is the final gap? Proposed: 1\nB. What does each gap pass sort? Proposed: Stride-g subsequences\nWhich proposed answers are correct?",
+      "explanation": "A: 1. B: Stride-g subsequences. Ensure final gap is 1; classic Shell sort is generally not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting."
+      },
+      "id": "DSA-JavaScript/35/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Shell sort: Evaluate both proposed answers.\nA. What does each gap pass sort? Proposed: Only adjacent pairs for every gap\nB. Why does gap 1 finish sorting? Proposed: It becomes insertion sort on the entire array\nWhich proposed answers are correct?",
+      "explanation": "A: Stride-g subsequences. B: It becomes insertion sort on the entire array. Ensure final gap is 1; classic Shell sort is generally not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting."
+      },
+      "id": "DSA-JavaScript/35/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Shell sort: Evaluate both proposed answers.\nA. Why does gap 1 finish sorting? Proposed: It becomes insertion sort on the entire array\nB. Does complexity depend on gap sequence? Proposed: No, always O(log n)\nWhich proposed answers are correct?",
+      "explanation": "A: It becomes insertion sort on the entire array. B: Yes. Ensure final gap is 1; classic Shell sort is generally not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting."
+      },
+      "id": "DSA-JavaScript/35/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Shell sort: Evaluate both proposed answers.\nA. Does complexity depend on gap sequence? Proposed: No, always O(n)\nB. What is the final gap? Proposed: n\nWhich proposed answers are correct?",
+      "explanation": "A: Yes. B: 1. Ensure final gap is 1; classic Shell sort is generally not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/35-shell-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "After gap g, each index subsequence with stride g is sorted; gap 1 finishes global sorting."
+      },
+      "id": "DSA-JavaScript/35/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

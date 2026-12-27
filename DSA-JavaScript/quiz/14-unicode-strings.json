@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/14",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 14,
+  "title": "Strings, Unicode code points and reversal",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/14-unicode-strings.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/14-unicode-strings.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Strings, Unicode code points and reversal: What does JS string.length count?",
+      "explanation": "Correct: UTF-16 code units. Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters."
+      },
+      "id": "DSA-JavaScript/14/01",
+      "options": [
+        "Always visible graphemes",
+        "Bytes in UTF-8",
+        "UTF-16 code units",
+        "Always Unicode code points"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: What does Array.from(string) iterate?",
+      "explanation": "Correct: Unicode code points. JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters."
+      },
+      "id": "DSA-JavaScript/14/02",
+      "options": [
+        "Only ASCII bytes",
+        "Object keys",
+        "Unicode code points",
+        "HTML elements"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Which API can segment human-perceived graphemes?",
+      "explanation": "Correct: Intl.Segmenter. Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters."
+      },
+      "id": "DSA-JavaScript/14/03",
+      "options": [
+        "Array.sort",
+        "JSON.parse",
+        "Math.floor",
+        "Intl.Segmenter"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Are JS strings mutable?",
+      "explanation": "Correct: No, operations return new strings. JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "JS string indexing and length operate on UTF-16 code units, not always user-visible characters. Array.from or for...of iterates Unicode code points. Grapheme clusters such as combined accents need Intl.Segmenter for human-perceived characters."
+      },
+      "id": "DSA-JavaScript/14/04",
+      "options": [
+        "Only when empty",
+        "No, operations return new strings",
+        "Only in strict mode",
+        "Yes, index assignment edits them"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — iterate and reverse n code points. Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — iterate and reverse n code points"
+      },
+      "id": "DSA-JavaScript/14/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n) — iterate and reverse n code points"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — copied code point array and output string. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — copied code point array and output string"
+      },
+      "id": "DSA-JavaScript/14/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — copied code point array and output string",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on \"A😀B\" returns \"B😀A\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"A😀B\" → \"B😀A\""
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const p = Array.from(s);\n  let out = \"\";\n  for (let i = p.length - 1; i >= 0; i--) {\n    out += p[i];\n    emit(\"Append code point\", { points: p, output: out }, [i]);\n  }\n  return out;\n};\nconst input = \"A😀B\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/14/07",
+      "options": [
+        "\"B😀A\"",
+        "\"\"",
+        "\"ba\"",
+        "\"aé\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on \"\" returns \"\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"\" → \"\""
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const p = Array.from(s);\n  let out = \"\";\n  for (let i = p.length - 1; i >= 0; i--) {\n    out += p[i];\n    emit(\"Append code point\", { points: p, output: out }, [i]);\n  }\n  return out;\n};\nconst input = \"\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/14/08",
+      "options": [
+        "\"ba\"",
+        "\"B😀A\"",
+        "\"\"",
+        "\"aé\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on \"ab\" returns \"ba\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"ab\" → \"ba\""
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const p = Array.from(s);\n  let out = \"\";\n  for (let i = p.length - 1; i >= 0; i--) {\n    out += p[i];\n    emit(\"Append code point\", { points: p, output: out }, [i]);\n  }\n  return out;\n};\nconst input = \"ab\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/14/09",
+      "options": [
+        "\"aé\"",
+        "\"ba\"",
+        "\"\"",
+        "\"B😀A\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on \"éa\" returns \"aé\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"éa\" → \"aé\""
+      },
+      "code": "const solve = (s, emit = () => {\n}) => {\n  const p = Array.from(s);\n  let out = \"\";\n  for (let i = p.length - 1; i >= 0; i--) {\n    out += p[i];\n    emit(\"Append code point\", { points: p, output: out }, [i]);\n  }\n  return out;\n};\nconst input = \"éa\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/14/10",
+      "options": [
+        "\"\"",
+        "\"ba\"",
+        "\"aé\"",
+        "\"B😀A\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 1 with input \"A😀B\", at animated step 2 (“Append code point”), what is output?",
+      "explanation": "Step 2 records output = \"B\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"B\""
+      },
+      "id": "DSA-JavaScript/14/11",
+      "options": [
+        "\"B😀\"",
+        "\"B0\"",
+        "\"B😀A\"",
+        "\"B\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 1 with input \"A😀B\", at animated step 3 (“Append code point”), what is output?",
+      "explanation": "Step 3 records output = \"B😀\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"B😀\""
+      },
+      "id": "DSA-JavaScript/14/12",
+      "options": [
+        "\"B😀\"",
+        "\"B\"",
+        "\"B😀0\"",
+        "\"B😀A\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 3 with input \"ab\", at animated step 2 (“Append code point”), what is output?",
+      "explanation": "Step 2 records output = \"b\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"b\""
+      },
+      "id": "DSA-JavaScript/14/13",
+      "options": [
+        "\"ba\"",
+        "\"\"",
+        "\"b0\"",
+        "\"b\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 4 with input \"éa\", at animated step 2 (“Append code point”), what is output?",
+      "explanation": "Step 2 records output = \"a\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"a\""
+      },
+      "id": "DSA-JavaScript/14/14",
+      "options": [
+        "\"aé\"",
+        "\"a\"",
+        "\"\"",
+        "\"a0\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 4 with input \"éa\", at animated step 3 (“Append code point”), what is output?",
+      "explanation": "Step 3 records output = \"aé\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"aé\""
+      },
+      "id": "DSA-JavaScript/14/15",
+      "options": [
+        "\"éa\"",
+        "\"aé\"",
+        "\"aé0\"",
+        "\"a\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: For example 3 with input \"ab\", at animated step 3 (“Append code point”), what is output?",
+      "explanation": "Step 3 records output = \"ba\". Build the reverse from the sequence of code points; no surrogate pair is split by Array.from.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = \"ba\""
+      },
+      "id": "DSA-JavaScript/14/16",
+      "options": [
+        "\"b\"",
+        "\"ba\"",
+        "\"ba0\"",
+        "\"ab\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Evaluate both proposed answers.\nA. What does JS string.length count? Proposed: UTF-16 code units\nB. What does Array.from(string) iterate? Proposed: Unicode code points\nWhich proposed answers are correct?",
+      "explanation": "A: UTF-16 code units. B: Unicode code points. Code points are not grapheme clusters. Do not claim this fully reverses every emoji sequence as a visible unit.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Build the reverse from the sequence of code points; no surrogate pair is split by Array.from."
+      },
+      "id": "DSA-JavaScript/14/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Evaluate both proposed answers.\nA. What does Array.from(string) iterate? Proposed: HTML elements\nB. Which API can segment human-perceived graphemes? Proposed: Intl.Segmenter\nWhich proposed answers are correct?",
+      "explanation": "A: Unicode code points. B: Intl.Segmenter. Code points are not grapheme clusters. Do not claim this fully reverses every emoji sequence as a visible unit.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Build the reverse from the sequence of code points; no surrogate pair is split by Array.from."
+      },
+      "id": "DSA-JavaScript/14/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Evaluate both proposed answers.\nA. Which API can segment human-perceived graphemes? Proposed: Intl.Segmenter\nB. Are JS strings mutable? Proposed: Only in strict mode\nWhich proposed answers are correct?",
+      "explanation": "A: Intl.Segmenter. B: No, operations return new strings. Code points are not grapheme clusters. Do not claim this fully reverses every emoji sequence as a visible unit.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Build the reverse from the sequence of code points; no surrogate pair is split by Array.from."
+      },
+      "id": "DSA-JavaScript/14/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Strings, Unicode code points and reversal: Evaluate both proposed answers.\nA. Are JS strings mutable? Proposed: Yes, index assignment edits them\nB. What does JS string.length count? Proposed: Always Unicode code points\nWhich proposed answers are correct?",
+      "explanation": "A: No, operations return new strings. B: UTF-16 code units. Code points are not grapheme clusters. Do not claim this fully reverses every emoji sequence as a visible unit.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/14-unicode-strings.html",
+        "section": "Concept and worked example",
+        "evidence": "Build the reverse from the sequence of code points; no surrogate pair is split by Array.from."
+      },
+      "id": "DSA-JavaScript/14/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

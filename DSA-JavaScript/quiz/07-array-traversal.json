@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/07",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 7,
+  "title": "Array indexing, traversal and aggregation",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/07-array-traversal.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/07-array-traversal.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Array indexing, traversal and aggregation: What is the final valid index of a length-n dense array?",
+      "explanation": "Correct: n - 1. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values."
+      },
+      "id": "DSA-JavaScript/07/01",
+      "options": [
+        "n",
+        "n - 1",
+        "Always zero",
+        "n + 1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What does a[i] access?",
+      "explanation": "Correct: The element at index i. Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values."
+      },
+      "id": "DSA-JavaScript/07/02",
+      "options": [
+        "The element at index i",
+        "Only the first element",
+        "The array length",
+        "A sorted copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Which condition keeps i in bounds?",
+      "explanation": "Correct: i < a.length. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values."
+      },
+      "id": "DSA-JavaScript/07/03",
+      "options": [
+        "i === -1",
+        "i > a.length",
+        "i <= a.length",
+        "i < a.length"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What is the identity for addition?",
+      "explanation": "Correct: 0. Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Arrays store ordered indexed values. JS indices start at zero; length is not the final valid index. Traverse from 0 to length-1 for positional processing; use for...of for values."
+      },
+      "id": "DSA-JavaScript/07/04",
+      "options": [
+        "-1",
+        "0",
+        "null",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — single traversal. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — single traversal"
+      },
+      "id": "DSA-JavaScript/07/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n) — single traversal",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — accumulator. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — accumulator"
+      },
+      "id": "DSA-JavaScript/07/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — accumulator",
+        "O(n²) — full square table",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,8,2,1] returns 15. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,8,2,1] → 15"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let total = 0;\n  for (let i = 0; i < a.length; i++) {\n    total += a[i];\n    emit(\"Visit index \" + i, { array: a, total }, [i]);\n  }\n  return total;\n};\nconst input = [4,8,2,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/07/07",
+      "options": [
+        "0",
+        "4",
+        "15",
+        "16"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let total = 0;\n  for (let i = 0; i < a.length; i++) {\n    total += a[i];\n    emit(\"Visit index \" + i, { array: a, total }, [i]);\n  }\n  return total;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/07/08",
+      "options": [
+        "15",
+        "1",
+        "4",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [0,0] returns 0. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,0] → 0"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let total = 0;\n  for (let i = 0; i < a.length; i++) {\n    total += a[i];\n    emit(\"Visit index \" + i, { array: a, total }, [i]);\n  }\n  return total;\n};\nconst input = [0,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/07/09",
+      "options": [
+        "0",
+        "1",
+        "15",
+        "4"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [-1,5] returns 4. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-1,5] → 4"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let total = 0;\n  for (let i = 0; i < a.length; i++) {\n    total += a[i];\n    emit(\"Visit index \" + i, { array: a, total }, [i]);\n  }\n  return total;\n};\nconst input = [-1,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/07/10",
+      "options": [
+        "4",
+        "5",
+        "0",
+        "15"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: For example 1 with input [4,8,2,1], at animated step 2 (“Visit index 0”), what is array?",
+      "explanation": "Step 2 records array = [4,8,2,1]. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,8,2,1]"
+      },
+      "id": "DSA-JavaScript/07/11",
+      "options": [
+        "[1,2,8,4]",
+        "[5,8,2,1]",
+        "[4,8,2]",
+        "[4,8,2,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: For example 3 with input [0,0], at animated step 2 (“Visit index 0”), what is array?",
+      "explanation": "Step 2 records array = [0,0]. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0,0]"
+      },
+      "id": "DSA-JavaScript/07/12",
+      "options": [
+        "[1,0]",
+        "[0,0]",
+        "[0]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: For example 4 with input [-1,5], at animated step 2 (“Visit index 0”), what is array?",
+      "explanation": "Step 2 records array = [-1,5]. After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-1,5]"
+      },
+      "id": "DSA-JavaScript/07/13",
+      "options": [
+        "[0,5]",
+        "[-1]",
+        "[5,-1]",
+        "[-1,5]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([4,8,2,1])?",
+      "explanation": "The executed fixture records 4 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 4"
+      },
+      "id": "DSA-JavaScript/07/14",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/07/15",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([0,0])?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/07/16",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Evaluate both proposed answers.\nA. What is the final valid index of a length-n dense array? Proposed: n - 1\nB. What does a[i] access? Proposed: The element at index i\nWhich proposed answers are correct?",
+      "explanation": "A: n - 1. B: The element at index i. Do not use <= length in a traversal. Reading array[length] returns undefined for a normal dense array.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length."
+      },
+      "id": "DSA-JavaScript/07/17",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Evaluate both proposed answers.\nA. What does a[i] access? Proposed: The array length\nB. Which condition keeps i in bounds? Proposed: i < a.length\nWhich proposed answers are correct?",
+      "explanation": "A: The element at index i. B: i < a.length. Do not use <= length in a traversal. Reading array[length] returns undefined for a normal dense array.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length."
+      },
+      "id": "DSA-JavaScript/07/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Evaluate both proposed answers.\nA. Which condition keeps i in bounds? Proposed: i < a.length\nB. What is the identity for addition? Proposed: -1\nWhich proposed answers are correct?",
+      "explanation": "A: i < a.length. B: 0. Do not use <= length in a traversal. Reading array[length] returns undefined for a normal dense array.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length."
+      },
+      "id": "DSA-JavaScript/07/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Array indexing, traversal and aggregation: Evaluate both proposed answers.\nA. What is the identity for addition? Proposed: 1\nB. What is the final valid index of a length-n dense array? Proposed: n + 1\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: n - 1. Do not use <= length in a traversal. Reading array[length] returns undefined for a normal dense array.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/07-array-traversal.html",
+        "section": "Concept and worked example",
+        "evidence": "After visiting index i the sum reflects the prefix ending at i. Avoid reading beyond length."
+      },
+      "id": "DSA-JavaScript/07/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

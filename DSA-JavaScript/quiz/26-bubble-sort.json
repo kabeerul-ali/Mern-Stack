@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/26",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 26,
+  "title": "Bubble sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/26-bubble-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/26-bubble-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Bubble sort: Which values are compared?",
+      "explanation": "Correct: Adjacent values. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs."
+      },
+      "id": "DSA-JavaScript/26/01",
+      "options": [
+        "Hash keys",
+        "Only first and last",
+        "Random pivots",
+        "Adjacent values"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bubble sort: What becomes final each pass?",
+      "explanation": "Correct: Largest remaining value at the right. Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs."
+      },
+      "id": "DSA-JavaScript/26/02",
+      "options": [
+        "Largest remaining value at the right",
+        "The median",
+        "Smallest value at the right always",
+        "Every value"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bubble sort: When is early exit safe?",
+      "explanation": "Correct: A full pass has no swaps. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs."
+      },
+      "id": "DSA-JavaScript/26/03",
+      "options": [
+        "First swap occurs",
+        "First pair matches",
+        "A full pass has no swaps",
+        "n is odd"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bubble sort: Is this implementation stable?",
+      "explanation": "Correct: Yes, equal values are not swapped. Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Repeated adjacent comparisons swap out-of-order values. Each completed pass moves the largest remaining value to the end. Early exit when no swap occurs."
+      },
+      "id": "DSA-JavaScript/26/04",
+      "options": [
+        "No, equal values always swap",
+        "Yes, equal values are not swapped",
+        "Only when unsorted",
+        "Only for negative values"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bubble sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n²) worst/average, O(n) best with early exit. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n²) worst/average, O(n) best with early exit"
+      },
+      "id": "DSA-JavaScript/26/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n²) worst/average, O(n) best with early exit"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bubble sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) returned copy, O(1) working space. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) returned copy, O(1) working space"
+      },
+      "id": "DSA-JavaScript/26/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(V+E) — adjacency graph storage",
+        "O(n) returned copy, O(1) working space",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bubble sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [5,1,4,2] returns [1,2,4,5]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5,1,4,2] → [1,2,4,5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let end = b.length - 1; end > 0; end--) {\n    let swapped = false;\n    for (let j = 0; j < end; j++) {\n      if (b[j] > b[j + 1]) {\n        [b[j], b[j + 1]] = [b[j + 1], b[j]];\n        swapped = true;\n      }\n      e(\"Compare adjacent items\", { array: b, end }, [j, j + 1]);\n    }\n    if (!swapped) break;\n  }\n  return b;\n};\nconst input = [5,1,4,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/26/07",
+      "options": [
+        "[]",
+        "[1,2,4,5]",
+        "[1,2,3]",
+        "[1,3,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bubble sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let end = b.length - 1; end > 0; end--) {\n    let swapped = false;\n    for (let j = 0; j < end; j++) {\n      if (b[j] > b[j + 1]) {\n        [b[j], b[j + 1]] = [b[j + 1], b[j]];\n        swapped = true;\n      }\n      e(\"Compare adjacent items\", { array: b, end }, [j, j + 1]);\n    }\n    if (!swapped) break;\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/26/08",
+      "options": [
+        "[1,2,4,5]",
+        "[]",
+        "[1,2,3]",
+        "[1,3,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bubble sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns [1,2,3]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → [1,2,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let end = b.length - 1; end > 0; end--) {\n    let swapped = false;\n    for (let j = 0; j < end; j++) {\n      if (b[j] > b[j + 1]) {\n        [b[j], b[j + 1]] = [b[j + 1], b[j]];\n        swapped = true;\n      }\n      e(\"Compare adjacent items\", { array: b, end }, [j, j + 1]);\n    }\n    if (!swapped) break;\n  }\n  return b;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/26/09",
+      "options": [
+        "[1,2,3]",
+        "[]",
+        "[1,3,3]",
+        "[1,2,4,5]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bubble sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [3,3,1] returns [1,3,3]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,3,1] → [1,3,3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let end = b.length - 1; end > 0; end--) {\n    let swapped = false;\n    for (let j = 0; j < end; j++) {\n      if (b[j] > b[j + 1]) {\n        [b[j], b[j + 1]] = [b[j + 1], b[j]];\n        swapped = true;\n      }\n      e(\"Compare adjacent items\", { array: b, end }, [j, j + 1]);\n    }\n    if (!swapped) break;\n  }\n  return b;\n};\nconst input = [3,3,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/26/10",
+      "options": [
+        "[1,3,3]",
+        "[1,2,3]",
+        "[]",
+        "[1,2,4,5]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bubble sort: For example 1 with input [5,1,4,2], at animated step 2 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 2 records array = [1,5,4,2]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,5,4,2]"
+      },
+      "id": "DSA-JavaScript/26/11",
+      "options": [
+        "[1,4,5,2]",
+        "[1,5,4,2]",
+        "[1,2,4,5]",
+        "[1,4,2,5]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bubble sort: For example 1 with input [5,1,4,2], at animated step 3 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 3 records array = [1,4,5,2]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,4,5,2]"
+      },
+      "id": "DSA-JavaScript/26/12",
+      "options": [
+        "[1,2,4,5]",
+        "[1,4,2,5]",
+        "[1,4,5,2]",
+        "[1,5,4,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bubble sort: For example 3 with input [1,2,3], at animated step 2 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/26/13",
+      "options": [
+        "[1,2]",
+        "[3,2,1]",
+        "[2,2,3]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bubble sort: For example 4 with input [3,3,1], at animated step 2 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 2 records array = [3,3,1]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,3,1]"
+      },
+      "id": "DSA-JavaScript/26/14",
+      "options": [
+        "[3,1,3]",
+        "[3,3]",
+        "[1,3,3]",
+        "[3,3,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bubble sort: For example 4 with input [3,3,1], at animated step 3 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 3 records array = [3,1,3]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,1,3]"
+      },
+      "id": "DSA-JavaScript/26/15",
+      "options": [
+        "[1,3,3]",
+        "[3,3,1]",
+        "[3,1]",
+        "[3,1,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bubble sort: For example 1 with input [5,1,4,2], at animated step 4 (“Compare adjacent items”), what is array?",
+      "explanation": "Step 4 records array = [1,4,2,5]. Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,4,2,5]"
+      },
+      "id": "DSA-JavaScript/26/16",
+      "options": [
+        "[1,5,4,2]",
+        "[1,4,5,2]",
+        "[1,4,2,5]",
+        "[1,2,4,5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bubble sort: Evaluate both proposed answers.\nA. Which values are compared? Proposed: Adjacent values\nB. What becomes final each pass? Proposed: Largest remaining value at the right\nWhich proposed answers are correct?",
+      "explanation": "A: Adjacent values. B: Largest remaining value at the right. Do not swap equal keys if stability matters.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >."
+      },
+      "id": "DSA-JavaScript/26/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bubble sort: Evaluate both proposed answers.\nA. What becomes final each pass? Proposed: Smallest value at the right always\nB. When is early exit safe? Proposed: A full pass has no swaps\nWhich proposed answers are correct?",
+      "explanation": "A: Largest remaining value at the right. B: A full pass has no swaps. Do not swap equal keys if stability matters.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >."
+      },
+      "id": "DSA-JavaScript/26/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bubble sort: Evaluate both proposed answers.\nA. When is early exit safe? Proposed: A full pass has no swaps\nB. Is this implementation stable? Proposed: Only for negative values\nWhich proposed answers are correct?",
+      "explanation": "A: A full pass has no swaps. B: Yes, equal values are not swapped. Do not swap equal keys if stability matters.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >."
+      },
+      "id": "DSA-JavaScript/26/19",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bubble sort: Evaluate both proposed answers.\nA. Is this implementation stable? Proposed: No, equal values always swap\nB. Which values are compared? Proposed: Random pivots\nWhich proposed answers are correct?",
+      "explanation": "A: Yes, equal values are not swapped. B: Adjacent values. Do not swap equal keys if stability matters.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/26-bubble-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Suffix beyond the active boundary is final; adjacent comparisons preserve equal-item order when swapping only on >."
+      },
+      "id": "DSA-JavaScript/26/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/84",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 84,
+  "title": "Breadth-first search (BFS)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/84-graph-bfs.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/84-graph-bfs.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Breadth-first search (BFS): Which frontier structure does BFS use?",
+      "explanation": "Correct: FIFO queue. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order."
+      },
+      "id": "DSA-JavaScript/84/01",
+      "options": [
+        "LIFO stack",
+        "Sorted list always",
+        "Min heap necessarily",
+        "FIFO queue"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Breadth-first search (BFS): When mark visited?",
+      "explanation": "Correct: At enqueue/discovery. BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order."
+      },
+      "id": "DSA-JavaScript/84/02",
+      "options": [
+        "At enqueue/discovery",
+        "Only when dequeued twice",
+        "Never",
+        "Only after output all vertices"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What distance property holds in unweighted graph?",
+      "explanation": "Correct: First discovery minimizes edge count. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order."
+      },
+      "id": "DSA-JavaScript/84/03",
+      "options": [
+        "No distance property",
+        "DFS always shorter",
+        "First discovery minimizes arbitrary weight",
+        "First discovery minimizes edge count"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What if graph disconnected?",
+      "explanation": "Correct: A single-source BFS visits reachable component only. BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "BFS explores an unweighted graph level by level from a start vertex using a FIFO queue. Mark visited when enqueued to avoid duplicate work. Return reachability traversal order."
+      },
+      "id": "DSA-JavaScript/84/04",
+      "options": [
+        "Creates missing edges",
+        "Throws automatically",
+        "Always visits all vertices",
+        "A single-source BFS visits reachable component only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E) using adjacency lists. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) using adjacency lists"
+      },
+      "id": "DSA-JavaScript/84/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(V+E) using adjacency lists",
+        "O(1) — independent of input length",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V+E) representation plus O(V) queue and visited. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) representation plus O(V) queue and visited"
+      },
+      "id": "DSA-JavaScript/84/06",
+      "options": [
+        "O(V+E) representation plus O(V) queue and visited",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"adj\":[[1,2],[3],[3],[]],\"start\":0} returns [0,1,2,3]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"adj\":[[1,2],[3],[3],[]],\"start\":0} → [0,1,2,3]"
+      },
+      "code": "const solve = ({ adj, start }, e = () => {\n}) => {\n  if (!adj.length) return [];\n  const q = [start], seen = new Set(q), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (!seen.has(v)) {\n      seen.add(v);\n      q.push(v);\n    }\n    e(\"Visit and enqueue neighbors\", { nodes: adj.length, edges, queue: q.slice(h + 1), visited: out, current: u });\n  }\n  return out;\n};\nconst input = {\"adj\":[[1,2],[3],[3],[]],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/84/07",
+      "options": [
+        "[1]",
+        "[0,1]",
+        "[]",
+        "[0,1,2,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"adj\":[[],[]],\"start\":1} returns [1]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"adj\":[[],[]],\"start\":1} → [1]"
+      },
+      "code": "const solve = ({ adj, start }, e = () => {\n}) => {\n  if (!adj.length) return [];\n  const q = [start], seen = new Set(q), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (!seen.has(v)) {\n      seen.add(v);\n      q.push(v);\n    }\n    e(\"Visit and enqueue neighbors\", { nodes: adj.length, edges, queue: q.slice(h + 1), visited: out, current: u });\n  }\n  return out;\n};\nconst input = {\"adj\":[[],[]],\"start\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/84/08",
+      "options": [
+        "[]",
+        "[0,1]",
+        "[1]",
+        "[0,1,2,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"adj\":[[1],[0]],\"start\":0} returns [0,1]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"adj\":[[1],[0]],\"start\":0} → [0,1]"
+      },
+      "code": "const solve = ({ adj, start }, e = () => {\n}) => {\n  if (!adj.length) return [];\n  const q = [start], seen = new Set(q), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (!seen.has(v)) {\n      seen.add(v);\n      q.push(v);\n    }\n    e(\"Visit and enqueue neighbors\", { nodes: adj.length, edges, queue: q.slice(h + 1), visited: out, current: u });\n  }\n  return out;\n};\nconst input = {\"adj\":[[1],[0]],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/84/09",
+      "options": [
+        "[]",
+        "[0,1,2,3]",
+        "[0,1]",
+        "[1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Breadth-first search (BFS): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"adj\":[],\"start\":0} returns []. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"adj\":[],\"start\":0} → []"
+      },
+      "code": "const solve = ({ adj, start }, e = () => {\n}) => {\n  if (!adj.length) return [];\n  const q = [start], seen = new Set(q), out = [], edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (!seen.has(v)) {\n      seen.add(v);\n      q.push(v);\n    }\n    e(\"Visit and enqueue neighbors\", { nodes: adj.length, edges, queue: q.slice(h + 1), visited: out, current: u });\n  }\n  return out;\n};\nconst input = {\"adj\":[],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/84/10",
+      "options": [
+        "[1]",
+        "[0,1]",
+        "[]",
+        "[0,1,2,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 1 with input {\"adj\":[[1,2],[3],[3],[]],\"start\":0}, at animated step 2 (“Visit and enqueue neighbors”), what is queue?",
+      "explanation": "Step 2 records queue = [1,2]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = [1,2]"
+      },
+      "id": "DSA-JavaScript/84/11",
+      "options": [
+        "[3]",
+        "[1,2]",
+        "[]",
+        "[2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 1 with input {\"adj\":[[1,2],[3],[3],[]],\"start\":0}, at animated step 2 (“Visit and enqueue neighbors”), what is visited?",
+      "explanation": "Step 2 records visited = [0]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [0]"
+      },
+      "id": "DSA-JavaScript/84/12",
+      "options": [
+        "[0,1,2]",
+        "[0]",
+        "[0,1,2,3]",
+        "[0,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 2 with input {\"adj\":[[],[]],\"start\":1}, at animated step 2 (“Visit and enqueue neighbors”), what is current?",
+      "explanation": "Step 2 records current = 1. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/84/13",
+      "options": [
+        "1",
+        "0",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 3 with input {\"adj\":[[1],[0]],\"start\":0}, at animated step 2 (“Visit and enqueue neighbors”), what is current?",
+      "explanation": "Step 2 records current = 0. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/84/14",
+      "options": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 3 with input {\"adj\":[[1],[0]],\"start\":0}, at animated step 2 (“Visit and enqueue neighbors”), what is visited?",
+      "explanation": "Step 2 records visited = [0]. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [0]"
+      },
+      "id": "DSA-JavaScript/84/15",
+      "options": [
+        "[0]",
+        "[0,1]",
+        "[1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Breadth-first search (BFS): For example 2 with input {\"adj\":[[],[]],\"start\":1}, at animated step 2 (“Visit and enqueue neighbors”), what is queue?",
+      "explanation": "Step 2 records queue = []. Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = []"
+      },
+      "id": "DSA-JavaScript/84/16",
+      "options": [
+        "[null]",
+        "[0]",
+        "[]",
+        "The function throws an error"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Evaluate both proposed answers.\nA. Which frontier structure does BFS use? Proposed: FIFO queue\nB. When mark visited? Proposed: At enqueue/discovery\nWhich proposed answers are correct?",
+      "explanation": "A: FIFO queue. B: At enqueue/discovery. BFS from one source does not necessarily visit disconnected vertices; scan all components if required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph."
+      },
+      "id": "DSA-JavaScript/84/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Evaluate both proposed answers.\nA. When mark visited? Proposed: Only after output all vertices\nB. What distance property holds in unweighted graph? Proposed: First discovery minimizes edge count\nWhich proposed answers are correct?",
+      "explanation": "A: At enqueue/discovery. B: First discovery minimizes edge count. BFS from one source does not necessarily visit disconnected vertices; scan all components if required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph."
+      },
+      "id": "DSA-JavaScript/84/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Evaluate both proposed answers.\nA. What distance property holds in unweighted graph? Proposed: First discovery minimizes edge count\nB. What if graph disconnected? Proposed: Throws automatically\nWhich proposed answers are correct?",
+      "explanation": "A: First discovery minimizes edge count. B: A single-source BFS visits reachable component only. BFS from one source does not necessarily visit disconnected vertices; scan all components if required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph."
+      },
+      "id": "DSA-JavaScript/84/19",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Breadth-first search (BFS): Evaluate both proposed answers.\nA. What if graph disconnected? Proposed: Always visits all vertices\nB. Which frontier structure does BFS use? Proposed: Min heap necessarily\nWhich proposed answers are correct?",
+      "explanation": "A: A single-source BFS visits reachable component only. B: FIFO queue. BFS from one source does not necessarily visit disconnected vertices; scan all components if required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/84-graph-bfs.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains discovered but unprocessed vertices; first discovery gives shortest edge count in unweighted graph."
+      },
+      "id": "DSA-JavaScript/84/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

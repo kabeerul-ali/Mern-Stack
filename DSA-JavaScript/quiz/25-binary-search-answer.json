@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/25",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 25,
+  "title": "Binary search on answer: minimum feasible capacity",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/25-binary-search-answer.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/25-binary-search-answer.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What property must the feasibility predicate have?",
+      "explanation": "Correct: Monotonicity. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count."
+      },
+      "id": "DSA-JavaScript/25/01",
+      "options": [
+        "Recursive definition only",
+        "Monotonicity",
+        "Negative input sizes",
+        "Random outcomes"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What is the minimum possible capacity bound?",
+      "explanation": "Correct: Largest individual item. Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count."
+      },
+      "id": "DSA-JavaScript/25/02",
+      "options": [
+        "Always zero",
+        "Smallest item always",
+        "Largest individual item",
+        "Number of groups"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What happens if candidate is feasible?",
+      "explanation": "Correct: Keep it and search smaller capacities. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count."
+      },
+      "id": "DSA-JavaScript/25/03",
+      "options": [
+        "Discard it and search larger only",
+        "Return -1",
+        "Sort weights",
+        "Keep it and search smaller capacities"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What is the upper capacity bound?",
+      "explanation": "Correct: Sum of all weights. Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Binary search also works on monotone predicates. Given nonnegative task weights packed in order into groups, find the minimum capacity that uses at most k groups. A larger capacity never increases the required group count."
+      },
+      "id": "DSA-JavaScript/25/04",
+      "options": [
+        "Number of elements",
+        "Sum of all weights",
+        "Smallest weight",
+        "One"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log(sum-max+1)) — each feasibility scan is linear. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log(sum-max+1)) — each feasibility scan is linear"
+      },
+      "id": "DSA-JavaScript/25/05",
+      "options": [
+        "O(n log(sum-max+1)) — each feasibility scan is linear",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — capacity bounds and counters. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — capacity bounds and counters"
+      },
+      "id": "DSA-JavaScript/25/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — capacity bounds and counters"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[7,2,5,10,8],\"k\":2} returns 18. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[7,2,5,10,8],\"k\":2} → 18"
+      },
+      "code": "const solve = ({ a, k }, emit = () => {\n}) => {\n  if (!a.length) return 0;\n  let lo = Math.max(...a), hi = a.reduce((s, v) => s + v, 0);\n  while (lo < hi) {\n    const cap = lo + Math.floor((hi - lo) / 2);\n    let bins = 1, s = 0;\n    for (const v of a) {\n      if (s + v > cap) {\n        bins++;\n        s = 0;\n      }\n      s += v;\n    }\n    emit(\"Test capacity \" + cap, { array: a, lo, hi, capacity: cap, groups: bins, k });\n    if (bins <= k) hi = cap;\n    else lo = cap + 1;\n  }\n  return lo;\n};\nconst input = {\"a\":[7,2,5,10,8],\"k\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/25/07",
+      "options": [
+        "3",
+        "0",
+        "18",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"k\":1} returns 0. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"k\":1} → 0"
+      },
+      "code": "const solve = ({ a, k }, emit = () => {\n}) => {\n  if (!a.length) return 0;\n  let lo = Math.max(...a), hi = a.reduce((s, v) => s + v, 0);\n  while (lo < hi) {\n    const cap = lo + Math.floor((hi - lo) / 2);\n    let bins = 1, s = 0;\n    for (const v of a) {\n      if (s + v > cap) {\n        bins++;\n        s = 0;\n      }\n      s += v;\n    }\n    emit(\"Test capacity \" + cap, { array: a, lo, hi, capacity: cap, groups: bins, k });\n    if (bins <= k) hi = cap;\n    else lo = cap + 1;\n  }\n  return lo;\n};\nconst input = {\"a\":[],\"k\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/25/08",
+      "options": [
+        "5",
+        "0",
+        "18",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[5],\"k\":1} returns 5. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[5],\"k\":1} → 5"
+      },
+      "code": "const solve = ({ a, k }, emit = () => {\n}) => {\n  if (!a.length) return 0;\n  let lo = Math.max(...a), hi = a.reduce((s, v) => s + v, 0);\n  while (lo < hi) {\n    const cap = lo + Math.floor((hi - lo) / 2);\n    let bins = 1, s = 0;\n    for (const v of a) {\n      if (s + v > cap) {\n        bins++;\n        s = 0;\n      }\n      s += v;\n    }\n    emit(\"Test capacity \" + cap, { array: a, lo, hi, capacity: cap, groups: bins, k });\n    if (bins <= k) hi = cap;\n    else lo = cap + 1;\n  }\n  return lo;\n};\nconst input = {\"a\":[5],\"k\":1};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/25/09",
+      "options": [
+        "18",
+        "0",
+        "3",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"k\":3} returns 3. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"k\":3} → 3"
+      },
+      "code": "const solve = ({ a, k }, emit = () => {\n}) => {\n  if (!a.length) return 0;\n  let lo = Math.max(...a), hi = a.reduce((s, v) => s + v, 0);\n  while (lo < hi) {\n    const cap = lo + Math.floor((hi - lo) / 2);\n    let bins = 1, s = 0;\n    for (const v of a) {\n      if (s + v > cap) {\n        bins++;\n        s = 0;\n      }\n      s += v;\n    }\n    emit(\"Test capacity \" + cap, { array: a, lo, hi, capacity: cap, groups: bins, k });\n    if (bins <= k) hi = cap;\n    else lo = cap + 1;\n  }\n  return lo;\n};\nconst input = {\"a\":[1,2,3],\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/25/10",
+      "options": [
+        "18",
+        "3",
+        "0",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 1 with input {\"a\":[7,2,5,10,8],\"k\":2}, at animated step 2 (“Test capacity 21”), what is array?",
+      "explanation": "Step 2 records array = [7,2,5,10,8]. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [7,2,5,10,8]"
+      },
+      "id": "DSA-JavaScript/25/11",
+      "options": [
+        "[7,2,5,10]",
+        "[8,2,5,10,8]",
+        "[7,2,5,10,8]",
+        "[8,10,5,2,7]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 1 with input {\"a\":[7,2,5,10,8],\"k\":2}, at animated step 2 (“Test capacity 21”), what is capacity?",
+      "explanation": "Step 2 records capacity = 21. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: capacity = 21"
+      },
+      "id": "DSA-JavaScript/25/12",
+      "options": [
+        "21",
+        "18",
+        "17",
+        "15"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 4 with input {\"a\":[1,2,3],\"k\":3}, at animated step 2 (“Test capacity 4”), what is groups?",
+      "explanation": "Step 2 records groups = 2. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: groups = 2"
+      },
+      "id": "DSA-JavaScript/25/13",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 1 with input {\"a\":[7,2,5,10,8],\"k\":2}, at animated step 2 (“Test capacity 21”), what is groups?",
+      "explanation": "Step 2 records groups = 2. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: groups = 2"
+      },
+      "id": "DSA-JavaScript/25/14",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 4 with input {\"a\":[1,2,3],\"k\":3}, at animated step 2 (“Test capacity 4”), what is capacity?",
+      "explanation": "Step 2 records capacity = 4. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: capacity = 4"
+      },
+      "id": "DSA-JavaScript/25/15",
+      "options": [
+        "0",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: For example 4 with input {\"a\":[1,2,3],\"k\":3}, at animated step 2 (“Test capacity 4”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/25/16",
+      "options": [
+        "[1,2,3]",
+        "[3,2,1]",
+        "[1,2]",
+        "[2,2,3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Evaluate both proposed answers.\nA. What property must the feasibility predicate have? Proposed: Monotonicity\nB. What is the minimum possible capacity bound? Proposed: Largest individual item\nWhich proposed answers are correct?",
+      "explanation": "A: Monotonicity. B: Largest individual item. Do not binary-search a nonmonotone predicate. Require nonempty weights and k>=1; empty input returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities."
+      },
+      "id": "DSA-JavaScript/25/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Evaluate both proposed answers.\nA. What is the minimum possible capacity bound? Proposed: Always zero\nB. What happens if candidate is feasible? Proposed: Keep it and search smaller capacities\nWhich proposed answers are correct?",
+      "explanation": "A: Largest individual item. B: Keep it and search smaller capacities. Do not binary-search a nonmonotone predicate. Require nonempty weights and k>=1; empty input returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities."
+      },
+      "id": "DSA-JavaScript/25/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Evaluate both proposed answers.\nA. What happens if candidate is feasible? Proposed: Keep it and search smaller capacities\nB. What is the upper capacity bound? Proposed: Smallest weight\nWhich proposed answers are correct?",
+      "explanation": "A: Keep it and search smaller capacities. B: Sum of all weights. Do not binary-search a nonmonotone predicate. Require nonempty weights and k>=1; empty input returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities."
+      },
+      "id": "DSA-JavaScript/25/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Binary search on answer: minimum feasible capacity: Evaluate both proposed answers.\nA. What is the upper capacity bound? Proposed: Number of elements\nB. What property must the feasibility predicate have? Proposed: Recursive definition only\nWhich proposed answers are correct?",
+      "explanation": "A: Sum of all weights. B: Monotonicity. Do not binary-search a nonmonotone predicate. Require nonempty weights and k>=1; empty input returns 0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/25-binary-search-answer.html",
+        "section": "Concept and worked example",
+        "evidence": "The optimal feasible capacity remains between lo and hi. When mid is feasible keep it as a candidate; otherwise discard mid and smaller capacities."
+      },
+      "id": "DSA-JavaScript/25/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

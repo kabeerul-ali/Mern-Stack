@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/54",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 54,
+  "title": "Circular linked list",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/54-circular-linked-list.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/54-circular-linked-list.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Circular linked list: What does tail.next reference?",
+      "explanation": "Correct: Head. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget."
+      },
+      "id": "DSA-JavaScript/54/01",
+      "options": [
+        "Tail.prev always",
+        "Head",
+        "A random node",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Circular linked list: Why avoid while(pointer!==null) alone?",
+      "explanation": "Correct: Valid cycle never reaches null. The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget."
+      },
+      "id": "DSA-JavaScript/54/02",
+      "options": [
+        "Pointer is always a number",
+        "Valid cycle never reaches null",
+        "The list is necessarily empty",
+        "Links cannot be followed"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Circular linked list: How handle one node?",
+      "explanation": "Correct: Its next points to itself. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget."
+      },
+      "id": "DSA-JavaScript/54/03",
+      "options": [
+        "Create an extra dummy value",
+        "Delete it",
+        "Its next must be null",
+        "Its next points to itself"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Circular linked list: What is a use case?",
+      "explanation": "Correct: Round-robin scheduling. The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The tail links back to head instead of null. Useful for cyclic scheduling. Stop traversal after returning to the starting node or an explicit step budget."
+      },
+      "id": "DSA-JavaScript/54/04",
+      "options": [
+        "Password hashing",
+        "Round-robin scheduling",
+        "Matrix transpose only",
+        "Binary search of random indexes"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Circular linked list: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+k) — build plus k visits. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+k) — build plus k visits"
+      },
+      "id": "DSA-JavaScript/54/05",
+      "options": [
+        "O(n+k) — build plus k visits",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Circular linked list: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+k) — constructed list and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+k) — constructed list and output"
+      },
+      "id": "DSA-JavaScript/54/06",
+      "options": [
+        "O(n+k) — constructed list and output",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Circular linked list: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2,3],\"k\":5} returns [1,2,3,1,2]. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2,3],\"k\":5} → [1,2,3,1,2]"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (!a.length) return [];\n  const nodes = a.map((value) => ({ value, next: null }));\n  nodes.forEach((n, i) => n.next = nodes[(i + 1) % nodes.length]);\n  let p = nodes[0];\n  const out = [];\n  for (let i = 0; i < k; i++) {\n    out.push(p.value);\n    e(\"Advance around cycle\", { list: a, visited: out, current: p.value }, [i % a.length]);\n    p = p.next;\n  }\n  return out;\n};\nconst input = {\"a\":[1,2,3],\"k\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/54/07",
+      "options": [
+        "[]",
+        "[1,2,3,1,2]",
+        "[2,1,3,2,1]",
+        "[7,7,7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Circular linked list: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"k\":4} returns []. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"k\":4} → []"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (!a.length) return [];\n  const nodes = a.map((value) => ({ value, next: null }));\n  nodes.forEach((n, i) => n.next = nodes[(i + 1) % nodes.length]);\n  let p = nodes[0];\n  const out = [];\n  for (let i = 0; i < k; i++) {\n    out.push(p.value);\n    e(\"Advance around cycle\", { list: a, visited: out, current: p.value }, [i % a.length]);\n    p = p.next;\n  }\n  return out;\n};\nconst input = {\"a\":[],\"k\":4};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/54/08",
+      "options": [
+        "[null]",
+        "[1,2,3,1,2]",
+        "[7,7,7]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Circular linked list: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[7],\"k\":3} returns [7,7,7]. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[7],\"k\":3} → [7,7,7]"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (!a.length) return [];\n  const nodes = a.map((value) => ({ value, next: null }));\n  nodes.forEach((n, i) => n.next = nodes[(i + 1) % nodes.length]);\n  let p = nodes[0];\n  const out = [];\n  for (let i = 0; i < k; i++) {\n    out.push(p.value);\n    e(\"Advance around cycle\", { list: a, visited: out, current: p.value }, [i % a.length]);\n    p = p.next;\n  }\n  return out;\n};\nconst input = {\"a\":[7],\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/54/09",
+      "options": [
+        "[7,7]",
+        "[]",
+        "[7,7,7]",
+        "[1,2,3,1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Circular linked list: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,2],\"k\":0} returns []. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,2],\"k\":0} → []"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (!a.length) return [];\n  const nodes = a.map((value) => ({ value, next: null }));\n  nodes.forEach((n, i) => n.next = nodes[(i + 1) % nodes.length]);\n  let p = nodes[0];\n  const out = [];\n  for (let i = 0; i < k; i++) {\n    out.push(p.value);\n    e(\"Advance around cycle\", { list: a, visited: out, current: p.value }, [i % a.length]);\n    p = p.next;\n  }\n  return out;\n};\nconst input = {\"a\":[1,2],\"k\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/54/10",
+      "options": [
+        "[]",
+        "[null]",
+        "[1,2,3,1,2]",
+        "[7,7,7]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Circular linked list: For example 1 with input {\"a\":[1,2,3],\"k\":5}, at animated step 2 (“Advance around cycle”), what is visited?",
+      "explanation": "Step 2 records visited = [1]. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [1]"
+      },
+      "id": "DSA-JavaScript/54/11",
+      "options": [
+        "[1]",
+        "[1,2,3,1]",
+        "[1,2,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Circular linked list: For example 1 with input {\"a\":[1,2,3],\"k\":5}, at animated step 2 (“Advance around cycle”), what is current?",
+      "explanation": "Step 2 records current = 1. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/54/12",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Circular linked list: For example 3 with input {\"a\":[7],\"k\":3}, at animated step 2 (“Advance around cycle”), what is current?",
+      "explanation": "Step 2 records current = 7. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 7"
+      },
+      "id": "DSA-JavaScript/54/13",
+      "options": [
+        "6",
+        "0",
+        "7",
+        "8"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Circular linked list: For example 3 with input {\"a\":[7],\"k\":3}, at animated step 2 (“Advance around cycle”), what is visited?",
+      "explanation": "Step 2 records visited = [7]. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [7]"
+      },
+      "id": "DSA-JavaScript/54/14",
+      "options": [
+        "[7,7,7]",
+        "[7]",
+        "[]",
+        "[7,7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Circular linked list: For example 1 with input {\"a\":[1,2,3],\"k\":5}, at animated step 3 (“Advance around cycle”), what is visited?",
+      "explanation": "Step 3 records visited = [1,2]. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [1,2]"
+      },
+      "id": "DSA-JavaScript/54/15",
+      "options": [
+        "[1,2,3,1]",
+        "[1,2,3]",
+        "[1]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Circular linked list: For example 1 with input {\"a\":[1,2,3],\"k\":5}, at animated step 3 (“Advance around cycle”), what is current?",
+      "explanation": "Step 3 records current = 2. After k steps the pointer follows k links around the same cycle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/54/16",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Circular linked list: Evaluate both proposed answers.\nA. What does tail.next reference? Proposed: Head\nB. Why avoid while(pointer!==null) alone? Proposed: Valid cycle never reaches null\nWhich proposed answers are correct?",
+      "explanation": "A: Head. B: Valid cycle never reaches null. A null-only loop never terminates on a valid nonempty circular list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "After k steps the pointer follows k links around the same cycle."
+      },
+      "id": "DSA-JavaScript/54/17",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Circular linked list: Evaluate both proposed answers.\nA. Why avoid while(pointer!==null) alone? Proposed: The list is necessarily empty\nB. How handle one node? Proposed: Its next points to itself\nWhich proposed answers are correct?",
+      "explanation": "A: Valid cycle never reaches null. B: Its next points to itself. A null-only loop never terminates on a valid nonempty circular list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "After k steps the pointer follows k links around the same cycle."
+      },
+      "id": "DSA-JavaScript/54/18",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Circular linked list: Evaluate both proposed answers.\nA. How handle one node? Proposed: Its next points to itself\nB. What is a use case? Proposed: Matrix transpose only\nWhich proposed answers are correct?",
+      "explanation": "A: Its next points to itself. B: Round-robin scheduling. A null-only loop never terminates on a valid nonempty circular list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "After k steps the pointer follows k links around the same cycle."
+      },
+      "id": "DSA-JavaScript/54/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Circular linked list: Evaluate both proposed answers.\nA. What is a use case? Proposed: Binary search of random indexes\nB. What does tail.next reference? Proposed: Tail.prev always\nWhich proposed answers are correct?",
+      "explanation": "A: Round-robin scheduling. B: Head. A null-only loop never terminates on a valid nonempty circular list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/54-circular-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "After k steps the pointer follows k links around the same cycle."
+      },
+      "id": "DSA-JavaScript/54/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

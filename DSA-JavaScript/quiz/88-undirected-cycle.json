@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/88",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 88,
+  "title": "Undirected graph cycle detection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/88-undirected-cycle.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/88-undirected-cycle.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Undirected graph cycle detection: Which visited neighbor indicates cycle?",
+      "explanation": "Correct: A neighbor other than parent. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components."
+      },
+      "id": "DSA-JavaScript/88/01",
+      "options": [
+        "An isolated vertex",
+        "Every first visit",
+        "Parent edge alone",
+        "A neighbor other than parent"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Why exclude parent?",
+      "explanation": "Correct: Undirected edge appears in both adjacency lists. During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components."
+      },
+      "id": "DSA-JavaScript/88/02",
+      "options": [
+        "Cycle cannot use edges",
+        "Undirected edge appears in both adjacency lists",
+        "Parent values are sorted",
+        "Parent is always null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Undirected graph cycle detection: What graph assumption applies?",
+      "explanation": "Correct: Simple undirected graph. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components."
+      },
+      "id": "DSA-JavaScript/88/03",
+      "options": [
+        "Weighted only",
+        "Arbitrary parallel edge identities",
+        "Simple undirected graph",
+        "DAG only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Why scan all vertices?",
+      "explanation": "Correct: A different component may contain cycle. During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "During DFS of a simple undirected graph, a visited neighbor other than the incoming parent indicates a cycle. Scan all components."
+      },
+      "id": "DSA-JavaScript/88/04",
+      "options": [
+        "Each component is tree always",
+        "Only first vertex matters",
+        "A different component may contain cycle",
+        "Root must have highest key"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E). The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E)"
+      },
+      "id": "DSA-JavaScript/88/05",
+      "options": [
+        "O(V+E)",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) visited/stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) visited/stack"
+      },
+      "id": "DSA-JavaScript/88/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(V) visited/stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Undirected graph cycle detection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1,2],[0,2],[0,1]] returns true. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[0,2],[0,1]] → true"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u, p) {\n    seen.add(u);\n    for (const v of adj[u]) {\n      e(\"Inspect edge\", { nodes: adj.length, edges, current: u, neighbor: v, parent: p });\n      if (!seen.has(v)) {\n        if (f(v, u)) return true;\n      } else if (v !== p) return true;\n    }\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!seen.has(i) && f(i, -1)) return true;\n  return false;\n};\nconst input = [[1,2],[0,2],[0,1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/88/07",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Undirected graph cycle detection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1],[0,2],[1]] returns false. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0,2],[1]] → false"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u, p) {\n    seen.add(u);\n    for (const v of adj[u]) {\n      e(\"Inspect edge\", { nodes: adj.length, edges, current: u, neighbor: v, parent: p });\n      if (!seen.has(v)) {\n        if (f(v, u)) return true;\n      } else if (v !== p) return true;\n    }\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!seen.has(i) && f(i, -1)) return true;\n  return false;\n};\nconst input = [[1],[0,2],[1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/88/08",
+      "options": [
+        "0",
+        "null",
+        "true",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Undirected graph cycle detection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns false. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → false"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u, p) {\n    seen.add(u);\n    for (const v of adj[u]) {\n      e(\"Inspect edge\", { nodes: adj.length, edges, current: u, neighbor: v, parent: p });\n      if (!seen.has(v)) {\n        if (f(v, u)) return true;\n      } else if (v !== p) return true;\n    }\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!seen.has(i) && f(i, -1)) return true;\n  return false;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/88/09",
+      "options": [
+        "0",
+        "false",
+        "true",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Undirected graph cycle detection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[]] returns false. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[]] → false"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u, p) {\n    seen.add(u);\n    for (const v of adj[u]) {\n      e(\"Inspect edge\", { nodes: adj.length, edges, current: u, neighbor: v, parent: p });\n      if (!seen.has(v)) {\n        if (f(v, u)) return true;\n      } else if (v !== p) return true;\n    }\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!seen.has(i) && f(i, -1)) return true;\n  return false;\n};\nconst input = [[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/88/10",
+      "options": [
+        "false",
+        "null",
+        "true",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 1 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Inspect edge”), what is current?",
+      "explanation": "Step 2 records current = 0. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/88/11",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 1 with input [[1,2],[0,2],[0,1]], at animated step 2 (“Inspect edge”), what is parent?",
+      "explanation": "Step 2 records parent = -1. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = -1"
+      },
+      "id": "DSA-JavaScript/88/12",
+      "options": [
+        "1",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 2 with input [[1],[0,2],[1]], at animated step 2 (“Inspect edge”), what is parent?",
+      "explanation": "Step 2 records parent = -1. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = -1"
+      },
+      "id": "DSA-JavaScript/88/13",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "-2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 2 with input [[1],[0,2],[1]], at animated step 2 (“Inspect edge”), what is current?",
+      "explanation": "Step 2 records current = 0. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/88/14",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 1 with input [[1,2],[0,2],[0,1]], at animated step 3 (“Inspect edge”), what is current?",
+      "explanation": "Step 3 records current = 1. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/88/15",
+      "options": [
+        "1",
+        "The function throws an error",
+        "0",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Undirected graph cycle detection: For example 1 with input [[1,2],[0,2],[0,1]], at animated step 3 (“Inspect edge”), what is parent?",
+      "explanation": "Step 3 records parent = 0. The parent edge is not counted as a cycle; any other visited neighbor closes a path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = 0"
+      },
+      "id": "DSA-JavaScript/88/16",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Evaluate both proposed answers.\nA. Which visited neighbor indicates cycle? Proposed: A neighbor other than parent\nB. Why exclude parent? Proposed: Undirected edge appears in both adjacency lists\nWhich proposed answers are correct?",
+      "explanation": "A: A neighbor other than parent. B: Undirected edge appears in both adjacency lists. Parallel edges require tracking edge identity, not only parent vertex; this example assumes simple graph.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "The parent edge is not counted as a cycle; any other visited neighbor closes a path."
+      },
+      "id": "DSA-JavaScript/88/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Evaluate both proposed answers.\nA. Why exclude parent? Proposed: Parent is always null\nB. What graph assumption applies? Proposed: Simple undirected graph\nWhich proposed answers are correct?",
+      "explanation": "A: Undirected edge appears in both adjacency lists. B: Simple undirected graph. Parallel edges require tracking edge identity, not only parent vertex; this example assumes simple graph.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "The parent edge is not counted as a cycle; any other visited neighbor closes a path."
+      },
+      "id": "DSA-JavaScript/88/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Evaluate both proposed answers.\nA. What graph assumption applies? Proposed: Simple undirected graph\nB. Why scan all vertices? Proposed: Each component is tree always\nWhich proposed answers are correct?",
+      "explanation": "A: Simple undirected graph. B: A different component may contain cycle. Parallel edges require tracking edge identity, not only parent vertex; this example assumes simple graph.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "The parent edge is not counted as a cycle; any other visited neighbor closes a path."
+      },
+      "id": "DSA-JavaScript/88/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Undirected graph cycle detection: Evaluate both proposed answers.\nA. Why scan all vertices? Proposed: Root must have highest key\nB. Which visited neighbor indicates cycle? Proposed: Every first visit\nWhich proposed answers are correct?",
+      "explanation": "A: A different component may contain cycle. B: A neighbor other than parent. Parallel edges require tracking edge identity, not only parent vertex; this example assumes simple graph.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/88-undirected-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "The parent edge is not counted as a cycle; any other visited neighbor closes a path."
+      },
+      "id": "DSA-JavaScript/88/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

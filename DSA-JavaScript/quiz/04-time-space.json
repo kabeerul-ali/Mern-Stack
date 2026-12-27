@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/04",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 4,
+  "title": "Time and space complexity: auxiliary space and amortization",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/04-time-space.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/04-time-space.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What is auxiliary space?",
+      "explanation": "Correct: Extra working memory beyond input and conventionally output. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append."
+      },
+      "id": "DSA-JavaScript/04/01",
+      "options": [
+        "Only source code size",
+        "Total number of comparisons",
+        "Extra working memory beyond input and conventionally output",
+        "Entire computer RAM"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What does amortized append cost describe?",
+      "explanation": "Correct: Cost averaged over a sequence of operations. Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append."
+      },
+      "id": "DSA-JavaScript/04/02",
+      "options": [
+        "Probability of a sorted array",
+        "Worst individual append always",
+        "The size of the output",
+        "Cost averaged over a sequence of operations"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Which algorithm state grows here?",
+      "explanation": "Correct: Neither accumulator nor index grows in item count. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append."
+      },
+      "id": "DSA-JavaScript/04/03",
+      "options": [
+        "A copied result array",
+        "Neither accumulator nor index grows in item count",
+        "A recursive stack of n calls",
+        "A hash map of all elements"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What is the difference between time and space?",
+      "explanation": "Correct: Work versus memory usage. Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Count both running work and peak extra memory. Output storage and auxiliary workspace should be stated explicitly. Dynamic arrays can occasionally resize; amortized append cost describes a sequence rather than every individual append."
+      },
+      "id": "DSA-JavaScript/04/04",
+      "options": [
+        "Space always equals time",
+        "Work versus memory usage",
+        "Time counts only allocated arrays",
+        "Both measure milliseconds"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — n additions. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — n additions"
+      },
+      "id": "DSA-JavaScript/04/05",
+      "options": [
+        "O(n) — n additions",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — one accumulator. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — one accumulator"
+      },
+      "id": "DSA-JavaScript/04/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(n²) — full square table",
+        "O(1) — one accumulator",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [5,2,-3] returns 4. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5,2,-3] → 4"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let sum = 0;\n  for (let i = 0; i < a.length; i++) {\n    sum += a[i];\n    emit(\"Add current item\", { array: a, sum }, [i]);\n  }\n  return sum;\n};\nconst input = [5,2,-3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/04/07",
+      "options": [
+        "4",
+        "7",
+        "0",
+        "-11"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let sum = 0;\n  for (let i = 0; i < a.length; i++) {\n    sum += a[i];\n    emit(\"Add current item\", { array: a, sum }, [i]);\n  }\n  return sum;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/04/08",
+      "options": [
+        "-11",
+        "4",
+        "7",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns 7. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → 7"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let sum = 0;\n  for (let i = 0; i < a.length; i++) {\n    sum += a[i];\n    emit(\"Add current item\", { array: a, sum }, [i]);\n  }\n  return sum;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/04/09",
+      "options": [
+        "-11",
+        "4",
+        "7",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [-2,-9] returns -11. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-2,-9] → -11"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  let sum = 0;\n  for (let i = 0; i < a.length; i++) {\n    sum += a[i];\n    emit(\"Add current item\", { array: a, sum }, [i]);\n  }\n  return sum;\n};\nconst input = [-2,-9];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/04/10",
+      "options": [
+        "-11",
+        "0",
+        "4",
+        "7"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 1 with input [5,2,-3], at animated step 2 (“Add current item”), what is array?",
+      "explanation": "Step 2 records array = [5,2,-3]. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [5,2,-3]"
+      },
+      "id": "DSA-JavaScript/04/11",
+      "options": [
+        "[5,2,-3]",
+        "[-3,2,5]",
+        "[6,2,-3]",
+        "[5,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 1 with input [5,2,-3], at animated step 2 (“Add current item”), what is sum?",
+      "explanation": "Step 2 records sum = 5. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 5"
+      },
+      "id": "DSA-JavaScript/04/12",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 3 with input [7], at animated step 2 (“Add current item”), what is sum?",
+      "explanation": "Step 2 records sum = 7. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 7"
+      },
+      "id": "DSA-JavaScript/04/13",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 4 with input [-2,-9], at animated step 2 (“Add current item”), what is array?",
+      "explanation": "Step 2 records array = [-2,-9]. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-2,-9]"
+      },
+      "id": "DSA-JavaScript/04/14",
+      "options": [
+        "[-2,-9]",
+        "[-2]",
+        "[-9,-2]",
+        "[-1,-9]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 4 with input [-2,-9], at animated step 2 (“Add current item”), what is sum?",
+      "explanation": "Step 2 records sum = -2. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = -2"
+      },
+      "id": "DSA-JavaScript/04/15",
+      "options": [
+        "-11",
+        "-2",
+        "-3",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: For example 3 with input [7], at animated step 2 (“Add current item”), what is array?",
+      "explanation": "Step 2 records array = [7]. The algorithm retains only the running total, so the working state does not grow with the array.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [7]"
+      },
+      "id": "DSA-JavaScript/04/16",
+      "options": [
+        "[7,null]",
+        "[7]",
+        "[]",
+        "[8]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Evaluate both proposed answers.\nA. What is auxiliary space? Proposed: Extra working memory beyond input and conventionally output\nB. What does amortized append cost describe? Proposed: Cost averaged over a sequence of operations\nWhich proposed answers are correct?",
+      "explanation": "A: Extra working memory beyond input and conventionally output. B: Cost averaged over a sequence of operations. Do not confuse amortized complexity with average-case probability or count the input array as auxiliary storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "The algorithm retains only the running total, so the working state does not grow with the array."
+      },
+      "id": "DSA-JavaScript/04/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Evaluate both proposed answers.\nA. What does amortized append cost describe? Proposed: Probability of a sorted array\nB. Which algorithm state grows here? Proposed: Neither accumulator nor index grows in item count\nWhich proposed answers are correct?",
+      "explanation": "A: Cost averaged over a sequence of operations. B: Neither accumulator nor index grows in item count. Do not confuse amortized complexity with average-case probability or count the input array as auxiliary storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "The algorithm retains only the running total, so the working state does not grow with the array."
+      },
+      "id": "DSA-JavaScript/04/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Evaluate both proposed answers.\nA. Which algorithm state grows here? Proposed: Neither accumulator nor index grows in item count\nB. What is the difference between time and space? Proposed: Space always equals time\nWhich proposed answers are correct?",
+      "explanation": "A: Neither accumulator nor index grows in item count. B: Work versus memory usage. Do not confuse amortized complexity with average-case probability or count the input array as auxiliary storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "The algorithm retains only the running total, so the working state does not grow with the array."
+      },
+      "id": "DSA-JavaScript/04/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Time and space complexity: auxiliary space and amortization: Evaluate both proposed answers.\nA. What is the difference between time and space? Proposed: Both measure milliseconds\nB. What is auxiliary space? Proposed: Only source code size\nWhich proposed answers are correct?",
+      "explanation": "A: Work versus memory usage. B: Extra working memory beyond input and conventionally output. Do not confuse amortized complexity with average-case probability or count the input array as auxiliary storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/04-time-space.html",
+        "section": "Concept and worked example",
+        "evidence": "The algorithm retains only the running total, so the working state does not grow with the array."
+      },
+      "id": "DSA-JavaScript/04/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

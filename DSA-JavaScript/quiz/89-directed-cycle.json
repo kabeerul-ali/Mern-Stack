@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/89",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 89,
+  "title": "Directed cycle detection: DFS colors",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/89-directed-cycle.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/89-directed-cycle.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Directed cycle detection: DFS colors: What indicates directed cycle?",
+      "explanation": "Correct: Edge to active gray vertex. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle."
+      },
+      "id": "DSA-JavaScript/89/01",
+      "options": [
+        "First discovered vertex",
+        "Edge to finished vertex alone",
+        "An edge to unseen vertex",
+        "Edge to active gray vertex"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What does gray mean?",
+      "explanation": "Correct: On active DFS stack. Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle."
+      },
+      "id": "DSA-JavaScript/89/02",
+      "options": [
+        "Unseen",
+        "Deleted",
+        "On active DFS stack",
+        "Finished permanently"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What does black mean?",
+      "explanation": "Correct: Exploration finished. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle."
+      },
+      "id": "DSA-JavaScript/89/03",
+      "options": [
+        "Currently active",
+        "Has no incoming edges necessarily",
+        "Exploration finished",
+        "Never visited"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Why ordinary visited flag insufficient?",
+      "explanation": "Correct: Cannot distinguish active path from finished subtree. Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Use three states: unseen, active (gray), finished (black). An edge to an active vertex on current recursion stack is a back edge and establishes a directed cycle."
+      },
+      "id": "DSA-JavaScript/89/04",
+      "options": [
+        "DFS cannot visit edges",
+        "Visited is always false",
+        "Cannot distinguish active path from finished subtree",
+        "Directed graphs have no cycles"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E). Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E)"
+      },
+      "id": "DSA-JavaScript/89/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(V+E)",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) state and stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) state and stack"
+      },
+      "id": "DSA-JavaScript/89/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy",
+        "O(V) state and stack"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1],[2],[0]] returns true. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[2],[0]] → true"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const color = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u) {\n    color[u] = 1;\n    e(\"Mark active\", { nodes: adj.length, edges, current: u, color });\n    for (const v of adj[u]) {\n      if (color[v] === 1) return true;\n      if (!color[v] && f(v)) return true;\n    }\n    color[u] = 2;\n    e(\"Mark finished\", { nodes: adj.length, edges, current: u, color });\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!color[i] && f(i)) return true;\n  return false;\n};\nconst input = [[1],[2],[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/89/07",
+      "options": [
+        "null",
+        "false",
+        "true",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1,2],[2],[]] returns false. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[2],[]] → false"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const color = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u) {\n    color[u] = 1;\n    e(\"Mark active\", { nodes: adj.length, edges, current: u, color });\n    for (const v of adj[u]) {\n      if (color[v] === 1) return true;\n      if (!color[v] && f(v)) return true;\n    }\n    color[u] = 2;\n    e(\"Mark finished\", { nodes: adj.length, edges, current: u, color });\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!color[i] && f(i)) return true;\n  return false;\n};\nconst input = [[1,2],[2],[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/89/08",
+      "options": [
+        "0",
+        "null",
+        "true",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns false. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → false"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const color = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u) {\n    color[u] = 1;\n    e(\"Mark active\", { nodes: adj.length, edges, current: u, color });\n    for (const v of adj[u]) {\n      if (color[v] === 1) return true;\n      if (!color[v] && f(v)) return true;\n    }\n    color[u] = 2;\n    e(\"Mark finished\", { nodes: adj.length, edges, current: u, color });\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!color[i] && f(i)) return true;\n  return false;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/89/09",
+      "options": [
+        "null",
+        "false",
+        "true",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[0]] returns true. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[0]] → true"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const color = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  function f(u) {\n    color[u] = 1;\n    e(\"Mark active\", { nodes: adj.length, edges, current: u, color });\n    for (const v of adj[u]) {\n      if (color[v] === 1) return true;\n      if (!color[v] && f(v)) return true;\n    }\n    color[u] = 2;\n    e(\"Mark finished\", { nodes: adj.length, edges, current: u, color });\n    return false;\n  }\n  for (let i = 0; i < adj.length; i++) if (!color[i] && f(i)) return true;\n  return false;\n};\nconst input = [[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/89/10",
+      "options": [
+        "0",
+        "true",
+        "false",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 1 with input [[1],[2],[0]], at animated step 2 (“Mark active”), what is current?",
+      "explanation": "Step 2 records current = 0. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/89/11",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 1 with input [[1],[2],[0]], at animated step 3 (“Mark active”), what is current?",
+      "explanation": "Step 3 records current = 1. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/89/12",
+      "options": [
+        "1",
+        "The function throws an error",
+        "2",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 2 with input [[1,2],[2],[]], at animated step 2 (“Mark active”), what is current?",
+      "explanation": "Step 2 records current = 0. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/89/13",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 4 with input [[0]], at animated step 2 (“Mark active”), what is current?",
+      "explanation": "Step 2 records current = 0. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/89/14",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 2 with input [[1,2],[2],[]], at animated step 3 (“Mark active”), what is current?",
+      "explanation": "Step 3 records current = 1. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/89/15",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "The function throws an error"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: For example 1 with input [[1],[2],[0]], at animated step 4 (“Mark active”), what is current?",
+      "explanation": "Step 4 records current = 2. Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/89/16",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Evaluate both proposed answers.\nA. What indicates directed cycle? Proposed: Edge to active gray vertex\nB. What does gray mean? Proposed: On active DFS stack\nWhich proposed answers are correct?",
+      "explanation": "A: Edge to active gray vertex. B: On active DFS stack. An edge to a finished vertex is not by itself a cycle.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration."
+      },
+      "id": "DSA-JavaScript/89/17",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Evaluate both proposed answers.\nA. What does gray mean? Proposed: Finished permanently\nB. What does black mean? Proposed: Exploration finished\nWhich proposed answers are correct?",
+      "explanation": "A: On active DFS stack. B: Exploration finished. An edge to a finished vertex is not by itself a cycle.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration."
+      },
+      "id": "DSA-JavaScript/89/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Evaluate both proposed answers.\nA. What does black mean? Proposed: Exploration finished\nB. Why ordinary visited flag insufficient? Proposed: DFS cannot visit edges\nWhich proposed answers are correct?",
+      "explanation": "A: Exploration finished. B: Cannot distinguish active path from finished subtree. An edge to a finished vertex is not by itself a cycle.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration."
+      },
+      "id": "DSA-JavaScript/89/19",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Directed cycle detection: DFS colors: Evaluate both proposed answers.\nA. Why ordinary visited flag insufficient? Proposed: Visited is always false\nB. What indicates directed cycle? Proposed: First discovered vertex\nWhich proposed answers are correct?",
+      "explanation": "A: Cannot distinguish active path from finished subtree. B: Edge to active gray vertex. An edge to a finished vertex is not by itself a cycle.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/89-directed-cycle.html",
+        "section": "Concept and worked example",
+        "evidence": "Active vertices are exactly the current DFS path; finished vertices have no unfinished outgoing exploration."
+      },
+      "id": "DSA-JavaScript/89/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

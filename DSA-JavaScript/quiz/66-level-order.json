@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/66",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 66,
+  "title": "Level order traversal (BFS)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/66-level-order.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/66-level-order.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Level order traversal (BFS): Which structure gives BFS order?",
+      "explanation": "Correct: FIFO queue. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level."
+      },
+      "id": "DSA-JavaScript/66/01",
+      "options": [
+        "FIFO queue",
+        "Random array",
+        "Sorted map",
+        "LIFO stack always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Level order traversal (BFS): Why capture end of queue at level start?",
+      "explanation": "Correct: Distinguish current level from newly enqueued children. Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level."
+      },
+      "id": "DSA-JavaScript/66/02",
+      "options": [
+        "Drop leaves",
+        "Distinguish current level from newly enqueued children",
+        "Count all vertices twice",
+        "Sort child values"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Level order traversal (BFS): What is max live queue related to?",
+      "explanation": "Correct: Tree width. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level."
+      },
+      "id": "DSA-JavaScript/66/03",
+      "options": [
+        "String length",
+        "Smallest node key",
+        "Tree width",
+        "Maximum key"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Level order traversal (BFS): Is BFS same as preorder?",
+      "explanation": "Correct: No, BFS visits by depth. Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Breadth-first traversal visits nodes by increasing depth using a FIFO queue. Enqueue only present children. Here the output groups values per level."
+      },
+      "id": "DSA-JavaScript/66/04",
+      "options": [
+        "Yes always",
+        "Only for BST",
+        "Only for empty tree",
+        "No, BFS visits by depth"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Level order traversal (BFS): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — every node enqueued once. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — every node enqueued once"
+      },
+      "id": "DSA-JavaScript/66/05",
+      "options": [
+        "O(n) — every node enqueued once",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Level order traversal (BFS): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) backing queue/output, logical queue O(max width). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) backing queue/output, logical queue O(max width)"
+      },
+      "id": "DSA-JavaScript/66/06",
+      "options": [
+        "O(n) backing queue/output, logical queue O(max width)",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Level order traversal (BFS): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,4,5] returns [[1],[2,3],[4,5]]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4,5] → [[1],[2,3],[4,5]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length || a[0] === null) return [];\n  const q = [0], levels = [];\n  let h = 0;\n  while (h < q.length) {\n    const end = q.length, row = [];\n    while (h < end) {\n      const i = q[h++];\n      row.push(a[i]);\n      for (const j of [2 * i + 1, 2 * i + 2]) if (j < a.length && a[j] !== null) q.push(j);\n      e(\"Visit level node\", { tree: a, queue: q.slice(h), currentLevel: row }, [i]);\n    }\n    levels.push(row);\n  }\n  return levels;\n};\nconst input = [1,2,3,4,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/66/07",
+      "options": [
+        "[[7]]",
+        "[[1],[2,3],[4,5]]",
+        "[[1],[3]]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Level order traversal (BFS): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length || a[0] === null) return [];\n  const q = [0], levels = [];\n  let h = 0;\n  while (h < q.length) {\n    const end = q.length, row = [];\n    while (h < end) {\n      const i = q[h++];\n      row.push(a[i]);\n      for (const j of [2 * i + 1, 2 * i + 2]) if (j < a.length && a[j] !== null) q.push(j);\n      e(\"Visit level node\", { tree: a, queue: q.slice(h), currentLevel: row }, [i]);\n    }\n    levels.push(row);\n  }\n  return levels;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/66/08",
+      "options": [
+        "[]",
+        "[[7]]",
+        "[[1],[2,3],[4,5]]",
+        "[[1],[3]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Level order traversal (BFS): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns [[7]]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → [[7]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length || a[0] === null) return [];\n  const q = [0], levels = [];\n  let h = 0;\n  while (h < q.length) {\n    const end = q.length, row = [];\n    while (h < end) {\n      const i = q[h++];\n      row.push(a[i]);\n      for (const j of [2 * i + 1, 2 * i + 2]) if (j < a.length && a[j] !== null) q.push(j);\n      e(\"Visit level node\", { tree: a, queue: q.slice(h), currentLevel: row }, [i]);\n    }\n    levels.push(row);\n  }\n  return levels;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/66/09",
+      "options": [
+        "[]",
+        "[[7]]",
+        "[[1],[3]]",
+        "[[1],[2,3],[4,5]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Level order traversal (BFS): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,null,3] returns [[1],[3]]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,null,3] → [[1],[3]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length || a[0] === null) return [];\n  const q = [0], levels = [];\n  let h = 0;\n  while (h < q.length) {\n    const end = q.length, row = [];\n    while (h < end) {\n      const i = q[h++];\n      row.push(a[i]);\n      for (const j of [2 * i + 1, 2 * i + 2]) if (j < a.length && a[j] !== null) q.push(j);\n      e(\"Visit level node\", { tree: a, queue: q.slice(h), currentLevel: row }, [i]);\n    }\n    levels.push(row);\n  }\n  return levels;\n};\nconst input = [1,null,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/66/10",
+      "options": [
+        "[[1],[2,3],[4,5]]",
+        "[[7]]",
+        "[]",
+        "[[1],[3]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit level node”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3,4,5]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3,4,5]"
+      },
+      "id": "DSA-JavaScript/66/11",
+      "options": [
+        "[2,2,3,4,5]",
+        "[5,4,3,2,1]",
+        "[1,2,3,4,5]",
+        "[1,2,3,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit level node”), what is queue?",
+      "explanation": "Step 2 records queue = [1,2]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = [1,2]"
+      },
+      "id": "DSA-JavaScript/66/12",
+      "options": [
+        "[2,3,4]",
+        "[1,2]",
+        "[3,4]",
+        "[4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 3 with input [7], at animated step 2 (“Visit level node”), what is queue?",
+      "explanation": "Step 2 records queue = []. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = []"
+      },
+      "id": "DSA-JavaScript/66/13",
+      "options": [
+        "[null]",
+        "[]",
+        "[0]",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 4 with input [1,null,3], at animated step 2 (“Visit level node”), what is tree?",
+      "explanation": "Step 2 records tree = [1,null,3]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,null,3]"
+      },
+      "id": "DSA-JavaScript/66/14",
+      "options": [
+        "[1,null,3]",
+        "[1,null]",
+        "[2,null,3]",
+        "[3,null,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 4 with input [1,null,3], at animated step 2 (“Visit level node”), what is queue?",
+      "explanation": "Step 2 records queue = [2]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = [2]"
+      },
+      "id": "DSA-JavaScript/66/15",
+      "options": [
+        "[3]",
+        "[]",
+        "[2,null]",
+        "[2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Level order traversal (BFS): For example 3 with input [7], at animated step 2 (“Visit level node”), what is tree?",
+      "explanation": "Step 2 records tree = [7]. Queue contains unprocessed nodes; each level processes the number present at its beginning.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [7]"
+      },
+      "id": "DSA-JavaScript/66/16",
+      "options": [
+        "[8]",
+        "[]",
+        "[7]",
+        "[7,null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Level order traversal (BFS): Evaluate both proposed answers.\nA. Which structure gives BFS order? Proposed: FIFO queue\nB. Why capture end of queue at level start? Proposed: Distinguish current level from newly enqueued children\nWhich proposed answers are correct?",
+      "explanation": "A: FIFO queue. B: Distinguish current level from newly enqueued children. If appending while looping, capture current level size before processing it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains unprocessed nodes; each level processes the number present at its beginning."
+      },
+      "id": "DSA-JavaScript/66/17",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Level order traversal (BFS): Evaluate both proposed answers.\nA. Why capture end of queue at level start? Proposed: Sort child values\nB. What is max live queue related to? Proposed: Tree width\nWhich proposed answers are correct?",
+      "explanation": "A: Distinguish current level from newly enqueued children. B: Tree width. If appending while looping, capture current level size before processing it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains unprocessed nodes; each level processes the number present at its beginning."
+      },
+      "id": "DSA-JavaScript/66/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Level order traversal (BFS): Evaluate both proposed answers.\nA. What is max live queue related to? Proposed: Tree width\nB. Is BFS same as preorder? Proposed: Only for empty tree\nWhich proposed answers are correct?",
+      "explanation": "A: Tree width. B: No, BFS visits by depth. If appending while looping, capture current level size before processing it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains unprocessed nodes; each level processes the number present at its beginning."
+      },
+      "id": "DSA-JavaScript/66/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Level order traversal (BFS): Evaluate both proposed answers.\nA. Is BFS same as preorder? Proposed: Yes always\nB. Which structure gives BFS order? Proposed: Sorted map\nWhich proposed answers are correct?",
+      "explanation": "A: No, BFS visits by depth. B: FIFO queue. If appending while looping, capture current level size before processing it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/66-level-order.html",
+        "section": "Concept and worked example",
+        "evidence": "Queue contains unprocessed nodes; each level processes the number present at its beginning."
+      },
+      "id": "DSA-JavaScript/66/20",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

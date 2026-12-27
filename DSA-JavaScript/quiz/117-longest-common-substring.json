@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/117",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 117,
+  "title": "Longest common substring",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/117-longest-common-substring.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/117-longest-common-substring.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Longest common substring: What happens on mismatch?",
+      "explanation": "Correct: Reset current suffix length to zero. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings."
+      },
+      "id": "DSA-JavaScript/117/01",
+      "options": [
+        "Take top/left maximum",
+        "Return entire string",
+        "Reset current suffix length to zero",
+        "Add one"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest common substring: What distinguishes substring?",
+      "explanation": "Correct: Contiguous symbols. Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings."
+      },
+      "id": "DSA-JavaScript/117/02",
+      "options": [
+        "Only sorted symbols",
+        "Contiguous symbols",
+        "Any subsequence",
+        "Any permutation"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest common substring: Why track global max?",
+      "explanation": "Correct: Best substring may end before final prefixes. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings."
+      },
+      "id": "DSA-JavaScript/117/03",
+      "options": [
+        "Best substring may end before final prefixes",
+        "Only bottom-right always best",
+        "There are no matches",
+        "Reset always yields maximum"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest common substring: What is matching transition?",
+      "explanation": "Correct: 1+diagonal. Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Find length of longest contiguous substring shared by two strings. Matching final code points extend diagonal; mismatch resets state to zero. Track maximum over all endings."
+      },
+      "id": "DSA-JavaScript/117/04",
+      "options": [
+        "1+diagonal",
+        "0 always",
+        "top+left",
+        "dp[i][j]*2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest common substring: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(mn). dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "O(mn)"
+      },
+      "id": "DSA-JavaScript/117/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(mn)",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest common substring: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(mn) table; rolling row possible. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "O(mn) table; rolling row possible"
+      },
+      "id": "DSA-JavaScript/117/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(mn) table; rolling row possible"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest common substring: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"} returns 4. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"} → 4"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, () => Array(y.length + 1).fill(0));\n  let best = 0;\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? 1 + d[i - 1][j - 1] : 0;\n    best = Math.max(best, d[i][j]);\n    e(\"Extend or reset suffix\", { matrix: d, row: i, column: j, best });\n  }\n  return best;\n};\nconst input = {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/117/07",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest common substring: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":\"abc\",\"b\":\"ace\"} returns 1. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"abc\",\"b\":\"ace\"} → 1"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, () => Array(y.length + 1).fill(0));\n  let best = 0;\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? 1 + d[i - 1][j - 1] : 0;\n    best = Math.max(best, d[i][j]);\n    e(\"Extend or reset suffix\", { matrix: d, row: i, column: j, best });\n  }\n  return best;\n};\nconst input = {\"a\":\"abc\",\"b\":\"ace\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/117/08",
+      "options": [
+        "0",
+        "4",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest common substring: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":\"\",\"b\":\"a\"} returns 0. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"\",\"b\":\"a\"} → 0"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, () => Array(y.length + 1).fill(0));\n  let best = 0;\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? 1 + d[i - 1][j - 1] : 0;\n    best = Math.max(best, d[i][j]);\n    e(\"Extend or reset suffix\", { matrix: d, row: i, column: j, best });\n  }\n  return best;\n};\nconst input = {\"a\":\"\",\"b\":\"a\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/117/09",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest common substring: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":\"aaa\",\"b\":\"aa\"} returns 2. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"aaa\",\"b\":\"aa\"} → 2"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, () => Array(y.length + 1).fill(0));\n  let best = 0;\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? 1 + d[i - 1][j - 1] : 0;\n    best = Math.max(best, d[i][j]);\n    e(\"Extend or reset suffix\", { matrix: d, row: i, column: j, best });\n  }\n  return best;\n};\nconst input = {\"a\":\"aaa\",\"b\":\"aa\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/117/10",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest common substring: For example 1 with input {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"}, at animated step 2 (“Extend or reset suffix”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/117/11",
+      "options": [
+        "[[0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0],[0,0,0,0,0,2,0,0],[0,0,0,0,0,0,3,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]",
+        "[[0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0],[0,0,0,0,0,2,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]",
+        "[[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]",
+        "[[0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest common substring: For example 1 with input {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"}, at animated step 2 (“Extend or reset suffix”), what is best?",
+      "explanation": "Step 2 records best = 0. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 0"
+      },
+      "id": "DSA-JavaScript/117/12",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest common substring: For example 2 with input {\"a\":\"abc\",\"b\":\"ace\"}, at animated step 2 (“Extend or reset suffix”), what is best?",
+      "explanation": "Step 2 records best = 1. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 1"
+      },
+      "id": "DSA-JavaScript/117/13",
+      "options": [
+        "The function throws an error",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest common substring: For example 4 with input {\"a\":\"aaa\",\"b\":\"aa\"}, at animated step 2 (“Extend or reset suffix”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,0,0],[0,1,0],[0,0,0],[0,0,0]]. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,0,0],[0,1,0],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/117/14",
+      "options": [
+        "[[0,0,0],[0,1,0],[0,0,0],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,0,0],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,1,2],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,1,0],[0,0,0]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest common substring: For example 4 with input {\"a\":\"aaa\",\"b\":\"aa\"}, at animated step 3 (“Extend or reset suffix”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[0,0,0],[0,1,1],[0,0,0],[0,0,0]]. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,0,0],[0,1,1],[0,0,0],[0,0,0]]"
+      },
+      "id": "DSA-JavaScript/117/15",
+      "options": [
+        "[[0,0,0],[0,1,0],[0,0,0],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,0,0],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,1,2],[0,0,0]]",
+        "[[0,0,0],[0,1,1],[0,1,0],[0,0,0]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest common substring: For example 1 with input {\"a\":\"abcdxyz\",\"b\":\"xyzabcd\"}, at animated step 5 (“Extend or reset suffix”), what is best?",
+      "explanation": "Step 5 records best = 1. dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: best = 1"
+      },
+      "id": "DSA-JavaScript/117/16",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest common substring: Evaluate both proposed answers.\nA. What happens on mismatch? Proposed: Reset current suffix length to zero\nB. What distinguishes substring? Proposed: Contiguous symbols\nWhich proposed answers are correct?",
+      "explanation": "A: Reset current suffix length to zero. B: Contiguous symbols. Unlike LCS, do not take max of top/left upon mismatch.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1."
+      },
+      "id": "DSA-JavaScript/117/17",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest common substring: Evaluate both proposed answers.\nA. What distinguishes substring? Proposed: Any subsequence\nB. Why track global max? Proposed: Best substring may end before final prefixes\nWhich proposed answers are correct?",
+      "explanation": "A: Contiguous symbols. B: Best substring may end before final prefixes. Unlike LCS, do not take max of top/left upon mismatch.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1."
+      },
+      "id": "DSA-JavaScript/117/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest common substring: Evaluate both proposed answers.\nA. Why track global max? Proposed: Best substring may end before final prefixes\nB. What is matching transition? Proposed: dp[i][j]*2\nWhich proposed answers are correct?",
+      "explanation": "A: Best substring may end before final prefixes. B: 1+diagonal. Unlike LCS, do not take max of top/left upon mismatch.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1."
+      },
+      "id": "DSA-JavaScript/117/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest common substring: Evaluate both proposed answers.\nA. What is matching transition? Proposed: top+left\nB. What happens on mismatch? Proposed: Add one\nWhich proposed answers are correct?",
+      "explanation": "A: 1+diagonal. B: Reset current suffix length to zero. Unlike LCS, do not take max of top/left upon mismatch.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/117-longest-common-substring.html",
+        "section": "Concept and worked example",
+        "evidence": "dp[i][j] measures length of common suffix of prefixes ending at i-1,j-1."
+      },
+      "id": "DSA-JavaScript/117/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

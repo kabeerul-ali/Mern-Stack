@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/127",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 127,
+  "title": "Bit operations: masks and XOR",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/127-bit-masks.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/127-bit-masks.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Bit operations: masks and XOR: What is x XOR x?",
+      "explanation": "Correct: 0. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators."
+      },
+      "id": "DSA-JavaScript/127/01",
+      "options": [
+        "x",
+        "~x",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: What happens to Number bitwise operands in JS?",
+      "explanation": "Correct: Coerced to 32-bit integers. Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators."
+      },
+      "id": "DSA-JavaScript/127/02",
+      "options": [
+        "Converted to UTF-8",
+        "Coerced to 32-bit integers",
+        "Arbitrary precision automatically",
+        "Always floats unchanged"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Which contract allows single XOR result?",
+      "explanation": "Correct: Every other value occurs exactly twice. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators."
+      },
+      "id": "DSA-JavaScript/127/03",
+      "options": [
+        "Only sorted strings",
+        "Arbitrary frequencies",
+        "Every other value occurs exactly twice",
+        "All values distinct always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Which operator tests common set bits?",
+      "explanation": "Correct: &. Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Bitwise JS Number operations coerce to 32-bit integers. XOR cancels equal values: x^x=0 and x^0=x. If every number appears twice except one, XOR finds the single key. For wider integer bits use BigInt operators."
+      },
+      "id": "DSA-JavaScript/127/04",
+      "options": [
+        "+",
+        "**",
+        "&",
+        "/"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n). Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n)"
+      },
+      "id": "DSA-JavaScript/127/05",
+      "options": [
+        "O(n)",
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1)"
+      },
+      "id": "DSA-JavaScript/127/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,1,2,1,2] returns 4. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,1,2,1,2] → 4"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let x = 0;\n  for (const v of a) {\n    x ^= v;\n    e(\"XOR next value\", { array: a, value: v, accumulator: x, bits: (x >>> 0).toString(2).padStart(32, \"0\") });\n  }\n  return x;\n};\nconst input = [4,1,2,1,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/127/07",
+      "options": [
+        "0",
+        "4",
+        "5",
+        "-3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [5] returns 5. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → 5"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let x = 0;\n  for (const v of a) {\n    x ^= v;\n    e(\"XOR next value\", { array: a, value: v, accumulator: x, bits: (x >>> 0).toString(2).padStart(32, \"0\") });\n  }\n  return x;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/127/08",
+      "options": [
+        "-3",
+        "5",
+        "0",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [-3,2,2] returns -3. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-3,2,2] → -3"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let x = 0;\n  for (const v of a) {\n    x ^= v;\n    e(\"XOR next value\", { array: a, value: v, accumulator: x, bits: (x >>> 0).toString(2).padStart(32, \"0\") });\n  }\n  return x;\n};\nconst input = [-3,2,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/127/09",
+      "options": [
+        "0",
+        "-3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0,7,7] returns 0. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,7,7] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let x = 0;\n  for (const v of a) {\n    x ^= v;\n    e(\"XOR next value\", { array: a, value: v, accumulator: x, bits: (x >>> 0).toString(2).padStart(32, \"0\") });\n  }\n  return x;\n};\nconst input = [0,7,7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/127/10",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "-3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 1 with input [4,1,2,1,2], at animated step 2 (“XOR next value”), what is array?",
+      "explanation": "Step 2 records array = [4,1,2,1,2]. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,1,2,1,2]"
+      },
+      "id": "DSA-JavaScript/127/11",
+      "options": [
+        "[4,1,2,1]",
+        "[2,1,2,1,4]",
+        "[5,1,2,1,2]",
+        "[4,1,2,1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 1 with input [4,1,2,1,2], at animated step 2 (“XOR next value”), what is value?",
+      "explanation": "Step 2 records value = 4. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 4"
+      },
+      "id": "DSA-JavaScript/127/12",
+      "options": [
+        "2",
+        "1",
+        "5",
+        "4"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 2 with input [5], at animated step 2 (“XOR next value”), what is value?",
+      "explanation": "Step 2 records value = 5. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 5"
+      },
+      "id": "DSA-JavaScript/127/13",
+      "options": [
+        "4",
+        "0",
+        "6",
+        "5"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 3 with input [-3,2,2], at animated step 2 (“XOR next value”), what is array?",
+      "explanation": "Step 2 records array = [-3,2,2]. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [-3,2,2]"
+      },
+      "id": "DSA-JavaScript/127/14",
+      "options": [
+        "[-3,2,2]",
+        "[-3,2]",
+        "[2,2,-3]",
+        "[-2,2,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 4 with input [0,7,7], at animated step 2 (“XOR next value”), what is array?",
+      "explanation": "Step 2 records array = [0,7,7]. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0,7,7]"
+      },
+      "id": "DSA-JavaScript/127/15",
+      "options": [
+        "[1,7,7]",
+        "[0,7]",
+        "[7,7,0]",
+        "[0,7,7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: For example 4 with input [0,7,7], at animated step 2 (“XOR next value”), what is value?",
+      "explanation": "Step 2 records value = 0. Accumulator is XOR of processed values; pairs cancel by associativity and commutativity.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 0"
+      },
+      "id": "DSA-JavaScript/127/16",
+      "options": [
+        "1",
+        "7",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Evaluate both proposed answers.\nA. What is x XOR x? Proposed: 0\nB. What happens to Number bitwise operands in JS? Proposed: Coerced to 32-bit integers\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: Coerced to 32-bit integers. Contract requires one unpaired signed 32-bit integer; XOR does not solve arbitrary frequency patterns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Accumulator is XOR of processed values; pairs cancel by associativity and commutativity."
+      },
+      "id": "DSA-JavaScript/127/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Evaluate both proposed answers.\nA. What happens to Number bitwise operands in JS? Proposed: Arbitrary precision automatically\nB. Which contract allows single XOR result? Proposed: Every other value occurs exactly twice\nWhich proposed answers are correct?",
+      "explanation": "A: Coerced to 32-bit integers. B: Every other value occurs exactly twice. Contract requires one unpaired signed 32-bit integer; XOR does not solve arbitrary frequency patterns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Accumulator is XOR of processed values; pairs cancel by associativity and commutativity."
+      },
+      "id": "DSA-JavaScript/127/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Evaluate both proposed answers.\nA. Which contract allows single XOR result? Proposed: Every other value occurs exactly twice\nB. Which operator tests common set bits? Proposed: /\nWhich proposed answers are correct?",
+      "explanation": "A: Every other value occurs exactly twice. B: &. Contract requires one unpaired signed 32-bit integer; XOR does not solve arbitrary frequency patterns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Accumulator is XOR of processed values; pairs cancel by associativity and commutativity."
+      },
+      "id": "DSA-JavaScript/127/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bit operations: masks and XOR: Evaluate both proposed answers.\nA. Which operator tests common set bits? Proposed: +\nB. What is x XOR x? Proposed: 1\nWhich proposed answers are correct?",
+      "explanation": "A: &. B: 0. Contract requires one unpaired signed 32-bit integer; XOR does not solve arbitrary frequency patterns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/127-bit-masks.html",
+        "section": "Concept and worked example",
+        "evidence": "Accumulator is XOR of processed values; pairs cancel by associativity and commutativity."
+      },
+      "id": "DSA-JavaScript/127/20",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/59",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 59,
+  "title": "Monotonic stack: next greater element",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/59-monotonic-stack.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/59-monotonic-stack.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Monotonic stack: next greater element: What does stack hold here?",
+      "explanation": "Correct: Unresolved indexes. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan."
+      },
+      "id": "DSA-JavaScript/59/01",
+      "options": [
+        "A FIFO queue",
+        "Unresolved indexes",
+        "The entire sorted array",
+        "Only resolved values"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: When pop top?",
+      "explanation": "Correct: Current value is strictly greater. Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan."
+      },
+      "id": "DSA-JavaScript/59/02",
+      "options": [
+        "Current value smaller",
+        "Current value is strictly greater",
+        "Current value equals top always",
+        "Always once per iteration"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Why is nested while amortized linear?",
+      "explanation": "Correct: Each index can be popped once. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan."
+      },
+      "id": "DSA-JavaScript/59/03",
+      "options": [
+        "It executes n times for every item",
+        "It skips all input",
+        "It sorts every pass",
+        "Each index can be popped once"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: What is default result if no greater value?",
+      "explanation": "Correct:  -1. Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain decreasing values via a stack of unresolved indexes. A new greater element resolves all strictly smaller values on top. This is an amortized linear scan."
+      },
+      "id": "DSA-JavaScript/59/04",
+      "options": [
+        "The same index",
+        "0 always",
+        "-1",
+        "The last value"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — each index pushed/popped at most once. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — each index pushed/popped at most once"
+      },
+      "id": "DSA-JavaScript/59/05",
+      "options": [
+        "O(n) — each index pushed/popped at most once",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — stack and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — stack and output"
+      },
+      "id": "DSA-JavaScript/59/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) — stack and output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [2,1,2,4,3] returns [4,2,4,-1,-1]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,1,2,4,3] → [4,2,4,-1,-1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const stack = [], out = Array(a.length).fill(-1);\n  for (let i = 0; i < a.length; i++) {\n    while (stack.length && a[i] > a[stack.at(-1)]) {\n      const j = stack.pop();\n      out[j] = a[i];\n      e(\"Resolve next greater\", { array: a, stack, output: out }, [j, i]);\n    }\n    stack.push(i);\n    e(\"Push unresolved index\", { array: a, stack, output: out }, [i]);\n  }\n  return out;\n};\nconst input = [2,1,2,4,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/59/07",
+      "options": [
+        "[4,2,4,-1,-1]",
+        "[2,3,-1]",
+        "[]",
+        "[-1,-1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const stack = [], out = Array(a.length).fill(-1);\n  for (let i = 0; i < a.length; i++) {\n    while (stack.length && a[i] > a[stack.at(-1)]) {\n      const j = stack.pop();\n      out[j] = a[i];\n      e(\"Resolve next greater\", { array: a, stack, output: out }, [j, i]);\n    }\n    stack.push(i);\n    e(\"Push unresolved index\", { array: a, stack, output: out }, [i]);\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/59/08",
+      "options": [
+        "[2,3,-1]",
+        "[]",
+        "[4,2,4,-1,-1]",
+        "[-1,-1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [3,3] returns [-1,-1]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,3] → [-1,-1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const stack = [], out = Array(a.length).fill(-1);\n  for (let i = 0; i < a.length; i++) {\n    while (stack.length && a[i] > a[stack.at(-1)]) {\n      const j = stack.pop();\n      out[j] = a[i];\n      e(\"Resolve next greater\", { array: a, stack, output: out }, [j, i]);\n    }\n    stack.push(i);\n    e(\"Push unresolved index\", { array: a, stack, output: out }, [i]);\n  }\n  return out;\n};\nconst input = [3,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/59/09",
+      "options": [
+        "[4,2,4,-1,-1]",
+        "[2,3,-1]",
+        "[]",
+        "[-1,-1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns [2,3,-1]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → [2,3,-1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const stack = [], out = Array(a.length).fill(-1);\n  for (let i = 0; i < a.length; i++) {\n    while (stack.length && a[i] > a[stack.at(-1)]) {\n      const j = stack.pop();\n      out[j] = a[i];\n      e(\"Resolve next greater\", { array: a, stack, output: out }, [j, i]);\n    }\n    stack.push(i);\n    e(\"Push unresolved index\", { array: a, stack, output: out }, [i]);\n  }\n  return out;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/59/10",
+      "options": [
+        "[-1,-1]",
+        "[2,3,-1]",
+        "[4,2,4,-1,-1]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 1 with input [2,1,2,4,3], at animated step 2 (“Push unresolved index”), what is array?",
+      "explanation": "Step 2 records array = [2,1,2,4,3]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,1,2,4,3]"
+      },
+      "id": "DSA-JavaScript/59/11",
+      "options": [
+        "[3,1,2,4,3]",
+        "[2,1,2,4,3]",
+        "[3,4,2,1,2]",
+        "[2,1,2,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 1 with input [2,1,2,4,3], at animated step 2 (“Push unresolved index”), what is stack?",
+      "explanation": "Step 2 records stack = [0]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [0]"
+      },
+      "id": "DSA-JavaScript/59/12",
+      "options": [
+        "[0,2]",
+        "[]",
+        "[0]",
+        "[0,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 3 with input [3,3], at animated step 2 (“Push unresolved index”), what is output?",
+      "explanation": "Step 2 records output = [-1,-1]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [-1,-1]"
+      },
+      "id": "DSA-JavaScript/59/13",
+      "options": [
+        "[-1]",
+        "[]",
+        "[0,-1]",
+        "[-1,-1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 4 with input [1,2,3], at animated step 2 (“Push unresolved index”), what is output?",
+      "explanation": "Step 2 records output = [-1,-1,-1]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [-1,-1,-1]"
+      },
+      "id": "DSA-JavaScript/59/14",
+      "options": [
+        "[2,-1,-1]",
+        "[2,3,-1]",
+        "[-1,-1,-1]",
+        "[-1,-1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 4 with input [1,2,3], at animated step 2 (“Push unresolved index”), what is stack?",
+      "explanation": "Step 2 records stack = [0]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [0]"
+      },
+      "id": "DSA-JavaScript/59/15",
+      "options": [
+        "[0]",
+        "[]",
+        "[2]",
+        "[1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: For example 3 with input [3,3], at animated step 2 (“Push unresolved index”), what is array?",
+      "explanation": "Step 2 records array = [3,3]. Every stacked index has not yet found a greater value to its right; stack values are nonincreasing.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,3]"
+      },
+      "id": "DSA-JavaScript/59/16",
+      "options": [
+        "[]",
+        "[3]",
+        "[4,3]",
+        "[3,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Evaluate both proposed answers.\nA. What does stack hold here? Proposed: Unresolved indexes\nB. When pop top? Proposed: Current value is strictly greater\nWhich proposed answers are correct?",
+      "explanation": "A: Unresolved indexes. B: Current value is strictly greater. Use strict > for strictly greater; equal values do not resolve each other.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every stacked index has not yet found a greater value to its right; stack values are nonincreasing."
+      },
+      "id": "DSA-JavaScript/59/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Evaluate both proposed answers.\nA. When pop top? Proposed: Current value equals top always\nB. Why is nested while amortized linear? Proposed: Each index can be popped once\nWhich proposed answers are correct?",
+      "explanation": "A: Current value is strictly greater. B: Each index can be popped once. Use strict > for strictly greater; equal values do not resolve each other.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every stacked index has not yet found a greater value to its right; stack values are nonincreasing."
+      },
+      "id": "DSA-JavaScript/59/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Evaluate both proposed answers.\nA. Why is nested while amortized linear? Proposed: Each index can be popped once\nB. What is default result if no greater value? Proposed: The same index\nWhich proposed answers are correct?",
+      "explanation": "A: Each index can be popped once. B:  -1. Use strict > for strictly greater; equal values do not resolve each other.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every stacked index has not yet found a greater value to its right; stack values are nonincreasing."
+      },
+      "id": "DSA-JavaScript/59/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Monotonic stack: next greater element: Evaluate both proposed answers.\nA. What is default result if no greater value? Proposed: 0 always\nB. What does stack hold here? Proposed: The entire sorted array\nWhich proposed answers are correct?",
+      "explanation": "A:  -1. B: Unresolved indexes. Use strict > for strictly greater; equal values do not resolve each other.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/59-monotonic-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Every stacked index has not yet found a greater value to its right; stack values are nonincreasing."
+      },
+      "id": "DSA-JavaScript/59/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

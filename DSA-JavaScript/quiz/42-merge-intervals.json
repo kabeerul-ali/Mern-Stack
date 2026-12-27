@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/42",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 42,
+  "title": "Interval merging",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/42-merge-intervals.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/42-merge-intervals.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Interval merging: Which ordering enables one scan?",
+      "explanation": "Correct: Sort by start. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval."
+      },
+      "id": "DSA-JavaScript/42/01",
+      "options": [
+        "Sort by CSS color",
+        "Sort by start",
+        "Random ordering",
+        "Sort by interval length only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval merging: When merge closed intervals?",
+      "explanation": "Correct: New start <= current end. Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval."
+      },
+      "id": "DSA-JavaScript/42/02",
+      "options": [
+        "Only equal starts",
+        "Never touching intervals",
+        "New start <= current end",
+        "New start > current end"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval merging: How update end?",
+      "explanation": "Correct: max(currentEnd,newEnd). Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval."
+      },
+      "id": "DSA-JavaScript/42/03",
+      "options": [
+        "Always currentEnd+1",
+        "min(currentEnd,newEnd)",
+        "newStart",
+        "max(currentEnd,newEnd)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval merging: What does copy protect?",
+      "explanation": "Correct: Original nested intervals from mutation. Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort intervals by start, then scan. Merge overlapping closed intervals by extending current end to max end; otherwise start a new result interval."
+      },
+      "id": "DSA-JavaScript/42/04",
+      "options": [
+        "Guaranteed O(1) sorting",
+        "No comparisons",
+        "Original nested intervals from mutation",
+        "All intervals become equal"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval merging: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) with typical comparison sorting plus O(n) scan. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) with typical comparison sorting plus O(n) scan"
+      },
+      "id": "DSA-JavaScript/42/05",
+      "options": [
+        "O(n log n) with typical comparison sorting plus O(n) scan",
+        "O(n²) — quadratic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval merging: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — copied intervals and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — copied intervals and output"
+      },
+      "id": "DSA-JavaScript/42/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — copied intervals and output",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval merging: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1,3],[2,6],[8,10],[9,12]] returns [[1,6],[8,12]]. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,3],[2,6],[8,10],[9,12]] → [[1,6],[8,12]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[0] - y[0]), out = [];\n  for (const [l, r] of b) {\n    const prev = out.at(-1);\n    if (prev && l <= prev[1]) prev[1] = Math.max(prev[1], r);\n    else out.push([l, r]);\n    e(\"Merge or append interval\", { intervals: b, merged: out });\n  }\n  return out;\n};\nconst input = [[1,3],[2,6],[8,10],[9,12]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/42/07",
+      "options": [
+        "[[1,6],[8,12]]",
+        "[[1,2],[4,5]]",
+        "[]",
+        "[[1,3]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval merging: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[0] - y[0]), out = [];\n  for (const [l, r] of b) {\n    const prev = out.at(-1);\n    if (prev && l <= prev[1]) prev[1] = Math.max(prev[1], r);\n    else out.push([l, r]);\n    e(\"Merge or append interval\", { intervals: b, merged: out });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/42/08",
+      "options": [
+        "[[1,2],[4,5]]",
+        "[]",
+        "[[1,3]]",
+        "[[1,6],[8,12]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval merging: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[1,2],[2,3]] returns [[1,3]]. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[2,3]] → [[1,3]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[0] - y[0]), out = [];\n  for (const [l, r] of b) {\n    const prev = out.at(-1);\n    if (prev && l <= prev[1]) prev[1] = Math.max(prev[1], r);\n    else out.push([l, r]);\n    e(\"Merge or append interval\", { intervals: b, merged: out });\n  }\n  return out;\n};\nconst input = [[1,2],[2,3]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/42/09",
+      "options": [
+        "[[1,3]]",
+        "[]",
+        "[[1,2],[4,5]]",
+        "[[1,6],[8,12]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval merging: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[4,5],[1,2]] returns [[1,2],[4,5]]. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[4,5],[1,2]] → [[1,2],[4,5]]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = a.map((x) => [...x]).sort((x, y) => x[0] - y[0]), out = [];\n  for (const [l, r] of b) {\n    const prev = out.at(-1);\n    if (prev && l <= prev[1]) prev[1] = Math.max(prev[1], r);\n    else out.push([l, r]);\n    e(\"Merge or append interval\", { intervals: b, merged: out });\n  }\n  return out;\n};\nconst input = [[4,5],[1,2]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/42/10",
+      "options": [
+        "[[1,2],[4,5]]",
+        "[[1,3]]",
+        "[]",
+        "[[1,6],[8,12]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval merging: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([[1,3],[2,6],[8,10],[9,12]])?",
+      "explanation": "The executed fixture records 4 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 4"
+      },
+      "id": "DSA-JavaScript/42/11",
+      "options": [
+        "0",
+        "4",
+        "2",
+        "5"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval merging: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/42/12",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval merging: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([[1,2],[2,3]])?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/42/13",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Interval merging: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([[4,5],[1,2]])?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/42/14",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Interval merging: Immediately after the first recorded step after initialization in example 1 (“Merge or append interval”), what is intervals?",
+      "explanation": "The actual frame records intervals = [[1,3],[2,6],[8,10],[9,12]]. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [[1,3],[2,6],[8,10],[9,12]]"
+      },
+      "id": "DSA-JavaScript/42/15",
+      "options": [
+        "[null,[2,6],[8,10],[9,12]]",
+        "[[9,12],[8,10],[2,6],[1,3]]",
+        "[[1,3],[2,6],[8,10]]",
+        "[[1,3],[2,6],[8,10],[9,12]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval merging: Immediately after the first recorded step after initialization in example 2 (“Algorithm completed”), what is result?",
+      "explanation": "The actual frame records result = []. Output contains disjoint ordered intervals covering exactly processed intervals.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: []"
+      },
+      "id": "DSA-JavaScript/42/16",
+      "options": [
+        "[0]",
+        "The function throws an error",
+        "[null]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval merging: Evaluate both proposed answers.\nA. Which ordering enables one scan? Proposed: Sort by start\nB. When merge closed intervals? Proposed: New start <= current end\nWhich proposed answers are correct?",
+      "explanation": "A: Sort by start. B: New start <= current end. Specify whether touching intervals merge; this implementation uses closed intervals, so start<=end merges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Output contains disjoint ordered intervals covering exactly processed intervals."
+      },
+      "id": "DSA-JavaScript/42/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Interval merging: Evaluate both proposed answers.\nA. When merge closed intervals? Proposed: New start > current end\nB. How update end? Proposed: max(currentEnd,newEnd)\nWhich proposed answers are correct?",
+      "explanation": "A: New start <= current end. B: max(currentEnd,newEnd). Specify whether touching intervals merge; this implementation uses closed intervals, so start<=end merges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Output contains disjoint ordered intervals covering exactly processed intervals."
+      },
+      "id": "DSA-JavaScript/42/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval merging: Evaluate both proposed answers.\nA. How update end? Proposed: max(currentEnd,newEnd)\nB. What does copy protect? Proposed: No comparisons\nWhich proposed answers are correct?",
+      "explanation": "A: max(currentEnd,newEnd). B: Original nested intervals from mutation. Specify whether touching intervals merge; this implementation uses closed intervals, so start<=end merges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Output contains disjoint ordered intervals covering exactly processed intervals."
+      },
+      "id": "DSA-JavaScript/42/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Interval merging: Evaluate both proposed answers.\nA. What does copy protect? Proposed: Guaranteed O(1) sorting\nB. Which ordering enables one scan? Proposed: Random ordering\nWhich proposed answers are correct?",
+      "explanation": "A: Original nested intervals from mutation. B: Sort by start. Specify whether touching intervals merge; this implementation uses closed intervals, so start<=end merges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/42-merge-intervals.html",
+        "section": "Concept and worked example",
+        "evidence": "Output contains disjoint ordered intervals covering exactly processed intervals."
+      },
+      "id": "DSA-JavaScript/42/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/73",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 73,
+  "title": "Tree diameter",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/73-tree-diameter.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/73-tree-diameter.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Tree diameter: Must diameter pass through root?",
+      "explanation": "Correct: No. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight."
+      },
+      "id": "DSA-JavaScript/73/01",
+      "options": [
+        "Only if root zero",
+        "Only if balanced",
+        "No",
+        "Yes always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree diameter: What candidate length through node?",
+      "explanation": "Correct: leftHeight + rightHeight. Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight."
+      },
+      "id": "DSA-JavaScript/73/02",
+      "options": [
+        "Number of leaves",
+        "leftHeight × rightHeight",
+        "height only",
+        "leftHeight + rightHeight"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree diameter: Why compute bottom-up?",
+      "explanation": "Correct: Child heights needed before parent. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight."
+      },
+      "id": "DSA-JavaScript/73/03",
+      "options": [
+        "Avoid subtrees",
+        "Sort values",
+        "Child heights needed before parent",
+        "Find root only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree diameter: What unit used for diameter?",
+      "explanation": "Correct: Edges. Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Diameter is maximum number of edges on any simple path between two nodes, not necessarily passing through root. Bottom-up compute subtree heights (nodes) and maximize leftHeight+rightHeight."
+      },
+      "id": "DSA-JavaScript/73/04",
+      "options": [
+        "Edges",
+        "Levels only",
+        "Nodes including both endpoints",
+        "Bytes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree diameter: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n). At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n)"
+      },
+      "id": "DSA-JavaScript/73/05",
+      "options": [
+        "O(n)",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree diameter: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) stack"
+      },
+      "id": "DSA-JavaScript/73/06",
+      "options": [
+        "O(h) stack",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree diameter: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,4,5] returns 3. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4,5] → 3"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let best = 0;\n  function h(i) {\n    if (i >= a.length || a[i] === null) return 0;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    best = Math.max(best, l + r);\n    e(\"Evaluate path through node\", { tree: a, index: i, left: l, right: r, diameter: best }, [i]);\n    return 1 + Math.max(l, r);\n  }\n  h(0);\n  return best;\n};\nconst input = [1,2,3,4,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/73/07",
+      "options": [
+        "2",
+        "4",
+        "0",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree diameter: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let best = 0;\n  function h(i) {\n    if (i >= a.length || a[i] === null) return 0;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    best = Math.max(best, l + r);\n    e(\"Evaluate path through node\", { tree: a, index: i, left: l, right: r, diameter: best }, [i]);\n    return 1 + Math.max(l, r);\n  }\n  h(0);\n  return best;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/73/08",
+      "options": [
+        "3",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree diameter: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let best = 0;\n  function h(i) {\n    if (i >= a.length || a[i] === null) return 0;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    best = Math.max(best, l + r);\n    e(\"Evaluate path through node\", { tree: a, index: i, left: l, right: r, diameter: best }, [i]);\n    return 1 + Math.max(l, r);\n  }\n  h(0);\n  return best;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/73/09",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree diameter: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,2,null,3,null,null,null,4] returns 3. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,null,3,null,null,null,4] → 3"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let best = 0;\n  function h(i) {\n    if (i >= a.length || a[i] === null) return 0;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    best = Math.max(best, l + r);\n    e(\"Evaluate path through node\", { tree: a, index: i, left: l, right: r, diameter: best }, [i]);\n    return 1 + Math.max(l, r);\n  }\n  h(0);\n  return best;\n};\nconst input = [1,2,null,3,null,null,null,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/73/10",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree diameter: For example 1 with input [1,2,3,4,5], at animated step 2 (“Evaluate path through node”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3,4,5]. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3,4,5]"
+      },
+      "id": "DSA-JavaScript/73/11",
+      "options": [
+        "[2,2,3,4,5]",
+        "[1,2,3,4]",
+        "[1,2,3,4,5]",
+        "[5,4,3,2,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree diameter: For example 1 with input [1,2,3,4,5], at animated step 2 (“Evaluate path through node”), what is index?",
+      "explanation": "Step 2 records index = 3. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/73/12",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree diameter: For example 3 with input [7], at animated step 2 (“Evaluate path through node”), what is left?",
+      "explanation": "Step 2 records left = 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/73/13",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree diameter: For example 4 with input [1,2,null,3,null,null,null,4], at animated step 2 (“Evaluate path through node”), what is right?",
+      "explanation": "Step 2 records right = 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 0"
+      },
+      "id": "DSA-JavaScript/73/14",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree diameter: For example 3 with input [7], at animated step 2 (“Evaluate path through node”), what is right?",
+      "explanation": "Step 2 records right = 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 0"
+      },
+      "id": "DSA-JavaScript/73/15",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree diameter: For example 4 with input [1,2,null,3,null,null,null,4], at animated step 2 (“Evaluate path through node”), what is left?",
+      "explanation": "Step 2 records left = 0. At each node, candidate diameter through it joins deepest paths in left and right subtrees.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/73/16",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree diameter: Evaluate both proposed answers.\nA. Must diameter pass through root? Proposed: No\nB. What candidate length through node? Proposed: leftHeight + rightHeight\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: leftHeight + rightHeight. Track global best across all nodes; distinguish height in nodes from diameter in edges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "At each node, candidate diameter through it joins deepest paths in left and right subtrees."
+      },
+      "id": "DSA-JavaScript/73/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree diameter: Evaluate both proposed answers.\nA. What candidate length through node? Proposed: leftHeight × rightHeight\nB. Why compute bottom-up? Proposed: Child heights needed before parent\nWhich proposed answers are correct?",
+      "explanation": "A: leftHeight + rightHeight. B: Child heights needed before parent. Track global best across all nodes; distinguish height in nodes from diameter in edges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "At each node, candidate diameter through it joins deepest paths in left and right subtrees."
+      },
+      "id": "DSA-JavaScript/73/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree diameter: Evaluate both proposed answers.\nA. Why compute bottom-up? Proposed: Child heights needed before parent\nB. What unit used for diameter? Proposed: Bytes\nWhich proposed answers are correct?",
+      "explanation": "A: Child heights needed before parent. B: Edges. Track global best across all nodes; distinguish height in nodes from diameter in edges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "At each node, candidate diameter through it joins deepest paths in left and right subtrees."
+      },
+      "id": "DSA-JavaScript/73/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree diameter: Evaluate both proposed answers.\nA. What unit used for diameter? Proposed: Nodes including both endpoints\nB. Must diameter pass through root? Proposed: Only if balanced\nWhich proposed answers are correct?",
+      "explanation": "A: Edges. B: No. Track global best across all nodes; distinguish height in nodes from diameter in edges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/73-tree-diameter.html",
+        "section": "Concept and worked example",
+        "evidence": "At each node, candidate diameter through it joins deepest paths in left and right subtrees."
+      },
+      "id": "DSA-JavaScript/73/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/24",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 24,
+  "title": "Search in a rotated sorted array",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/24-rotated-search.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/24-rotated-search.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Search in a rotated sorted array: What property enables the search?",
+      "explanation": "Correct: At least one half is sorted. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half."
+      },
+      "id": "DSA-JavaScript/24/01",
+      "options": [
+        "Every half is unsorted",
+        "Rotation count must be zero",
+        "At least one half is sorted",
+        "All values are equal"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Search in a rotated sorted array: When left half is sorted, when is target there?",
+      "explanation": "Correct: a[l] <= target < a[m]. A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half."
+      },
+      "id": "DSA-JavaScript/24/02",
+      "options": [
+        "a[m] < target <= a[r]",
+        "target > a[r] always",
+        "target === l",
+        "a[l] <= target < a[m]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What assumption is required here?",
+      "explanation": "Correct: Distinct values in a rotated ascending array. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half."
+      },
+      "id": "DSA-JavaScript/24/03",
+      "options": [
+        "Known pivot index",
+        "Distinct values in a rotated ascending array",
+        "Only even lengths",
+        "All values negative"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What can duplicates change?",
+      "explanation": "Correct: Cause ambiguous half selection and linear worst case. A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "A rotation of a strictly increasing array consists of two sorted runs. At every step at least one half is sorted; test whether the target lies within its bounds, otherwise search the other half."
+      },
+      "id": "DSA-JavaScript/24/04",
+      "options": [
+        "Remove all comparisons",
+        "Guarantee first index",
+        "Cause ambiguous half selection and linear worst case",
+        "Make every search constant-time"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) — one half is discarded per iteration for distinct values. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) — one half is discarded per iteration for distinct values"
+      },
+      "id": "DSA-JavaScript/24/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(log n) — one half is discarded per iteration for distinct values",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — fixed bounds. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — fixed bounds"
+      },
+      "id": "DSA-JavaScript/24/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — fixed bounds",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[4,5,6,7,0,1,2],\"target\":0} returns 4. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4,5,6,7,0,1,2],\"target\":0} → 4"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let l = 0, r = a.length - 1;\n  while (l <= r) {\n    const m = l + Math.floor((r - l) / 2);\n    emit(\"Identify the sorted half\", { array: a, left: l, mid: m, right: r, target }, [l, m, r]);\n    if (a[m] === target) return m;\n    if (a[l] <= a[m]) {\n      if (a[l] <= target && target < a[m]) r = m - 1;\n      else l = m + 1;\n    } else {\n      if (a[m] < target && target <= a[r]) l = m + 1;\n      else r = m - 1;\n    }\n  }\n  return -1;\n};\nconst input = {\"a\":[4,5,6,7,0,1,2],\"target\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/24/07",
+      "options": [
+        "4",
+        "-1",
+        "0",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"target\":5} returns -1. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"target\":5} → -1"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let l = 0, r = a.length - 1;\n  while (l <= r) {\n    const m = l + Math.floor((r - l) / 2);\n    emit(\"Identify the sorted half\", { array: a, left: l, mid: m, right: r, target }, [l, m, r]);\n    if (a[m] === target) return m;\n    if (a[l] <= a[m]) {\n      if (a[l] <= target && target < a[m]) r = m - 1;\n      else l = m + 1;\n    } else {\n      if (a[m] < target && target <= a[r]) l = m + 1;\n      else r = m - 1;\n    }\n  }\n  return -1;\n};\nconst input = {\"a\":[],\"target\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/24/08",
+      "options": [
+        "0",
+        "4",
+        "-2",
+        "-1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[3],\"target\":3} returns 0. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[3],\"target\":3} → 0"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let l = 0, r = a.length - 1;\n  while (l <= r) {\n    const m = l + Math.floor((r - l) / 2);\n    emit(\"Identify the sorted half\", { array: a, left: l, mid: m, right: r, target }, [l, m, r]);\n    if (a[m] === target) return m;\n    if (a[l] <= a[m]) {\n      if (a[l] <= target && target < a[m]) r = m - 1;\n      else l = m + 1;\n    } else {\n      if (a[m] < target && target <= a[r]) l = m + 1;\n      else r = m - 1;\n    }\n  }\n  return -1;\n};\nconst input = {\"a\":[3],\"target\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/24/09",
+      "options": [
+        "4",
+        "1",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Search in a rotated sorted array: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[6,8,1,3,4],\"target\":7} returns -1. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[6,8,1,3,4],\"target\":7} → -1"
+      },
+      "code": "const solve = ({ a, target }, emit = () => {\n}) => {\n  let l = 0, r = a.length - 1;\n  while (l <= r) {\n    const m = l + Math.floor((r - l) / 2);\n    emit(\"Identify the sorted half\", { array: a, left: l, mid: m, right: r, target }, [l, m, r]);\n    if (a[m] === target) return m;\n    if (a[l] <= a[m]) {\n      if (a[l] <= target && target < a[m]) r = m - 1;\n      else l = m + 1;\n    } else {\n      if (a[m] < target && target <= a[r]) l = m + 1;\n      else r = m - 1;\n    }\n  }\n  return -1;\n};\nconst input = {\"a\":[6,8,1,3,4],\"target\":7};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/24/10",
+      "options": [
+        "-2",
+        "4",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 1 with input {\"a\":[4,5,6,7,0,1,2],\"target\":0}, at animated step 2 (“Identify the sorted half”), what is array?",
+      "explanation": "Step 2 records array = [4,5,6,7,0,1,2]. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,5,6,7,0,1,2]"
+      },
+      "id": "DSA-JavaScript/24/11",
+      "options": [
+        "[4,5,6,7,0,1,2]",
+        "[5,5,6,7,0,1,2]",
+        "[4,5,6,7,0,1]",
+        "[2,1,0,7,6,5,4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 1 with input {\"a\":[4,5,6,7,0,1,2],\"target\":0}, at animated step 2 (“Identify the sorted half”), what is left?",
+      "explanation": "Step 2 records left = 0. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/24/12",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 3 with input {\"a\":[3],\"target\":3}, at animated step 2 (“Identify the sorted half”), what is mid?",
+      "explanation": "Step 2 records mid = 0. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 0"
+      },
+      "id": "DSA-JavaScript/24/13",
+      "options": [
+        "0",
+        "2",
+        "-1",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 4 with input {\"a\":[6,8,1,3,4],\"target\":7}, at animated step 2 (“Identify the sorted half”), what is right?",
+      "explanation": "Step 2 records right = 4. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 4"
+      },
+      "id": "DSA-JavaScript/24/14",
+      "options": [
+        "5",
+        "1",
+        "3",
+        "4"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 4 with input {\"a\":[6,8,1,3,4],\"target\":7}, at animated step 3 (“Identify the sorted half”), what is right?",
+      "explanation": "Step 3 records right = 1. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/24/15",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Search in a rotated sorted array: For example 1 with input {\"a\":[4,5,6,7,0,1,2],\"target\":0}, at animated step 2 (“Identify the sorted half”), what is mid?",
+      "explanation": "Step 2 records mid = 3. The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 3"
+      },
+      "id": "DSA-JavaScript/24/16",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Evaluate both proposed answers.\nA. What property enables the search? Proposed: At least one half is sorted\nB. When left half is sorted, when is target there? Proposed: a[l] <= target < a[m]\nWhich proposed answers are correct?",
+      "explanation": "A: At least one half is sorted. B: a[l] <= target < a[m]. Duplicates can make the sorted-half test ambiguous and degrade variants to O(n); this implementation requires unique values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted."
+      },
+      "id": "DSA-JavaScript/24/17",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Evaluate both proposed answers.\nA. When left half is sorted, when is target there? Proposed: target > a[r] always\nB. What assumption is required here? Proposed: Distinct values in a rotated ascending array\nWhich proposed answers are correct?",
+      "explanation": "A: a[l] <= target < a[m]. B: Distinct values in a rotated ascending array. Duplicates can make the sorted-half test ambiguous and degrade variants to O(n); this implementation requires unique values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted."
+      },
+      "id": "DSA-JavaScript/24/18",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Evaluate both proposed answers.\nA. What assumption is required here? Proposed: Distinct values in a rotated ascending array\nB. What can duplicates change? Proposed: Guarantee first index\nWhich proposed answers are correct?",
+      "explanation": "A: Distinct values in a rotated ascending array. B: Cause ambiguous half selection and linear worst case. Duplicates can make the sorted-half test ambiguous and degrade variants to O(n); this implementation requires unique values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted."
+      },
+      "id": "DSA-JavaScript/24/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Search in a rotated sorted array: Evaluate both proposed answers.\nA. What can duplicates change? Proposed: Make every search constant-time\nB. What property enables the search? Proposed: All values are equal\nWhich proposed answers are correct?",
+      "explanation": "A: Cause ambiguous half selection and linear worst case. B: At least one half is sorted. Duplicates can make the sorted-half test ambiguous and degrade variants to O(n); this implementation requires unique values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/24-rotated-search.html",
+        "section": "Concept and worked example",
+        "evidence": "The target, if present, remains in [l,r]. Distinct values let endpoint comparisons determine which half is sorted."
+      },
+      "id": "DSA-JavaScript/24/20",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

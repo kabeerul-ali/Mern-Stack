@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/121",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 121,
+  "title": "Euclidean algorithm: GCD",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/121-gcd.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/121-gcd.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Euclidean algorithm: GCD: What invariant does Euclid use?",
+      "explanation": "Correct: gcd(a,b)=gcd(b,a%b). gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|."
+      },
+      "id": "DSA-JavaScript/121/01",
+      "options": [
+        "gcd(a,b)=a*b always",
+        "gcd(a,b)=gcd(b,a%b)",
+        "gcd(a,b)=b-a always",
+        "gcd(a,b)=a+b"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: When stop?",
+      "explanation": "Correct: b===0. Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|."
+      },
+      "id": "DSA-JavaScript/121/02",
+      "options": [
+        "b===0",
+        "a===b only",
+        "Both values odd",
+        "First iteration"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What is gcd(a,0)?",
+      "explanation": "Correct: abs(a). gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|."
+      },
+      "id": "DSA-JavaScript/121/03",
+      "options": [
+        "1 always",
+        "undefined",
+        "0 always",
+        "abs(a)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What makes algorithm efficient?",
+      "explanation": "Correct: Remainders reduce problem size. Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Greatest common divisor is largest common positive divisor. Euclid replaces (a,b) by (b,a mod b) until b=0; gcd(a,0)=|a|."
+      },
+      "id": "DSA-JavaScript/121/04",
+      "options": [
+        "Uses exponential recursion",
+        "Always sorts divisors",
+        "Enumerates every pair",
+        "Remainders reduce problem size"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log min(|a|,|b|)) divisions for positive inputs. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log min(|a|,|b|)) divisions for positive inputs"
+      },
+      "id": "DSA-JavaScript/121/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log min(|a|,|b|)) divisions for positive inputs",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — two numbers. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — two numbers"
+      },
+      "id": "DSA-JavaScript/121/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) — two numbers",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":48,\"b\":18} returns 6. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":48,\"b\":18} → 6"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  a = Math.abs(a);\n  b = Math.abs(b);\n  while (b) {\n    const rem = a % b;\n    e(\"Compute remainder\", { a, b, remainder: rem });\n    [a, b] = [b, rem];\n  }\n  return a;\n};\nconst input = {\"a\":48,\"b\":18};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/121/07",
+      "options": [
+        "6",
+        "4",
+        "0",
+        "7"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":0,\"b\":7} returns 7. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":0,\"b\":7} → 7"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  a = Math.abs(a);\n  b = Math.abs(b);\n  while (b) {\n    const rem = a % b;\n    e(\"Compute remainder\", { a, b, remainder: rem });\n    [a, b] = [b, rem];\n  }\n  return a;\n};\nconst input = {\"a\":0,\"b\":7};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/121/08",
+      "options": [
+        "4",
+        "7",
+        "0",
+        "6"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":-12,\"b\":8} returns 4. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":-12,\"b\":8} → 4"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  a = Math.abs(a);\n  b = Math.abs(b);\n  while (b) {\n    const rem = a % b;\n    e(\"Compute remainder\", { a, b, remainder: rem });\n    [a, b] = [b, rem];\n  }\n  return a;\n};\nconst input = {\"a\":-12,\"b\":8};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/121/09",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":0,\"b\":0} returns 0. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":0,\"b\":0} → 0"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  a = Math.abs(a);\n  b = Math.abs(b);\n  while (b) {\n    const rem = a % b;\n    e(\"Compute remainder\", { a, b, remainder: rem });\n    [a, b] = [b, rem];\n  }\n  return a;\n};\nconst input = {\"a\":0,\"b\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/121/10",
+      "options": [
+        "4",
+        "7",
+        "0",
+        "6"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 1 with input {\"a\":48,\"b\":18}, at animated step 2 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 2 records remainder = 12. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 12"
+      },
+      "id": "DSA-JavaScript/121/11",
+      "options": [
+        "0",
+        "13",
+        "6",
+        "12"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 1 with input {\"a\":48,\"b\":18}, at animated step 3 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 3 records remainder = 6. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 6"
+      },
+      "id": "DSA-JavaScript/121/12",
+      "options": [
+        "7",
+        "0",
+        "12",
+        "6"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 2 with input {\"a\":0,\"b\":7}, at animated step 2 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 2 records remainder = 0. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 0"
+      },
+      "id": "DSA-JavaScript/121/13",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 3 with input {\"a\":-12,\"b\":8}, at animated step 2 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 2 records remainder = 4. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 4"
+      },
+      "id": "DSA-JavaScript/121/14",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 3 with input {\"a\":-12,\"b\":8}, at animated step 3 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 3 records remainder = 0. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 0"
+      },
+      "id": "DSA-JavaScript/121/15",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "4"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: For example 1 with input {\"a\":48,\"b\":18}, at animated step 4 (“Compute remainder”), what is remainder?",
+      "explanation": "Step 4 records remainder = 0. gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 0"
+      },
+      "id": "DSA-JavaScript/121/16",
+      "options": [
+        "1",
+        "0",
+        "12",
+        "6"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Evaluate both proposed answers.\nA. What invariant does Euclid use? Proposed: gcd(a,b)=gcd(b,a%b)\nB. When stop? Proposed: b===0\nWhich proposed answers are correct?",
+      "explanation": "A: gcd(a,b)=gcd(b,a%b). B: b===0. Define gcd(0,0)=0 convention here; use BigInt for larger exact values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs."
+      },
+      "id": "DSA-JavaScript/121/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Evaluate both proposed answers.\nA. When stop? Proposed: a===b only\nB. What is gcd(a,0)? Proposed: abs(a)\nWhich proposed answers are correct?",
+      "explanation": "A: b===0. B: abs(a). Define gcd(0,0)=0 convention here; use BigInt for larger exact values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs."
+      },
+      "id": "DSA-JavaScript/121/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Evaluate both proposed answers.\nA. What is gcd(a,0)? Proposed: abs(a)\nB. What makes algorithm efficient? Proposed: Always sorts divisors\nWhich proposed answers are correct?",
+      "explanation": "A: abs(a). B: Remainders reduce problem size. Define gcd(0,0)=0 convention here; use BigInt for larger exact values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs."
+      },
+      "id": "DSA-JavaScript/121/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Euclidean algorithm: GCD: Evaluate both proposed answers.\nA. What makes algorithm efficient? Proposed: Enumerates every pair\nB. What invariant does Euclid use? Proposed: gcd(a,b)=a*b always\nWhich proposed answers are correct?",
+      "explanation": "A: Remainders reduce problem size. B: gcd(a,b)=gcd(b,a%b). Define gcd(0,0)=0 convention here; use BigInt for larger exact values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/121-gcd.html",
+        "section": "Concept and worked example",
+        "evidence": "gcd(a,b)=gcd(b,a mod b), with nonnegative remainder after taking absolute inputs."
+      },
+      "id": "DSA-JavaScript/121/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

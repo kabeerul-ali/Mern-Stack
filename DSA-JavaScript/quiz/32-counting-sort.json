@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/32",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 32,
+  "title": "Counting sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/32-counting-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/32-counting-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Counting sort: What does k represent?",
+      "explanation": "Correct: Integer key range size. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement."
+      },
+      "id": "DSA-JavaScript/32/01",
+      "options": [
+        "Integer key range size",
+        "Recursion depth",
+        "Number of pointers",
+        "Only duplicate count"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Counting sort: How are negative integers supported?",
+      "explanation": "Correct: Offset by minimum. For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement."
+      },
+      "id": "DSA-JavaScript/32/02",
+      "options": [
+        "Use negative JS array indexes",
+        "Discard them",
+        "Offset by minimum",
+        "Multiply all by zero"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Counting sort: When is counting sort unsuitable?",
+      "explanation": "Correct: Huge sparse key range. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement."
+      },
+      "id": "DSA-JavaScript/32/03",
+      "options": [
+        "Small dense integer keys",
+        "Huge sparse key range",
+        "Many repeated small keys",
+        "Empty input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Counting sort: How can stable record sorting be implemented?",
+      "explanation": "Correct: Cumulative counts and stable placement. For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "For integer keys in a manageable range, count each key then emit keys in order. Offset by minimum to support negative integers. Stable record sorting requires cumulative positions and stable placement."
+      },
+      "id": "DSA-JavaScript/32/04",
+      "options": [
+        "Only emit primitive keys",
+        "Cumulative counts and stable placement",
+        "Randomly swap records",
+        "Always reverse equal keys"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Counting sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+k) for range size k=max-min+1. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+k) for range size k=max-min+1"
+      },
+      "id": "DSA-JavaScript/32/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(n+k) for range size k=max-min+1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Counting sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+k) including output and counts. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+k) including output and counts"
+      },
+      "id": "DSA-JavaScript/32/06",
+      "options": [
+        "O(n+k) including output and counts",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Counting sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,-1,2,2] returns [-1,2,2,4]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,-1,2,2] → [-1,2,2,4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return [];\n  const min = Math.min(...a), max = Math.max(...a), c = Array(max - min + 1).fill(0);\n  for (const x of a) {\n    c[x - min]++;\n    e(\"Increment frequency\", { array: a, counts: c, offset: min }, [x - min]);\n  }\n  const out = [];\n  for (let i = 0; i < c.length; i++) {\n    for (let j = 0; j < c[i]; j++) out.push(i + min);\n    e(\"Emit counted value\", { counts: c, output: [...out] }, [i]);\n  }\n  return out;\n};\nconst input = [4,-1,2,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/32/07",
+      "options": [
+        "[5]",
+        "[0,0,1]",
+        "[]",
+        "[-1,2,2,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Counting sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return [];\n  const min = Math.min(...a), max = Math.max(...a), c = Array(max - min + 1).fill(0);\n  for (const x of a) {\n    c[x - min]++;\n    e(\"Increment frequency\", { array: a, counts: c, offset: min }, [x - min]);\n  }\n  const out = [];\n  for (let i = 0; i < c.length; i++) {\n    for (let j = 0; j < c[i]; j++) out.push(i + min);\n    e(\"Emit counted value\", { counts: c, output: [...out] }, [i]);\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/32/08",
+      "options": [
+        "[]",
+        "[0,0,1]",
+        "[5]",
+        "[-1,2,2,4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Counting sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [5] returns [5]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [5] → [5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return [];\n  const min = Math.min(...a), max = Math.max(...a), c = Array(max - min + 1).fill(0);\n  for (const x of a) {\n    c[x - min]++;\n    e(\"Increment frequency\", { array: a, counts: c, offset: min }, [x - min]);\n  }\n  const out = [];\n  for (let i = 0; i < c.length; i++) {\n    for (let j = 0; j < c[i]; j++) out.push(i + min);\n    e(\"Emit counted value\", { counts: c, output: [...out] }, [i]);\n  }\n  return out;\n};\nconst input = [5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/32/09",
+      "options": [
+        "[0,0,1]",
+        "[5]",
+        "[-1,2,2,4]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Counting sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0,0,1] returns [0,0,1]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,0,1] → [0,0,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return [];\n  const min = Math.min(...a), max = Math.max(...a), c = Array(max - min + 1).fill(0);\n  for (const x of a) {\n    c[x - min]++;\n    e(\"Increment frequency\", { array: a, counts: c, offset: min }, [x - min]);\n  }\n  const out = [];\n  for (let i = 0; i < c.length; i++) {\n    for (let j = 0; j < c[i]; j++) out.push(i + min);\n    e(\"Emit counted value\", { counts: c, output: [...out] }, [i]);\n  }\n  return out;\n};\nconst input = [0,0,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/32/10",
+      "options": [
+        "[-1,2,2,4]",
+        "[]",
+        "[0,0,1]",
+        "[5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Counting sort: For example 1 with input [4,-1,2,2], at animated step 2 (“Increment frequency”), what is array?",
+      "explanation": "Step 2 records array = [4,-1,2,2]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,-1,2,2]"
+      },
+      "id": "DSA-JavaScript/32/11",
+      "options": [
+        "[5,-1,2,2]",
+        "[4,-1,2,2]",
+        "[4,-1,2]",
+        "[2,2,-1,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Counting sort: For example 1 with input [4,-1,2,2], at animated step 6 (“Emit counted value”), what is output?",
+      "explanation": "Step 6 records output = [-1]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [-1]"
+      },
+      "id": "DSA-JavaScript/32/12",
+      "options": [
+        "[]",
+        "[-1,2,2,4]",
+        "[-1,2,2]",
+        "[-1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Counting sort: For example 3 with input [5], at animated step 3 (“Emit counted value”), what is output?",
+      "explanation": "Step 3 records output = [5]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [5]"
+      },
+      "id": "DSA-JavaScript/32/13",
+      "options": [
+        "[6]",
+        "[5]",
+        "[]",
+        "[5,null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Counting sort: For example 4 with input [0,0,1], at animated step 2 (“Increment frequency”), what is array?",
+      "explanation": "Step 2 records array = [0,0,1]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0,0,1]"
+      },
+      "id": "DSA-JavaScript/32/14",
+      "options": [
+        "[0,0]",
+        "[1,0,1]",
+        "[0,0,1]",
+        "[1,0,0]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Counting sort: For example 4 with input [0,0,1], at animated step 5 (“Emit counted value”), what is output?",
+      "explanation": "Step 5 records output = [0,0]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [0,0]"
+      },
+      "id": "DSA-JavaScript/32/15",
+      "options": [
+        "[0]",
+        "[0,0,1]",
+        "[1,0]",
+        "[0,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Counting sort: For example 3 with input [5], at animated step 2 (“Increment frequency”), what is array?",
+      "explanation": "Step 2 records array = [5]. Count bucket at v-min stores exactly the number of occurrences of v.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [5]"
+      },
+      "id": "DSA-JavaScript/32/16",
+      "options": [
+        "[5]",
+        "[5,null]",
+        "[6]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Counting sort: Evaluate both proposed answers.\nA. What does k represent? Proposed: Integer key range size\nB. How are negative integers supported? Proposed: Offset by minimum\nWhich proposed answers are correct?",
+      "explanation": "A: Integer key range size. B: Offset by minimum. Huge sparse ranges can consume excessive memory; use comparison sorting instead.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Count bucket at v-min stores exactly the number of occurrences of v."
+      },
+      "id": "DSA-JavaScript/32/17",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Counting sort: Evaluate both proposed answers.\nA. How are negative integers supported? Proposed: Use negative JS array indexes\nB. When is counting sort unsuitable? Proposed: Huge sparse key range\nWhich proposed answers are correct?",
+      "explanation": "A: Offset by minimum. B: Huge sparse key range. Huge sparse ranges can consume excessive memory; use comparison sorting instead.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Count bucket at v-min stores exactly the number of occurrences of v."
+      },
+      "id": "DSA-JavaScript/32/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Counting sort: Evaluate both proposed answers.\nA. When is counting sort unsuitable? Proposed: Huge sparse key range\nB. How can stable record sorting be implemented? Proposed: Only emit primitive keys\nWhich proposed answers are correct?",
+      "explanation": "A: Huge sparse key range. B: Cumulative counts and stable placement. Huge sparse ranges can consume excessive memory; use comparison sorting instead.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Count bucket at v-min stores exactly the number of occurrences of v."
+      },
+      "id": "DSA-JavaScript/32/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Counting sort: Evaluate both proposed answers.\nA. How can stable record sorting be implemented? Proposed: Randomly swap records\nB. What does k represent? Proposed: Recursion depth\nWhich proposed answers are correct?",
+      "explanation": "A: Cumulative counts and stable placement. B: Integer key range size. Huge sparse ranges can consume excessive memory; use comparison sorting instead.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/32-counting-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Count bucket at v-min stores exactly the number of occurrences of v."
+      },
+      "id": "DSA-JavaScript/32/20",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

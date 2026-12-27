@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/34",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 34,
+  "title": "Bucket sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/34-bucket-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/34-bucket-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Bucket sort: Which distribution supports expected linear behavior?",
+      "explanation": "Correct: Roughly uniform bucket occupancy. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance."
+      },
+      "id": "DSA-JavaScript/34/01",
+      "options": [
+        "All values in one bucket",
+        "Roughly uniform bucket occupancy",
+        "All indexes identical",
+        "Random comparator"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bucket sort: Why concatenate in bucket order?",
+      "explanation": "Correct: Intervals are already ordered. Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance."
+      },
+      "id": "DSA-JavaScript/34/02",
+      "options": [
+        "Buckets are randomly numbered",
+        "Intervals are already ordered",
+        "It reverses every bucket",
+        "It drops duplicates"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bucket sort: What happens if all values land in one bucket?",
+      "explanation": "Correct: Quadratic insertion sort worst case. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance."
+      },
+      "id": "DSA-JavaScript/34/03",
+      "options": [
+        "Guaranteed constant work",
+        "Always logarithmic",
+        "No sorting needed",
+        "Quadratic insertion sort worst case"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bucket sort: Which value is excluded here?",
+      "explanation": "Correct: 1. Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Distribute numbers in [0,1) into interval buckets, insertion-sort each bucket, then concatenate in bucket order. Distribution determines performance."
+      },
+      "id": "DSA-JavaScript/34/04",
+      "options": [
+        "0.5",
+        "0.99",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bucket sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: Expected O(n+k) with roughly uniform distribution and suitable k≈n; O(n²) worst if one bucket dominates. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Expected O(n+k) with roughly uniform distribution and suitable k≈n; O(n²) worst if one bucket dominates"
+      },
+      "id": "DSA-JavaScript/34/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "Expected O(n+k) with roughly uniform distribution and suitable k≈n; O(n²) worst if one bucket dominates",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bucket sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+k) — buckets and returned array. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+k) — buckets and returned array"
+      },
+      "id": "DSA-JavaScript/34/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n+k) — buckets and returned array",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bucket sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [0.42,0.12,0.33,0.91] returns [0.12,0.33,0.42,0.91]. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0.42,0.12,0.33,0.91] → [0.12,0.33,0.42,0.91]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const k = Math.max(1, a.length), b = Array.from({ length: k }, () => []);\n  for (const x of a) {\n    const i = Math.floor(x * k);\n    b[i].push(x);\n    e(\"Assign interval bucket\", { buckets: b, index: i }, [i]);\n  }\n  for (const v of b) {\n    for (let i = 1; i < v.length; i++) {\n      let j = i - 1, key = v[i];\n      while (j >= 0 && v[j] > key) v[j + 1] = v[j--];\n      v[j + 1] = key;\n    }\n    e(\"Sort bucket\", { buckets: b });\n  }\n  return b.flat();\n};\nconst input = [0.42,0.12,0.33,0.91];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/34/07",
+      "options": [
+        "[0.12,0.33,0.42,0.91]",
+        "[0.5]",
+        "[0.1,0.3,0.3]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bucket sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const k = Math.max(1, a.length), b = Array.from({ length: k }, () => []);\n  for (const x of a) {\n    const i = Math.floor(x * k);\n    b[i].push(x);\n    e(\"Assign interval bucket\", { buckets: b, index: i }, [i]);\n  }\n  for (const v of b) {\n    for (let i = 1; i < v.length; i++) {\n      let j = i - 1, key = v[i];\n      while (j >= 0 && v[j] > key) v[j + 1] = v[j--];\n      v[j + 1] = key;\n    }\n    e(\"Sort bucket\", { buckets: b });\n  }\n  return b.flat();\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/34/08",
+      "options": [
+        "[0.5]",
+        "[]",
+        "[0.1,0.3,0.3]",
+        "[0.12,0.33,0.42,0.91]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bucket sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [0.5] returns [0.5]. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0.5] → [0.5]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const k = Math.max(1, a.length), b = Array.from({ length: k }, () => []);\n  for (const x of a) {\n    const i = Math.floor(x * k);\n    b[i].push(x);\n    e(\"Assign interval bucket\", { buckets: b, index: i }, [i]);\n  }\n  for (const v of b) {\n    for (let i = 1; i < v.length; i++) {\n      let j = i - 1, key = v[i];\n      while (j >= 0 && v[j] > key) v[j + 1] = v[j--];\n      v[j + 1] = key;\n    }\n    e(\"Sort bucket\", { buckets: b });\n  }\n  return b.flat();\n};\nconst input = [0.5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/34/09",
+      "options": [
+        "[0.1,0.3,0.3]",
+        "[0.5]",
+        "[]",
+        "[0.12,0.33,0.42,0.91]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bucket sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0.3,0.3,0.1] returns [0.1,0.3,0.3]. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0.3,0.3,0.1] → [0.1,0.3,0.3]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const k = Math.max(1, a.length), b = Array.from({ length: k }, () => []);\n  for (const x of a) {\n    const i = Math.floor(x * k);\n    b[i].push(x);\n    e(\"Assign interval bucket\", { buckets: b, index: i }, [i]);\n  }\n  for (const v of b) {\n    for (let i = 1; i < v.length; i++) {\n      let j = i - 1, key = v[i];\n      while (j >= 0 && v[j] > key) v[j + 1] = v[j--];\n      v[j + 1] = key;\n    }\n    e(\"Sort bucket\", { buckets: b });\n  }\n  return b.flat();\n};\nconst input = [0.3,0.3,0.1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/34/10",
+      "options": [
+        "[]",
+        "[0.12,0.33,0.42,0.91]",
+        "[0.1,0.3,0.3]",
+        "[0.5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bucket sort: For example 1 with input [0.42,0.12,0.33,0.91], at animated step 2 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 2 records index = 1. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/34/11",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bucket sort: For example 1 with input [0.42,0.12,0.33,0.91], at animated step 3 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 3 records index = 0. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/34/12",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bucket sort: For example 3 with input [0.5], at animated step 2 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 2 records index = 0. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/34/13",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bucket sort: For example 4 with input [0.3,0.3,0.1], at animated step 2 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 2 records index = 0. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/34/14",
+      "options": [
+        "0",
+        "2",
+        "-1",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bucket sort: For example 1 with input [0.42,0.12,0.33,0.91], at animated step 4 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 4 records index = 1. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/34/15",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bucket sort: For example 1 with input [0.42,0.12,0.33,0.91], at animated step 5 (“Assign interval bucket”), what is index?",
+      "explanation": "Step 5 records index = 3. Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/34/16",
+      "options": [
+        "3",
+        "4",
+        "0",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bucket sort: Evaluate both proposed answers.\nA. Which distribution supports expected linear behavior? Proposed: Roughly uniform bucket occupancy\nB. Why concatenate in bucket order? Proposed: Intervals are already ordered\nWhich proposed answers are correct?",
+      "explanation": "A: Roughly uniform bucket occupancy. B: Intervals are already ordered. Validate range and bucket index; value 1 is excluded by this contract.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted."
+      },
+      "id": "DSA-JavaScript/34/17",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bucket sort: Evaluate both proposed answers.\nA. Why concatenate in bucket order? Proposed: Buckets are randomly numbered\nB. What happens if all values land in one bucket? Proposed: Quadratic insertion sort worst case\nWhich proposed answers are correct?",
+      "explanation": "A: Intervals are already ordered. B: Quadratic insertion sort worst case. Validate range and bucket index; value 1 is excluded by this contract.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted."
+      },
+      "id": "DSA-JavaScript/34/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bucket sort: Evaluate both proposed answers.\nA. What happens if all values land in one bucket? Proposed: Quadratic insertion sort worst case\nB. Which value is excluded here? Proposed: 0.5\nWhich proposed answers are correct?",
+      "explanation": "A: Quadratic insertion sort worst case. B: 1. Validate range and bucket index; value 1 is excluded by this contract.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted."
+      },
+      "id": "DSA-JavaScript/34/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bucket sort: Evaluate both proposed answers.\nA. Which value is excluded here? Proposed: 0\nB. Which distribution supports expected linear behavior? Proposed: All indexes identical\nWhich proposed answers are correct?",
+      "explanation": "A: 1. B: Roughly uniform bucket occupancy. Validate range and bucket index; value 1 is excluded by this contract.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/34-bucket-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Every bucket covers a disjoint increasing interval; sorting internally makes concatenation globally sorted."
+      },
+      "id": "DSA-JavaScript/34/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

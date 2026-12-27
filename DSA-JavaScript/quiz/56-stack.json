@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/56",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 56,
+  "title": "Stack: LIFO and bracket validation",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/56-stack.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/56-stack.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Stack: LIFO and bracket validation: Which order does stack use?",
+      "explanation": "Correct: LIFO. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top."
+      },
+      "id": "DSA-JavaScript/56/01",
+      "options": [
+        "LIFO",
+        "FIFO",
+        "Sorted order",
+        "Random order"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: What must closing bracket match?",
+      "explanation": "Correct: Most recent unmatched opening. A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top."
+      },
+      "id": "DSA-JavaScript/56/02",
+      "options": [
+        "Most recent unmatched opening",
+        "Any opening",
+        "First opening always",
+        "Last input character"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Why check stack empty at end?",
+      "explanation": "Correct: Unclosed openings invalidate result. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top."
+      },
+      "id": "DSA-JavaScript/56/03",
+      "options": [
+        "All stacks must always be empty",
+        "Unclosed openings invalidate result",
+        "It counts graph edges",
+        "It guarantees no duplicates"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Which JS method removes top from array stack?",
+      "explanation": "Correct: pop(). A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "A stack removes the most recently pushed item first. Use Array.push and pop; bracket validation pushes opening brackets and matches each closing against the top."
+      },
+      "id": "DSA-JavaScript/56/04",
+      "options": [
+        "pop()",
+        "shift()",
+        "slice(0,1)",
+        "unshift()"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — each symbol processed once. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — each symbol processed once"
+      },
+      "id": "DSA-JavaScript/56/05",
+      "options": [
+        "O(n) — each symbol processed once",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — unmatched opening brackets. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — unmatched opening brackets"
+      },
+      "id": "DSA-JavaScript/56/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table",
+        "O(n) — unmatched opening brackets"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on \"{[()]}\" returns true. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"{[()]}\" → true"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const stack = [], pair = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  for (const c of s) {\n    if (\"([{\".includes(c)) stack.push(c);\n    else if (c in pair) {\n      if (stack.pop() !== pair[c]) return false;\n    }\n    e(\"Process \" + c, { stack: [...stack], symbol: c });\n  }\n  return stack.length === 0;\n};\nconst input = \"{[()]}\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/56/07",
+      "options": [
+        "0",
+        "true",
+        "null",
+        "false"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on \"([)]\" returns false. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"([)]\" → false"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const stack = [], pair = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  for (const c of s) {\n    if (\"([{\".includes(c)) stack.push(c);\n    else if (c in pair) {\n      if (stack.pop() !== pair[c]) return false;\n    }\n    e(\"Process \" + c, { stack: [...stack], symbol: c });\n  }\n  return stack.length === 0;\n};\nconst input = \"([)]\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/56/08",
+      "options": [
+        "0",
+        "true",
+        "null",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on \"\" returns true. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"\" → true"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const stack = [], pair = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  for (const c of s) {\n    if (\"([{\".includes(c)) stack.push(c);\n    else if (c in pair) {\n      if (stack.pop() !== pair[c]) return false;\n    }\n    e(\"Process \" + c, { stack: [...stack], symbol: c });\n  }\n  return stack.length === 0;\n};\nconst input = \"\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/56/09",
+      "options": [
+        "0",
+        "false",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on \"((\" returns false. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: \"((\" → false"
+      },
+      "code": "const solve = (s, e = () => {\n}) => {\n  const stack = [], pair = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  for (const c of s) {\n    if (\"([{\".includes(c)) stack.push(c);\n    else if (c in pair) {\n      if (stack.pop() !== pair[c]) return false;\n    }\n    e(\"Process \" + c, { stack: [...stack], symbol: c });\n  }\n  return stack.length === 0;\n};\nconst input = \"((\";\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/56/10",
+      "options": [
+        "0",
+        "null",
+        "false",
+        "true"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 1 with input \"{[()]}\", at animated step 2 (“Process {”), what is stack?",
+      "explanation": "Step 2 records stack = [\"{\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"{\"]"
+      },
+      "id": "DSA-JavaScript/56/11",
+      "options": [
+        "[\"{\",\"[\",\"(\"]",
+        "[\"{\"]",
+        "[\"{\",\"[\"]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 1 with input \"{[()]}\", at animated step 3 (“Process [”), what is stack?",
+      "explanation": "Step 3 records stack = [\"{\",\"[\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"{\",\"[\"]"
+      },
+      "id": "DSA-JavaScript/56/12",
+      "options": [
+        "[\"{\",\"[\"]",
+        "[\"{\",\"[\",\"(\"]",
+        "[]",
+        "[\"{\"]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 2 with input \"([)]\", at animated step 2 (“Process (”), what is stack?",
+      "explanation": "Step 2 records stack = [\"(\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"(\"]"
+      },
+      "id": "DSA-JavaScript/56/13",
+      "options": [
+        "[]",
+        "[null]",
+        "[\"(\"]",
+        "[\"(\",\"[\"]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 4 with input \"((\", at animated step 2 (“Process (”), what is stack?",
+      "explanation": "Step 2 records stack = [\"(\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"(\"]"
+      },
+      "id": "DSA-JavaScript/56/14",
+      "options": [
+        "[\"(\",\"(\"]",
+        "[]",
+        "[\"(\"]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 4 with input \"((\", at animated step 3 (“Process (”), what is stack?",
+      "explanation": "Step 3 records stack = [\"(\",\"(\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"(\",\"(\"]"
+      },
+      "id": "DSA-JavaScript/56/15",
+      "options": [
+        "[null,\"(\"]",
+        "[]",
+        "[\"(\"]",
+        "[\"(\",\"(\"]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: For example 2 with input \"([)]\", at animated step 3 (“Process [”), what is stack?",
+      "explanation": "Step 3 records stack = [\"(\",\"[\"]. Stack contains unmatched opening brackets in encounter order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: stack = [\"(\",\"[\"]"
+      },
+      "id": "DSA-JavaScript/56/16",
+      "options": [
+        "[null,\"[\"]",
+        "[\"(\"]",
+        "[\"(\",\"[\"]",
+        "[\"[\",\"(\"]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Evaluate both proposed answers.\nA. Which order does stack use? Proposed: LIFO\nB. What must closing bracket match? Proposed: Most recent unmatched opening\nWhich proposed answers are correct?",
+      "explanation": "A: LIFO. B: Most recent unmatched opening. Check stack underflow and require empty stack at end.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Stack contains unmatched opening brackets in encounter order."
+      },
+      "id": "DSA-JavaScript/56/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Evaluate both proposed answers.\nA. What must closing bracket match? Proposed: First opening always\nB. Why check stack empty at end? Proposed: Unclosed openings invalidate result\nWhich proposed answers are correct?",
+      "explanation": "A: Most recent unmatched opening. B: Unclosed openings invalidate result. Check stack underflow and require empty stack at end.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Stack contains unmatched opening brackets in encounter order."
+      },
+      "id": "DSA-JavaScript/56/18",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Evaluate both proposed answers.\nA. Why check stack empty at end? Proposed: Unclosed openings invalidate result\nB. Which JS method removes top from array stack? Proposed: unshift()\nWhich proposed answers are correct?",
+      "explanation": "A: Unclosed openings invalidate result. B: pop(). Check stack underflow and require empty stack at end.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Stack contains unmatched opening brackets in encounter order."
+      },
+      "id": "DSA-JavaScript/56/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Stack: LIFO and bracket validation: Evaluate both proposed answers.\nA. Which JS method removes top from array stack? Proposed: shift()\nB. Which order does stack use? Proposed: Sorted order\nWhich proposed answers are correct?",
+      "explanation": "A: pop(). B: LIFO. Check stack underflow and require empty stack at end.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/56-stack.html",
+        "section": "Concept and worked example",
+        "evidence": "Stack contains unmatched opening brackets in encounter order."
+      },
+      "id": "DSA-JavaScript/56/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

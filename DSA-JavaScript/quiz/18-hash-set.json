@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/18",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 18,
+  "title": "Sets and duplicate detection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/18-hash-set.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/18-hash-set.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Sets and duplicate detection: When should membership be checked?",
+      "explanation": "Correct: Before inserting the current item. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion."
+      },
+      "id": "DSA-JavaScript/18/01",
+      "options": [
+        "Only after sorting",
+        "Before inserting the current item",
+        "Only for negative numbers",
+        "After inserting it always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sets and duplicate detection: Which operation tests Set membership?",
+      "explanation": "Correct: has. A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion."
+      },
+      "id": "DSA-JavaScript/18/02",
+      "options": [
+        "splice",
+        "has",
+        "push",
+        "findIndex"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sets and duplicate detection: What is the maximum Set size here?",
+      "explanation": "Correct: n distinct items. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion."
+      },
+      "id": "DSA-JavaScript/18/03",
+      "options": [
+        "n squared",
+        "Always one",
+        "n distinct items",
+        "Zero"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sets and duplicate detection: How are distinct object references compared in Set?",
+      "explanation": "Correct: By identity. A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "A Set stores distinct values using SameValueZero equality, so repeated NaN is treated as the same key and +0/-0 compare equal. Detect duplicates by checking before insertion."
+      },
+      "id": "DSA-JavaScript/18/04",
+      "options": [
+        "JSON serialization automatically",
+        "Deep structural equality",
+        "By identity",
+        "By property count"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sets and duplicate detection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) expected — one membership and insertion per item. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) expected — one membership and insertion per item"
+      },
+      "id": "DSA-JavaScript/18/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n) expected — one membership and insertion per item"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sets and duplicate detection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — up to n unique values. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — up to n unique values"
+      },
+      "id": "DSA-JavaScript/18/06",
+      "options": [
+        "O(n) — up to n unique values",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sets and duplicate detection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,1,4] returns true. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,1,4] → true"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set();\n  for (let i = 0; i < a.length; i++) {\n    const x = a[i], duplicate = seen.has(x);\n    emit(\"Check membership\", { array: a, seen: [...seen], duplicate }, [i]);\n    if (duplicate) return true;\n    seen.add(x);\n  }\n  return false;\n};\nconst input = [4,1,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/18/07",
+      "options": [
+        "false",
+        "0",
+        "true",
+        "null"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sets and duplicate detection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns false. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → false"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set();\n  for (let i = 0; i < a.length; i++) {\n    const x = a[i], duplicate = seen.has(x);\n    emit(\"Check membership\", { array: a, seen: [...seen], duplicate }, [i]);\n    if (duplicate) return true;\n    seen.add(x);\n  }\n  return false;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/18/08",
+      "options": [
+        "false",
+        "null",
+        "true",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sets and duplicate detection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns false. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → false"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set();\n  for (let i = 0; i < a.length; i++) {\n    const x = a[i], duplicate = seen.has(x);\n    emit(\"Check membership\", { array: a, seen: [...seen], duplicate }, [i]);\n    if (duplicate) return true;\n    seen.add(x);\n  }\n  return false;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/18/09",
+      "options": [
+        "null",
+        "0",
+        "false",
+        "true"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sets and duplicate detection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0,0] returns true. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,0] → true"
+      },
+      "code": "const solve = (a, emit = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set();\n  for (let i = 0; i < a.length; i++) {\n    const x = a[i], duplicate = seen.has(x);\n    emit(\"Check membership\", { array: a, seen: [...seen], duplicate }, [i]);\n    if (duplicate) return true;\n    seen.add(x);\n  }\n  return false;\n};\nconst input = [0,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/18/10",
+      "options": [
+        "null",
+        "false",
+        "true",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Sets and duplicate detection: For example 1 with input [4,1,4], at animated step 2 (“Check membership”), what is array?",
+      "explanation": "Step 2 records array = [4,1,4]. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,1,4]"
+      },
+      "id": "DSA-JavaScript/18/11",
+      "options": [
+        "[4,1,4]",
+        "[]",
+        "[4,1]",
+        "[5,1,4]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sets and duplicate detection: For example 3 with input [1,2,3], at animated step 2 (“Check membership”), what is array?",
+      "explanation": "Step 2 records array = [1,2,3]. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,3]"
+      },
+      "id": "DSA-JavaScript/18/12",
+      "options": [
+        "[3,2,1]",
+        "[1,2,3]",
+        "[2,2,3]",
+        "[1,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sets and duplicate detection: For example 4 with input [0,0], at animated step 2 (“Check membership”), what is array?",
+      "explanation": "Step 2 records array = [0,0]. The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0,0]"
+      },
+      "id": "DSA-JavaScript/18/13",
+      "options": [
+        "[]",
+        "[1,0]",
+        "[0]",
+        "[0,0]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sets and duplicate detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([4,1,4])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/18/14",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sets and duplicate detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/18/15",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sets and duplicate detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([1,2,3])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/18/16",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Sets and duplicate detection: Evaluate both proposed answers.\nA. When should membership be checked? Proposed: Before inserting the current item\nB. Which operation tests Set membership? Proposed: has\nWhich proposed answers are correct?",
+      "explanation": "A: Before inserting the current item. B: has. Object equality is identity-based, not deep structural equality.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication."
+      },
+      "id": "DSA-JavaScript/18/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Sets and duplicate detection: Evaluate both proposed answers.\nA. Which operation tests Set membership? Proposed: findIndex\nB. What is the maximum Set size here? Proposed: n distinct items\nWhich proposed answers are correct?",
+      "explanation": "A: has. B: n distinct items. Object equality is identity-based, not deep structural equality.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication."
+      },
+      "id": "DSA-JavaScript/18/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sets and duplicate detection: Evaluate both proposed answers.\nA. What is the maximum Set size here? Proposed: n distinct items\nB. How are distinct object references compared in Set? Proposed: JSON serialization automatically\nWhich proposed answers are correct?",
+      "explanation": "A: n distinct items. B: By identity. Object equality is identity-based, not deep structural equality.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication."
+      },
+      "id": "DSA-JavaScript/18/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Sets and duplicate detection: Evaluate both proposed answers.\nA. How are distinct object references compared in Set? Proposed: Deep structural equality\nB. When should membership be checked? Proposed: Only after sorting\nWhich proposed answers are correct?",
+      "explanation": "A: By identity. B: Before inserting the current item. Object equality is identity-based, not deep structural equality.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/18-hash-set.html",
+        "section": "Concept and worked example",
+        "evidence": "The Set contains exactly the distinct items in the processed prefix; encountering an existing item proves duplication."
+      },
+      "id": "DSA-JavaScript/18/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

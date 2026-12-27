@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/95",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 95,
+  "title": "Kruskal minimum spanning tree",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/95-kruskal.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/95-kruskal.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Kruskal minimum spanning tree: Which edges are accepted?",
+      "explanation": "Correct: Cheapest connecting different components. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected."
+      },
+      "id": "DSA-JavaScript/95/01",
+      "options": [
+        "Only edges to root",
+        "Largest edge first",
+        "Cheapest connecting different components",
+        "Every edge in sorted order"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Which structure detects cycle efficiently?",
+      "explanation": "Correct: DSU. Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected."
+      },
+      "id": "DSA-JavaScript/95/02",
+      "options": [
+        "Stack of strings",
+        "Prefix sum",
+        "DSU",
+        "Trie"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: How many edges for connected n-vertex MST?",
+      "explanation": "Correct: n-1. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected."
+      },
+      "id": "DSA-JavaScript/95/03",
+      "options": [
+        "n",
+        "n-1",
+        "0 always",
+        "n²"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: What result on disconnected input?",
+      "explanation": "Correct: Minimum spanning forest. Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Sort undirected weighted edges by cost. Add the cheapest edge if it joins two different DSU components. This gives a minimum spanning forest, and MST when connected."
+      },
+      "id": "DSA-JavaScript/95/04",
+      "options": [
+        "Always connected MST",
+        "Shortest paths from 0",
+        "Minimum spanning forest",
+        "Topological order"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(E log E + E α(V)) — sorting dominates. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(E log E + E α(V)) — sorting dominates"
+      },
+      "id": "DSA-JavaScript/95/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(E log E + E α(V)) — sorting dominates"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V+E) copied sorted edges and DSU. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) copied sorted edges and DSU"
+      },
+      "id": "DSA-JavaScript/95/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(V+E) copied sorted edges and DSU"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]} returns {\"cost\":6,\"chosen\":3}. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]} → {\"cost\":6,\"chosen\":3}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i);\n  const find = (x) => {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  };\n  let cost = 0, chosen = 0;\n  const size = Array(n).fill(1);\n  for (const [u, v, w] of [...edges].sort((a, b) => a[2] - b[2])) {\n    let a = find(u), b = find(v);\n    if (a !== b) {\n      if (size[a] < size[b]) [a, b] = [b, a];\n      p[b] = a;\n      size[a] += size[b];\n      cost += w;\n      chosen++;\n    }\n    e(\"Consider edge\", { nodes: n, edges, current: [u, v], cost, chosen, parent: p });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/95/07",
+      "options": [
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":0,\"chosen\":0}"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"edges\":[]} returns {\"cost\":0,\"chosen\":0}. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"edges\":[]} → {\"cost\":0,\"chosen\":0}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i);\n  const find = (x) => {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  };\n  let cost = 0, chosen = 0;\n  const size = Array(n).fill(1);\n  for (const [u, v, w] of [...edges].sort((a, b) => a[2] - b[2])) {\n    let a = find(u), b = find(v);\n    if (a !== b) {\n      if (size[a] < size[b]) [a, b] = [b, a];\n      p[b] = a;\n      size[a] += size[b];\n      cost += w;\n      chosen++;\n    }\n    e(\"Consider edge\", { nodes: n, edges, current: [u, v], cost, chosen, parent: p });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":1,\"edges\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/95/08",
+      "options": [
+        "{\"cost\":0,\"chosen\":0}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":4,\"chosen\":1}"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[0,1,4]]} returns {\"cost\":4,\"chosen\":1}. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[0,1,4]]} → {\"cost\":4,\"chosen\":1}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i);\n  const find = (x) => {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  };\n  let cost = 0, chosen = 0;\n  const size = Array(n).fill(1);\n  for (const [u, v, w] of [...edges].sort((a, b) => a[2] - b[2])) {\n    let a = find(u), b = find(v);\n    if (a !== b) {\n      if (size[a] < size[b]) [a, b] = [b, a];\n      p[b] = a;\n      size[a] += size[b];\n      cost += w;\n      chosen++;\n    }\n    e(\"Consider edge\", { nodes: n, edges, current: [u, v], cost, chosen, parent: p });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":3,\"edges\":[[0,1,4]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/95/09",
+      "options": [
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":4,\"chosen\":1}",
+        "{\"cost\":0,\"chosen\":0}"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"edges\":[[0,1,-2]]} returns {\"cost\":-2,\"chosen\":1}. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"edges\":[[0,1,-2]]} → {\"cost\":-2,\"chosen\":1}"
+      },
+      "code": "const solve = ({ n, edges }, e = () => {\n}) => {\n  const p = Array.from({ length: n }, (_, i) => i);\n  const find = (x) => {\n    while (p[x] !== x) {\n      p[x] = p[p[x]];\n      x = p[x];\n    }\n    return x;\n  };\n  let cost = 0, chosen = 0;\n  const size = Array(n).fill(1);\n  for (const [u, v, w] of [...edges].sort((a, b) => a[2] - b[2])) {\n    let a = find(u), b = find(v);\n    if (a !== b) {\n      if (size[a] < size[b]) [a, b] = [b, a];\n      p[b] = a;\n      size[a] += size[b];\n      cost += w;\n      chosen++;\n    }\n    e(\"Consider edge\", { nodes: n, edges, current: [u, v], cost, chosen, parent: p });\n  }\n  return { cost, chosen };\n};\nconst input = {\"n\":2,\"edges\":[[0,1,-2]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/95/10",
+      "options": [
+        "{\"cost\":-2,\"chosen\":1}",
+        "{\"cost\":6,\"chosen\":3}",
+        "{\"cost\":0,\"chosen\":0}",
+        "{\"cost\":4,\"chosen\":1}"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 1 with input {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]}, at animated step 2 (“Consider edge”), what is current?",
+      "explanation": "Step 2 records current = [0,1]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [0,1]"
+      },
+      "id": "DSA-JavaScript/95/11",
+      "options": [
+        "[0,2]",
+        "[2,3]",
+        "[1,2]",
+        "[0,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 1 with input {\"n\":4,\"edges\":[[0,1,1],[1,2,2],[0,2,5],[2,3,3]]}, at animated step 2 (“Consider edge”), what is parent?",
+      "explanation": "Step 2 records parent = [0,0,2,3]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0,0,2,3]"
+      },
+      "id": "DSA-JavaScript/95/12",
+      "options": [
+        "[0,0,0,3]",
+        "[0,0,2,3]",
+        "[0,0,0,0]",
+        "[3,2,0,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 3 with input {\"n\":3,\"edges\":[[0,1,4]]}, at animated step 2 (“Consider edge”), what is parent?",
+      "explanation": "Step 2 records parent = [0,0,2]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0,0,2]"
+      },
+      "id": "DSA-JavaScript/95/13",
+      "options": [
+        "[0,0]",
+        "[0,0,2]",
+        "[1,0,2]",
+        "[2,0,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 4 with input {\"n\":2,\"edges\":[[0,1,-2]]}, at animated step 2 (“Consider edge”), what is current?",
+      "explanation": "Step 2 records current = [0,1]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [0,1]"
+      },
+      "id": "DSA-JavaScript/95/14",
+      "options": [
+        "[1,1]",
+        "[0,1]",
+        "[1,0]",
+        "[0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 4 with input {\"n\":2,\"edges\":[[0,1,-2]]}, at animated step 2 (“Consider edge”), what is parent?",
+      "explanation": "Step 2 records parent = [0,0]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: parent = [0,0]"
+      },
+      "id": "DSA-JavaScript/95/15",
+      "options": [
+        "[0]",
+        "[1,0]",
+        "[0,0]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: For example 3 with input {\"n\":3,\"edges\":[[0,1,4]]}, at animated step 2 (“Consider edge”), what is current?",
+      "explanation": "Step 2 records current = [0,1]. Chosen edges are acyclic; each accepted edge is safe by the cut property.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = [0,1]"
+      },
+      "id": "DSA-JavaScript/95/16",
+      "options": [
+        "[0,1]",
+        "[1,1]",
+        "[0]",
+        "[1,0]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Evaluate both proposed answers.\nA. Which edges are accepted? Proposed: Cheapest connecting different components\nB. Which structure detects cycle efficiently? Proposed: DSU\nWhich proposed answers are correct?",
+      "explanation": "A: Cheapest connecting different components. B: DSU. Works with negative weights too; disconnected graph yields forest, not one spanning tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen edges are acyclic; each accepted edge is safe by the cut property."
+      },
+      "id": "DSA-JavaScript/95/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Evaluate both proposed answers.\nA. Which structure detects cycle efficiently? Proposed: Stack of strings\nB. How many edges for connected n-vertex MST? Proposed: n-1\nWhich proposed answers are correct?",
+      "explanation": "A: DSU. B: n-1. Works with negative weights too; disconnected graph yields forest, not one spanning tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen edges are acyclic; each accepted edge is safe by the cut property."
+      },
+      "id": "DSA-JavaScript/95/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Evaluate both proposed answers.\nA. How many edges for connected n-vertex MST? Proposed: n-1\nB. What result on disconnected input? Proposed: Shortest paths from 0\nWhich proposed answers are correct?",
+      "explanation": "A: n-1. B: Minimum spanning forest. Works with negative weights too; disconnected graph yields forest, not one spanning tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen edges are acyclic; each accepted edge is safe by the cut property."
+      },
+      "id": "DSA-JavaScript/95/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Kruskal minimum spanning tree: Evaluate both proposed answers.\nA. What result on disconnected input? Proposed: Always connected MST\nB. Which edges are accepted? Proposed: Largest edge first\nWhich proposed answers are correct?",
+      "explanation": "A: Minimum spanning forest. B: Cheapest connecting different components. Works with negative weights too; disconnected graph yields forest, not one spanning tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/95-kruskal.html",
+        "section": "Concept and worked example",
+        "evidence": "Chosen edges are acyclic; each accepted edge is safe by the cut property."
+      },
+      "id": "DSA-JavaScript/95/20",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

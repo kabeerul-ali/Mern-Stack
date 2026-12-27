@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/58",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 58,
+  "title": "Deque and circular buffer",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/58-deque.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/58-deque.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Deque and circular buffer: Which operations distinguish deque from FIFO queue?",
+      "explanation": "Correct: Insert and remove at both ends. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract."
+      },
+      "id": "DSA-JavaScript/58/01",
+      "options": [
+        "Insert and remove at both ends",
+        "Only remove oldest",
+        "Sort on every operation",
+        "Only insert"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Deque and circular buffer: How wrap index?",
+      "explanation": "Correct: Modulo capacity. A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract."
+      },
+      "id": "DSA-JavaScript/58/02",
+      "options": [
+        "Multiply by capacity",
+        "Modulo capacity",
+        "Divide without flooring",
+        "Use -1 always"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Deque and circular buffer: Why track size?",
+      "explanation": "Correct: Distinguish empty and full. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract."
+      },
+      "id": "DSA-JavaScript/58/03",
+      "options": [
+        "Count CSS styles",
+        "Distinguish empty and full",
+        "Sort the elements",
+        "Compute hash value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Deque and circular buffer: What happens to insert on full in this example?",
+      "explanation": "Correct: Ignored by stated contract. A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "A deque supports both ends. A fixed-size circular buffer wraps indexes with modulo; store size to distinguish empty and full. Commands addFront/addBack/popFront/popBack. Full insert is ignored by this teaching contract."
+      },
+      "id": "DSA-JavaScript/58/04",
+      "options": [
+        "Doubles automatically",
+        "Overwrites arbitrary oldest always",
+        "Ignored by stated contract",
+        "Throws always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Deque and circular buffer: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(m) — O(1) per command. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "O(m) — O(1) per command"
+      },
+      "id": "DSA-JavaScript/58/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(m) — O(1) per command",
+        "O(n) — linear growth",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Deque and circular buffer: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(capacity+m) — ring plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "O(capacity+m) — ring plus output"
+      },
+      "id": "DSA-JavaScript/58/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(capacity+m) — ring plus output",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Deque and circular buffer: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"capacity\":3,\"ops\":[[\"addBack\",1],[\"addFront\",2],[\"popBack\"],[\"popFront\"]]} returns [1,2]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"capacity\":3,\"ops\":[[\"addBack\",1],[\"addFront\",2],[\"popBack\"],[\"popFront\"]]} → [1,2]"
+      },
+      "code": "const solve = ({ capacity, ops }, e = () => {\n}) => {\n  const b = Array(capacity).fill(null), out = [];\n  let h = 0, n = 0;\n  for (const [op, v] of ops) {\n    if (op === \"addFront\" && n < capacity) {\n      h = (h - 1 + capacity) % capacity;\n      b[h] = v;\n      n++;\n    } else if (op === \"addBack\" && n < capacity) {\n      b[(h + n) % capacity] = v;\n      n++;\n    } else if (op === \"popFront\") {\n      if (n) {\n        out.push(b[h]);\n        b[h] = null;\n        h = (h + 1) % capacity;\n        n--;\n      } else out.push(null);\n    } else if (op === \"popBack\") {\n      if (n) {\n        const i = (h + n - 1) % capacity;\n        out.push(b[i]);\n        b[i] = null;\n        n--;\n      } else out.push(null);\n    }\n    e(op, { buffer: b, head: h, size: n });\n  }\n  return out;\n};\nconst input = {\"capacity\":3,\"ops\":[[\"addBack\",1],[\"addFront\",2],[\"popBack\"],[\"popFront\"]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/58/07",
+      "options": [
+        "[4]",
+        "[5,7]",
+        "[null]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Deque and circular buffer: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"capacity\":1,\"ops\":[[\"popFront\"]]} returns [null]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"capacity\":1,\"ops\":[[\"popFront\"]]} → [null]"
+      },
+      "code": "const solve = ({ capacity, ops }, e = () => {\n}) => {\n  const b = Array(capacity).fill(null), out = [];\n  let h = 0, n = 0;\n  for (const [op, v] of ops) {\n    if (op === \"addFront\" && n < capacity) {\n      h = (h - 1 + capacity) % capacity;\n      b[h] = v;\n      n++;\n    } else if (op === \"addBack\" && n < capacity) {\n      b[(h + n) % capacity] = v;\n      n++;\n    } else if (op === \"popFront\") {\n      if (n) {\n        out.push(b[h]);\n        b[h] = null;\n        h = (h + 1) % capacity;\n        n--;\n      } else out.push(null);\n    } else if (op === \"popBack\") {\n      if (n) {\n        const i = (h + n - 1) % capacity;\n        out.push(b[i]);\n        b[i] = null;\n        n--;\n      } else out.push(null);\n    }\n    e(op, { buffer: b, head: h, size: n });\n  }\n  return out;\n};\nconst input = {\"capacity\":1,\"ops\":[[\"popFront\"]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/58/08",
+      "options": [
+        "[1,2]",
+        "[4]",
+        "[null]",
+        "[5,7]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Deque and circular buffer: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"capacity\":2,\"ops\":[[\"addBack\",5],[\"addBack\",6],[\"popFront\"],[\"addBack\",7],[\"popBack\"]]} returns [5,7]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"capacity\":2,\"ops\":[[\"addBack\",5],[\"addBack\",6],[\"popFront\"],[\"addBack\",7],[\"popBack\"]]} → [5,7]"
+      },
+      "code": "const solve = ({ capacity, ops }, e = () => {\n}) => {\n  const b = Array(capacity).fill(null), out = [];\n  let h = 0, n = 0;\n  for (const [op, v] of ops) {\n    if (op === \"addFront\" && n < capacity) {\n      h = (h - 1 + capacity) % capacity;\n      b[h] = v;\n      n++;\n    } else if (op === \"addBack\" && n < capacity) {\n      b[(h + n) % capacity] = v;\n      n++;\n    } else if (op === \"popFront\") {\n      if (n) {\n        out.push(b[h]);\n        b[h] = null;\n        h = (h + 1) % capacity;\n        n--;\n      } else out.push(null);\n    } else if (op === \"popBack\") {\n      if (n) {\n        const i = (h + n - 1) % capacity;\n        out.push(b[i]);\n        b[i] = null;\n        n--;\n      } else out.push(null);\n    }\n    e(op, { buffer: b, head: h, size: n });\n  }\n  return out;\n};\nconst input = {\"capacity\":2,\"ops\":[[\"addBack\",5],[\"addBack\",6],[\"popFront\"],[\"addBack\",7],[\"popBack\"]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/58/09",
+      "options": [
+        "[4]",
+        "[null]",
+        "[1,2]",
+        "[5,7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Deque and circular buffer: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"capacity\":1,\"ops\":[[\"addBack\",4],[\"addBack\",9],[\"popBack\"]]} returns [4]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"capacity\":1,\"ops\":[[\"addBack\",4],[\"addBack\",9],[\"popBack\"]]} → [4]"
+      },
+      "code": "const solve = ({ capacity, ops }, e = () => {\n}) => {\n  const b = Array(capacity).fill(null), out = [];\n  let h = 0, n = 0;\n  for (const [op, v] of ops) {\n    if (op === \"addFront\" && n < capacity) {\n      h = (h - 1 + capacity) % capacity;\n      b[h] = v;\n      n++;\n    } else if (op === \"addBack\" && n < capacity) {\n      b[(h + n) % capacity] = v;\n      n++;\n    } else if (op === \"popFront\") {\n      if (n) {\n        out.push(b[h]);\n        b[h] = null;\n        h = (h + 1) % capacity;\n        n--;\n      } else out.push(null);\n    } else if (op === \"popBack\") {\n      if (n) {\n        const i = (h + n - 1) % capacity;\n        out.push(b[i]);\n        b[i] = null;\n        n--;\n      } else out.push(null);\n    }\n    e(op, { buffer: b, head: h, size: n });\n  }\n  return out;\n};\nconst input = {\"capacity\":1,\"ops\":[[\"addBack\",4],[\"addBack\",9],[\"popBack\"]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/58/10",
+      "options": [
+        "[null]",
+        "[5,7]",
+        "[4]",
+        "[1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Deque and circular buffer: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"capacity\":3,\"ops\":[[\"addBack\",1],[\"addFront\",2],[\"popBack\"],[\"popFront\"]]})?",
+      "explanation": "The executed fixture records 4 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 4"
+      },
+      "id": "DSA-JavaScript/58/11",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Deque and circular buffer: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"capacity\":1,\"ops\":[[\"popFront\"]]})?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/58/12",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Deque and circular buffer: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"capacity\":2,\"ops\":[[\"addBack\",5],[\"addBack\",6],[\"popFront\"],[\"addBack\",7],[\"popBack\"]]})?",
+      "explanation": "The executed fixture records 5 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 5"
+      },
+      "id": "DSA-JavaScript/58/13",
+      "options": [
+        "5",
+        "1",
+        "4",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Deque and circular buffer: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ({\"capacity\":1,\"ops\":[[\"addBack\",4],[\"addBack\",9],[\"popBack\"]]})?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/58/14",
+      "options": [
+        "1",
+        "4",
+        "5",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Deque and circular buffer: Immediately after the first recorded step after initialization in example 1 (“addBack”), what is buffer?",
+      "explanation": "The actual frame records buffer = [1,null,null]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [1,null,null]"
+      },
+      "id": "DSA-JavaScript/58/15",
+      "options": [
+        "[1,null]",
+        "[2,null,null]",
+        "[null,null,1]",
+        "[1,null,null]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Deque and circular buffer: Immediately after the first recorded step after initialization in example 2 (“popFront”), what is buffer?",
+      "explanation": "The actual frame records buffer = [null]. Logical position i maps to (head+i)%capacity; size stays within [0,capacity].",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [null]"
+      },
+      "id": "DSA-JavaScript/58/16",
+      "options": [
+        "[0]",
+        "[]",
+        "[null]",
+        "[null,null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Deque and circular buffer: Evaluate both proposed answers.\nA. Which operations distinguish deque from FIFO queue? Proposed: Insert and remove at both ends\nB. How wrap index? Proposed: Modulo capacity\nWhich proposed answers are correct?",
+      "explanation": "A: Insert and remove at both ends. B: Modulo capacity. Normalize negative remainder when moving head left; specify overflow policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Logical position i maps to (head+i)%capacity; size stays within [0,capacity]."
+      },
+      "id": "DSA-JavaScript/58/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Deque and circular buffer: Evaluate both proposed answers.\nA. How wrap index? Proposed: Multiply by capacity\nB. Why track size? Proposed: Distinguish empty and full\nWhich proposed answers are correct?",
+      "explanation": "A: Modulo capacity. B: Distinguish empty and full. Normalize negative remainder when moving head left; specify overflow policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Logical position i maps to (head+i)%capacity; size stays within [0,capacity]."
+      },
+      "id": "DSA-JavaScript/58/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Deque and circular buffer: Evaluate both proposed answers.\nA. Why track size? Proposed: Distinguish empty and full\nB. What happens to insert on full in this example? Proposed: Doubles automatically\nWhich proposed answers are correct?",
+      "explanation": "A: Distinguish empty and full. B: Ignored by stated contract. Normalize negative remainder when moving head left; specify overflow policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Logical position i maps to (head+i)%capacity; size stays within [0,capacity]."
+      },
+      "id": "DSA-JavaScript/58/19",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Deque and circular buffer: Evaluate both proposed answers.\nA. What happens to insert on full in this example? Proposed: Overwrites arbitrary oldest always\nB. Which operations distinguish deque from FIFO queue? Proposed: Only remove oldest\nWhich proposed answers are correct?",
+      "explanation": "A: Ignored by stated contract. B: Insert and remove at both ends. Normalize negative remainder when moving head left; specify overflow policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/58-deque.html",
+        "section": "Concept and worked example",
+        "evidence": "Logical position i maps to (head+i)%capacity; size stays within [0,capacity]."
+      },
+      "id": "DSA-JavaScript/58/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/125",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 125,
+  "title": "Modular arithmetic and fast exponentiation",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/125-modular-exponentiation.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/125-modular-exponentiation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: What happens after each iteration?",
+      "explanation": "Correct: Square base and halve exponent. acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string."
+      },
+      "id": "DSA-JavaScript/125/01",
+      "options": [
+        "Multiply by modulus",
+        "Increment exponent",
+        "Square base and halve exponent",
+        "Sort bits"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: When multiply accumulator?",
+      "explanation": "Correct: Current exponent is odd. Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string."
+      },
+      "id": "DSA-JavaScript/125/02",
+      "options": [
+        "Every exponent is even",
+        "Only last step always",
+        "Never",
+        "Current exponent is odd"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Why use BigInt here?",
+      "explanation": "Correct: Exact modular products without Number precision loss. acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string."
+      },
+      "id": "DSA-JavaScript/125/03",
+      "options": [
+        "To force floating point",
+        "Exact modular products without Number precision loss",
+        "BigInt serializes to JSON automatically",
+        "BigInt is always constant cost"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: How many exponent iterations?",
+      "explanation": "Correct: O(log exponent). Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Use repeated squaring to compute base^exponent mod m without constructing huge powers. When exponent odd multiply accumulator, square base, halve exponent. BigInt keeps products exact. Return decimal string."
+      },
+      "id": "DSA-JavaScript/125/04",
+      "options": [
+        "O(log exponent)",
+        "O(exponent)",
+        "O(1) always",
+        "O(exponent²)"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log exponent) modular multiplications; cost depends on bit lengths. acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log exponent) modular multiplications; cost depends on bit lengths"
+      },
+      "id": "DSA-JavaScript/125/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(log exponent) modular multiplications; cost depends on bit lengths",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) BigInt variables; their bit storage depends on modulus. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) BigInt variables; their bit storage depends on modulus"
+      },
+      "id": "DSA-JavaScript/125/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(1) BigInt variables; their bit storage depends on modulus",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"base\":\"2\",\"exp\":\"10\",\"mod\":\"1000\"} returns \"24\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"base\":\"2\",\"exp\":\"10\",\"mod\":\"1000\"} → \"24\""
+      },
+      "code": "const solve = ({ base, exp, mod }, e = () => {\n}) => {\n  let m = BigInt(mod), b = (BigInt(base) % m + m) % m, k = BigInt(exp), acc = 1n % m;\n  while (k) {\n    if (k % 2n) acc = acc * b % m;\n    b = b * b % m;\n    k /= 2n;\n    e(\"Process exponent bit\", { acc: String(acc), base: String(b), remaining: String(k) });\n  }\n  return String(acc);\n};\nconst input = {\"base\":\"2\",\"exp\":\"10\",\"mod\":\"1000\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/125/07",
+      "options": [
+        "\"2\"",
+        "\"1\"",
+        "\"24\"",
+        "\"0\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"base\":\"7\",\"exp\":\"0\",\"mod\":\"5\"} returns \"1\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"base\":\"7\",\"exp\":\"0\",\"mod\":\"5\"} → \"1\""
+      },
+      "code": "const solve = ({ base, exp, mod }, e = () => {\n}) => {\n  let m = BigInt(mod), b = (BigInt(base) % m + m) % m, k = BigInt(exp), acc = 1n % m;\n  while (k) {\n    if (k % 2n) acc = acc * b % m;\n    b = b * b % m;\n    k /= 2n;\n    e(\"Process exponent bit\", { acc: String(acc), base: String(b), remaining: String(k) });\n  }\n  return String(acc);\n};\nconst input = {\"base\":\"7\",\"exp\":\"0\",\"mod\":\"5\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/125/08",
+      "options": [
+        "\"1\"",
+        "\"0\"",
+        "\"2\"",
+        "\"24\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"base\":\"-2\",\"exp\":\"3\",\"mod\":\"5\"} returns \"2\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"base\":\"-2\",\"exp\":\"3\",\"mod\":\"5\"} → \"2\""
+      },
+      "code": "const solve = ({ base, exp, mod }, e = () => {\n}) => {\n  let m = BigInt(mod), b = (BigInt(base) % m + m) % m, k = BigInt(exp), acc = 1n % m;\n  while (k) {\n    if (k % 2n) acc = acc * b % m;\n    b = b * b % m;\n    k /= 2n;\n    e(\"Process exponent bit\", { acc: String(acc), base: String(b), remaining: String(k) });\n  }\n  return String(acc);\n};\nconst input = {\"base\":\"-2\",\"exp\":\"3\",\"mod\":\"5\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/125/09",
+      "options": [
+        "\"24\"",
+        "\"1\"",
+        "\"2\"",
+        "\"0\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"base\":\"3\",\"exp\":\"3\",\"mod\":\"1\"} returns \"0\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"base\":\"3\",\"exp\":\"3\",\"mod\":\"1\"} → \"0\""
+      },
+      "code": "const solve = ({ base, exp, mod }, e = () => {\n}) => {\n  let m = BigInt(mod), b = (BigInt(base) % m + m) % m, k = BigInt(exp), acc = 1n % m;\n  while (k) {\n    if (k % 2n) acc = acc * b % m;\n    b = b * b % m;\n    k /= 2n;\n    e(\"Process exponent bit\", { acc: String(acc), base: String(b), remaining: String(k) });\n  }\n  return String(acc);\n};\nconst input = {\"base\":\"3\",\"exp\":\"3\",\"mod\":\"1\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/125/10",
+      "options": [
+        "\"24\"",
+        "\"1\"",
+        "\"2\"",
+        "\"0\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 1 with input {\"base\":\"2\",\"exp\":\"10\",\"mod\":\"1000\"}, at animated step 2 (“Process exponent bit”), what is acc?",
+      "explanation": "Step 2 records acc = \"1\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: acc = \"1\""
+      },
+      "id": "DSA-JavaScript/125/11",
+      "options": [
+        "\"1\"",
+        "\"10\"",
+        "\"4\"",
+        "\"24\""
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 1 with input {\"base\":\"2\",\"exp\":\"10\",\"mod\":\"1000\"}, at animated step 2 (“Process exponent bit”), what is remaining?",
+      "explanation": "Step 2 records remaining = \"5\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = \"5\""
+      },
+      "id": "DSA-JavaScript/125/12",
+      "options": [
+        "\"1\"",
+        "\"2\"",
+        "\"0\"",
+        "\"5\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 3 with input {\"base\":\"-2\",\"exp\":\"3\",\"mod\":\"5\"}, at animated step 2 (“Process exponent bit”), what is remaining?",
+      "explanation": "Step 2 records remaining = \"1\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = \"1\""
+      },
+      "id": "DSA-JavaScript/125/13",
+      "options": [
+        "\"10\"",
+        "\"\"",
+        "\"0\"",
+        "\"1\""
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 4 with input {\"base\":\"3\",\"exp\":\"3\",\"mod\":\"1\"}, at animated step 2 (“Process exponent bit”), what is acc?",
+      "explanation": "Step 2 records acc = \"0\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: acc = \"0\""
+      },
+      "id": "DSA-JavaScript/125/14",
+      "options": [
+        "\"00\"",
+        "\"0\"",
+        "\"\"",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 4 with input {\"base\":\"3\",\"exp\":\"3\",\"mod\":\"1\"}, at animated step 2 (“Process exponent bit”), what is remaining?",
+      "explanation": "Step 2 records remaining = \"1\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = \"1\""
+      },
+      "id": "DSA-JavaScript/125/15",
+      "options": [
+        "\"\"",
+        "\"1\"",
+        "\"10\"",
+        "\"0\""
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: For example 3 with input {\"base\":\"-2\",\"exp\":\"3\",\"mod\":\"5\"}, at animated step 2 (“Process exponent bit”), what is acc?",
+      "explanation": "Step 2 records acc = \"3\". acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: acc = \"3\""
+      },
+      "id": "DSA-JavaScript/125/16",
+      "options": [
+        "\"30\"",
+        "\"2\"",
+        "\"3\"",
+        "\"\""
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Evaluate both proposed answers.\nA. What happens after each iteration? Proposed: Square base and halve exponent\nB. When multiply accumulator? Proposed: Current exponent is odd\nWhich proposed answers are correct?",
+      "explanation": "A: Square base and halve exponent. B: Current exponent is odd. Require m>0 and exponent>=0. Normalize negative base and avoid Number bitwise truncation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence."
+      },
+      "id": "DSA-JavaScript/125/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Evaluate both proposed answers.\nA. When multiply accumulator? Proposed: Every exponent is even\nB. Why use BigInt here? Proposed: Exact modular products without Number precision loss\nWhich proposed answers are correct?",
+      "explanation": "A: Current exponent is odd. B: Exact modular products without Number precision loss. Require m>0 and exponent>=0. Normalize negative base and avoid Number bitwise truncation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence."
+      },
+      "id": "DSA-JavaScript/125/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Evaluate both proposed answers.\nA. Why use BigInt here? Proposed: Exact modular products without Number precision loss\nB. How many exponent iterations? Proposed: O(1) always\nWhich proposed answers are correct?",
+      "explanation": "A: Exact modular products without Number precision loss. B: O(log exponent). Require m>0 and exponent>=0. Normalize negative base and avoid Number bitwise truncation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence."
+      },
+      "id": "DSA-JavaScript/125/19",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Modular arithmetic and fast exponentiation: Evaluate both proposed answers.\nA. How many exponent iterations? Proposed: O(exponent²)\nB. What happens after each iteration? Proposed: Multiply by modulus\nWhich proposed answers are correct?",
+      "explanation": "A: O(log exponent). B: Square base and halve exponent. Require m>0 and exponent>=0. Normalize negative base and avoid Number bitwise truncation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/125-modular-exponentiation.html",
+        "section": "Concept and worked example",
+        "evidence": "acc × base^remaining ≡ original power modulo m; each bit iteration preserves equivalence."
+      },
+      "id": "DSA-JavaScript/125/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

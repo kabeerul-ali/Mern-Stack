@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/110",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 110,
+  "title": "Longest increasing subsequence (LIS)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/110-lis.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/110-lis.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Longest increasing subsequence (LIS): What does tails[k] store?",
+      "explanation": "Correct: Minimum achievable tail for subsequence length k+1. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself."
+      },
+      "id": "DSA-JavaScript/110/01",
+      "options": [
+        "Sorted full input",
+        "Original item k always",
+        "Minimum achievable tail for subsequence length k+1",
+        "Longest substring"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Which boundary for strict increasing?",
+      "explanation": "Correct: First tail >= x. Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself."
+      },
+      "id": "DSA-JavaScript/110/02",
+      "options": [
+        "Last tail <= x",
+        "No search",
+        "First tail >= x",
+        "First tail > x always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Does tails always reconstruct actual LIS?",
+      "explanation": "Correct: No, length only without predecessor tracking. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself."
+      },
+      "id": "DSA-JavaScript/110/03",
+      "options": [
+        "Yes always",
+        "It is every subsequence",
+        "Only when negative",
+        "No, length only without predecessor tracking"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): What is subsequence?",
+      "explanation": "Correct: Preserves relative order, not necessarily contiguous. Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Maintain tails[len-1] as smallest possible final value of a strictly increasing subsequence of length len. Binary search first tail >= current and replace/extend. Tails gives length, not necessarily a valid subsequence itself."
+      },
+      "id": "DSA-JavaScript/110/04",
+      "options": [
+        "Always consecutive",
+        "Any permutation",
+        "Always sorted input copy",
+        "Preserves relative order, not necessarily contiguous"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log n) — lower bound per value. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log n) — lower bound per value"
+      },
+      "id": "DSA-JavaScript/110/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(n log n) — lower bound per value"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) tails. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) tails"
+      },
+      "id": "DSA-JavaScript/110/06",
+      "options": [
+        "O(n) tails",
+        "O(n²) — full square table",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [10,9,2,5,3,7,101,18] returns 4. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [10,9,2,5,3,7,101,18] → 4"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const t = [];\n  for (const x of a) {\n    let l = 0, r = t.length;\n    while (l < r) {\n      const m = l + r >> 1;\n      if (t[m] < x) l = m + 1;\n      else r = m;\n    }\n    t[l] = x;\n    e(\"Replace smallest achievable tail\", { array: a, tails: t, value: x, index: l }, [l]);\n  }\n  return t.length;\n};\nconst input = [10,9,2,5,3,7,101,18];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/110/07",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const t = [];\n  for (const x of a) {\n    let l = 0, r = t.length;\n    while (l < r) {\n      const m = l + r >> 1;\n      if (t[m] < x) l = m + 1;\n      else r = m;\n    }\n    t[l] = x;\n    e(\"Replace smallest achievable tail\", { array: a, tails: t, value: x, index: l }, [l]);\n  }\n  return t.length;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/110/08",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,2,2] returns 1. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,2,2] → 1"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const t = [];\n  for (const x of a) {\n    let l = 0, r = t.length;\n    while (l < r) {\n      const m = l + r >> 1;\n      if (t[m] < x) l = m + 1;\n      else r = m;\n    }\n    t[l] = x;\n    e(\"Replace smallest achievable tail\", { array: a, tails: t, value: x, index: l }, [l]);\n  }\n  return t.length;\n};\nconst input = [2,2,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/110/09",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,2,3] returns 3. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3] → 3"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const t = [];\n  for (const x of a) {\n    let l = 0, r = t.length;\n    while (l < r) {\n      const m = l + r >> 1;\n      if (t[m] < x) l = m + 1;\n      else r = m;\n    }\n    t[l] = x;\n    e(\"Replace smallest achievable tail\", { array: a, tails: t, value: x, index: l }, [l]);\n  }\n  return t.length;\n};\nconst input = [1,2,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/110/10",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 1 with input [10,9,2,5,3,7,101,18], at animated step 2 (“Replace smallest achievable tail”), what is array?",
+      "explanation": "Step 2 records array = [10,9,2,5,3,7,101,18]. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [10,9,2,5,3,7,101,18]"
+      },
+      "id": "DSA-JavaScript/110/11",
+      "options": [
+        "[10,9,2,5,3,7,101,18]",
+        "[11,9,2,5,3,7,101,18]",
+        "[10,9,2,5,3,7,101]",
+        "[18,101,7,3,5,2,9,10]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 1 with input [10,9,2,5,3,7,101,18], at animated step 2 (“Replace smallest achievable tail”), what is tails?",
+      "explanation": "Step 2 records tails = [10]. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tails = [10]"
+      },
+      "id": "DSA-JavaScript/110/12",
+      "options": [
+        "[2,5]",
+        "[9]",
+        "[10]",
+        "[2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 3 with input [2,2,2], at animated step 2 (“Replace smallest achievable tail”), what is value?",
+      "explanation": "Step 2 records value = 2. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 2"
+      },
+      "id": "DSA-JavaScript/110/13",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 4 with input [1,2,3], at animated step 2 (“Replace smallest achievable tail”), what is index?",
+      "explanation": "Step 2 records index = 0. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/110/14",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 4 with input [1,2,3], at animated step 3 (“Replace smallest achievable tail”), what is index?",
+      "explanation": "Step 3 records index = 1. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 1"
+      },
+      "id": "DSA-JavaScript/110/15",
+      "options": [
+        "The function throws an error",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): For example 1 with input [10,9,2,5,3,7,101,18], at animated step 2 (“Replace smallest achievable tail”), what is value?",
+      "explanation": "Step 2 records value = 10. Tails is increasing, and tails[k] is minimum achievable tail for length k+1.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: value = 10"
+      },
+      "id": "DSA-JavaScript/110/16",
+      "options": [
+        "5",
+        "9",
+        "2",
+        "10"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Evaluate both proposed answers.\nA. What does tails[k] store? Proposed: Minimum achievable tail for subsequence length k+1\nB. Which boundary for strict increasing? Proposed: First tail >= x\nWhich proposed answers are correct?",
+      "explanation": "A: Minimum achievable tail for subsequence length k+1. B: First tail >= x. Use lower bound for strict increase; upper bound for nondecreasing variant. Recover actual sequence with predecessor tracking.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Tails is increasing, and tails[k] is minimum achievable tail for length k+1."
+      },
+      "id": "DSA-JavaScript/110/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Evaluate both proposed answers.\nA. Which boundary for strict increasing? Proposed: First tail > x always\nB. Does tails always reconstruct actual LIS? Proposed: No, length only without predecessor tracking\nWhich proposed answers are correct?",
+      "explanation": "A: First tail >= x. B: No, length only without predecessor tracking. Use lower bound for strict increase; upper bound for nondecreasing variant. Recover actual sequence with predecessor tracking.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Tails is increasing, and tails[k] is minimum achievable tail for length k+1."
+      },
+      "id": "DSA-JavaScript/110/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Evaluate both proposed answers.\nA. Does tails always reconstruct actual LIS? Proposed: No, length only without predecessor tracking\nB. What is subsequence? Proposed: Always sorted input copy\nWhich proposed answers are correct?",
+      "explanation": "A: No, length only without predecessor tracking. B: Preserves relative order, not necessarily contiguous. Use lower bound for strict increase; upper bound for nondecreasing variant. Recover actual sequence with predecessor tracking.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Tails is increasing, and tails[k] is minimum achievable tail for length k+1."
+      },
+      "id": "DSA-JavaScript/110/19",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Longest increasing subsequence (LIS): Evaluate both proposed answers.\nA. What is subsequence? Proposed: Always consecutive\nB. What does tails[k] store? Proposed: Longest substring\nWhich proposed answers are correct?",
+      "explanation": "A: Preserves relative order, not necessarily contiguous. B: Minimum achievable tail for subsequence length k+1. Use lower bound for strict increase; upper bound for nondecreasing variant. Recover actual sequence with predecessor tracking.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/110-lis.html",
+        "section": "Concept and worked example",
+        "evidence": "Tails is increasing, and tails[k] is minimum achievable tail for length k+1."
+      },
+      "id": "DSA-JavaScript/110/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

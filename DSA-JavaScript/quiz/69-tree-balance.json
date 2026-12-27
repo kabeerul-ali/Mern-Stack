@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/69",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 69,
+  "title": "Tree height and balance check",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/69-tree-balance.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/69-tree-balance.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Tree height and balance check: Where must balance hold?",
+      "explanation": "Correct: Every node. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel."
+      },
+      "id": "DSA-JavaScript/69/01",
+      "options": [
+        "Every node",
+        "Only first level",
+        "Only root",
+        "Only leaves"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree height and balance check: What is allowed height difference?",
+      "explanation": "Correct: At most one. A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel."
+      },
+      "id": "DSA-JavaScript/69/02",
+      "options": [
+        "At most one",
+        "At least two",
+        "Arbitrary",
+        "Exactly zero always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree height and balance check: Why bottom-up?",
+      "explanation": "Correct: Reuse child height results. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel."
+      },
+      "id": "DSA-JavaScript/69/03",
+      "options": [
+        "Avoid checking children",
+        "Visit root only",
+        "Sort values",
+        "Reuse child height results"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree height and balance check: What is empty tree balance?",
+      "explanation": "Correct: Balanced. A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A height-balanced binary tree has left/right subtree heights differing by at most one at every node. Compute heights bottom-up; propagate a failure sentinel."
+      },
+      "id": "DSA-JavaScript/69/04",
+      "options": [
+        "Unbalanced always",
+        "Throws",
+        "Balanced",
+        "Undefined"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree height and balance check: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — each node once. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — each node once"
+      },
+      "id": "DSA-JavaScript/69/05",
+      "options": [
+        "O(n) — each node once",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree height and balance check: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) — recursion stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) — recursion stack"
+      },
+      "id": "DSA-JavaScript/69/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(h) — recursion stack",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree height and balance check: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,4] returns true. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    e(\"Compare child heights\", { tree: a, index: i, leftHeight: l, rightHeight: r }, [i]);\n    if (l === null || r === null || Math.abs(l - r) > 1) return null;\n    return 1 + Math.max(l, r);\n  }\n  return h(0) !== null;\n};\nconst input = [1,2,3,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/69/07",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree height and balance check: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [1,2,null,3] returns false. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,null,3] → false"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    e(\"Compare child heights\", { tree: a, index: i, leftHeight: l, rightHeight: r }, [i]);\n    if (l === null || r === null || Math.abs(l - r) > 1) return null;\n    return 1 + Math.max(l, r);\n  }\n  return h(0) !== null;\n};\nconst input = [1,2,null,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/69/08",
+      "options": [
+        "true",
+        "null",
+        "false",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree height and balance check: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns true. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    e(\"Compare child heights\", { tree: a, index: i, leftHeight: l, rightHeight: r }, [i]);\n    if (l === null || r === null || Math.abs(l - r) > 1) return null;\n    return 1 + Math.max(l, r);\n  }\n  return h(0) !== null;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/69/09",
+      "options": [
+        "null",
+        "true",
+        "false",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree height and balance check: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [4] returns true. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  function h(i) {\n    if (i >= a.length || a[i] === null) return -1;\n    const l = h(2 * i + 1), r = h(2 * i + 2);\n    e(\"Compare child heights\", { tree: a, index: i, leftHeight: l, rightHeight: r }, [i]);\n    if (l === null || r === null || Math.abs(l - r) > 1) return null;\n    return 1 + Math.max(l, r);\n  }\n  return h(0) !== null;\n};\nconst input = [4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/69/10",
+      "options": [
+        "true",
+        "null",
+        "false",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree height and balance check: For example 1 with input [1,2,3,4], at animated step 2 (“Compare child heights”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3,4]. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3,4]"
+      },
+      "id": "DSA-JavaScript/69/11",
+      "options": [
+        "[1,2,3]",
+        "[2,2,3,4]",
+        "[4,3,2,1]",
+        "[1,2,3,4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree height and balance check: For example 1 with input [1,2,3,4], at animated step 2 (“Compare child heights”), what is index?",
+      "explanation": "Step 2 records index = 3. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/69/12",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree height and balance check: For example 2 with input [1,2,null,3], at animated step 2 (“Compare child heights”), what is index?",
+      "explanation": "Step 2 records index = 3. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 3"
+      },
+      "id": "DSA-JavaScript/69/13",
+      "options": [
+        "0",
+        "3",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree height and balance check: For example 4 with input [4], at animated step 2 (“Compare child heights”), what is tree?",
+      "explanation": "Step 2 records tree = [4]. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [4]"
+      },
+      "id": "DSA-JavaScript/69/14",
+      "options": [
+        "[5]",
+        "[4,null]",
+        "[4]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree height and balance check: For example 4 with input [4], at animated step 2 (“Compare child heights”), what is index?",
+      "explanation": "Step 2 records index = 0. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/69/15",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Tree height and balance check: For example 2 with input [1,2,null,3], at animated step 2 (“Compare child heights”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,null,3]. A successful return gives subtree height; null means some visited node violated balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,null,3]"
+      },
+      "id": "DSA-JavaScript/69/16",
+      "options": [
+        "[1,2,null]",
+        "[3,null,2,1]",
+        "[1,2,null,3]",
+        "[2,2,null,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Tree height and balance check: Evaluate both proposed answers.\nA. Where must balance hold? Proposed: Every node\nB. What is allowed height difference? Proposed: At most one\nWhich proposed answers are correct?",
+      "explanation": "A: Every node. B: At most one. Checking only root balance misses violations deeper in the tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A successful return gives subtree height; null means some visited node violated balance."
+      },
+      "id": "DSA-JavaScript/69/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree height and balance check: Evaluate both proposed answers.\nA. What is allowed height difference? Proposed: At least two\nB. Why bottom-up? Proposed: Reuse child height results\nWhich proposed answers are correct?",
+      "explanation": "A: At most one. B: Reuse child height results. Checking only root balance misses violations deeper in the tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A successful return gives subtree height; null means some visited node violated balance."
+      },
+      "id": "DSA-JavaScript/69/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Tree height and balance check: Evaluate both proposed answers.\nA. Why bottom-up? Proposed: Reuse child height results\nB. What is empty tree balance? Proposed: Throws\nWhich proposed answers are correct?",
+      "explanation": "A: Reuse child height results. B: Balanced. Checking only root balance misses violations deeper in the tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A successful return gives subtree height; null means some visited node violated balance."
+      },
+      "id": "DSA-JavaScript/69/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Tree height and balance check: Evaluate both proposed answers.\nA. What is empty tree balance? Proposed: Unbalanced always\nB. Where must balance hold? Proposed: Only leaves\nWhich proposed answers are correct?",
+      "explanation": "A: Balanced. B: Every node. Checking only root balance misses violations deeper in the tree.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/69-tree-balance.html",
+        "section": "Concept and worked example",
+        "evidence": "A successful return gives subtree height; null means some visited node violated balance."
+      },
+      "id": "DSA-JavaScript/69/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

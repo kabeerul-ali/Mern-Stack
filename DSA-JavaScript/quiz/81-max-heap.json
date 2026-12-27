@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/81",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 81,
+  "title": "Max heap: priority ordering",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/81-max-heap.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/81-max-heap.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Max heap: priority ordering: Which key appears at root?",
+      "explanation": "Correct: Maximum. Every parent priority is >= child priorities after repair.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers."
+      },
+      "id": "DSA-JavaScript/81/01",
+      "options": [
+        "Minimum always",
+        "Last inserted",
+        "Maximum",
+        "Median"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Max heap: priority ordering: Which direction repairs a larger inserted key?",
+      "explanation": "Correct: Up toward root. A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers."
+      },
+      "id": "DSA-JavaScript/81/02",
+      "options": [
+        "Up toward root",
+        "Down only",
+        "No repair",
+        "Reverse all values"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Max heap: priority ordering: How obtain descending values?",
+      "explanation": "Correct: Repeated extract-max. Every parent priority is >= child priorities after repair.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers."
+      },
+      "id": "DSA-JavaScript/81/03",
+      "options": [
+        "Use FIFO queue",
+        "Repeated extract-max",
+        "Read raw heap array directly",
+        "Extract min once"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Max heap: priority ordering: How guarantee FIFO equal priority?",
+      "explanation": "Correct: Use insertion order as tie-breaker. A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "A max heap stores largest priority at root. This example inserts numeric priorities and repeatedly extracts maximum. A custom comparator can rank objects instead of numbers."
+      },
+      "id": "DSA-JavaScript/81/04",
+      "options": [
+        "Sort by random number",
+        "Drop equal priorities",
+        "Assume heap stability",
+        "Use insertion order as tie-breaker"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Max heap: priority ordering: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) per heap operation. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) per heap operation"
+      },
+      "id": "DSA-JavaScript/81/05",
+      "options": [
+        "O(log n) per heap operation",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Max heap: priority ordering: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) heap plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) heap plus output"
+      },
+      "id": "DSA-JavaScript/81/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(n) heap plus output",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Max heap: priority ordering: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [3,8,1,5] returns [8,5,3,1]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,8,1,5] → [8,5,3,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      let p = i - 1 >> 1;\n      if (h[p] >= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Bubble high priority\", { tree: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const x = h.pop();\n    if (h.length) {\n      h[0] = x;\n      let i = 0;\n      while (true) {\n        let b = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] > h[b]) b = l;\n        if (r < h.length && h[r] > h[b]) b = r;\n        if (b === i) break;\n        [h[i], h[b]] = [h[b], h[i]];\n        i = b;\n      }\n    }\n    e(\"Extract highest priority\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [3,8,1,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/81/07",
+      "options": [
+        "[]",
+        "[8,5,3,1]",
+        "[0,0,-1]",
+        "[2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Max heap: priority ordering: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Every parent priority is >= child priorities after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      let p = i - 1 >> 1;\n      if (h[p] >= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Bubble high priority\", { tree: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const x = h.pop();\n    if (h.length) {\n      h[0] = x;\n      let i = 0;\n      while (true) {\n        let b = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] > h[b]) b = l;\n        if (r < h.length && h[r] > h[b]) b = r;\n        if (b === i) break;\n        [h[i], h[b]] = [h[b], h[i]];\n        i = b;\n      }\n    }\n    e(\"Extract highest priority\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/81/08",
+      "options": [
+        "[2]",
+        "[0,0,-1]",
+        "[8,5,3,1]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Max heap: priority ordering: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2] returns [2]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2] → [2]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      let p = i - 1 >> 1;\n      if (h[p] >= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Bubble high priority\", { tree: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const x = h.pop();\n    if (h.length) {\n      h[0] = x;\n      let i = 0;\n      while (true) {\n        let b = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] > h[b]) b = l;\n        if (r < h.length && h[r] > h[b]) b = r;\n        if (b === i) break;\n        [h[i], h[b]] = [h[b], h[i]];\n        i = b;\n      }\n    }\n    e(\"Extract highest priority\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/81/09",
+      "options": [
+        "[2]",
+        "[8,5,3,1]",
+        "[]",
+        "[0,0,-1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Max heap: priority ordering: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0,0,-1] returns [0,0,-1]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0,0,-1] → [0,0,-1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const h = [], out = [];\n  for (const v of a) {\n    h.push(v);\n    let i = h.length - 1;\n    while (i) {\n      let p = i - 1 >> 1;\n      if (h[p] >= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n    e(\"Bubble high priority\", { tree: h });\n  }\n  while (h.length) {\n    out.push(h[0]);\n    const x = h.pop();\n    if (h.length) {\n      h[0] = x;\n      let i = 0;\n      while (true) {\n        let b = i, l = 2 * i + 1, r = l + 1;\n        if (l < h.length && h[l] > h[b]) b = l;\n        if (r < h.length && h[r] > h[b]) b = r;\n        if (b === i) break;\n        [h[i], h[b]] = [h[b], h[i]];\n        i = b;\n      }\n    }\n    e(\"Extract highest priority\", { tree: h, output: out });\n  }\n  return out;\n};\nconst input = [0,0,-1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/81/10",
+      "options": [
+        "[8,5,3,1]",
+        "[0,0,-1]",
+        "[]",
+        "[2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 1 with input [3,8,1,5], at animated step 2 (“Bubble high priority”), what is tree?",
+      "explanation": "Step 2 records tree = [3]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [3]"
+      },
+      "id": "DSA-JavaScript/81/11",
+      "options": [
+        "[8,5,1,3]",
+        "[8,3]",
+        "[8,3,1]",
+        "[3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 1 with input [3,8,1,5], at animated step 6 (“Extract highest priority”), what is output?",
+      "explanation": "Step 6 records output = [8]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [8]"
+      },
+      "id": "DSA-JavaScript/81/12",
+      "options": [
+        "[8,5]",
+        "[8,5,3,1]",
+        "[8]",
+        "[8,5,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 3 with input [2], at animated step 3 (“Extract highest priority”), what is output?",
+      "explanation": "Step 3 records output = [2]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [2]"
+      },
+      "id": "DSA-JavaScript/81/13",
+      "options": [
+        "[]",
+        "[3]",
+        "[2,null]",
+        "[2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 4 with input [0,0,-1], at animated step 2 (“Bubble high priority”), what is tree?",
+      "explanation": "Step 2 records tree = [0]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [0]"
+      },
+      "id": "DSA-JavaScript/81/14",
+      "options": [
+        "[0,0]",
+        "[0,-1]",
+        "[0]",
+        "[0,0,-1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 4 with input [0,0,-1], at animated step 3 (“Bubble high priority”), what is tree?",
+      "explanation": "Step 3 records tree = [0,0]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [0,0]"
+      },
+      "id": "DSA-JavaScript/81/15",
+      "options": [
+        "[0,-1]",
+        "[0,0]",
+        "[0,0,-1]",
+        "[0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Max heap: priority ordering: For example 1 with input [3,8,1,5], at animated step 7 (“Extract highest priority”), what is output?",
+      "explanation": "Step 7 records output = [8,5]. Every parent priority is >= child priorities after repair.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [8,5]"
+      },
+      "id": "DSA-JavaScript/81/16",
+      "options": [
+        "[8]",
+        "[8,5]",
+        "[8,5,3]",
+        "[8,5,3,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Max heap: priority ordering: Evaluate both proposed answers.\nA. Which key appears at root? Proposed: Maximum\nB. Which direction repairs a larger inserted key? Proposed: Up toward root\nWhich proposed answers are correct?",
+      "explanation": "A: Maximum. B: Up toward root. Equal priorities have no guaranteed FIFO order without a separate sequence-number tie-breaker.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Every parent priority is >= child priorities after repair."
+      },
+      "id": "DSA-JavaScript/81/17",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Max heap: priority ordering: Evaluate both proposed answers.\nA. Which direction repairs a larger inserted key? Proposed: Down only\nB. How obtain descending values? Proposed: Repeated extract-max\nWhich proposed answers are correct?",
+      "explanation": "A: Up toward root. B: Repeated extract-max. Equal priorities have no guaranteed FIFO order without a separate sequence-number tie-breaker.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Every parent priority is >= child priorities after repair."
+      },
+      "id": "DSA-JavaScript/81/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Max heap: priority ordering: Evaluate both proposed answers.\nA. How obtain descending values? Proposed: Repeated extract-max\nB. How guarantee FIFO equal priority? Proposed: Drop equal priorities\nWhich proposed answers are correct?",
+      "explanation": "A: Repeated extract-max. B: Use insertion order as tie-breaker. Equal priorities have no guaranteed FIFO order without a separate sequence-number tie-breaker.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Every parent priority is >= child priorities after repair."
+      },
+      "id": "DSA-JavaScript/81/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Max heap: priority ordering: Evaluate both proposed answers.\nA. How guarantee FIFO equal priority? Proposed: Assume heap stability\nB. Which key appears at root? Proposed: Median\nWhich proposed answers are correct?",
+      "explanation": "A: Use insertion order as tie-breaker. B: Maximum. Equal priorities have no guaranteed FIFO order without a separate sequence-number tie-breaker.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/81-max-heap.html",
+        "section": "Concept and worked example",
+        "evidence": "Every parent priority is >= child priorities after repair."
+      },
+      "id": "DSA-JavaScript/81/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

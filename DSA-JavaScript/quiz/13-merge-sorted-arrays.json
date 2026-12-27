@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/13",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 13,
+  "title": "Merge two sorted arrays",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/13-merge-sorted-arrays.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/13-merge-sorted-arrays.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Merge two sorted arrays: What precondition enables linear merge?",
+      "explanation": "Correct: Both arrays sorted. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation."
+      },
+      "id": "DSA-JavaScript/13/01",
+      "options": [
+        "Equal length",
+        "All values unique",
+        "Only one sorted",
+        "Both arrays sorted"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge two sorted arrays: What to do when one input exhausted?",
+      "explanation": "Correct: Append other remaining items. Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation."
+      },
+      "id": "DSA-JavaScript/13/02",
+      "options": [
+        "Append other remaining items",
+        "Sort output again",
+        "Restart both pointers",
+        "Stop and discard them"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge two sorted arrays: Why take left on equal?",
+      "explanation": "Correct: Preserve stable order across left/right runs. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation."
+      },
+      "id": "DSA-JavaScript/13/03",
+      "options": [
+        "Preserve stable order across left/right runs",
+        "Drop right duplicate",
+        "Change comparator",
+        "Skip entire left run"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge two sorted arrays: What is total output length?",
+      "explanation": "Correct: n+m. Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Compare current values of both sorted arrays and append smaller; left wins ties. Append remaining tails after one input exhausts. This is the merge-sort combine operation."
+      },
+      "id": "DSA-JavaScript/13/04",
+      "options": [
+        "n*m",
+        "n-m",
+        "min(n,m)",
+        "n+m"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge two sorted arrays: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+m). Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m)"
+      },
+      "id": "DSA-JavaScript/13/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n+m)",
+        "O(1) — independent of input length",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge two sorted arrays: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+m) returned output, O(1) pointer workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m) returned output, O(1) pointer workspace"
+      },
+      "id": "DSA-JavaScript/13/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n+m) returned output, O(1) pointer workspace",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge two sorted arrays: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,4,7],\"b\":[2,3,8]} returns [1,2,3,4,7,8]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,4,7],\"b\":[2,3,8]} → [1,2,3,4,7,8]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  let i = 0, j = 0;\n  const out = [];\n  while (i < a.length || j < b.length) {\n    if (j === b.length || i < a.length && a[i] <= b[j]) out.push(a[i++]);\n    else out.push(b[j++]);\n    e(\"Append smallest remaining\", { left: a, right: b, i, j, output: out });\n  }\n  return out;\n};\nconst input = {\"a\":[1,4,7],\"b\":[2,3,8]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/13/07",
+      "options": [
+        "[]",
+        "[2]",
+        "[1,1,1]",
+        "[1,2,3,4,7,8]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge two sorted arrays: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"b\":[2]} returns [2]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"b\":[2]} → [2]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  let i = 0, j = 0;\n  const out = [];\n  while (i < a.length || j < b.length) {\n    if (j === b.length || i < a.length && a[i] <= b[j]) out.push(a[i++]);\n    else out.push(b[j++]);\n    e(\"Append smallest remaining\", { left: a, right: b, i, j, output: out });\n  }\n  return out;\n};\nconst input = {\"a\":[],\"b\":[2]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/13/08",
+      "options": [
+        "[]",
+        "[2]",
+        "[1,2,3,4,7,8]",
+        "[1,1,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge two sorted arrays: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[1,1],\"b\":[1]} returns [1,1,1]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[1,1],\"b\":[1]} → [1,1,1]"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  let i = 0, j = 0;\n  const out = [];\n  while (i < a.length || j < b.length) {\n    if (j === b.length || i < a.length && a[i] <= b[j]) out.push(a[i++]);\n    else out.push(b[j++]);\n    e(\"Append smallest remaining\", { left: a, right: b, i, j, output: out });\n  }\n  return out;\n};\nconst input = {\"a\":[1,1],\"b\":[1]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/13/09",
+      "options": [
+        "[1,1,1]",
+        "[2]",
+        "[1,2,3,4,7,8]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge two sorted arrays: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"b\":[]} returns []. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"b\":[]} → []"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  let i = 0, j = 0;\n  const out = [];\n  while (i < a.length || j < b.length) {\n    if (j === b.length || i < a.length && a[i] <= b[j]) out.push(a[i++]);\n    else out.push(b[j++]);\n    e(\"Append smallest remaining\", { left: a, right: b, i, j, output: out });\n  }\n  return out;\n};\nconst input = {\"a\":[],\"b\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/13/10",
+      "options": [
+        "[2]",
+        "[]",
+        "[1,2,3,4,7,8]",
+        "[1,1,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 1 with input {\"a\":[1,4,7],\"b\":[2,3,8]}, at animated step 2 (“Append smallest remaining”), what is left?",
+      "explanation": "Step 2 records left = [1,4,7]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = [1,4,7]"
+      },
+      "id": "DSA-JavaScript/13/11",
+      "options": [
+        "[1,4]",
+        "[1,4,7]",
+        "[2,4,7]",
+        "[7,4,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 1 with input {\"a\":[1,4,7],\"b\":[2,3,8]}, at animated step 2 (“Append smallest remaining”), what is right?",
+      "explanation": "Step 2 records right = [2,3,8]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = [2,3,8]"
+      },
+      "id": "DSA-JavaScript/13/12",
+      "options": [
+        "[3,3,8]",
+        "[8,3,2]",
+        "[2,3]",
+        "[2,3,8]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 2 with input {\"a\":[],\"b\":[2]}, at animated step 2 (“Append smallest remaining”), what is output?",
+      "explanation": "Step 2 records output = [2]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [2]"
+      },
+      "id": "DSA-JavaScript/13/13",
+      "options": [
+        "[3]",
+        "[]",
+        "[2]",
+        "[2,null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 3 with input {\"a\":[1,1],\"b\":[1]}, at animated step 2 (“Append smallest remaining”), what is output?",
+      "explanation": "Step 2 records output = [1]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [1]"
+      },
+      "id": "DSA-JavaScript/13/14",
+      "options": [
+        "[1]",
+        "[1,1]",
+        "[]",
+        "[1,1,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 3 with input {\"a\":[1,1],\"b\":[1]}, at animated step 2 (“Append smallest remaining”), what is right?",
+      "explanation": "Step 2 records right = [1]. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = [1]"
+      },
+      "id": "DSA-JavaScript/13/15",
+      "options": [
+        "[]",
+        "[1,null]",
+        "[2]",
+        "[1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Merge two sorted arrays: For example 2 with input {\"a\":[],\"b\":[2]}, at animated step 2 (“Append smallest remaining”), what is left?",
+      "explanation": "Step 2 records left = []. Output is sorted and contains exactly the consumed prefix values of both inputs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = []"
+      },
+      "id": "DSA-JavaScript/13/16",
+      "options": [
+        "[null]",
+        "[]",
+        "[0]",
+        "The function throws an error"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Merge two sorted arrays: Evaluate both proposed answers.\nA. What precondition enables linear merge? Proposed: Both arrays sorted\nB. What to do when one input exhausted? Proposed: Append other remaining items\nWhich proposed answers are correct?",
+      "explanation": "A: Both arrays sorted. B: Append other remaining items. Input must already be sorted under same comparator; do not drop equal values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Output is sorted and contains exactly the consumed prefix values of both inputs."
+      },
+      "id": "DSA-JavaScript/13/17",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge two sorted arrays: Evaluate both proposed answers.\nA. What to do when one input exhausted? Proposed: Stop and discard them\nB. Why take left on equal? Proposed: Preserve stable order across left/right runs\nWhich proposed answers are correct?",
+      "explanation": "A: Append other remaining items. B: Preserve stable order across left/right runs. Input must already be sorted under same comparator; do not drop equal values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Output is sorted and contains exactly the consumed prefix values of both inputs."
+      },
+      "id": "DSA-JavaScript/13/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Merge two sorted arrays: Evaluate both proposed answers.\nA. Why take left on equal? Proposed: Preserve stable order across left/right runs\nB. What is total output length? Proposed: min(n,m)\nWhich proposed answers are correct?",
+      "explanation": "A: Preserve stable order across left/right runs. B: n+m. Input must already be sorted under same comparator; do not drop equal values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Output is sorted and contains exactly the consumed prefix values of both inputs."
+      },
+      "id": "DSA-JavaScript/13/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Merge two sorted arrays: Evaluate both proposed answers.\nA. What is total output length? Proposed: n*m\nB. What precondition enables linear merge? Proposed: All values unique\nWhich proposed answers are correct?",
+      "explanation": "A: n+m. B: Both arrays sorted. Input must already be sorted under same comparator; do not drop equal values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/13-merge-sorted-arrays.html",
+        "section": "Concept and worked example",
+        "evidence": "Output is sorted and contains exactly the consumed prefix values of both inputs."
+      },
+      "id": "DSA-JavaScript/13/20",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

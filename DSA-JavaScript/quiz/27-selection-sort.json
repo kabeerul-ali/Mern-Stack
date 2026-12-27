@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/27",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 27,
+  "title": "Selection sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/27-selection-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/27-selection-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Selection sort: What is selected per pass?",
+      "explanation": "Correct: Minimum of unsorted suffix. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix."
+      },
+      "id": "DSA-JavaScript/27/01",
+      "options": [
+        "Random element",
+        "Adjacent maximum only",
+        "Minimum of unsorted suffix",
+        "Middle element"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Selection sort: How many swaps at most for n items?",
+      "explanation": "Correct: n-1. Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix."
+      },
+      "id": "DSA-JavaScript/27/02",
+      "options": [
+        "n²",
+        "Always zero",
+        "n-1",
+        "2n²"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Selection sort: Why is classic selection sort unstable?",
+      "explanation": "Correct: A nonadjacent swap can reorder equal keys. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix."
+      },
+      "id": "DSA-JavaScript/27/03",
+      "options": [
+        "It has no comparisons",
+        "A nonadjacent swap can reorder equal keys",
+        "It swaps all equal keys only",
+        "It uses recursion"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Selection sort: Does sorted input eliminate comparisons?",
+      "explanation": "Correct: No. Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Find the minimum in the unsorted suffix and exchange it with the first unsorted position. It uses few swaps but always scans the suffix."
+      },
+      "id": "DSA-JavaScript/27/04",
+      "options": [
+        "No",
+        "Only for zero",
+        "Only when odd length",
+        "Yes, always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Selection sort: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n²) comparisons in best and worst cases. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n²) comparisons in best and worst cases"
+      },
+      "id": "DSA-JavaScript/27/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(n²) comparisons in best and worst cases"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Selection sort: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) returned copy, O(1) working space. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) returned copy, O(1) working space"
+      },
+      "id": "DSA-JavaScript/27/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table",
+        "O(n) returned copy, O(1) working space"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Selection sort: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [9,2,7,1] returns [1,2,7,9]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [9,2,7,1] → [1,2,7,9]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 0; i < b.length - 1; i++) {\n    let m = i;\n    for (let j = i + 1; j < b.length; j++) {\n      if (b[j] < b[m]) m = j;\n      e(\"Find minimum\", { array: b, minimum: m, boundary: i }, [m, j]);\n    }\n    [b[i], b[m]] = [b[m], b[i]];\n    e(\"Place minimum\", { array: b }, [i, m]);\n  }\n  return b;\n};\nconst input = [9,2,7,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/27/07",
+      "options": [
+        "[1,2]",
+        "[0,1,1]",
+        "[1,2,7,9]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Selection sort: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 0; i < b.length - 1; i++) {\n    let m = i;\n    for (let j = i + 1; j < b.length; j++) {\n      if (b[j] < b[m]) m = j;\n      e(\"Find minimum\", { array: b, minimum: m, boundary: i }, [m, j]);\n    }\n    [b[i], b[m]] = [b[m], b[i]];\n    e(\"Place minimum\", { array: b }, [i, m]);\n  }\n  return b;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/27/08",
+      "options": [
+        "[1,2,7,9]",
+        "[1,2]",
+        "[0,1,1]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Selection sort: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [2,1] returns [1,2]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,1] → [1,2]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 0; i < b.length - 1; i++) {\n    let m = i;\n    for (let j = i + 1; j < b.length; j++) {\n      if (b[j] < b[m]) m = j;\n      e(\"Find minimum\", { array: b, minimum: m, boundary: i }, [m, j]);\n    }\n    [b[i], b[m]] = [b[m], b[i]];\n    e(\"Place minimum\", { array: b }, [i, m]);\n  }\n  return b;\n};\nconst input = [2,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/27/09",
+      "options": [
+        "[0,1,1]",
+        "[1,2,7,9]",
+        "[]",
+        "[1,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Selection sort: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,1,0] returns [0,1,1]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,1,0] → [0,1,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const b = [...a];\n  for (let i = 0; i < b.length - 1; i++) {\n    let m = i;\n    for (let j = i + 1; j < b.length; j++) {\n      if (b[j] < b[m]) m = j;\n      e(\"Find minimum\", { array: b, minimum: m, boundary: i }, [m, j]);\n    }\n    [b[i], b[m]] = [b[m], b[i]];\n    e(\"Place minimum\", { array: b }, [i, m]);\n  }\n  return b;\n};\nconst input = [1,1,0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/27/10",
+      "options": [
+        "[1,2,7,9]",
+        "[]",
+        "[0,1,1]",
+        "[1,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Selection sort: For example 1 with input [9,2,7,1], at animated step 2 (“Find minimum”), what is array?",
+      "explanation": "Step 2 records array = [9,2,7,1]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [9,2,7,1]"
+      },
+      "id": "DSA-JavaScript/27/11",
+      "options": [
+        "[1,2,7,9]",
+        "[1,7,2,9]",
+        "[9,2,7]",
+        "[9,2,7,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Selection sort: For example 1 with input [9,2,7,1], at animated step 5 (“Place minimum”), what is array?",
+      "explanation": "Step 5 records array = [1,2,7,9]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2,7,9]"
+      },
+      "id": "DSA-JavaScript/27/12",
+      "options": [
+        "[1,2,7,9]",
+        "[9,7,2,1]",
+        "[1,2,7]",
+        "[9,2,7,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Selection sort: For example 3 with input [2,1], at animated step 2 (“Find minimum”), what is array?",
+      "explanation": "Step 2 records array = [2,1]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,1]"
+      },
+      "id": "DSA-JavaScript/27/13",
+      "options": [
+        "[2,1]",
+        "[1,2]",
+        "[3,1]",
+        "[2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Selection sort: For example 4 with input [1,1,0], at animated step 2 (“Find minimum”), what is array?",
+      "explanation": "Step 2 records array = [1,1,0]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,1,0]"
+      },
+      "id": "DSA-JavaScript/27/14",
+      "options": [
+        "[0,1,1]",
+        "[1,1,0]",
+        "[2,1,0]",
+        "[1,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Selection sort: For example 4 with input [1,1,0], at animated step 4 (“Place minimum”), what is array?",
+      "explanation": "Step 4 records array = [0,1,1]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0,1,1]"
+      },
+      "id": "DSA-JavaScript/27/15",
+      "options": [
+        "[1,1,1]",
+        "[0,1,1]",
+        "[1,1,0]",
+        "[0,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Selection sort: For example 3 with input [2,1], at animated step 3 (“Place minimum”), what is array?",
+      "explanation": "Step 3 records array = [1,2]. Before pass i, prefix [0,i) contains the smallest values in final order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [1,2]"
+      },
+      "id": "DSA-JavaScript/27/16",
+      "options": [
+        "[1,2]",
+        "[2,1]",
+        "[1]",
+        "[2,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Selection sort: Evaluate both proposed answers.\nA. What is selected per pass? Proposed: Minimum of unsorted suffix\nB. How many swaps at most for n items? Proposed: n-1\nWhich proposed answers are correct?",
+      "explanation": "A: Minimum of unsorted suffix. B: n-1. Classic nonadjacent swaps are not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Before pass i, prefix [0,i) contains the smallest values in final order."
+      },
+      "id": "DSA-JavaScript/27/17",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Selection sort: Evaluate both proposed answers.\nA. How many swaps at most for n items? Proposed: n²\nB. Why is classic selection sort unstable? Proposed: A nonadjacent swap can reorder equal keys\nWhich proposed answers are correct?",
+      "explanation": "A: n-1. B: A nonadjacent swap can reorder equal keys. Classic nonadjacent swaps are not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Before pass i, prefix [0,i) contains the smallest values in final order."
+      },
+      "id": "DSA-JavaScript/27/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Selection sort: Evaluate both proposed answers.\nA. Why is classic selection sort unstable? Proposed: A nonadjacent swap can reorder equal keys\nB. Does sorted input eliminate comparisons? Proposed: Only when odd length\nWhich proposed answers are correct?",
+      "explanation": "A: A nonadjacent swap can reorder equal keys. B: No. Classic nonadjacent swaps are not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Before pass i, prefix [0,i) contains the smallest values in final order."
+      },
+      "id": "DSA-JavaScript/27/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Selection sort: Evaluate both proposed answers.\nA. Does sorted input eliminate comparisons? Proposed: Yes, always\nB. What is selected per pass? Proposed: Adjacent maximum only\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Minimum of unsorted suffix. Classic nonadjacent swaps are not stable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/27-selection-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Before pass i, prefix [0,i) contains the smallest values in final order."
+      },
+      "id": "DSA-JavaScript/27/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

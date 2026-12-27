@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/50",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 50,
+  "title": "Singly linked list traversal",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/50-singly-linked-list.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/50-singly-linked-list.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Singly linked list traversal: What does a singly linked node contain?",
+      "explanation": "Correct: Value and next reference. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null."
+      },
+      "id": "DSA-JavaScript/50/01",
+      "options": [
+        "Entire array",
+        "Only numeric index",
+        "Value and next reference",
+        "Two child references always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Singly linked list traversal: What marks the end?",
+      "explanation": "Correct: null next. Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null."
+      },
+      "id": "DSA-JavaScript/50/02",
+      "options": [
+        "Head again in acyclic list",
+        "Value zero",
+        "null next",
+        "Maximum value"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Singly linked list traversal: What is access to kth node from head?",
+      "explanation": "Correct: O(k). The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null."
+      },
+      "id": "DSA-JavaScript/50/03",
+      "options": [
+        "O(1) always",
+        "O(k²)",
+        "O(k)",
+        "O(log k)"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Singly linked list traversal: What determines traversal order?",
+      "explanation": "Correct: Following next references. Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Nodes contain a value and next reference. Access is sequential, unlike random access arrays. Build nodes from input then traverse to null."
+      },
+      "id": "DSA-JavaScript/50/04",
+      "options": [
+        "Sorting by value",
+        "Hash map order",
+        "Memory addresses in order",
+        "Following next references"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Singly linked list traversal: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — build and traverse. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — build and traverse"
+      },
+      "id": "DSA-JavaScript/50/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(n) — build and traverse",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Singly linked list traversal: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) — constructed list and returned array; traversal O(1) workspace. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — constructed list and returned array; traversal O(1) workspace"
+      },
+      "id": "DSA-JavaScript/50/06",
+      "options": [
+        "O(n) — constructed list and returned array; traversal O(1) workspace",
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(V+E) — adjacency graph storage"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Singly linked list traversal: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [7,2,9] returns [7,2,9]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7,2,9] → [7,2,9]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null, tail = null;\n  for (const value of a) {\n    const node = { value, next: null };\n    if (tail) tail.next = node;\n    else head = node;\n    tail = node;\n  }\n  const out = [];\n  for (let p = head; p; p = p.next) {\n    out.push(p.value);\n    e(\"Visit next node\", { list: a, visited: [...out], current: p.value });\n  }\n  return out;\n};\nconst input = [7,2,9];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/50/07",
+      "options": [
+        "[7,2,9]",
+        "[]",
+        "[4]",
+        "[1,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Singly linked list traversal: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null, tail = null;\n  for (const value of a) {\n    const node = { value, next: null };\n    if (tail) tail.next = node;\n    else head = node;\n    tail = node;\n  }\n  const out = [];\n  for (let p = head; p; p = p.next) {\n    out.push(p.value);\n    e(\"Visit next node\", { list: a, visited: [...out], current: p.value });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/50/08",
+      "options": [
+        "[1,1]",
+        "[7,2,9]",
+        "[4]",
+        "[]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Singly linked list traversal: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [4] returns [4]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4] → [4]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null, tail = null;\n  for (const value of a) {\n    const node = { value, next: null };\n    if (tail) tail.next = node;\n    else head = node;\n    tail = node;\n  }\n  const out = [];\n  for (let p = head; p; p = p.next) {\n    out.push(p.value);\n    e(\"Visit next node\", { list: a, visited: [...out], current: p.value });\n  }\n  return out;\n};\nconst input = [4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/50/09",
+      "options": [
+        "[]",
+        "[4]",
+        "[1,1]",
+        "[7,2,9]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Singly linked list traversal: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,1] returns [1,1]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,1] → [1,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let head = null, tail = null;\n  for (const value of a) {\n    const node = { value, next: null };\n    if (tail) tail.next = node;\n    else head = node;\n    tail = node;\n  }\n  const out = [];\n  for (let p = head; p; p = p.next) {\n    out.push(p.value);\n    e(\"Visit next node\", { list: a, visited: [...out], current: p.value });\n  }\n  return out;\n};\nconst input = [1,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/50/10",
+      "options": [
+        "[1,1]",
+        "[7,2,9]",
+        "[4]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 1 with input [7,2,9], at animated step 2 (“Visit next node”), what is visited?",
+      "explanation": "Step 2 records visited = [7]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [7]"
+      },
+      "id": "DSA-JavaScript/50/11",
+      "options": [
+        "[7,2,9]",
+        "[]",
+        "[7]",
+        "[7,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 1 with input [7,2,9], at animated step 2 (“Visit next node”), what is current?",
+      "explanation": "Step 2 records current = 7. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 7"
+      },
+      "id": "DSA-JavaScript/50/12",
+      "options": [
+        "8",
+        "2",
+        "9",
+        "7"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 3 with input [4], at animated step 2 (“Visit next node”), what is current?",
+      "explanation": "Step 2 records current = 4. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 4"
+      },
+      "id": "DSA-JavaScript/50/13",
+      "options": [
+        "4",
+        "0",
+        "3",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 4 with input [1,1], at animated step 2 (“Visit next node”), what is visited?",
+      "explanation": "Step 2 records visited = [1]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [1]"
+      },
+      "id": "DSA-JavaScript/50/14",
+      "options": [
+        "[]",
+        "[2]",
+        "[1]",
+        "[1,1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 4 with input [1,1], at animated step 3 (“Visit next node”), what is visited?",
+      "explanation": "Step 3 records visited = [1,1]. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [1,1]"
+      },
+      "id": "DSA-JavaScript/50/15",
+      "options": [
+        "[1]",
+        "[]",
+        "[2,1]",
+        "[1,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Singly linked list traversal: For example 1 with input [7,2,9], at animated step 3 (“Visit next node”), what is current?",
+      "explanation": "Step 3 records current = 2. The pointer always identifies the next unvisited node; values emitted preserve link order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 2"
+      },
+      "id": "DSA-JavaScript/50/16",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Singly linked list traversal: Evaluate both proposed answers.\nA. What does a singly linked node contain? Proposed: Value and next reference\nB. What marks the end? Proposed: null next\nWhich proposed answers are correct?",
+      "explanation": "A: Value and next reference. B: null next. Distinguish node identity from value; this traversal assumes an acyclic list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The pointer always identifies the next unvisited node; values emitted preserve link order."
+      },
+      "id": "DSA-JavaScript/50/17",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Singly linked list traversal: Evaluate both proposed answers.\nA. What marks the end? Proposed: Value zero\nB. What is access to kth node from head? Proposed: O(k)\nWhich proposed answers are correct?",
+      "explanation": "A: null next. B: O(k). Distinguish node identity from value; this traversal assumes an acyclic list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The pointer always identifies the next unvisited node; values emitted preserve link order."
+      },
+      "id": "DSA-JavaScript/50/18",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Singly linked list traversal: Evaluate both proposed answers.\nA. What is access to kth node from head? Proposed: O(k)\nB. What determines traversal order? Proposed: Memory addresses in order\nWhich proposed answers are correct?",
+      "explanation": "A: O(k). B: Following next references. Distinguish node identity from value; this traversal assumes an acyclic list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The pointer always identifies the next unvisited node; values emitted preserve link order."
+      },
+      "id": "DSA-JavaScript/50/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Singly linked list traversal: Evaluate both proposed answers.\nA. What determines traversal order? Proposed: Sorting by value\nB. What does a singly linked node contain? Proposed: Two child references always\nWhich proposed answers are correct?",
+      "explanation": "A: Following next references. B: Value and next reference. Distinguish node identity from value; this traversal assumes an acyclic list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/50-singly-linked-list.html",
+        "section": "Concept and worked example",
+        "evidence": "The pointer always identifies the next unvisited node; values emitted preserve link order."
+      },
+      "id": "DSA-JavaScript/50/20",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

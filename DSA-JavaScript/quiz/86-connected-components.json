@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/86",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 86,
+  "title": "Connected components and flood fill",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/86-connected-components.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/86-connected-components.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Connected components and flood fill: Why scan every vertex?",
+      "explanation": "Correct: Find disconnected and isolated components. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea."
+      },
+      "id": "DSA-JavaScript/86/01",
+      "options": [
+        "Find disconnected and isolated components",
+        "Count each edge twice",
+        "BFS starts at all already",
+        "Sort vertices"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Connected components and flood fill: What forms a component?",
+      "explanation": "Correct: Maximal mutually reachable undirected vertices. For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea."
+      },
+      "id": "DSA-JavaScript/86/02",
+      "options": [
+        "Only one edge",
+        "Maximal mutually reachable undirected vertices",
+        "Only high-degree nodes",
+        "Random group of k vertices"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Connected components and flood fill: How treat isolated vertex?",
+      "explanation": "Correct: A component of size one. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea."
+      },
+      "id": "DSA-JavaScript/86/03",
+      "options": [
+        "Ignore it",
+        "Always merge with first node",
+        "A component of size one",
+        "Count twice"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Connected components and flood fill: What differs in directed graph?",
+      "explanation": "Correct: Strong versus weak reachability. For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "For an undirected graph, start DFS/BFS at every unseen vertex. Each traversal finds one connected component; count all including isolated vertices. Flood fill on a grid is the same connectivity idea."
+      },
+      "id": "DSA-JavaScript/86/04",
+      "options": [
+        "Every graph is a tree",
+        "Vertices no longer exist",
+        "Strong versus weak reachability",
+        "Edges are always undirected"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Connected components and flood fill: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E) — scan vertices and edges once. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E) — scan vertices and edges once"
+      },
+      "id": "DSA-JavaScript/86/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(V+E) — scan vertices and edges once",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Connected components and flood fill: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) visited/stack plus graph. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) visited/stack plus graph"
+      },
+      "id": "DSA-JavaScript/86/06",
+      "options": [
+        "O(V) visited/stack plus graph",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Connected components and flood fill: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1],[0],[],[4],[3]] returns 3. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0],[],[4],[3]] → 3"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let count = 0;\n  for (let i = 0; i < adj.length; i++) {\n    if (seen.has(i)) continue;\n    count++;\n    const st = [i];\n    seen.add(i);\n    while (st.length) {\n      const u = st.pop();\n      for (const v of adj[u]) if (!seen.has(v)) {\n        seen.add(v);\n        st.push(v);\n      }\n      e(\"Explore component \" + count, { nodes: adj.length, edges, current: u, visited: [...seen], count });\n    }\n  }\n  return count;\n};\nconst input = [[1],[0],[],[4],[3]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/86/07",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Connected components and flood fill: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns 0. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → 0"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let count = 0;\n  for (let i = 0; i < adj.length; i++) {\n    if (seen.has(i)) continue;\n    count++;\n    const st = [i];\n    seen.add(i);\n    while (st.length) {\n      const u = st.pop();\n      for (const v of adj[u]) if (!seen.has(v)) {\n        seen.add(v);\n        st.push(v);\n      }\n      e(\"Explore component \" + count, { nodes: adj.length, edges, current: u, visited: [...seen], count });\n    }\n  }\n  return count;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/86/08",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Connected components and flood fill: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[]] returns 1. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[]] → 1"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let count = 0;\n  for (let i = 0; i < adj.length; i++) {\n    if (seen.has(i)) continue;\n    count++;\n    const st = [i];\n    seen.add(i);\n    while (st.length) {\n      const u = st.pop();\n      for (const v of adj[u]) if (!seen.has(v)) {\n        seen.add(v);\n        st.push(v);\n      }\n      e(\"Explore component \" + count, { nodes: adj.length, edges, current: u, visited: [...seen], count });\n    }\n  }\n  return count;\n};\nconst input = [[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/86/09",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Connected components and flood fill: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[1],[0,2],[1]] returns 1. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0,2],[1]] → 1"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const seen = /* @__PURE__ */ new Set(), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  let count = 0;\n  for (let i = 0; i < adj.length; i++) {\n    if (seen.has(i)) continue;\n    count++;\n    const st = [i];\n    seen.add(i);\n    while (st.length) {\n      const u = st.pop();\n      for (const v of adj[u]) if (!seen.has(v)) {\n        seen.add(v);\n        st.push(v);\n      }\n      e(\"Explore component \" + count, { nodes: adj.length, edges, current: u, visited: [...seen], count });\n    }\n  }\n  return count;\n};\nconst input = [[1],[0,2],[1]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/86/10",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 1 with input [[1],[0],[],[4],[3]], at animated step 2 (“Explore component 1”), what is current?",
+      "explanation": "Step 2 records current = 0. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/86/11",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 1 with input [[1],[0],[],[4],[3]], at animated step 2 (“Explore component 1”), what is visited?",
+      "explanation": "Step 2 records visited = [0,1]. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [0,1]"
+      },
+      "id": "DSA-JavaScript/86/12",
+      "options": [
+        "[1,0]",
+        "[0,1,2,3,4]",
+        "[0,1,2]",
+        "[0,1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 3 with input [[]], at animated step 2 (“Explore component 1”), what is count?",
+      "explanation": "Step 2 records count = 1. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/86/13",
+      "options": [
+        "1",
+        "0",
+        "The function throws an error",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 4 with input [[1],[0,2],[1]], at animated step 2 (“Explore component 1”), what is count?",
+      "explanation": "Step 2 records count = 1. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/86/14",
+      "options": [
+        "0",
+        "The function throws an error",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 4 with input [[1],[0,2],[1]], at animated step 2 (“Explore component 1”), what is visited?",
+      "explanation": "Step 2 records visited = [0,1]. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: visited = [0,1]"
+      },
+      "id": "DSA-JavaScript/86/15",
+      "options": [
+        "[0,1,2]",
+        "[0]",
+        "[0,1]",
+        "[1,0]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Connected components and flood fill: For example 3 with input [[]], at animated step 2 (“Explore component 1”), what is current?",
+      "explanation": "Step 2 records current = 0. After a component traversal, all vertices reachable from its start are marked and belong together.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/86/16",
+      "options": [
+        "2",
+        "0",
+        "-1",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Connected components and flood fill: Evaluate both proposed answers.\nA. Why scan every vertex? Proposed: Find disconnected and isolated components\nB. What forms a component? Proposed: Maximal mutually reachable undirected vertices\nWhich proposed answers are correct?",
+      "explanation": "A: Find disconnected and isolated components. B: Maximal mutually reachable undirected vertices. For directed graphs weak and strong connectivity differ; this implementation assumes undirected adjacency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "After a component traversal, all vertices reachable from its start are marked and belong together."
+      },
+      "id": "DSA-JavaScript/86/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Connected components and flood fill: Evaluate both proposed answers.\nA. What forms a component? Proposed: Random group of k vertices\nB. How treat isolated vertex? Proposed: A component of size one\nWhich proposed answers are correct?",
+      "explanation": "A: Maximal mutually reachable undirected vertices. B: A component of size one. For directed graphs weak and strong connectivity differ; this implementation assumes undirected adjacency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "After a component traversal, all vertices reachable from its start are marked and belong together."
+      },
+      "id": "DSA-JavaScript/86/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Connected components and flood fill: Evaluate both proposed answers.\nA. How treat isolated vertex? Proposed: A component of size one\nB. What differs in directed graph? Proposed: Edges are always undirected\nWhich proposed answers are correct?",
+      "explanation": "A: A component of size one. B: Strong versus weak reachability. For directed graphs weak and strong connectivity differ; this implementation assumes undirected adjacency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "After a component traversal, all vertices reachable from its start are marked and belong together."
+      },
+      "id": "DSA-JavaScript/86/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Connected components and flood fill: Evaluate both proposed answers.\nA. What differs in directed graph? Proposed: Vertices no longer exist\nB. Why scan every vertex? Proposed: Sort vertices\nWhich proposed answers are correct?",
+      "explanation": "A: Strong versus weak reachability. B: Find disconnected and isolated components. For directed graphs weak and strong connectivity differ; this implementation assumes undirected adjacency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/86-connected-components.html",
+        "section": "Concept and worked example",
+        "evidence": "After a component traversal, all vertices reachable from its start are marked and belong together."
+      },
+      "id": "DSA-JavaScript/86/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

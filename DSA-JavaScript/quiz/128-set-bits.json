@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/128",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 128,
+  "title": "Count set bits and power-of-two tests",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/128-set-bits.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/128-set-bits.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Count set bits and power-of-two tests: What does x & (x-1) do?",
+      "explanation": "Correct: Clear lowest set bit. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract."
+      },
+      "id": "DSA-JavaScript/128/01",
+      "options": [
+        "Clear highest bit",
+        "Clear lowest set bit",
+        "Set lowest zero bit",
+        "Toggle all bits"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: How many set bits in positive power of two?",
+      "explanation": "Correct: 1. Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract."
+      },
+      "id": "DSA-JavaScript/128/02",
+      "options": [
+        "0",
+        "2",
+        "32 always",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Is zero power of two?",
+      "explanation": "Correct: No. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract."
+      },
+      "id": "DSA-JavaScript/128/03",
+      "options": [
+        "No",
+        "Only in binary",
+        "Only for unsigned",
+        "Yes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Why unsigned shift >>>0?",
+      "explanation": "Correct: Interpret as unsigned 32-bit representation. Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Brian Kernighan clears the lowest set bit using x &= x-1. Count iterations to count 1 bits. A positive integer is a power of two iff it has exactly one set bit. Use unsigned 32-bit contract."
+      },
+      "id": "DSA-JavaScript/128/04",
+      "options": [
+        "Preserve all bits beyond 32",
+        "Make negative floating point",
+        "Interpret as unsigned 32-bit representation",
+        "Convert to BigInt"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(k) — k set bits, at most 32 for this representation. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k) — k set bits, at most 32 for this representation"
+      },
+      "id": "DSA-JavaScript/128/05",
+      "options": [
+        "O(k) — k set bits, at most 32 for this representation",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1). Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1)"
+      },
+      "id": "DSA-JavaScript/128/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 13 returns 3. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 13 → 3"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let x = n >>> 0, count = 0;\n  while (x) {\n    x = (x & x - 1) >>> 0;\n    count++;\n    e(\"Clear lowest one bit\", { remaining: x, bits: x.toString(2).padStart(32, \"0\"), count });\n  }\n  return count;\n};\nconst input = 13;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/128/07",
+      "options": [
+        "0",
+        "1",
+        "32",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 0 returns 0. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 0 → 0"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let x = n >>> 0, count = 0;\n  while (x) {\n    x = (x & x - 1) >>> 0;\n    count++;\n    e(\"Clear lowest one bit\", { remaining: x, bits: x.toString(2).padStart(32, \"0\"), count });\n  }\n  return count;\n};\nconst input = 0;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/128/08",
+      "options": [
+        "32",
+        "0",
+        "1",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 1 returns 1. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → 1"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let x = n >>> 0, count = 0;\n  while (x) {\n    x = (x & x - 1) >>> 0;\n    count++;\n    e(\"Clear lowest one bit\", { remaining: x, bits: x.toString(2).padStart(32, \"0\"), count });\n  }\n  return count;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/128/09",
+      "options": [
+        "1",
+        "32",
+        "3",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 4294967295 returns 32. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 4294967295 → 32"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  let x = n >>> 0, count = 0;\n  while (x) {\n    x = (x & x - 1) >>> 0;\n    count++;\n    e(\"Clear lowest one bit\", { remaining: x, bits: x.toString(2).padStart(32, \"0\"), count });\n  }\n  return count;\n};\nconst input = 4294967295;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/128/10",
+      "options": [
+        "0",
+        "1",
+        "32",
+        "3"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 1 with input 13, at animated step 2 (“Clear lowest one bit”), what is remaining?",
+      "explanation": "Step 2 records remaining = 12. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 12"
+      },
+      "id": "DSA-JavaScript/128/11",
+      "options": [
+        "0",
+        "13",
+        "12",
+        "8"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 1 with input 13, at animated step 2 (“Clear lowest one bit”), what is count?",
+      "explanation": "Step 2 records count = 1. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/128/12",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 3 with input 1, at animated step 2 (“Clear lowest one bit”), what is count?",
+      "explanation": "Step 2 records count = 1. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 1"
+      },
+      "id": "DSA-JavaScript/128/13",
+      "options": [
+        "2",
+        "0",
+        "The function throws an error",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 4 with input 4294967295, at animated step 2 (“Clear lowest one bit”), what is remaining?",
+      "explanation": "Step 2 records remaining = 4294967294. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 4294967294"
+      },
+      "id": "DSA-JavaScript/128/14",
+      "options": [
+        "4294967288",
+        "4294967292",
+        "4294967280",
+        "4294967294"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 4 with input 4294967295, at animated step 3 (“Clear lowest one bit”), what is remaining?",
+      "explanation": "Step 3 records remaining = 4294967292. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 4294967292"
+      },
+      "id": "DSA-JavaScript/128/15",
+      "options": [
+        "4294967292",
+        "4294967280",
+        "4294967294",
+        "4294967288"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: For example 1 with input 13, at animated step 3 (“Clear lowest one bit”), what is count?",
+      "explanation": "Step 3 records count = 2. Each iteration clears exactly one set bit and preserves higher remaining bits.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: count = 2"
+      },
+      "id": "DSA-JavaScript/128/16",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Evaluate both proposed answers.\nA. What does x & (x-1) do? Proposed: Clear lowest set bit\nB. How many set bits in positive power of two? Proposed: 1\nWhich proposed answers are correct?",
+      "explanation": "A: Clear lowest set bit. B: 1. Zero is not a power of two; JS bitwise signed results may require >>>0 to interpret unsigned.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration clears exactly one set bit and preserves higher remaining bits."
+      },
+      "id": "DSA-JavaScript/128/17",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Evaluate both proposed answers.\nA. How many set bits in positive power of two? Proposed: 0\nB. Is zero power of two? Proposed: No\nWhich proposed answers are correct?",
+      "explanation": "A: 1. B: No. Zero is not a power of two; JS bitwise signed results may require >>>0 to interpret unsigned.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration clears exactly one set bit and preserves higher remaining bits."
+      },
+      "id": "DSA-JavaScript/128/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Evaluate both proposed answers.\nA. Is zero power of two? Proposed: No\nB. Why unsigned shift >>>0? Proposed: Preserve all bits beyond 32\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Interpret as unsigned 32-bit representation. Zero is not a power of two; JS bitwise signed results may require >>>0 to interpret unsigned.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration clears exactly one set bit and preserves higher remaining bits."
+      },
+      "id": "DSA-JavaScript/128/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Count set bits and power-of-two tests: Evaluate both proposed answers.\nA. Why unsigned shift >>>0? Proposed: Convert to BigInt\nB. What does x & (x-1) do? Proposed: Clear highest bit\nWhich proposed answers are correct?",
+      "explanation": "A: Interpret as unsigned 32-bit representation. B: Clear lowest set bit. Zero is not a power of two; JS bitwise signed results may require >>>0 to interpret unsigned.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/128-set-bits.html",
+        "section": "Concept and worked example",
+        "evidence": "Each iteration clears exactly one set bit and preserves higher remaining bits."
+      },
+      "id": "DSA-JavaScript/128/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

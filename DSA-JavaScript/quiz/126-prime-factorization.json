@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/126",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 126,
+  "title": "Prime factorization",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/126-prime-factorization.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/126-prime-factorization.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Prime factorization: What does multiplicity mean?",
+      "explanation": "Correct: Include every occurrence of a factor. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order."
+      },
+      "id": "DSA-JavaScript/126/01",
+      "options": [
+        "Include 1 always",
+        "Include every occurrence of a factor",
+        "Sort factors descending",
+        "Include only unique factors"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime factorization: When is remaining > 1 at termination prime?",
+      "explanation": "Correct: No candidate divisor <= sqrt(remaining) remains. Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order."
+      },
+      "id": "DSA-JavaScript/126/02",
+      "options": [
+        "No candidate divisor <= sqrt(remaining) remains",
+        "Every remaining odd value prime",
+        "Always when remaining even",
+        "Never"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime factorization: What is factorization of 1?",
+      "explanation": "Correct: Empty list. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order."
+      },
+      "id": "DSA-JavaScript/126/03",
+      "options": [
+        "[1]",
+        "[2]",
+        "Empty list",
+        "[0]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime factorization: What invariant holds?",
+      "explanation": "Correct: Emitted product × remaining = original. Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide n repeatedly by each possible prime factor up to sqrt(remaining). When remaining>1 it is a final prime factor. Return factors with multiplicity in ascending order."
+      },
+      "id": "DSA-JavaScript/126/04",
+      "options": [
+        "Sum equals original",
+        "Factors equal n always",
+        "Emitted product × remaining = original",
+        "Remaining increases"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime factorization: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(√n) worst for trial divisors (integer arithmetic model). Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "O(√n) worst for trial divisors (integer arithmetic model)"
+      },
+      "id": "DSA-JavaScript/126/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(√n) worst for trial divisors (integer arithmetic model)",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime factorization: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(log n) output factor count, O(1) variables. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) output factor count, O(1) variables"
+      },
+      "id": "DSA-JavaScript/126/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(V+E) — adjacency graph storage",
+        "O(n²) — full square table",
+        "O(log n) output factor count, O(1) variables"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime factorization: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on 84 returns [2,2,3,7]. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 84 → [2,2,3,7]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const out = [];\n  for (let d = 2; d <= Math.floor(n / d); d++) {\n    while (n % d === 0) {\n      out.push(d);\n      n /= d;\n      e(\"Extract factor \" + d, { remaining: n, factors: out });\n    }\n  }\n  if (n > 1) {\n    out.push(n);\n    e(\"Final prime factor\", { factors: out });\n  }\n  return out;\n};\nconst input = 84;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/126/07",
+      "options": [
+        "[2,2,3,3]",
+        "[2,2,3,7]",
+        "[13]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime factorization: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on 1 returns []. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 1 → []"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const out = [];\n  for (let d = 2; d <= Math.floor(n / d); d++) {\n    while (n % d === 0) {\n      out.push(d);\n      n /= d;\n      e(\"Extract factor \" + d, { remaining: n, factors: out });\n    }\n  }\n  if (n > 1) {\n    out.push(n);\n    e(\"Final prime factor\", { factors: out });\n  }\n  return out;\n};\nconst input = 1;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/126/08",
+      "options": [
+        "[]",
+        "[13]",
+        "[2,2,3,3]",
+        "[2,2,3,7]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime factorization: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on 13 returns [13]. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 13 → [13]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const out = [];\n  for (let d = 2; d <= Math.floor(n / d); d++) {\n    while (n % d === 0) {\n      out.push(d);\n      n /= d;\n      e(\"Extract factor \" + d, { remaining: n, factors: out });\n    }\n  }\n  if (n > 1) {\n    out.push(n);\n    e(\"Final prime factor\", { factors: out });\n  }\n  return out;\n};\nconst input = 13;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/126/09",
+      "options": [
+        "[2,2,3,3]",
+        "[13]",
+        "[]",
+        "[2,2,3,7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime factorization: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on 36 returns [2,2,3,3]. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: 36 → [2,2,3,3]"
+      },
+      "code": "const solve = (n, e = () => {\n}) => {\n  const out = [];\n  for (let d = 2; d <= Math.floor(n / d); d++) {\n    while (n % d === 0) {\n      out.push(d);\n      n /= d;\n      e(\"Extract factor \" + d, { remaining: n, factors: out });\n    }\n  }\n  if (n > 1) {\n    out.push(n);\n    e(\"Final prime factor\", { factors: out });\n  }\n  return out;\n};\nconst input = 36;\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/126/10",
+      "options": [
+        "[13]",
+        "[2,2,3,3]",
+        "[]",
+        "[2,2,3,7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime factorization: For example 1 with input 84, at animated step 2 (“Extract factor 2”), what is remaining?",
+      "explanation": "Step 2 records remaining = 42. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 42"
+      },
+      "id": "DSA-JavaScript/126/11",
+      "options": [
+        "21",
+        "43",
+        "7",
+        "42"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime factorization: For example 1 with input 84, at animated step 3 (“Extract factor 2”), what is remaining?",
+      "explanation": "Step 3 records remaining = 21. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 21"
+      },
+      "id": "DSA-JavaScript/126/12",
+      "options": [
+        "21",
+        "42",
+        "7",
+        "22"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime factorization: For example 4 with input 36, at animated step 2 (“Extract factor 2”), what is remaining?",
+      "explanation": "Step 2 records remaining = 18. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 18"
+      },
+      "id": "DSA-JavaScript/126/13",
+      "options": [
+        "9",
+        "18",
+        "3",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prime factorization: For example 4 with input 36, at animated step 3 (“Extract factor 2”), what is remaining?",
+      "explanation": "Step 3 records remaining = 9. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 9"
+      },
+      "id": "DSA-JavaScript/126/14",
+      "options": [
+        "18",
+        "3",
+        "1",
+        "9"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime factorization: For example 1 with input 84, at animated step 4 (“Extract factor 3”), what is remaining?",
+      "explanation": "Step 4 records remaining = 7. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 7"
+      },
+      "id": "DSA-JavaScript/126/15",
+      "options": [
+        "7",
+        "42",
+        "21",
+        "8"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime factorization: For example 4 with input 36, at animated step 4 (“Extract factor 3”), what is remaining?",
+      "explanation": "Step 4 records remaining = 3. Product of emitted factors times remaining equals original n; no smaller factor still divides remaining.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remaining = 3"
+      },
+      "id": "DSA-JavaScript/126/16",
+      "options": [
+        "3",
+        "9",
+        "18",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prime factorization: Evaluate both proposed answers.\nA. What does multiplicity mean? Proposed: Include every occurrence of a factor\nB. When is remaining > 1 at termination prime? Proposed: No candidate divisor <= sqrt(remaining) remains\nWhich proposed answers are correct?",
+      "explanation": "A: Include every occurrence of a factor. B: No candidate divisor <= sqrt(remaining) remains. Use positive safe integers; 1 has no prime factors. Avoid multiplying d*d beyond safe limits by d<=n/d.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Product of emitted factors times remaining equals original n; no smaller factor still divides remaining."
+      },
+      "id": "DSA-JavaScript/126/17",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prime factorization: Evaluate both proposed answers.\nA. When is remaining > 1 at termination prime? Proposed: Every remaining odd value prime\nB. What is factorization of 1? Proposed: Empty list\nWhich proposed answers are correct?",
+      "explanation": "A: No candidate divisor <= sqrt(remaining) remains. B: Empty list. Use positive safe integers; 1 has no prime factors. Avoid multiplying d*d beyond safe limits by d<=n/d.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Product of emitted factors times remaining equals original n; no smaller factor still divides remaining."
+      },
+      "id": "DSA-JavaScript/126/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime factorization: Evaluate both proposed answers.\nA. What is factorization of 1? Proposed: Empty list\nB. What invariant holds? Proposed: Factors equal n always\nWhich proposed answers are correct?",
+      "explanation": "A: Empty list. B: Emitted product × remaining = original. Use positive safe integers; 1 has no prime factors. Avoid multiplying d*d beyond safe limits by d<=n/d.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Product of emitted factors times remaining equals original n; no smaller factor still divides remaining."
+      },
+      "id": "DSA-JavaScript/126/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prime factorization: Evaluate both proposed answers.\nA. What invariant holds? Proposed: Sum equals original\nB. What does multiplicity mean? Proposed: Sort factors descending\nWhich proposed answers are correct?",
+      "explanation": "A: Emitted product × remaining = original. B: Include every occurrence of a factor. Use positive safe integers; 1 has no prime factors. Avoid multiplying d*d beyond safe limits by d<=n/d.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/126-prime-factorization.html",
+        "section": "Concept and worked example",
+        "evidence": "Product of emitted factors times remaining equals original n; no smaller factor still divides remaining."
+      },
+      "id": "DSA-JavaScript/126/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

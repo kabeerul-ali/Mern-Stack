@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/70",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 70,
+  "title": "AVL tree rotations and insertion",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/70-avl-tree.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/70-avl-tree.html"
+  ],
+  "questions": [
+    {
+      "prompt": "AVL tree rotations and insertion: What balance factors are valid?",
+      "explanation": "Correct:  -1, 0, 1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation."
+      },
+      "id": "DSA-JavaScript/70/01",
+      "options": [
+        "0 only",
+        "Any integer",
+        "2 or more",
+        "-1, 0, 1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: How repair left-left imbalance?",
+      "explanation": "Correct: Right rotation. AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation."
+      },
+      "id": "DSA-JavaScript/70/02",
+      "options": [
+        "Swap values only",
+        "Right rotation",
+        "Left rotation",
+        "Delete root"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: How repair left-right case?",
+      "explanation": "Correct: Left rotation of left child then right at node. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation."
+      },
+      "id": "DSA-JavaScript/70/03",
+      "options": [
+        "Left rotation of left child then right at node",
+        "Only left at node",
+        "Two right rotations always",
+        "Insert duplicate"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: What must rotations preserve?",
+      "explanation": "Correct: BST inorder ordering. AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "AVL maintains BST order and balance factor height(left)-height(right) in {-1,0,1}. Update heights after insert; rotate the first unbalanced nodes on return. LL/RR use single rotation, LR/RL double rotation."
+      },
+      "id": "DSA-JavaScript/70/04",
+      "options": [
+        "BST inorder ordering",
+        "Exact root identity always",
+        "Original height always",
+        "All original parent references"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log n) per insert for AVL; O(n log n) build. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) per insert for AVL; O(n log n) build"
+      },
+      "id": "DSA-JavaScript/70/05",
+      "options": [
+        "O(n²) — quadratic growth",
+        "O(1) — independent of input length",
+        "O(n) — linear growth",
+        "O(log n) per insert for AVL; O(n log n) build"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n) nodes plus O(log n) recursion. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) nodes plus O(log n) recursion"
+      },
+      "id": "DSA-JavaScript/70/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n²) — full square table",
+        "O(n) nodes plus O(log n) recursion",
+        "O(V+E) — adjacency graph storage"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [30,20,10] returns 20. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [30,20,10] → 20"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const H = (p) => p?.h ?? 0;\n  const fix = (p) => p.h = 1 + Math.max(H(p.l), H(p.r));\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    fix(p);\n    fix(q);\n    e(\"Right rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    fix(p);\n    fix(q);\n    e(\"Left rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, h: 1, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    else return p;\n    fix(p);\n    const b = H(p.l) - H(p.r);\n    e(\"Check AVL balance\", { node: p.v, balance: b });\n    if (b > 1) {\n      if (v > p.l.v) p.l = L(p.l);\n      return R(p);\n    }\n    if (b < -1) {\n      if (v < p.r.v) p.r = R(p.r);\n      return L(p);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  return root?.v ?? null;\n};\nconst input = [30,20,10];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/70/07",
+      "options": [
+        "20",
+        "19",
+        "21",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [10,20,30] returns 20. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [10,20,30] → 20"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const H = (p) => p?.h ?? 0;\n  const fix = (p) => p.h = 1 + Math.max(H(p.l), H(p.r));\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    fix(p);\n    fix(q);\n    e(\"Right rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    fix(p);\n    fix(q);\n    e(\"Left rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, h: 1, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    else return p;\n    fix(p);\n    const b = H(p.l) - H(p.r);\n    e(\"Check AVL balance\", { node: p.v, balance: b });\n    if (b > 1) {\n      if (v > p.l.v) p.l = L(p.l);\n      return R(p);\n    }\n    if (b < -1) {\n      if (v < p.r.v) p.r = R(p.r);\n      return L(p);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  return root?.v ?? null;\n};\nconst input = [10,20,30];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/70/08",
+      "options": [
+        "19",
+        "21",
+        "20",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [30,10,20] returns 20. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [30,10,20] → 20"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const H = (p) => p?.h ?? 0;\n  const fix = (p) => p.h = 1 + Math.max(H(p.l), H(p.r));\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    fix(p);\n    fix(q);\n    e(\"Right rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    fix(p);\n    fix(q);\n    e(\"Left rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, h: 1, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    else return p;\n    fix(p);\n    const b = H(p.l) - H(p.r);\n    e(\"Check AVL balance\", { node: p.v, balance: b });\n    if (b > 1) {\n      if (v > p.l.v) p.l = L(p.l);\n      return R(p);\n    }\n    if (b < -1) {\n      if (v < p.r.v) p.r = R(p.r);\n      return L(p);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  return root?.v ?? null;\n};\nconst input = [30,10,20];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/70/09",
+      "options": [
+        "19",
+        "0",
+        "21",
+        "20"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [10,30,20] returns 20. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [10,30,20] → 20"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const H = (p) => p?.h ?? 0;\n  const fix = (p) => p.h = 1 + Math.max(H(p.l), H(p.r));\n  function R(p) {\n    const q = p.l;\n    p.l = q.r;\n    q.r = p;\n    fix(p);\n    fix(q);\n    e(\"Right rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function L(p) {\n    const q = p.r;\n    p.r = q.l;\n    q.l = p;\n    fix(p);\n    fix(q);\n    e(\"Left rotation\", { root: q.v, child: p.v });\n    return q;\n  }\n  function ins(p, v) {\n    if (!p) return { v, h: 1, l: null, r: null };\n    if (v < p.v) p.l = ins(p.l, v);\n    else if (v > p.v) p.r = ins(p.r, v);\n    else return p;\n    fix(p);\n    const b = H(p.l) - H(p.r);\n    e(\"Check AVL balance\", { node: p.v, balance: b });\n    if (b > 1) {\n      if (v > p.l.v) p.l = L(p.l);\n      return R(p);\n    }\n    if (b < -1) {\n      if (v < p.r.v) p.r = R(p.r);\n      return L(p);\n    }\n    return p;\n  }\n  let root = null;\n  for (const v of a) root = ins(root, v);\n  return root?.v ?? null;\n};\nconst input = [10,30,20];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/70/10",
+      "options": [
+        "0",
+        "20",
+        "19",
+        "21"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 1 with input [30,20,10], at animated step 2 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 2 records balance = 1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = 1"
+      },
+      "id": "DSA-JavaScript/70/11",
+      "options": [
+        "1",
+        "2",
+        "The function throws an error",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 1 with input [30,20,10], at animated step 4 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 4 records balance = 2. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = 2"
+      },
+      "id": "DSA-JavaScript/70/12",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 2 with input [10,20,30], at animated step 2 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 2 records balance = -1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = -1"
+      },
+      "id": "DSA-JavaScript/70/13",
+      "options": [
+        "-2",
+        "The function throws an error",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 3 with input [30,10,20], at animated step 2 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 2 records balance = 1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = 1"
+      },
+      "id": "DSA-JavaScript/70/14",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 4 with input [10,30,20], at animated step 2 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 2 records balance = -1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = -1"
+      },
+      "id": "DSA-JavaScript/70/15",
+      "options": [
+        "1",
+        "-1",
+        "-2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: For example 4 with input [10,30,20], at animated step 3 (“Check AVL balance”), what is balance?",
+      "explanation": "Step 3 records balance = 1. Rotations preserve inorder key order and restore local height balance.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: balance = 1"
+      },
+      "id": "DSA-JavaScript/70/16",
+      "options": [
+        "-2",
+        "1",
+        "-1",
+        "2"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Evaluate both proposed answers.\nA. What balance factors are valid? Proposed:  -1, 0, 1\nB. How repair left-left imbalance? Proposed: Right rotation\nWhich proposed answers are correct?",
+      "explanation": "A:  -1, 0, 1. B: Right rotation. Update demoted node height before promoted node; duplicates are ignored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Rotations preserve inorder key order and restore local height balance."
+      },
+      "id": "DSA-JavaScript/70/17",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Evaluate both proposed answers.\nA. How repair left-left imbalance? Proposed: Left rotation\nB. How repair left-right case? Proposed: Left rotation of left child then right at node\nWhich proposed answers are correct?",
+      "explanation": "A: Right rotation. B: Left rotation of left child then right at node. Update demoted node height before promoted node; duplicates are ignored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Rotations preserve inorder key order and restore local height balance."
+      },
+      "id": "DSA-JavaScript/70/18",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Evaluate both proposed answers.\nA. How repair left-right case? Proposed: Left rotation of left child then right at node\nB. What must rotations preserve? Proposed: All original parent references\nWhich proposed answers are correct?",
+      "explanation": "A: Left rotation of left child then right at node. B: BST inorder ordering. Update demoted node height before promoted node; duplicates are ignored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Rotations preserve inorder key order and restore local height balance."
+      },
+      "id": "DSA-JavaScript/70/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "AVL tree rotations and insertion: Evaluate both proposed answers.\nA. What must rotations preserve? Proposed: Exact root identity always\nB. What balance factors are valid? Proposed: Any integer\nWhich proposed answers are correct?",
+      "explanation": "A: BST inorder ordering. B:  -1, 0, 1. Update demoted node height before promoted node; duplicates are ignored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/70-avl-tree.html",
+        "section": "Concept and worked example",
+        "evidence": "Rotations preserve inorder key order and restore local height balance."
+      },
+      "id": "DSA-JavaScript/70/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

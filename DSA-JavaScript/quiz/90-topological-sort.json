@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/90",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 90,
+  "title": "Topological sorting: Kahn algorithm",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/90-topological-sort.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/90-topological-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Which nodes are initially eligible?",
+      "explanation": "Correct: Indegree zero. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle."
+      },
+      "id": "DSA-JavaScript/90/01",
+      "options": [
+        "Largest key",
+        "Every node in cycle",
+        "Indegree zero",
+        "Outdegree zero only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What if emitted count < V?",
+      "explanation": "Correct: A directed cycle exists. A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle."
+      },
+      "id": "DSA-JavaScript/90/02",
+      "options": [
+        "All edges weighted",
+        "Ordering valid anyway",
+        "Graph must be connected",
+        "A directed cycle exists"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What must every edge u→v satisfy in order?",
+      "explanation": "Correct: u before v. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle."
+      },
+      "id": "DSA-JavaScript/90/03",
+      "options": [
+        "u equals v",
+        "u and v must be adjacent",
+        "u before v",
+        "v before u"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Can there be multiple orders?",
+      "explanation": "Correct: Yes. A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "A topological ordering places source of every directed edge before destination. Kahn repeatedly removes vertices with indegree zero. If fewer than V are emitted, there is a cycle."
+      },
+      "id": "DSA-JavaScript/90/04",
+      "options": [
+        "Yes",
+        "Only if no vertices",
+        "No always",
+        "Only for cyclic graph"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(V+E). Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V+E)"
+      },
+      "id": "DSA-JavaScript/90/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(V+E)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) indegree/queue plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) indegree/queue plus output"
+      },
+      "id": "DSA-JavaScript/90/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(V) indegree/queue plus output",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[1,2],[3],[3],[]] returns [0,1,2,3]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1,2],[3],[3],[]] → [0,1,2,3]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const d = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (const ns of adj) for (const v of ns) d[v]++;\n  const q = [];\n  d.forEach((x, i) => {\n    if (!x) q.push(i);\n  });\n  const out = [];\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (--d[v] === 0) q.push(v);\n    e(\"Remove zero-indegree node\", { nodes: adj.length, edges, current: u, indegree: d, order: out });\n  }\n  return out.length === adj.length ? out : null;\n};\nconst input = [[1,2],[3],[3],[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/90/07",
+      "options": [
+        "[0,1]",
+        "[0,1,2,3]",
+        "[]",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [[1],[0]] returns null. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[1],[0]] → null"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const d = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (const ns of adj) for (const v of ns) d[v]++;\n  const q = [];\n  d.forEach((x, i) => {\n    if (!x) q.push(i);\n  });\n  const out = [];\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (--d[v] === 0) q.push(v);\n    e(\"Remove zero-indegree node\", { nodes: adj.length, edges, current: u, indegree: d, order: out });\n  }\n  return out.length === adj.length ? out : null;\n};\nconst input = [[1],[0]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/90/08",
+      "options": [
+        "[0,1]",
+        "[0,1,2,3]",
+        "[]",
+        "null"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns []. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const d = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (const ns of adj) for (const v of ns) d[v]++;\n  const q = [];\n  d.forEach((x, i) => {\n    if (!x) q.push(i);\n  });\n  const out = [];\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (--d[v] === 0) q.push(v);\n    e(\"Remove zero-indegree node\", { nodes: adj.length, edges, current: u, indegree: d, order: out });\n  }\n  return out.length === adj.length ? out : null;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/90/09",
+      "options": [
+        "null",
+        "[]",
+        "[0,1]",
+        "[0,1,2,3]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[],[]] returns [0,1]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[],[]] → [0,1]"
+      },
+      "code": "const solve = (adj, e = () => {\n}) => {\n  const d = Array(adj.length).fill(0), edges = adj.flatMap((ns, u) => ns.map((v) => [u, v]));\n  for (const ns of adj) for (const v of ns) d[v]++;\n  const q = [];\n  d.forEach((x, i) => {\n    if (!x) q.push(i);\n  });\n  const out = [];\n  for (let h = 0; h < q.length; h++) {\n    const u = q[h];\n    out.push(u);\n    for (const v of adj[u]) if (--d[v] === 0) q.push(v);\n    e(\"Remove zero-indegree node\", { nodes: adj.length, edges, current: u, indegree: d, order: out });\n  }\n  return out.length === adj.length ? out : null;\n};\nconst input = [[],[]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/90/10",
+      "options": [
+        "[0,1,2,3]",
+        "null",
+        "[0,1]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 1 with input [[1,2],[3],[3],[]], at animated step 2 (“Remove zero-indegree node”), what is current?",
+      "explanation": "Step 2 records current = 0. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 0"
+      },
+      "id": "DSA-JavaScript/90/11",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 1 with input [[1,2],[3],[3],[]], at animated step 2 (“Remove zero-indegree node”), what is indegree?",
+      "explanation": "Step 2 records indegree = [0,0,0,2]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: indegree = [0,0,0,2]"
+      },
+      "id": "DSA-JavaScript/90/12",
+      "options": [
+        "[0,0,0,0]",
+        "[0,0,0,2]",
+        "[2,0,0,0]",
+        "[0,0,0,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 4 with input [[],[]], at animated step 2 (“Remove zero-indegree node”), what is order?",
+      "explanation": "Step 2 records order = [0]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [0]"
+      },
+      "id": "DSA-JavaScript/90/13",
+      "options": [
+        "[0]",
+        "[]",
+        "[0,1]",
+        "[1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 4 with input [[],[]], at animated step 3 (“Remove zero-indegree node”), what is order?",
+      "explanation": "Step 3 records order = [0,1]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [0,1]"
+      },
+      "id": "DSA-JavaScript/90/14",
+      "options": [
+        "[0,1]",
+        "[1,0]",
+        "[0]",
+        "[1,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 1 with input [[1,2],[3],[3],[]], at animated step 3 (“Remove zero-indegree node”), what is indegree?",
+      "explanation": "Step 3 records indegree = [0,0,0,1]. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: indegree = [0,0,0,1]"
+      },
+      "id": "DSA-JavaScript/90/15",
+      "options": [
+        "[0,0,0,2]",
+        "[0,0,0,1]",
+        "[1,0,0,0]",
+        "[0,0,0,0]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: For example 1 with input [[1,2],[3],[3],[]], at animated step 3 (“Remove zero-indegree node”), what is current?",
+      "explanation": "Step 3 records current = 1. Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: current = 1"
+      },
+      "id": "DSA-JavaScript/90/16",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Evaluate both proposed answers.\nA. Which nodes are initially eligible? Proposed: Indegree zero\nB. What if emitted count < V? Proposed: A directed cycle exists\nWhich proposed answers are correct?",
+      "explanation": "A: Indegree zero. B: A directed cycle exists. Only DAGs have topological order. Multiple valid orders may exist.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites."
+      },
+      "id": "DSA-JavaScript/90/17",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Evaluate both proposed answers.\nA. What if emitted count < V? Proposed: Graph must be connected\nB. What must every edge u→v satisfy in order? Proposed: u before v\nWhich proposed answers are correct?",
+      "explanation": "A: A directed cycle exists. B: u before v. Only DAGs have topological order. Multiple valid orders may exist.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites."
+      },
+      "id": "DSA-JavaScript/90/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Evaluate both proposed answers.\nA. What must every edge u→v satisfy in order? Proposed: u before v\nB. Can there be multiple orders? Proposed: Only for cyclic graph\nWhich proposed answers are correct?",
+      "explanation": "A: u before v. B: Yes. Only DAGs have topological order. Multiple valid orders may exist.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites."
+      },
+      "id": "DSA-JavaScript/90/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Topological sorting: Kahn algorithm: Evaluate both proposed answers.\nA. Can there be multiple orders? Proposed: No always\nB. Which nodes are initially eligible? Proposed: Largest key\nWhich proposed answers are correct?",
+      "explanation": "A: Yes. B: Indegree zero. Only DAGs have topological order. Multiple valid orders may exist.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/90-topological-sort.html",
+        "section": "Concept and worked example",
+        "evidence": "Indegree counts incoming edges from remaining vertices; queue contains vertices with no unmet prerequisites."
+      },
+      "id": "DSA-JavaScript/90/20",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

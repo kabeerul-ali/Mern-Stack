@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/57",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 57,
+  "title": "Queue: FIFO with head index",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/57-queue.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/57-queue.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Queue: FIFO with head index: Which item leaves first?",
+      "explanation": "Correct: Oldest enqueued item. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands."
+      },
+      "id": "DSA-JavaScript/57/01",
+      "options": [
+        "Random item",
+        "Newest item",
+        "Smallest item always",
+        "Oldest enqueued item"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Why avoid shift for large queues?",
+      "explanation": "Correct: Removal may shift many elements. A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands."
+      },
+      "id": "DSA-JavaScript/57/02",
+      "options": [
+        "Removal may shift many elements",
+        "It always reverses array",
+        "It cannot remove anything",
+        "It is not JS"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Queue: FIFO with head index: What identifies the next live value?",
+      "explanation": "Correct: head index. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands."
+      },
+      "id": "DSA-JavaScript/57/03",
+      "options": [
+        "head index",
+        "Index -1",
+        "array.length always",
+        "Last element"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Queue: FIFO with head index: How reclaim consumed storage?",
+      "explanation": "Correct: Compact periodically or use ring buffer. A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "A queue processes the oldest enqueued item first. Array.shift may move remaining elements; use a head index or ring buffer. Simulate add/take commands."
+      },
+      "id": "DSA-JavaScript/57/04",
+      "options": [
+        "Compact periodically or use ring buffer",
+        "Sort after each removal",
+        "Add more nulls",
+        "Never advance head"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(m) for m commands using typical amortized array push. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "O(m) for m commands using typical amortized array push"
+      },
+      "id": "DSA-JavaScript/57/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(m) for m commands using typical amortized array push",
+        "O(n) — linear growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(m) — backing array and returned values. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "O(m) — backing array and returned values"
+      },
+      "id": "DSA-JavaScript/57/06",
+      "options": [
+        "O(m) — backing array and returned values",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Queue: FIFO with head index: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]] returns [4,2]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]] → [4,2]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const q = [], out = [];\n  let head = 0;\n  for (const [op, v] of ops) {\n    if (op === \"add\") q.push(v);\n    else out.push(head < q.length ? q[head++] : null);\n    e(\"Queue \" + op, { queue: q.slice(head), head, output: out });\n  }\n  return out;\n};\nconst input = [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/57/07",
+      "options": [
+        "[1,3]",
+        "[]",
+        "[4,2]",
+        "[null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Queue: FIFO with head index: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const q = [], out = [];\n  let head = 0;\n  for (const [op, v] of ops) {\n    if (op === \"add\") q.push(v);\n    else out.push(head < q.length ? q[head++] : null);\n    e(\"Queue \" + op, { queue: q.slice(head), head, output: out });\n  }\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/57/08",
+      "options": [
+        "[4,2]",
+        "[]",
+        "[1,3]",
+        "[null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Queue: FIFO with head index: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [[\"take\"]] returns [null]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"take\"]] → [null]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const q = [], out = [];\n  let head = 0;\n  for (const [op, v] of ops) {\n    if (op === \"add\") q.push(v);\n    else out.push(head < q.length ? q[head++] : null);\n    e(\"Queue \" + op, { queue: q.slice(head), head, output: out });\n  }\n  return out;\n};\nconst input = [[\"take\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/57/09",
+      "options": [
+        "[4,2]",
+        "[]",
+        "[null]",
+        "[1,3]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Queue: FIFO with head index: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [[\"add\",1],[\"take\"],[\"add\",3],[\"take\"]] returns [1,3]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [[\"add\",1],[\"take\"],[\"add\",3],[\"take\"]] → [1,3]"
+      },
+      "code": "const solve = (ops, e = () => {\n}) => {\n  const q = [], out = [];\n  let head = 0;\n  for (const [op, v] of ops) {\n    if (op === \"add\") q.push(v);\n    else out.push(head < q.length ? q[head++] : null);\n    e(\"Queue \" + op, { queue: q.slice(head), head, output: out });\n  }\n  return out;\n};\nconst input = [[\"add\",1],[\"take\"],[\"add\",3],[\"take\"]];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/57/10",
+      "options": [
+        "[4,2]",
+        "[null]",
+        "[]",
+        "[1,3]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 1 with input [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]], at animated step 2 (“Queue add”), what is queue?",
+      "explanation": "Step 2 records queue = [4]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = [4]"
+      },
+      "id": "DSA-JavaScript/57/11",
+      "options": [
+        "[4,2]",
+        "[4]",
+        "[2]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 1 with input [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]], at animated step 2 (“Queue add”), what is output?",
+      "explanation": "Step 2 records output = []. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = []"
+      },
+      "id": "DSA-JavaScript/57/12",
+      "options": [
+        "[null]",
+        "[4,2]",
+        "[]",
+        "[4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 3 with input [[\"take\"]], at animated step 2 (“Queue take”), what is output?",
+      "explanation": "Step 2 records output = [null]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [null]"
+      },
+      "id": "DSA-JavaScript/57/13",
+      "options": [
+        "[]",
+        "[0]",
+        "[null]",
+        "[null,null]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 4 with input [[\"add\",1],[\"take\"],[\"add\",3],[\"take\"]], at animated step 2 (“Queue add”), what is queue?",
+      "explanation": "Step 2 records queue = [1]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = [1]"
+      },
+      "id": "DSA-JavaScript/57/14",
+      "options": [
+        "[3]",
+        "[1]",
+        "[]",
+        "[2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 4 with input [[\"add\",1],[\"take\"],[\"add\",3],[\"take\"]], at animated step 3 (“Queue take”), what is queue?",
+      "explanation": "Step 3 records queue = []. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: queue = []"
+      },
+      "id": "DSA-JavaScript/57/15",
+      "options": [
+        "[3]",
+        "[]",
+        "[1]",
+        "[null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Queue: FIFO with head index: For example 1 with input [[\"add\",4],[\"add\",2],[\"take\"],[\"take\"]], at animated step 4 (“Queue take”), what is output?",
+      "explanation": "Step 4 records output = [4]. Live queue occupies positions head through array.length-1; dequeuing advances head without shifting.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: output = [4]"
+      },
+      "id": "DSA-JavaScript/57/16",
+      "options": [
+        "[5]",
+        "[]",
+        "[4]",
+        "[4,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Evaluate both proposed answers.\nA. Which item leaves first? Proposed: Oldest enqueued item\nB. Why avoid shift for large queues? Proposed: Removal may shift many elements\nWhich proposed answers are correct?",
+      "explanation": "A: Oldest enqueued item. B: Removal may shift many elements. A long-running head-index queue needs periodic compaction or circular storage; empty dequeue returns null here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Live queue occupies positions head through array.length-1; dequeuing advances head without shifting."
+      },
+      "id": "DSA-JavaScript/57/17",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Evaluate both proposed answers.\nA. Why avoid shift for large queues? Proposed: It cannot remove anything\nB. What identifies the next live value? Proposed: head index\nWhich proposed answers are correct?",
+      "explanation": "A: Removal may shift many elements. B: head index. A long-running head-index queue needs periodic compaction or circular storage; empty dequeue returns null here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Live queue occupies positions head through array.length-1; dequeuing advances head without shifting."
+      },
+      "id": "DSA-JavaScript/57/18",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Evaluate both proposed answers.\nA. What identifies the next live value? Proposed: head index\nB. How reclaim consumed storage? Proposed: Sort after each removal\nWhich proposed answers are correct?",
+      "explanation": "A: head index. B: Compact periodically or use ring buffer. A long-running head-index queue needs periodic compaction or circular storage; empty dequeue returns null here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Live queue occupies positions head through array.length-1; dequeuing advances head without shifting."
+      },
+      "id": "DSA-JavaScript/57/19",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Queue: FIFO with head index: Evaluate both proposed answers.\nA. How reclaim consumed storage? Proposed: Never advance head\nB. Which item leaves first? Proposed: Smallest item always\nWhich proposed answers are correct?",
+      "explanation": "A: Compact periodically or use ring buffer. B: Oldest enqueued item. A long-running head-index queue needs periodic compaction or circular storage; empty dequeue returns null here.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/57-queue.html",
+        "section": "Concept and worked example",
+        "evidence": "Live queue occupies positions head through array.length-1; dequeuing advances head without shifting."
+      },
+      "id": "DSA-JavaScript/57/20",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

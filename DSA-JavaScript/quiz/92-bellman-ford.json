@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/92",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 92,
+  "title": "Bellman-Ford and negative cycle detection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/92-bellman-ford.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/92-bellman-ford.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: How many normal relaxation rounds suffice without negative cycle?",
+      "explanation": "Correct: V-1. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges."
+      },
+      "id": "DSA-JavaScript/92/01",
+      "options": [
+        "V-1",
+        "E-1 always",
+        "V²",
+        "Exactly one"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: What does extra reachable improvement indicate?",
+      "explanation": "Correct: Reachable negative cycle. Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges."
+      },
+      "id": "DSA-JavaScript/92/02",
+      "options": [
+        "Reachable negative cycle",
+        "No route",
+        "Graph is necessarily a DAG",
+        "All edges positive"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Can negative edges be handled?",
+      "explanation": "Correct: Yes, absent relevant negative cycles. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges."
+      },
+      "id": "DSA-JavaScript/92/03",
+      "options": [
+        "No",
+        "Yes, absent relevant negative cycles",
+        "Only weight -1",
+        "Only undirected"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Why check d[u] finite?",
+      "explanation": "Correct: Avoid propagating from unreachable vertices. Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Relax all directed edges up to V-1 rounds; shortest simple path uses at most V-1 edges. A further reachable improvement signals a negative cycle. Handles negative edges."
+      },
+      "id": "DSA-JavaScript/92/04",
+      "options": [
+        "Ensure graph complete",
+        "Avoid zero weight",
+        "Sort edges",
+        "Avoid propagating from unreachable vertices"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(VE) worst; early exit if no improvement. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "O(VE) worst; early exit if no improvement"
+      },
+      "id": "DSA-JavaScript/92/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(VE) worst; early exit if no improvement",
+        "O(1) — independent of input length",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(V) distances plus edges. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "O(V) distances plus edges"
+      },
+      "id": "DSA-JavaScript/92/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(V) distances plus edges",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[0,1,4],[0,2,5],[1,2,-2]],\"start\":0} returns {\"distance\":[0,4,2],\"negativeCycle\":false}. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[0,1,4],[0,2,5],[1,2,-2]],\"start\":0} → {\"distance\":[0,4,2],\"negativeCycle\":false}"
+      },
+      "code": "const solve = ({ n, edges, start }, e = () => {\n}) => {\n  if (!n) return { distance: [], negativeCycle: false };\n  const d = Array(n).fill(Infinity);\n  d[start] = 0;\n  for (let i = 0; i < n - 1; i++) {\n    let changed = false;\n    for (const [u, v, w] of edges) if (d[u] !== Infinity && d[u] + w < d[v]) {\n      d[v] = d[u] + w;\n      changed = true;\n    }\n    e(\"Relax round \" + (i + 1), { nodes: n, edges, distance: d.map((x) => Number.isFinite(x) ? x : null) });\n    if (!changed) break;\n  }\n  const negativeCycle = edges.some(([u, v, w]) => d[u] !== Infinity && d[u] + w < d[v]);\n  return { distance: negativeCycle ? null : d.map((x) => Number.isFinite(x) ? x : null), negativeCycle };\n};\nconst input = {\"n\":3,\"edges\":[[0,1,4],[0,2,5],[1,2,-2]],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/92/07",
+      "options": [
+        "{\"distance\":[0,4,2],\"negativeCycle\":false}",
+        "{\"distance\":[0,null,null],\"negativeCycle\":false}",
+        "{\"distance\":[0],\"negativeCycle\":false}",
+        "{\"distance\":null,\"negativeCycle\":true}"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"n\":2,\"edges\":[[0,1,1],[1,0,-2]],\"start\":0} returns {\"distance\":null,\"negativeCycle\":true}. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":2,\"edges\":[[0,1,1],[1,0,-2]],\"start\":0} → {\"distance\":null,\"negativeCycle\":true}"
+      },
+      "code": "const solve = ({ n, edges, start }, e = () => {\n}) => {\n  if (!n) return { distance: [], negativeCycle: false };\n  const d = Array(n).fill(Infinity);\n  d[start] = 0;\n  for (let i = 0; i < n - 1; i++) {\n    let changed = false;\n    for (const [u, v, w] of edges) if (d[u] !== Infinity && d[u] + w < d[v]) {\n      d[v] = d[u] + w;\n      changed = true;\n    }\n    e(\"Relax round \" + (i + 1), { nodes: n, edges, distance: d.map((x) => Number.isFinite(x) ? x : null) });\n    if (!changed) break;\n  }\n  const negativeCycle = edges.some(([u, v, w]) => d[u] !== Infinity && d[u] + w < d[v]);\n  return { distance: negativeCycle ? null : d.map((x) => Number.isFinite(x) ? x : null), negativeCycle };\n};\nconst input = {\"n\":2,\"edges\":[[0,1,1],[1,0,-2]],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/92/08",
+      "options": [
+        "{\"distance\":[0,null,null],\"negativeCycle\":false}",
+        "{\"distance\":null,\"negativeCycle\":true}",
+        "{\"distance\":[0,4,2],\"negativeCycle\":false}",
+        "{\"distance\":[0],\"negativeCycle\":false}"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"n\":1,\"edges\":[],\"start\":0} returns {\"distance\":[0],\"negativeCycle\":false}. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":1,\"edges\":[],\"start\":0} → {\"distance\":[0],\"negativeCycle\":false}"
+      },
+      "code": "const solve = ({ n, edges, start }, e = () => {\n}) => {\n  if (!n) return { distance: [], negativeCycle: false };\n  const d = Array(n).fill(Infinity);\n  d[start] = 0;\n  for (let i = 0; i < n - 1; i++) {\n    let changed = false;\n    for (const [u, v, w] of edges) if (d[u] !== Infinity && d[u] + w < d[v]) {\n      d[v] = d[u] + w;\n      changed = true;\n    }\n    e(\"Relax round \" + (i + 1), { nodes: n, edges, distance: d.map((x) => Number.isFinite(x) ? x : null) });\n    if (!changed) break;\n  }\n  const negativeCycle = edges.some(([u, v, w]) => d[u] !== Infinity && d[u] + w < d[v]);\n  return { distance: negativeCycle ? null : d.map((x) => Number.isFinite(x) ? x : null), negativeCycle };\n};\nconst input = {\"n\":1,\"edges\":[],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/92/09",
+      "options": [
+        "{\"distance\":[0,4,2],\"negativeCycle\":false}",
+        "{\"distance\":[0,null,null],\"negativeCycle\":false}",
+        "{\"distance\":[0],\"negativeCycle\":false}",
+        "{\"distance\":null,\"negativeCycle\":true}"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"n\":3,\"edges\":[[1,2,-1],[2,1,-1]],\"start\":0} returns {\"distance\":[0,null,null],\"negativeCycle\":false}. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"n\":3,\"edges\":[[1,2,-1],[2,1,-1]],\"start\":0} → {\"distance\":[0,null,null],\"negativeCycle\":false}"
+      },
+      "code": "const solve = ({ n, edges, start }, e = () => {\n}) => {\n  if (!n) return { distance: [], negativeCycle: false };\n  const d = Array(n).fill(Infinity);\n  d[start] = 0;\n  for (let i = 0; i < n - 1; i++) {\n    let changed = false;\n    for (const [u, v, w] of edges) if (d[u] !== Infinity && d[u] + w < d[v]) {\n      d[v] = d[u] + w;\n      changed = true;\n    }\n    e(\"Relax round \" + (i + 1), { nodes: n, edges, distance: d.map((x) => Number.isFinite(x) ? x : null) });\n    if (!changed) break;\n  }\n  const negativeCycle = edges.some(([u, v, w]) => d[u] !== Infinity && d[u] + w < d[v]);\n  return { distance: negativeCycle ? null : d.map((x) => Number.isFinite(x) ? x : null), negativeCycle };\n};\nconst input = {\"n\":3,\"edges\":[[1,2,-1],[2,1,-1]],\"start\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/92/10",
+      "options": [
+        "{\"distance\":[0,null,null],\"negativeCycle\":false}",
+        "{\"distance\":[0,4,2],\"negativeCycle\":false}",
+        "{\"distance\":[0],\"negativeCycle\":false}",
+        "{\"distance\":null,\"negativeCycle\":true}"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: For example 1 with input {\"n\":3,\"edges\":[[0,1,4],[0,2,5],[1,2,-2]],\"start\":0}, at animated step 2 (“Relax round 1”), what is distance?",
+      "explanation": "Step 2 records distance = [0,4,2]. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: distance = [0,4,2]"
+      },
+      "id": "DSA-JavaScript/92/11",
+      "options": [
+        "[2,4,0]",
+        "[1,4,2]",
+        "[0,4,2]",
+        "[0,4]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: For example 2 with input {\"n\":2,\"edges\":[[0,1,1],[1,0,-2]],\"start\":0}, at animated step 2 (“Relax round 1”), what is distance?",
+      "explanation": "Step 2 records distance = [-1,1]. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: distance = [-1,1]"
+      },
+      "id": "DSA-JavaScript/92/12",
+      "options": [
+        "[0,1]",
+        "[-1]",
+        "[-1,1]",
+        "[1,-1]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: For example 4 with input {\"n\":3,\"edges\":[[1,2,-1],[2,1,-1]],\"start\":0}, at animated step 2 (“Relax round 1”), what is distance?",
+      "explanation": "Step 2 records distance = [0,null,null]. After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: distance = [0,null,null]"
+      },
+      "id": "DSA-JavaScript/92/13",
+      "options": [
+        "[null,null,0]",
+        "[0,null]",
+        "[1,null,null]",
+        "[0,null,null]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"n\":3,\"edges\":[[0,1,4],[0,2,5],[1,2,-2]],\"start\":0})?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/92/14",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"n\":2,\"edges\":[[0,1,1],[1,0,-2]],\"start\":0})?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/92/15",
+      "options": [
+        "The function throws an error",
+        "1",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"n\":1,\"edges\":[],\"start\":0})?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/92/16",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Evaluate both proposed answers.\nA. How many normal relaxation rounds suffice without negative cycle? Proposed: V-1\nB. What does extra reachable improvement indicate? Proposed: Reachable negative cycle\nWhich proposed answers are correct?",
+      "explanation": "A: V-1. B: Reachable negative cycle. Only detect negative cycles reachable from source; unreachable negative cycles do not invalidate that source.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther."
+      },
+      "id": "DSA-JavaScript/92/17",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Evaluate both proposed answers.\nA. What does extra reachable improvement indicate? Proposed: Graph is necessarily a DAG\nB. Can negative edges be handled? Proposed: Yes, absent relevant negative cycles\nWhich proposed answers are correct?",
+      "explanation": "A: Reachable negative cycle. B: Yes, absent relevant negative cycles. Only detect negative cycles reachable from source; unreachable negative cycles do not invalidate that source.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther."
+      },
+      "id": "DSA-JavaScript/92/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Evaluate both proposed answers.\nA. Can negative edges be handled? Proposed: Yes, absent relevant negative cycles\nB. Why check d[u] finite? Proposed: Ensure graph complete\nWhich proposed answers are correct?",
+      "explanation": "A: Yes, absent relevant negative cycles. B: Avoid propagating from unreachable vertices. Only detect negative cycles reachable from source; unreachable negative cycles do not invalidate that source.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther."
+      },
+      "id": "DSA-JavaScript/92/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Bellman-Ford and negative cycle detection: Evaluate both proposed answers.\nA. Why check d[u] finite? Proposed: Avoid zero weight\nB. How many normal relaxation rounds suffice without negative cycle? Proposed: V²\nWhich proposed answers are correct?",
+      "explanation": "A: Avoid propagating from unreachable vertices. B: V-1. Only detect negative cycles reachable from source; unreachable negative cycles do not invalidate that source.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/92-bellman-ford.html",
+        "section": "Concept and worked example",
+        "evidence": "After k full passes, shortest paths using at most k edges have been considered; in-place relaxations may propagate farther."
+      },
+      "id": "DSA-JavaScript/92/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

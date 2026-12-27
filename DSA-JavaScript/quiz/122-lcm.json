@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/122",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 122,
+  "title": "Least common multiple (LCM)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/122-lcm.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/122-lcm.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Least common multiple (LCM): How derive LCM from GCD?",
+      "explanation": "Correct: abs((a/gcd)*b). The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values."
+      },
+      "id": "DSA-JavaScript/122/01",
+      "options": [
+        "a%b",
+        "a+b",
+        "gcd(a,b)^2",
+        "abs((a/gcd)*b)"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Least common multiple (LCM): Why divide before multiply?",
+      "explanation": "Correct: Reduce unnecessary intermediate magnitude. For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values."
+      },
+      "id": "DSA-JavaScript/122/02",
+      "options": [
+        "Avoid all precision limits",
+        "Reduce unnecessary intermediate magnitude",
+        "Guarantee BigInt return",
+        "Make every result zero"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Least common multiple (LCM): What is LCM when one value zero here?",
+      "explanation": "Correct: 0. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values."
+      },
+      "id": "DSA-JavaScript/122/03",
+      "options": [
+        "1",
+        "0",
+        "Infinity",
+        "Other value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Least common multiple (LCM): For coprime positive a,b LCM is?",
+      "explanation": "Correct: a×b. For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "For nonzero integers lcm(a,b)=abs((a/gcd(a,b))*b), minimizing intermediate overflow compared with multiplying first. Zero input gives 0 by convention. Use BigInt for huge exact values."
+      },
+      "id": "DSA-JavaScript/122/04",
+      "options": [
+        "a+b",
+        "1",
+        "a-b",
+        "a×b"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Least common multiple (LCM): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(log min(|a|,|b|)) GCD work. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log min(|a|,|b|)) GCD work"
+      },
+      "id": "DSA-JavaScript/122/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length",
+        "O(log min(|a|,|b|)) GCD work",
+        "O(n) — linear growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Least common multiple (LCM): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) numeric variables. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) numeric variables"
+      },
+      "id": "DSA-JavaScript/122/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) numeric variables",
+        "O(n²) — full square table",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Least common multiple (LCM): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":12,\"b\":18} returns 36. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":12,\"b\":18} → 36"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  if (!a || !b) return 0;\n  let x = Math.abs(a), y = Math.abs(b);\n  while (y) {\n    const r = x % y;\n    e(\"Find gcd\", { a: x, b: y, remainder: r });\n    [x, y] = [y, r];\n  }\n  const lcm = Math.abs(a / x * b);\n  e(\"Compute LCM from gcd\", { gcd: x, lcm });\n  return lcm;\n};\nconst input = {\"a\":12,\"b\":18};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/122/07",
+      "options": [
+        "36",
+        "0",
+        "15",
+        "12"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Least common multiple (LCM): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":0,\"b\":7} returns 0. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":0,\"b\":7} → 0"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  if (!a || !b) return 0;\n  let x = Math.abs(a), y = Math.abs(b);\n  while (y) {\n    const r = x % y;\n    e(\"Find gcd\", { a: x, b: y, remainder: r });\n    [x, y] = [y, r];\n  }\n  const lcm = Math.abs(a / x * b);\n  e(\"Compute LCM from gcd\", { gcd: x, lcm });\n  return lcm;\n};\nconst input = {\"a\":0,\"b\":7};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/122/08",
+      "options": [
+        "12",
+        "15",
+        "0",
+        "36"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Least common multiple (LCM): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":-4,\"b\":6} returns 12. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":-4,\"b\":6} → 12"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  if (!a || !b) return 0;\n  let x = Math.abs(a), y = Math.abs(b);\n  while (y) {\n    const r = x % y;\n    e(\"Find gcd\", { a: x, b: y, remainder: r });\n    [x, y] = [y, r];\n  }\n  const lcm = Math.abs(a / x * b);\n  e(\"Compute LCM from gcd\", { gcd: x, lcm });\n  return lcm;\n};\nconst input = {\"a\":-4,\"b\":6};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/122/09",
+      "options": [
+        "12",
+        "0",
+        "15",
+        "36"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Least common multiple (LCM): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":3,\"b\":5} returns 15. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":3,\"b\":5} → 15"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  if (!a || !b) return 0;\n  let x = Math.abs(a), y = Math.abs(b);\n  while (y) {\n    const r = x % y;\n    e(\"Find gcd\", { a: x, b: y, remainder: r });\n    [x, y] = [y, r];\n  }\n  const lcm = Math.abs(a / x * b);\n  e(\"Compute LCM from gcd\", { gcd: x, lcm });\n  return lcm;\n};\nconst input = {\"a\":3,\"b\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/122/10",
+      "options": [
+        "36",
+        "12",
+        "0",
+        "15"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 1 with input {\"a\":12,\"b\":18}, at animated step 2 (“Find gcd”), what is remainder?",
+      "explanation": "Step 2 records remainder = 12. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 12"
+      },
+      "id": "DSA-JavaScript/122/11",
+      "options": [
+        "12",
+        "13",
+        "6",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 1 with input {\"a\":12,\"b\":18}, at animated step 3 (“Find gcd”), what is remainder?",
+      "explanation": "Step 3 records remainder = 6. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 6"
+      },
+      "id": "DSA-JavaScript/122/12",
+      "options": [
+        "6",
+        "0",
+        "7",
+        "12"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 3 with input {\"a\":-4,\"b\":6}, at animated step 2 (“Find gcd”), what is remainder?",
+      "explanation": "Step 2 records remainder = 4. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 4"
+      },
+      "id": "DSA-JavaScript/122/13",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 4 with input {\"a\":3,\"b\":5}, at animated step 2 (“Find gcd”), what is remainder?",
+      "explanation": "Step 2 records remainder = 3. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 3"
+      },
+      "id": "DSA-JavaScript/122/14",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 4 with input {\"a\":3,\"b\":5}, at animated step 3 (“Find gcd”), what is remainder?",
+      "explanation": "Step 3 records remainder = 2. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 2"
+      },
+      "id": "DSA-JavaScript/122/15",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Least common multiple (LCM): For example 3 with input {\"a\":-4,\"b\":6}, at animated step 3 (“Find gcd”), what is remainder?",
+      "explanation": "Step 3 records remainder = 2. The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: remainder = 2"
+      },
+      "id": "DSA-JavaScript/122/16",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Least common multiple (LCM): Evaluate both proposed answers.\nA. How derive LCM from GCD? Proposed: abs((a/gcd)*b)\nB. Why divide before multiply? Proposed: Reduce unnecessary intermediate magnitude\nWhich proposed answers are correct?",
+      "explanation": "A: abs((a/gcd)*b). B: Reduce unnecessary intermediate magnitude. Even dividing first may exceed Number.MAX_SAFE_INTEGER for huge inputs; do not claim unrestricted exactness.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers."
+      },
+      "id": "DSA-JavaScript/122/17",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Least common multiple (LCM): Evaluate both proposed answers.\nA. Why divide before multiply? Proposed: Guarantee BigInt return\nB. What is LCM when one value zero here? Proposed: 0\nWhich proposed answers are correct?",
+      "explanation": "A: Reduce unnecessary intermediate magnitude. B: 0. Even dividing first may exceed Number.MAX_SAFE_INTEGER for huge inputs; do not claim unrestricted exactness.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers."
+      },
+      "id": "DSA-JavaScript/122/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Least common multiple (LCM): Evaluate both proposed answers.\nA. What is LCM when one value zero here? Proposed: 0\nB. For coprime positive a,b LCM is? Proposed: 1\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: a×b. Even dividing first may exceed Number.MAX_SAFE_INTEGER for huge inputs; do not claim unrestricted exactness.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers."
+      },
+      "id": "DSA-JavaScript/122/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Least common multiple (LCM): Evaluate both proposed answers.\nA. For coprime positive a,b LCM is? Proposed: a+b\nB. How derive LCM from GCD? Proposed: gcd(a,b)^2\nWhich proposed answers are correct?",
+      "explanation": "A: a×b. B: abs((a/gcd)*b). Even dividing first may exceed Number.MAX_SAFE_INTEGER for huge inputs; do not claim unrestricted exactness.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/122-lcm.html",
+        "section": "Concept and worked example",
+        "evidence": "The result is a common multiple and product relationship lcm×gcd=abs(a×b) holds for nonzero integers."
+      },
+      "id": "DSA-JavaScript/122/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

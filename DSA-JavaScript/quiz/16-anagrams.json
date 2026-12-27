@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/16",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 16,
+  "title": "Anagrams and character frequency",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/16-anagrams.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/16-anagrams.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Anagrams and character frequency: What must anagrams preserve?",
+      "explanation": "Correct: Every character's frequency. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting."
+      },
+      "id": "DSA-JavaScript/16/01",
+      "options": [
+        "Original ordering",
+        "String length alone",
+        "Every character's frequency",
+        "Only the first letter"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Anagrams and character frequency: Why decrement rather than only check membership?",
+      "explanation": "Correct: Repeated characters must be matched exactly. Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting."
+      },
+      "id": "DSA-JavaScript/16/02",
+      "options": [
+        "It removes duplicate input letters",
+        "Strings are mutable",
+        "Repeated characters must be matched exactly",
+        "Map requires sorted keys"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Anagrams and character frequency: When must the final Map be empty?",
+      "explanation": "Correct: All counts have been consumed. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting."
+      },
+      "id": "DSA-JavaScript/16/03",
+      "options": [
+        "All counts have been consumed",
+        "Before reading b",
+        "Only when b is shorter",
+        "The input is always one character"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Anagrams and character frequency: Which complexity variable represents distinct symbols?",
+      "explanation": "Correct: k. Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Two strings are anagrams if they contain the same multiset of code points in any order. Count one string and decrement using the other; this handles duplicates without sorting."
+      },
+      "id": "DSA-JavaScript/16/04",
+      "options": [
+        "k",
+        "The recursion depth",
+        "Only n squared",
+        "The browser viewport"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Anagrams and character frequency: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+m) expected — Map access is typically near constant for these operations. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+m) expected — Map access is typically near constant for these operations"
+      },
+      "id": "DSA-JavaScript/16/05",
+      "options": [
+        "O(log n) — logarithmic growth",
+        "O(n) — linear growth",
+        "O(1) — independent of input length",
+        "O(n+m) expected — Map access is typically near constant for these operations"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Anagrams and character frequency: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(k) — k distinct code points. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k) — k distinct code points"
+      },
+      "id": "DSA-JavaScript/16/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(k) — k distinct code points",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Anagrams and character frequency: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":\"listen\",\"b\":\"silent\"} returns true. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"listen\",\"b\":\"silent\"} → true"
+      },
+      "code": "const solve = ({ a, b }, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const c of a) {\n    m.set(c, (m.get(c) || 0) + 1);\n    emit(\"Count \" + c, { counts: [...m] });\n  }\n  for (const c of b) {\n    const n = m.get(c) || 0;\n    if (!n) return false;\n    if (n === 1) m.delete(c);\n    else m.set(c, n - 1);\n    emit(\"Consume \" + c, { counts: [...m] });\n  }\n  return m.size === 0;\n};\nconst input = {\"a\":\"listen\",\"b\":\"silent\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/16/07",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Anagrams and character frequency: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":\"aab\",\"b\":\"abb\"} returns false. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"aab\",\"b\":\"abb\"} → false"
+      },
+      "code": "const solve = ({ a, b }, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const c of a) {\n    m.set(c, (m.get(c) || 0) + 1);\n    emit(\"Count \" + c, { counts: [...m] });\n  }\n  for (const c of b) {\n    const n = m.get(c) || 0;\n    if (!n) return false;\n    if (n === 1) m.delete(c);\n    else m.set(c, n - 1);\n    emit(\"Consume \" + c, { counts: [...m] });\n  }\n  return m.size === 0;\n};\nconst input = {\"a\":\"aab\",\"b\":\"abb\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/16/08",
+      "options": [
+        "false",
+        "true",
+        "null",
+        "0"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Anagrams and character frequency: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":\"\",\"b\":\"\"} returns true. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"\",\"b\":\"\"} → true"
+      },
+      "code": "const solve = ({ a, b }, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const c of a) {\n    m.set(c, (m.get(c) || 0) + 1);\n    emit(\"Count \" + c, { counts: [...m] });\n  }\n  for (const c of b) {\n    const n = m.get(c) || 0;\n    if (!n) return false;\n    if (n === 1) m.delete(c);\n    else m.set(c, n - 1);\n    emit(\"Consume \" + c, { counts: [...m] });\n  }\n  return m.size === 0;\n};\nconst input = {\"a\":\"\",\"b\":\"\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/16/09",
+      "options": [
+        "false",
+        "true",
+        "0",
+        "null"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Anagrams and character frequency: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":\"a\",\"b\":\"aa\"} returns false. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"a\",\"b\":\"aa\"} → false"
+      },
+      "code": "const solve = ({ a, b }, emit = () => {\n}) => {\n  const m = /* @__PURE__ */ new Map();\n  for (const c of a) {\n    m.set(c, (m.get(c) || 0) + 1);\n    emit(\"Count \" + c, { counts: [...m] });\n  }\n  for (const c of b) {\n    const n = m.get(c) || 0;\n    if (!n) return false;\n    if (n === 1) m.delete(c);\n    else m.set(c, n - 1);\n    emit(\"Consume \" + c, { counts: [...m] });\n  }\n  return m.size === 0;\n};\nconst input = {\"a\":\"a\",\"b\":\"aa\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/16/10",
+      "options": [
+        "false",
+        "0",
+        "null",
+        "true"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Anagrams and character frequency: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ({\"a\":\"listen\",\"b\":\"silent\"})?",
+      "explanation": "The executed fixture records 12 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 12"
+      },
+      "id": "DSA-JavaScript/16/11",
+      "options": [
+        "0",
+        "5",
+        "12",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Anagrams and character frequency: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ({\"a\":\"aab\",\"b\":\"abb\"})?",
+      "explanation": "The executed fixture records 5 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 5"
+      },
+      "id": "DSA-JavaScript/16/12",
+      "options": [
+        "2",
+        "5",
+        "12",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Anagrams and character frequency: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ({\"a\":\"\",\"b\":\"\"})?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/16/13",
+      "options": [
+        "2",
+        "5",
+        "12",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Anagrams and character frequency: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ({\"a\":\"a\",\"b\":\"aa\"})?",
+      "explanation": "The executed fixture records 2 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 2"
+      },
+      "id": "DSA-JavaScript/16/14",
+      "options": [
+        "5",
+        "0",
+        "12",
+        "2"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Anagrams and character frequency: Immediately after the first recorded step after initialization in example 1 (“Count l”), what is counts?",
+      "explanation": "The actual frame records counts = [[\"l\",1]]. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [[\"l\",1]]"
+      },
+      "id": "DSA-JavaScript/16/15",
+      "options": [
+        "[[\"l\",1]]",
+        "[null]",
+        "[[\"l\",1],null]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Anagrams and character frequency: Immediately after the first recorded step after initialization in example 2 (“Count a”), what is counts?",
+      "explanation": "The actual frame records counts = [[\"a\",1]]. The Map stores remaining counts from the first string after consuming the prefix of the second.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [[\"a\",1]]"
+      },
+      "id": "DSA-JavaScript/16/16",
+      "options": [
+        "[]",
+        "[[\"a\",1]]",
+        "[null]",
+        "[[\"a\",1],null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Anagrams and character frequency: Evaluate both proposed answers.\nA. What must anagrams preserve? Proposed: Every character's frequency\nB. Why decrement rather than only check membership? Proposed: Repeated characters must be matched exactly\nWhich proposed answers are correct?",
+      "explanation": "A: Every character's frequency. B: Repeated characters must be matched exactly. Checking membership only is insufficient for repeated letters. This version is case-sensitive and does not normalize.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "The Map stores remaining counts from the first string after consuming the prefix of the second."
+      },
+      "id": "DSA-JavaScript/16/17",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Anagrams and character frequency: Evaluate both proposed answers.\nA. Why decrement rather than only check membership? Proposed: Map requires sorted keys\nB. When must the final Map be empty? Proposed: All counts have been consumed\nWhich proposed answers are correct?",
+      "explanation": "A: Repeated characters must be matched exactly. B: All counts have been consumed. Checking membership only is insufficient for repeated letters. This version is case-sensitive and does not normalize.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "The Map stores remaining counts from the first string after consuming the prefix of the second."
+      },
+      "id": "DSA-JavaScript/16/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Anagrams and character frequency: Evaluate both proposed answers.\nA. When must the final Map be empty? Proposed: All counts have been consumed\nB. Which complexity variable represents distinct symbols? Proposed: The browser viewport\nWhich proposed answers are correct?",
+      "explanation": "A: All counts have been consumed. B: k. Checking membership only is insufficient for repeated letters. This version is case-sensitive and does not normalize.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "The Map stores remaining counts from the first string after consuming the prefix of the second."
+      },
+      "id": "DSA-JavaScript/16/19",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Anagrams and character frequency: Evaluate both proposed answers.\nA. Which complexity variable represents distinct symbols? Proposed: Only n squared\nB. What must anagrams preserve? Proposed: Original ordering\nWhich proposed answers are correct?",
+      "explanation": "A: k. B: Every character's frequency. Checking membership only is insufficient for repeated letters. This version is case-sensitive and does not normalize.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/16-anagrams.html",
+        "section": "Concept and worked example",
+        "evidence": "The Map stores remaining counts from the first string after consuming the prefix of the second."
+      },
+      "id": "DSA-JavaScript/16/20",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

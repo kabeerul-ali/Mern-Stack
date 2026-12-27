@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/82",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 82,
+  "title": "Priority queues and top K elements",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/82-priority-queue-top-k.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/82-priority-queue-top-k.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Priority queues and top K elements: Why use a min heap for k largest?",
+      "explanation": "Correct: Root is smallest retained threshold. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements."
+      },
+      "id": "DSA-JavaScript/82/01",
+      "options": [
+        "Min heap is FIFO",
+        "Root is largest retained",
+        "Root is smallest retained threshold",
+        "Every item needs sorting first"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Priority queues and top K elements: When replace root?",
+      "explanation": "Correct: New item exceeds root after heap reaches k. Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements."
+      },
+      "id": "DSA-JavaScript/82/02",
+      "options": [
+        "Every duplicate",
+        "New item exceeds root after heap reaches k",
+        "New item smaller always",
+        "Never"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Priority queues and top K elements: What is heap capacity bound?",
+      "explanation": "Correct: k. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements."
+      },
+      "id": "DSA-JavaScript/82/03",
+      "options": [
+        "Always n",
+        "1 always",
+        "n²",
+        "k"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Priority queues and top K elements: What is benefit when k much smaller than n?",
+      "explanation": "Correct: O(n log k) scan instead of full sort. Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Retain k largest values in a bounded min heap. The smallest retained value is the threshold. If a new value is larger, replace root; this avoids sorting all n elements."
+      },
+      "id": "DSA-JavaScript/82/04",
+      "options": [
+        "Guaranteed O(1) scan",
+        "No memory needed",
+        "No comparisons needed",
+        "O(n log k) scan instead of full sort"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Priority queues and top K elements: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n log k + k log k) including sorted final result. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n log k + k log k) including sorted final result"
+      },
+      "id": "DSA-JavaScript/82/05",
+      "options": [
+        "O(n log k + k log k) including sorted final result",
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Priority queues and top K elements: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(k) heap and output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "O(k) heap and output"
+      },
+      "id": "DSA-JavaScript/82/06",
+      "options": [
+        "O(k) heap and output",
+        "O(1) — constant working state and no output copy",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Priority queues and top K elements: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[5,1,9,3,7],\"k\":3} returns [9,7,5]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[5,1,9,3,7],\"k\":3} → [9,7,5]"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k <= 0) return [];\n  const h = [];\n  function up(i) {\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n  }\n  function down() {\n    let i = 0;\n    while (true) {\n      let m = i, l = 2 * i + 1, r = l + 1;\n      if (l < h.length && h[l] < h[m]) m = l;\n      if (r < h.length && h[r] < h[m]) m = r;\n      if (m === i) break;\n      [h[m], h[i]] = [h[i], h[m]];\n      i = m;\n    }\n  }\n  for (const x of a) {\n    if (h.length < k) {\n      h.push(x);\n      up(h.length - 1);\n    } else if (x > h[0]) {\n      h[0] = x;\n      down();\n    }\n    e(\"Maintain top-k heap\", { array: a, tree: h, candidate: x });\n  }\n  return h.sort((x, y) => y - x);\n};\nconst input = {\"a\":[5,1,9,3,7],\"k\":3};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/82/07",
+      "options": [
+        "[]",
+        "[9,7,5]",
+        "[4,1]",
+        "[2,2]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Priority queues and top K elements: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[2],\"k\":0} returns []. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2],\"k\":0} → []"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k <= 0) return [];\n  const h = [];\n  function up(i) {\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n  }\n  function down() {\n    let i = 0;\n    while (true) {\n      let m = i, l = 2 * i + 1, r = l + 1;\n      if (l < h.length && h[l] < h[m]) m = l;\n      if (r < h.length && h[r] < h[m]) m = r;\n      if (m === i) break;\n      [h[m], h[i]] = [h[i], h[m]];\n      i = m;\n    }\n  }\n  for (const x of a) {\n    if (h.length < k) {\n      h.push(x);\n      up(h.length - 1);\n    } else if (x > h[0]) {\n      h[0] = x;\n      down();\n    }\n    e(\"Maintain top-k heap\", { array: a, tree: h, candidate: x });\n  }\n  return h.sort((x, y) => y - x);\n};\nconst input = {\"a\":[2],\"k\":0};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/82/08",
+      "options": [
+        "[2,2]",
+        "[4,1]",
+        "[]",
+        "[9,7,5]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Priority queues and top K elements: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[4,1],\"k\":5} returns [4,1]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[4,1],\"k\":5} → [4,1]"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k <= 0) return [];\n  const h = [];\n  function up(i) {\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n  }\n  function down() {\n    let i = 0;\n    while (true) {\n      let m = i, l = 2 * i + 1, r = l + 1;\n      if (l < h.length && h[l] < h[m]) m = l;\n      if (r < h.length && h[r] < h[m]) m = r;\n      if (m === i) break;\n      [h[m], h[i]] = [h[i], h[m]];\n      i = m;\n    }\n  }\n  for (const x of a) {\n    if (h.length < k) {\n      h.push(x);\n      up(h.length - 1);\n    } else if (x > h[0]) {\n      h[0] = x;\n      down();\n    }\n    e(\"Maintain top-k heap\", { array: a, tree: h, candidate: x });\n  }\n  return h.sort((x, y) => y - x);\n};\nconst input = {\"a\":[4,1],\"k\":5};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/82/09",
+      "options": [
+        "[4,1]",
+        "[2,2]",
+        "[]",
+        "[9,7,5]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Priority queues and top K elements: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,2,1],\"k\":2} returns [2,2]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,2,1],\"k\":2} → [2,2]"
+      },
+      "code": "const solve = ({ a, k }, e = () => {\n}) => {\n  if (k <= 0) return [];\n  const h = [];\n  function up(i) {\n    while (i) {\n      const p = i - 1 >> 1;\n      if (h[p] <= h[i]) break;\n      [h[p], h[i]] = [h[i], h[p]];\n      i = p;\n    }\n  }\n  function down() {\n    let i = 0;\n    while (true) {\n      let m = i, l = 2 * i + 1, r = l + 1;\n      if (l < h.length && h[l] < h[m]) m = l;\n      if (r < h.length && h[r] < h[m]) m = r;\n      if (m === i) break;\n      [h[m], h[i]] = [h[i], h[m]];\n      i = m;\n    }\n  }\n  for (const x of a) {\n    if (h.length < k) {\n      h.push(x);\n      up(h.length - 1);\n    } else if (x > h[0]) {\n      h[0] = x;\n      down();\n    }\n    e(\"Maintain top-k heap\", { array: a, tree: h, candidate: x });\n  }\n  return h.sort((x, y) => y - x);\n};\nconst input = {\"a\":[2,2,1],\"k\":2};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/82/10",
+      "options": [
+        "[9,7,5]",
+        "[2,2]",
+        "[4,1]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 1 with input {\"a\":[5,1,9,3,7],\"k\":3}, at animated step 2 (“Maintain top-k heap”), what is array?",
+      "explanation": "Step 2 records array = [5,1,9,3,7]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [5,1,9,3,7]"
+      },
+      "id": "DSA-JavaScript/82/11",
+      "options": [
+        "[7,3,9,1,5]",
+        "[5,1,9,3]",
+        "[5,1,9,3,7]",
+        "[6,1,9,3,7]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 1 with input {\"a\":[5,1,9,3,7],\"k\":3}, at animated step 2 (“Maintain top-k heap”), what is tree?",
+      "explanation": "Step 2 records tree = [5]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [5]"
+      },
+      "id": "DSA-JavaScript/82/12",
+      "options": [
+        "[5]",
+        "[3,5,9]",
+        "[1,5]",
+        "[1,5,9]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 3 with input {\"a\":[4,1],\"k\":5}, at animated step 2 (“Maintain top-k heap”), what is tree?",
+      "explanation": "Step 2 records tree = [4]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [4]"
+      },
+      "id": "DSA-JavaScript/82/13",
+      "options": [
+        "[]",
+        "[5]",
+        "[1,4]",
+        "[4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 4 with input {\"a\":[2,2,1],\"k\":2}, at animated step 2 (“Maintain top-k heap”), what is array?",
+      "explanation": "Step 2 records array = [2,2,1]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,2,1]"
+      },
+      "id": "DSA-JavaScript/82/14",
+      "options": [
+        "[3,2,1]",
+        "[1,2,2]",
+        "[2,2,1]",
+        "[2,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 4 with input {\"a\":[2,2,1],\"k\":2}, at animated step 2 (“Maintain top-k heap”), what is tree?",
+      "explanation": "Step 2 records tree = [2]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [2]"
+      },
+      "id": "DSA-JavaScript/82/15",
+      "options": [
+        "[3]",
+        "[2,2]",
+        "[]",
+        "[2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Priority queues and top K elements: For example 3 with input {\"a\":[4,1],\"k\":5}, at animated step 2 (“Maintain top-k heap”), what is array?",
+      "explanation": "Step 2 records array = [4,1]. After processing prefix, heap contains up to k largest values seen; root is smallest retained.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,1]"
+      },
+      "id": "DSA-JavaScript/82/16",
+      "options": [
+        "[4,1]",
+        "[1,4]",
+        "[4]",
+        "[5,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Priority queues and top K elements: Evaluate both proposed answers.\nA. Why use a min heap for k largest? Proposed: Root is smallest retained threshold\nB. When replace root? Proposed: New item exceeds root after heap reaches k\nWhich proposed answers are correct?",
+      "explanation": "A: Root is smallest retained threshold. B: New item exceeds root after heap reaches k. Return empty for k<=0; k>n returns all. Heap output itself is not sorted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing prefix, heap contains up to k largest values seen; root is smallest retained."
+      },
+      "id": "DSA-JavaScript/82/17",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Priority queues and top K elements: Evaluate both proposed answers.\nA. When replace root? Proposed: New item smaller always\nB. What is heap capacity bound? Proposed: k\nWhich proposed answers are correct?",
+      "explanation": "A: New item exceeds root after heap reaches k. B: k. Return empty for k<=0; k>n returns all. Heap output itself is not sorted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing prefix, heap contains up to k largest values seen; root is smallest retained."
+      },
+      "id": "DSA-JavaScript/82/18",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Priority queues and top K elements: Evaluate both proposed answers.\nA. What is heap capacity bound? Proposed: k\nB. What is benefit when k much smaller than n? Proposed: No memory needed\nWhich proposed answers are correct?",
+      "explanation": "A: k. B: O(n log k) scan instead of full sort. Return empty for k<=0; k>n returns all. Heap output itself is not sorted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing prefix, heap contains up to k largest values seen; root is smallest retained."
+      },
+      "id": "DSA-JavaScript/82/19",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Priority queues and top K elements: Evaluate both proposed answers.\nA. What is benefit when k much smaller than n? Proposed: Guaranteed O(1) scan\nB. Why use a min heap for k largest? Proposed: Min heap is FIFO\nWhich proposed answers are correct?",
+      "explanation": "A: O(n log k) scan instead of full sort. B: Root is smallest retained threshold. Return empty for k<=0; k>n returns all. Heap output itself is not sorted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/82-priority-queue-top-k.html",
+        "section": "Concept and worked example",
+        "evidence": "After processing prefix, heap contains up to k largest values seen; root is smallest retained."
+      },
+      "id": "DSA-JavaScript/82/20",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/65",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 65,
+  "title": "Postorder traversal",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/65-postorder.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/65-postorder.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Postorder traversal: What is postorder?",
+      "explanation": "Correct: Left, right, root. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation."
+      },
+      "id": "DSA-JavaScript/65/01",
+      "options": [
+        "Left, root, right",
+        "Root, left, right",
+        "Left, right, root",
+        "Level order"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Postorder traversal: Which node appears last?",
+      "explanation": "Correct: Root. Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation."
+      },
+      "id": "DSA-JavaScript/65/02",
+      "options": [
+        "Minimum value",
+        "Rightmost leaf always",
+        "Root",
+        "Leftmost leaf always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Postorder traversal: Which task naturally uses postorder?",
+      "explanation": "Correct: Compute subtree values from children. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation."
+      },
+      "id": "DSA-JavaScript/65/03",
+      "options": [
+        "Read only root first",
+        "Compute subtree values from children",
+        "FIFO scheduling",
+        "Binary search sorted array"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Postorder traversal: Why base case matters?",
+      "explanation": "Correct: Missing child must return immediately. Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Postorder visits left, right, root. Useful when computing a node from child results, e.g. deleting trees, subtree size, expression evaluation."
+      },
+      "id": "DSA-JavaScript/65/04",
+      "options": [
+        "All nodes have children",
+        "Null is a value to compare always",
+        "Every tree is complete",
+        "Missing child must return immediately"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Postorder traversal: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — visit all reachable nodes. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — visit all reachable nodes"
+      },
+      "id": "DSA-JavaScript/65/05",
+      "options": [
+        "O(n) — visit all reachable nodes",
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Postorder traversal: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) stack plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) stack plus output"
+      },
+      "id": "DSA-JavaScript/65/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(h) stack plus output",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Postorder traversal: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,4,5] returns [4,5,2,3,1]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,4,5] → [4,5,2,3,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n    out.push(a[i]);\n    e(\"Visit after both children\", { tree: a, order: out }, [i]);\n  }\n  visit(0);\n  return out;\n};\nconst input = [1,2,3,4,5];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/65/07",
+      "options": [
+        "[]",
+        "[4,5,2,3,1]",
+        "[7]",
+        "[3,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Postorder traversal: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n    out.push(a[i]);\n    e(\"Visit after both children\", { tree: a, order: out }, [i]);\n  }\n  visit(0);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/65/08",
+      "options": [
+        "[7]",
+        "[]",
+        "[4,5,2,3,1]",
+        "[3,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Postorder traversal: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [7] returns [7]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [7] → [7]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n    out.push(a[i]);\n    e(\"Visit after both children\", { tree: a, order: out }, [i]);\n  }\n  visit(0);\n  return out;\n};\nconst input = [7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/65/09",
+      "options": [
+        "[7]",
+        "[]",
+        "[4,5,2,3,1]",
+        "[3,1]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Postorder traversal: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [1,null,3] returns [3,1]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,null,3] → [3,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    visit(2 * i + 2);\n    out.push(a[i]);\n    e(\"Visit after both children\", { tree: a, order: out }, [i]);\n  }\n  visit(0);\n  return out;\n};\nconst input = [1,null,3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/65/10",
+      "options": [
+        "[7]",
+        "[3,1]",
+        "[]",
+        "[4,5,2,3,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Postorder traversal: For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit after both children”), what is tree?",
+      "explanation": "Step 2 records tree = [1,2,3,4,5]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,2,3,4,5]"
+      },
+      "id": "DSA-JavaScript/65/11",
+      "options": [
+        "[1,2,3,4]",
+        "[2,2,3,4,5]",
+        "[5,4,3,2,1]",
+        "[1,2,3,4,5]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Postorder traversal: For example 1 with input [1,2,3,4,5], at animated step 2 (“Visit after both children”), what is order?",
+      "explanation": "Step 2 records order = [4]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [4]"
+      },
+      "id": "DSA-JavaScript/65/12",
+      "options": [
+        "[4,5,2]",
+        "[4,5]",
+        "[4,5,2,3]",
+        "[4]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Postorder traversal: For example 3 with input [7], at animated step 2 (“Visit after both children”), what is order?",
+      "explanation": "Step 2 records order = [7]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [7]"
+      },
+      "id": "DSA-JavaScript/65/13",
+      "options": [
+        "[8]",
+        "[7,null]",
+        "[]",
+        "[7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Postorder traversal: For example 4 with input [1,null,3], at animated step 2 (“Visit after both children”), what is tree?",
+      "explanation": "Step 2 records tree = [1,null,3]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [1,null,3]"
+      },
+      "id": "DSA-JavaScript/65/14",
+      "options": [
+        "[2,null,3]",
+        "[1,null,3]",
+        "[3,null,1]",
+        "[1,null]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Postorder traversal: For example 4 with input [1,null,3], at animated step 2 (“Visit after both children”), what is order?",
+      "explanation": "Step 2 records order = [3]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [3]"
+      },
+      "id": "DSA-JavaScript/65/15",
+      "options": [
+        "[3]",
+        "[3,1]",
+        "[4]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Postorder traversal: For example 3 with input [7], at animated step 2 (“Visit after both children”), what is tree?",
+      "explanation": "Step 2 records tree = [7]. Each node is emitted only after both existing child subtrees have completed.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [7]"
+      },
+      "id": "DSA-JavaScript/65/16",
+      "options": [
+        "[7,null]",
+        "[]",
+        "[8]",
+        "[7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Postorder traversal: Evaluate both proposed answers.\nA. What is postorder? Proposed: Left, right, root\nB. Which node appears last? Proposed: Root\nWhich proposed answers are correct?",
+      "explanation": "A: Left, right, root. B: Root. Beware of confusing last node with last array index; root is last when tree is nonempty.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Each node is emitted only after both existing child subtrees have completed."
+      },
+      "id": "DSA-JavaScript/65/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Postorder traversal: Evaluate both proposed answers.\nA. Which node appears last? Proposed: Leftmost leaf always\nB. Which task naturally uses postorder? Proposed: Compute subtree values from children\nWhich proposed answers are correct?",
+      "explanation": "A: Root. B: Compute subtree values from children. Beware of confusing last node with last array index; root is last when tree is nonempty.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Each node is emitted only after both existing child subtrees have completed."
+      },
+      "id": "DSA-JavaScript/65/18",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Postorder traversal: Evaluate both proposed answers.\nA. Which task naturally uses postorder? Proposed: Compute subtree values from children\nB. Why base case matters? Proposed: Null is a value to compare always\nWhich proposed answers are correct?",
+      "explanation": "A: Compute subtree values from children. B: Missing child must return immediately. Beware of confusing last node with last array index; root is last when tree is nonempty.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Each node is emitted only after both existing child subtrees have completed."
+      },
+      "id": "DSA-JavaScript/65/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Postorder traversal: Evaluate both proposed answers.\nA. Why base case matters? Proposed: All nodes have children\nB. What is postorder? Proposed: Left, root, right\nWhich proposed answers are correct?",
+      "explanation": "A: Missing child must return immediately. B: Left, right, root. Beware of confusing last node with last array index; root is last when tree is nonempty.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/65-postorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Each node is emitted only after both existing child subtrees have completed."
+      },
+      "id": "DSA-JavaScript/65/20",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/102",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 102,
+  "title": "Jump game reachability",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/102-jump-game.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/102-jump-game.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Jump game reachability: What does farthest represent?",
+      "explanation": "Correct: Rightmost index reachable so far. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention."
+      },
+      "id": "DSA-JavaScript/102/01",
+      "options": [
+        "Number of jumps necessarily",
+        "Smallest number",
+        "Current chosen jump only",
+        "Rightmost index reachable so far"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Jump game reachability: When fail?",
+      "explanation": "Correct: Current index > farthest. Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention."
+      },
+      "id": "DSA-JavaScript/102/02",
+      "options": [
+        "Any zero anywhere",
+        "Current index > farthest",
+        "Any positive value",
+        "Last index reached"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Jump game reachability: Why can greedy frontier work?",
+      "explanation": "Correct: All smaller forward jumps are allowed. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention."
+      },
+      "id": "DSA-JavaScript/102/03",
+      "options": [
+        "All smaller forward jumps are allowed",
+        "Exact jumps only",
+        "Negative jumps always",
+        "Values are sorted"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Jump game reachability: What does this problem optimize?",
+      "explanation": "Correct: Reachability only. Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Each nonnegative value is maximum jump distance forward. Track farthest reachable index; if next index lies beyond it, gap is impossible. Empty input is treated as reachable by convention."
+      },
+      "id": "DSA-JavaScript/102/04",
+      "options": [
+        "Maximum array sort order",
+        "Minimum weighted shortest path",
+        "Number of subsets",
+        "Reachability only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Jump game reachability: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — one scan. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — one scan"
+      },
+      "id": "DSA-JavaScript/102/05",
+      "options": [
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(n) — one scan",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Jump game reachability: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — farthest index. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — farthest index"
+      },
+      "id": "DSA-JavaScript/102/06",
+      "options": [
+        "O(n²) — full square table",
+        "O(log n) — only logarithmic stack",
+        "O(n) — one value per input",
+        "O(1) — farthest index"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Jump game reachability: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [2,3,1,1,4] returns true. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [2,3,1,1,4] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let far = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (i > far) return false;\n    far = Math.max(far, i + a[i]);\n    e(\"Extend reachable frontier\", { array: a, index: i, far }, [i]);\n    if (far >= a.length - 1) return true;\n  }\n  return true;\n};\nconst input = [2,3,1,1,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/102/07",
+      "options": [
+        "null",
+        "0",
+        "true",
+        "false"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Jump game reachability: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [3,2,1,0,4] returns false. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,2,1,0,4] → false"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let far = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (i > far) return false;\n    far = Math.max(far, i + a[i]);\n    e(\"Extend reachable frontier\", { array: a, index: i, far }, [i]);\n    if (far >= a.length - 1) return true;\n  }\n  return true;\n};\nconst input = [3,2,1,0,4];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/102/08",
+      "options": [
+        "0",
+        "true",
+        "null",
+        "false"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Jump game reachability: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [] returns true. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let far = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (i > far) return false;\n    far = Math.max(far, i + a[i]);\n    e(\"Extend reachable frontier\", { array: a, index: i, far }, [i]);\n    if (far >= a.length - 1) return true;\n  }\n  return true;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/102/09",
+      "options": [
+        "0",
+        "true",
+        "null",
+        "false"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Jump game reachability: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [0] returns true. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0] → true"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  let far = 0;\n  for (let i = 0; i < a.length; i++) {\n    if (i > far) return false;\n    far = Math.max(far, i + a[i]);\n    e(\"Extend reachable frontier\", { array: a, index: i, far }, [i]);\n    if (far >= a.length - 1) return true;\n  }\n  return true;\n};\nconst input = [0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/102/10",
+      "options": [
+        "false",
+        "true",
+        "null",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Jump game reachability: For example 1 with input [2,3,1,1,4], at animated step 2 (“Extend reachable frontier”), what is array?",
+      "explanation": "Step 2 records array = [2,3,1,1,4]. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,3,1,1,4]"
+      },
+      "id": "DSA-JavaScript/102/11",
+      "options": [
+        "[2,3,1,1]",
+        "[3,3,1,1,4]",
+        "[2,3,1,1,4]",
+        "[4,1,1,3,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Jump game reachability: For example 1 with input [2,3,1,1,4], at animated step 2 (“Extend reachable frontier”), what is index?",
+      "explanation": "Step 2 records index = 0. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/102/12",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "2"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Jump game reachability: For example 2 with input [3,2,1,0,4], at animated step 2 (“Extend reachable frontier”), what is index?",
+      "explanation": "Step 2 records index = 0. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/102/13",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Jump game reachability: For example 4 with input [0], at animated step 2 (“Extend reachable frontier”), what is array?",
+      "explanation": "Step 2 records array = [0]. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [0]"
+      },
+      "id": "DSA-JavaScript/102/14",
+      "options": [
+        "[0]",
+        "[0,null]",
+        "[1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Jump game reachability: For example 4 with input [0], at animated step 2 (“Extend reachable frontier”), what is index?",
+      "explanation": "Step 2 records index = 0. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: index = 0"
+      },
+      "id": "DSA-JavaScript/102/15",
+      "options": [
+        "-1",
+        "0",
+        "2",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Jump game reachability: For example 2 with input [3,2,1,0,4], at animated step 2 (“Extend reachable frontier”), what is array?",
+      "explanation": "Step 2 records array = [3,2,1,0,4]. Every position at or below farthest is reachable under jumps of any length up to max.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [3,2,1,0,4]"
+      },
+      "id": "DSA-JavaScript/102/16",
+      "options": [
+        "[3,2,1,0,4]",
+        "[4,2,1,0,4]",
+        "[3,2,1,0]",
+        "[4,0,1,2,3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Jump game reachability: Evaluate both proposed answers.\nA. What does farthest represent? Proposed: Rightmost index reachable so far\nB. When fail? Proposed: Current index > farthest\nWhich proposed answers are correct?",
+      "explanation": "A: Rightmost index reachable so far. B: Current index > farthest. Do not always jump exactly a[i]; a smaller jump can be necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Every position at or below farthest is reachable under jumps of any length up to max."
+      },
+      "id": "DSA-JavaScript/102/17",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Jump game reachability: Evaluate both proposed answers.\nA. When fail? Proposed: Any zero anywhere\nB. Why can greedy frontier work? Proposed: All smaller forward jumps are allowed\nWhich proposed answers are correct?",
+      "explanation": "A: Current index > farthest. B: All smaller forward jumps are allowed. Do not always jump exactly a[i]; a smaller jump can be necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Every position at or below farthest is reachable under jumps of any length up to max."
+      },
+      "id": "DSA-JavaScript/102/18",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Jump game reachability: Evaluate both proposed answers.\nA. Why can greedy frontier work? Proposed: All smaller forward jumps are allowed\nB. What does this problem optimize? Proposed: Maximum array sort order\nWhich proposed answers are correct?",
+      "explanation": "A: All smaller forward jumps are allowed. B: Reachability only. Do not always jump exactly a[i]; a smaller jump can be necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Every position at or below farthest is reachable under jumps of any length up to max."
+      },
+      "id": "DSA-JavaScript/102/19",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Jump game reachability: Evaluate both proposed answers.\nA. What does this problem optimize? Proposed: Minimum weighted shortest path\nB. What does farthest represent? Proposed: Smallest number\nWhich proposed answers are correct?",
+      "explanation": "A: Reachability only. B: Rightmost index reachable so far. Do not always jump exactly a[i]; a smaller jump can be necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/102-jump-game.html",
+        "section": "Concept and worked example",
+        "evidence": "Every position at or below farthest is reachable under jumps of any length up to max."
+      },
+      "id": "DSA-JavaScript/102/20",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

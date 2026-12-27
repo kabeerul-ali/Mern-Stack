@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/64",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 64,
+  "title": "Inorder traversal",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/64-inorder.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/64-inorder.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Inorder traversal: Which order is inorder?",
+      "explanation": "Correct: Left, root, right. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output."
+      },
+      "id": "DSA-JavaScript/64/01",
+      "options": [
+        "Left, right, root",
+        "Breadth-first",
+        "Root, left, right",
+        "Left, root, right"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Inorder traversal: When is inorder output sorted?",
+      "explanation": "Correct: Tree satisfies BST ordering. Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output."
+      },
+      "id": "DSA-JavaScript/64/02",
+      "options": [
+        "Every heap",
+        "Every graph",
+        "Tree satisfies BST ordering",
+        "Every binary tree"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Inorder traversal: Where is root relative to left subtree?",
+      "explanation": "Correct: After all left values. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output."
+      },
+      "id": "DSA-JavaScript/64/03",
+      "options": [
+        "Never emitted",
+        "Before them",
+        "After all left values",
+        "After both subtrees"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Inorder traversal: What ends a recursion branch?",
+      "explanation": "Correct: Missing child. Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Inorder visits left, root, right. BST inorder gives sorted values under its ordering contract; arbitrary binary tree does not guarantee sorted output."
+      },
+      "id": "DSA-JavaScript/64/04",
+      "options": [
+        "Root value zero",
+        "Missing child",
+        "Odd depth",
+        "Duplicate value"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Inorder traversal: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — each reachable node once. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — each reachable node once"
+      },
+      "id": "DSA-JavaScript/64/05",
+      "options": [
+        "O(n) — each reachable node once",
+        "O(1) — independent of input length",
+        "O(n log n) — linearithmic growth",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Inorder traversal: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(h) stack plus output. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "O(h) stack plus output"
+      },
+      "id": "DSA-JavaScript/64/06",
+      "options": [
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(h) stack plus output"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Inorder traversal: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,2,6,1,3,5,7] returns [1,2,3,4,5,6,7]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,2,6,1,3,5,7] → [1,2,3,4,5,6,7]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    out.push(a[i]);\n    e(\"Visit between children\", { tree: a, order: out }, [i]);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [4,2,6,1,3,5,7];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/64/07",
+      "options": [
+        "[]",
+        "[1,2,3,4,5,6,7]",
+        "[8]",
+        "[7,3,1]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Inorder traversal: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns []. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → []"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    out.push(a[i]);\n    e(\"Visit between children\", { tree: a, order: out }, [i]);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/64/08",
+      "options": [
+        "[]",
+        "[7,3,1]",
+        "[1,2,3,4,5,6,7]",
+        "[8]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Inorder traversal: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [3,7,1] returns [7,3,1]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3,7,1] → [7,3,1]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    out.push(a[i]);\n    e(\"Visit between children\", { tree: a, order: out }, [i]);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [3,7,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/64/09",
+      "options": [
+        "[8]",
+        "[1,2,3,4,5,6,7]",
+        "[7,3,1]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Inorder traversal: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [8] returns [8]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [8] → [8]"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  const out = [];\n  function visit(i) {\n    if (i >= a.length || a[i] === null) return;\n    visit(2 * i + 1);\n    out.push(a[i]);\n    e(\"Visit between children\", { tree: a, order: out }, [i]);\n    visit(2 * i + 2);\n  }\n  visit(0);\n  return out;\n};\nconst input = [8];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/64/10",
+      "options": [
+        "[7,3,1]",
+        "[1,2,3,4,5,6,7]",
+        "[]",
+        "[8]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Inorder traversal: For example 1 with input [4,2,6,1,3,5,7], at animated step 2 (“Visit between children”), what is tree?",
+      "explanation": "Step 2 records tree = [4,2,6,1,3,5,7]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [4,2,6,1,3,5,7]"
+      },
+      "id": "DSA-JavaScript/64/11",
+      "options": [
+        "[4,2,6,1,3,5,7]",
+        "[7,5,3,1,6,2,4]",
+        "[4,2,6,1,3,5]",
+        "[5,2,6,1,3,5,7]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Inorder traversal: For example 1 with input [4,2,6,1,3,5,7], at animated step 2 (“Visit between children”), what is order?",
+      "explanation": "Step 2 records order = [1]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [1]"
+      },
+      "id": "DSA-JavaScript/64/12",
+      "options": [
+        "[1,2,3]",
+        "[1]",
+        "[1,2]",
+        "[1,2,3,4]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Inorder traversal: For example 3 with input [3,7,1], at animated step 2 (“Visit between children”), what is order?",
+      "explanation": "Step 2 records order = [7]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [7]"
+      },
+      "id": "DSA-JavaScript/64/13",
+      "options": [
+        "[7]",
+        "[7,3]",
+        "[7,3,1]",
+        "[]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Inorder traversal: For example 4 with input [8], at animated step 2 (“Visit between children”), what is tree?",
+      "explanation": "Step 2 records tree = [8]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [8]"
+      },
+      "id": "DSA-JavaScript/64/14",
+      "options": [
+        "[]",
+        "[8,null]",
+        "[9]",
+        "[8]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Inorder traversal: For example 4 with input [8], at animated step 2 (“Visit between children”), what is order?",
+      "explanation": "Step 2 records order = [8]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: order = [8]"
+      },
+      "id": "DSA-JavaScript/64/15",
+      "options": [
+        "[8,null]",
+        "[9]",
+        "[8]",
+        "[]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Inorder traversal: For example 3 with input [3,7,1], at animated step 2 (“Visit between children”), what is tree?",
+      "explanation": "Step 2 records tree = [3,7,1]. A node is emitted after its entire left subtree and before its right subtree.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: tree = [3,7,1]"
+      },
+      "id": "DSA-JavaScript/64/16",
+      "options": [
+        "[4,7,1]",
+        "[3,7,1]",
+        "[1,7,3]",
+        "[3,7]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Inorder traversal: Evaluate both proposed answers.\nA. Which order is inorder? Proposed: Left, root, right\nB. When is inorder output sorted? Proposed: Tree satisfies BST ordering\nWhich proposed answers are correct?",
+      "explanation": "A: Left, root, right. B: Tree satisfies BST ordering. Do not assume any binary tree is a BST; null children terminate recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "A node is emitted after its entire left subtree and before its right subtree."
+      },
+      "id": "DSA-JavaScript/64/17",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Inorder traversal: Evaluate both proposed answers.\nA. When is inorder output sorted? Proposed: Every binary tree\nB. Where is root relative to left subtree? Proposed: After all left values\nWhich proposed answers are correct?",
+      "explanation": "A: Tree satisfies BST ordering. B: After all left values. Do not assume any binary tree is a BST; null children terminate recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "A node is emitted after its entire left subtree and before its right subtree."
+      },
+      "id": "DSA-JavaScript/64/18",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Inorder traversal: Evaluate both proposed answers.\nA. Where is root relative to left subtree? Proposed: After all left values\nB. What ends a recursion branch? Proposed: Root value zero\nWhich proposed answers are correct?",
+      "explanation": "A: After all left values. B: Missing child. Do not assume any binary tree is a BST; null children terminate recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "A node is emitted after its entire left subtree and before its right subtree."
+      },
+      "id": "DSA-JavaScript/64/19",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Inorder traversal: Evaluate both proposed answers.\nA. What ends a recursion branch? Proposed: Duplicate value\nB. Which order is inorder? Proposed: Left, right, root\nWhich proposed answers are correct?",
+      "explanation": "A: Missing child. B: Left, root, right. Do not assume any binary tree is a BST; null children terminate recursion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/64-inorder.html",
+        "section": "Concept and worked example",
+        "evidence": "A node is emitted after its entire left subtree and before its right subtree."
+      },
+      "id": "DSA-JavaScript/64/20",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

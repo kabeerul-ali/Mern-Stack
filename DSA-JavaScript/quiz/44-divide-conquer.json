@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/44",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 44,
+  "title": "Divide and conquer",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/44-divide-conquer.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/44-divide-conquer.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Divide and conquer: What does combine do?",
+      "explanation": "Correct: Combine solutions to smaller subproblems. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems."
+      },
+      "id": "DSA-JavaScript/44/01",
+      "options": [
+        "Forget recursive results",
+        "Always concatenate unsorted values",
+        "Remove the input",
+        "Combine solutions to smaller subproblems"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Divide and conquer: Why is maximum O(n)?",
+      "explanation": "Correct: Each leaf and combine node is visited. Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems."
+      },
+      "id": "DSA-JavaScript/44/02",
+      "options": [
+        "It discards half without examining it",
+        "It hashes every pair",
+        "Each leaf and combine node is visited",
+        "It sorts first"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Divide and conquer: What determines stack depth here?",
+      "explanation": "Correct: Balanced interval splits. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems."
+      },
+      "id": "DSA-JavaScript/44/03",
+      "options": [
+        "Maximum array value",
+        "Sort comparator",
+        "Number of duplicates",
+        "Balanced interval splits"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Divide and conquer: When is DP preferable?",
+      "explanation": "Correct: Subproblems overlap and results can be reused. Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Divide a problem into smaller independent subproblems, solve each, combine. Find the maximum by splitting the range and combining maxima. Distinguish overlapping DP subproblems."
+      },
+      "id": "DSA-JavaScript/44/04",
+      "options": [
+        "No recursion allowed ever",
+        "Subproblems overlap and results can be reused",
+        "Only strings",
+        "Subproblems are always independent"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Divide and conquer: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — all leaves and internal combine nodes. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — all leaves and internal combine nodes"
+      },
+      "id": "DSA-JavaScript/44/05",
+      "options": [
+        "O(n) — all leaves and internal combine nodes",
+        "O(log n) — logarithmic growth",
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Divide and conquer: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(log n) — balanced recursion stack. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "O(log n) — balanced recursion stack"
+      },
+      "id": "DSA-JavaScript/44/06",
+      "options": [
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — balanced recursion stack",
+        "O(n²) — full square table"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Divide and conquer: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [4,1,9,2] returns 9. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [4,1,9,2] → 9"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return null;\n  function max(l, r) {\n    if (l === r) return a[l];\n    const m = l + Math.floor((r - l) / 2);\n    e(\"Split interval\", { array: a, left: l, mid: m, right: r }, [l, m, r]);\n    const result = Math.max(max(l, m), max(m + 1, r));\n    e(\"Combine maxima\", { left: l, right: r, result });\n    return result;\n  }\n  return max(0, a.length - 1);\n};\nconst input = [4,1,9,2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/44/07",
+      "options": [
+        "3",
+        "-2",
+        "null",
+        "9"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Divide and conquer: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [] returns null. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → null"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return null;\n  function max(l, r) {\n    if (l === r) return a[l];\n    const m = l + Math.floor((r - l) / 2);\n    e(\"Split interval\", { array: a, left: l, mid: m, right: r }, [l, m, r]);\n    const result = Math.max(max(l, m), max(m + 1, r));\n    e(\"Combine maxima\", { left: l, right: r, result });\n    return result;\n  }\n  return max(0, a.length - 1);\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/44/08",
+      "options": [
+        "-2",
+        "null",
+        "9",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Divide and conquer: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [3] returns 3. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [3] → 3"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return null;\n  function max(l, r) {\n    if (l === r) return a[l];\n    const m = l + Math.floor((r - l) / 2);\n    e(\"Split interval\", { array: a, left: l, mid: m, right: r }, [l, m, r]);\n    const result = Math.max(max(l, m), max(m + 1, r));\n    e(\"Combine maxima\", { left: l, right: r, result });\n    return result;\n  }\n  return max(0, a.length - 1);\n};\nconst input = [3];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/44/09",
+      "options": [
+        "3",
+        "9",
+        "-2",
+        "null"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Divide and conquer: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [-8,-2] returns -2. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [-8,-2] → -2"
+      },
+      "code": "const solve = (a, e = () => {\n}) => {\n  if (!a.length) return null;\n  function max(l, r) {\n    if (l === r) return a[l];\n    const m = l + Math.floor((r - l) / 2);\n    e(\"Split interval\", { array: a, left: l, mid: m, right: r }, [l, m, r]);\n    const result = Math.max(max(l, m), max(m + 1, r));\n    e(\"Combine maxima\", { left: l, right: r, result });\n    return result;\n  }\n  return max(0, a.length - 1);\n};\nconst input = [-8,-2];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/44/10",
+      "options": [
+        "null",
+        "-2",
+        "3",
+        "9"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Divide and conquer: For example 1 with input [4,1,9,2], at animated step 2 (“Split interval”), what is array?",
+      "explanation": "Step 2 records array = [4,1,9,2]. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [4,1,9,2]"
+      },
+      "id": "DSA-JavaScript/44/11",
+      "options": [
+        "[5,1,9,2]",
+        "[2,9,1,4]",
+        "[4,1,9]",
+        "[4,1,9,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Divide and conquer: For example 1 with input [4,1,9,2], at animated step 2 (“Split interval”), what is left?",
+      "explanation": "Step 2 records left = 0. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/44/12",
+      "options": [
+        "-1",
+        "2",
+        "0",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Divide and conquer: For example 4 with input [-8,-2], at animated step 2 (“Split interval”), what is mid?",
+      "explanation": "Step 2 records mid = 0. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: mid = 0"
+      },
+      "id": "DSA-JavaScript/44/13",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Divide and conquer: For example 4 with input [-8,-2], at animated step 2 (“Split interval”), what is right?",
+      "explanation": "Step 2 records right = 1. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 1"
+      },
+      "id": "DSA-JavaScript/44/14",
+      "options": [
+        "The function throws an error",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Divide and conquer: For example 1 with input [4,1,9,2], at animated step 4 (“Combine maxima”), what is result?",
+      "explanation": "Step 4 records result = 4. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 4"
+      },
+      "id": "DSA-JavaScript/44/15",
+      "options": [
+        "4",
+        "9",
+        "3",
+        "5"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Divide and conquer: For example 1 with input [4,1,9,2], at animated step 6 (“Combine maxima”), what is result?",
+      "explanation": "Step 6 records result = 9. Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: result = 9"
+      },
+      "id": "DSA-JavaScript/44/16",
+      "options": [
+        "10",
+        "8",
+        "4",
+        "9"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Divide and conquer: Evaluate both proposed answers.\nA. What does combine do? Proposed: Combine solutions to smaller subproblems\nB. Why is maximum O(n)? Proposed: Each leaf and combine node is visited\nWhich proposed answers are correct?",
+      "explanation": "A: Combine solutions to smaller subproblems. B: Each leaf and combine node is visited. Do not duplicate overlapping work unnecessarily; handle the empty input separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum."
+      },
+      "id": "DSA-JavaScript/44/17",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Divide and conquer: Evaluate both proposed answers.\nA. Why is maximum O(n)? Proposed: It discards half without examining it\nB. What determines stack depth here? Proposed: Balanced interval splits\nWhich proposed answers are correct?",
+      "explanation": "A: Each leaf and combine node is visited. B: Balanced interval splits. Do not duplicate overlapping work unnecessarily; handle the empty input separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum."
+      },
+      "id": "DSA-JavaScript/44/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Divide and conquer: Evaluate both proposed answers.\nA. What determines stack depth here? Proposed: Balanced interval splits\nB. When is DP preferable? Proposed: No recursion allowed ever\nWhich proposed answers are correct?",
+      "explanation": "A: Balanced interval splits. B: Subproblems overlap and results can be reused. Do not duplicate overlapping work unnecessarily; handle the empty input separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum."
+      },
+      "id": "DSA-JavaScript/44/19",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Divide and conquer: Evaluate both proposed answers.\nA. When is DP preferable? Proposed: Subproblems are always independent\nB. What does combine do? Proposed: Forget recursive results\nWhich proposed answers are correct?",
+      "explanation": "A: Subproblems overlap and results can be reused. B: Combine solutions to smaller subproblems. Do not duplicate overlapping work unnecessarily; handle the empty input separately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/44-divide-conquer.html",
+        "section": "Concept and worked example",
+        "evidence": "Each recursive interval returns its own maximum; combining two maxima yields the whole interval maximum."
+      },
+      "id": "DSA-JavaScript/44/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

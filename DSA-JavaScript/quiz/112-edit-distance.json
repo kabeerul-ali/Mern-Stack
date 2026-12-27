@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/112",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 112,
+  "title": "Edit distance (Levenshtein)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/112-edit-distance.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/112-edit-distance.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Edit distance (Levenshtein): Which operations are unit-cost here?",
+      "explanation": "Correct: Insert, delete, replace. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal."
+      },
+      "id": "DSA-JavaScript/112/01",
+      "options": [
+        "Reverse array",
+        "Sort entire string",
+        "Swap adjacent only",
+        "Insert, delete, replace"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What if characters match?",
+      "explanation": "Correct: Use diagonal without cost. Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal."
+      },
+      "id": "DSA-JavaScript/112/02",
+      "options": [
+        "Use diagonal without cost",
+        "Delete both",
+        "Reset to zero regardless",
+        "Add one always"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What is dp[0][j]?",
+      "explanation": "Correct: j insertions. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal."
+      },
+      "id": "DSA-JavaScript/112/03",
+      "options": [
+        "Infinity",
+        "0",
+        "j insertions",
+        "1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Does ordinary Levenshtein include transposition as one edit?",
+      "explanation": "Correct: No. Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Minimum insertions, deletions and replacements (unit cost) transform one code-point sequence into another. dp[i][j] compares prefixes; match permits zero-cost diagonal."
+      },
+      "id": "DSA-JavaScript/112/04",
+      "options": [
+        "Yes always",
+        "No",
+        "Only on odd length",
+        "Only for Unicode"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(mn). Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "O(mn)"
+      },
+      "id": "DSA-JavaScript/112/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(mn)",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(mn) table; rolling rows possible. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "O(mn) table; rolling rows possible"
+      },
+      "id": "DSA-JavaScript/112/06",
+      "options": [
+        "O(mn) table; rolling rows possible",
+        "O(1) — constant working state and no output copy",
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":\"kitten\",\"b\":\"sitting\"} returns 3. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"kitten\",\"b\":\"sitting\"} → 3"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, (_, i) => Array.from({ length: y.length + 1 }, (_2, j) => i === 0 ? j : j === 0 ? i : 0));\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? d[i - 1][j - 1] : 1 + Math.min(d[i - 1][j], d[i][j - 1], d[i - 1][j - 1]);\n    e(\"Choose cheapest edit\", { matrix: d, row: i, column: j });\n  }\n  return d[x.length][y.length];\n};\nconst input = {\"a\":\"kitten\",\"b\":\"sitting\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/112/07",
+      "options": [
+        "3",
+        "4",
+        "0",
+        "1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":\"\",\"b\":\"abc\"} returns 3. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"\",\"b\":\"abc\"} → 3"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, (_, i) => Array.from({ length: y.length + 1 }, (_2, j) => i === 0 ? j : j === 0 ? i : 0));\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? d[i - 1][j - 1] : 1 + Math.min(d[i - 1][j], d[i][j - 1], d[i - 1][j - 1]);\n    e(\"Choose cheapest edit\", { matrix: d, row: i, column: j });\n  }\n  return d[x.length][y.length];\n};\nconst input = {\"a\":\"\",\"b\":\"abc\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/112/08",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":\"abc\",\"b\":\"abc\"} returns 0. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"abc\",\"b\":\"abc\"} → 0"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, (_, i) => Array.from({ length: y.length + 1 }, (_2, j) => i === 0 ? j : j === 0 ? i : 0));\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? d[i - 1][j - 1] : 1 + Math.min(d[i - 1][j], d[i][j - 1], d[i - 1][j - 1]);\n    e(\"Choose cheapest edit\", { matrix: d, row: i, column: j });\n  }\n  return d[x.length][y.length];\n};\nconst input = {\"a\":\"abc\",\"b\":\"abc\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/112/09",
+      "options": [
+        "-1",
+        "0",
+        "3",
+        "1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":\"a\",\"b\":\"b\"} returns 1. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":\"a\",\"b\":\"b\"} → 1"
+      },
+      "code": "const solve = ({ a, b }, e = () => {\n}) => {\n  const x = Array.from(a), y = Array.from(b), d = Array.from({ length: x.length + 1 }, (_, i) => Array.from({ length: y.length + 1 }, (_2, j) => i === 0 ? j : j === 0 ? i : 0));\n  for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++) {\n    d[i][j] = x[i - 1] === y[j - 1] ? d[i - 1][j - 1] : 1 + Math.min(d[i - 1][j], d[i][j - 1], d[i - 1][j - 1]);\n    e(\"Choose cheapest edit\", { matrix: d, row: i, column: j });\n  }\n  return d[x.length][y.length];\n};\nconst input = {\"a\":\"a\",\"b\":\"b\"};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/112/10",
+      "options": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 1 with input {\"a\":\"kitten\",\"b\":\"sitting\"}, at animated step 2 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,1,2,3,4,5,6,7],[1,1,0,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1,2,3,4,5,6,7],[1,1,0,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/112/11",
+      "options": [
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,4,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,0,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 1 with input {\"a\":\"kitten\",\"b\":\"sitting\"}, at animated step 3 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[0,1,2,3,4,5,6,7],[1,1,2,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1,2,3,4,5,6,7],[1,1,2,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/112/12",
+      "options": [
+        "[[0,1,2,3,4,5,6,7],[1,1,0,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,4,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 3 with input {\"a\":\"abc\",\"b\":\"abc\"}, at animated step 2 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,1,2,3],[1,0,0,0],[2,0,0,0],[3,0,0,0]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1,2,3],[1,0,0,0],[2,0,0,0],[3,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/112/13",
+      "options": [
+        "[[0,1,2,3],[1,0,1,2],[2,0,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,1,2],[2,1,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,0,0],[2,0,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,1,0],[2,0,0,0],[3,0,0,0]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 4 with input {\"a\":\"a\",\"b\":\"b\"}, at animated step 2 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 2 records matrix = [[0,1],[1,1]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1],[1,1]]"
+      },
+      "id": "DSA-JavaScript/112/14",
+      "options": [
+        "[null,[1,1]]",
+        "[[1,1],[0,1]]",
+        "[[0,1],[1,1]]",
+        "[[0,1]]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 3 with input {\"a\":\"abc\",\"b\":\"abc\"}, at animated step 3 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 3 records matrix = [[0,1,2,3],[1,0,1,0],[2,0,0,0],[3,0,0,0]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1,2,3],[1,0,1,0],[2,0,0,0],[3,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/112/15",
+      "options": [
+        "[[0,1,2,3],[1,0,1,0],[2,0,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,1,2],[2,0,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,0,0],[2,0,0,0],[3,0,0,0]]",
+        "[[0,1,2,3],[1,0,1,2],[2,1,0,0],[3,0,0,0]]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): For example 1 with input {\"a\":\"kitten\",\"b\":\"sitting\"}, at animated step 4 (“Choose cheapest edit”), what is matrix?",
+      "explanation": "Step 4 records matrix = [[0,1,2,3,4,5,6,7],[1,1,2,3,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]. Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: matrix = [[0,1,2,3,4,5,6,7],[1,1,2,3,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      },
+      "id": "DSA-JavaScript/112/16",
+      "options": [
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,4,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,0,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,0,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]",
+        "[[0,1,2,3,4,5,6,7],[1,1,2,3,0,0,0,0],[2,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0]]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Evaluate both proposed answers.\nA. Which operations are unit-cost here? Proposed: Insert, delete, replace\nB. What if characters match? Proposed: Use diagonal without cost\nWhich proposed answers are correct?",
+      "explanation": "A: Insert, delete, replace. B: Use diagonal without cost. Initialize empty prefix row/column to j/i; transposition not included in Levenshtein distance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol."
+      },
+      "id": "DSA-JavaScript/112/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Evaluate both proposed answers.\nA. What if characters match? Proposed: Add one always\nB. What is dp[0][j]? Proposed: j insertions\nWhich proposed answers are correct?",
+      "explanation": "A: Use diagonal without cost. B: j insertions. Initialize empty prefix row/column to j/i; transposition not included in Levenshtein distance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol."
+      },
+      "id": "DSA-JavaScript/112/18",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Evaluate both proposed answers.\nA. What is dp[0][j]? Proposed: j insertions\nB. Does ordinary Levenshtein include transposition as one edit? Proposed: Only on odd length\nWhich proposed answers are correct?",
+      "explanation": "A: j insertions. B: No. Initialize empty prefix row/column to j/i; transposition not included in Levenshtein distance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol."
+      },
+      "id": "DSA-JavaScript/112/19",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Edit distance (Levenshtein): Evaluate both proposed answers.\nA. Does ordinary Levenshtein include transposition as one edit? Proposed: Yes always\nB. Which operations are unit-cost here? Proposed: Sort entire string\nWhich proposed answers are correct?",
+      "explanation": "A: No. B: Insert, delete, replace. Initialize empty prefix row/column to j/i; transposition not included in Levenshtein distance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/112-edit-distance.html",
+        "section": "Concept and worked example",
+        "evidence": "Every optimal edit sequence ends by matching/replacing, inserting or deleting a symbol."
+      },
+      "id": "DSA-JavaScript/112/20",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

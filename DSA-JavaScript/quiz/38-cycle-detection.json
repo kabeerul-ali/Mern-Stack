@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/38",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 38,
+  "title": "Fast and slow pointers: cycle detection",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/38-cycle-detection.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/38-cycle-detection.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How far does fast move?",
+      "explanation": "Correct: Two links per iteration. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null."
+      },
+      "id": "DSA-JavaScript/38/01",
+      "options": [
+        "One link",
+        "One array position regardless of next",
+        "Two links per iteration",
+        "Three links always"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: What means no cycle?",
+      "explanation": "Correct: Fast reaches null. Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null."
+      },
+      "id": "DSA-JavaScript/38/02",
+      "options": [
+        "The array is sorted",
+        "Fast reaches null",
+        "The values repeat",
+        "Slow first reaches head"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Why can duplicate values not prove a cycle?",
+      "explanation": "Correct: Node identity/links determine cycles. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null."
+      },
+      "id": "DSA-JavaScript/38/03",
+      "options": [
+        "A cycle requires zero values",
+        "Values always unique",
+        "All duplicate values are null",
+        "Node identity/links determine cycles"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How is cycle entry found after meeting?",
+      "explanation": "Correct: Restart one pointer at head and move both one step until meeting. Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Floyd cycle detection uses two pointers on next links. Slow advances one link and fast two. Inside a cycle, they eventually meet. Here indices represent linked nodes and -1 means null."
+      },
+      "id": "DSA-JavaScript/38/04",
+      "options": [
+        "Keep fast moving twice only",
+        "Sort nodes",
+        "Delete cycle",
+        "Restart one pointer at head and move both one step until meeting"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n) — at most linear visits in reachable nodes. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n) — at most linear visits in reachable nodes"
+      },
+      "id": "DSA-JavaScript/38/05",
+      "options": [
+        "O(n log n) — linearithmic growth",
+        "O(1) — independent of input length",
+        "O(n) — at most linear visits in reachable nodes",
+        "O(log n) — logarithmic growth"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(1) — two pointers. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "O(1) — two pointers"
+      },
+      "id": "DSA-JavaScript/38/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(log n) — only logarithmic stack",
+        "O(n²) — full square table",
+        "O(1) — two pointers"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on [1,2,3,1] returns true. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,3,1] → true"
+      },
+      "code": "const solve = (next, e = () => {\n}) => {\n  if (!next.length) return false;\n  let slow = 0, fast = 0;\n  while (fast !== -1 && next[fast] !== -1) {\n    slow = next[slow];\n    fast = next[next[fast]];\n    e(\"Advance slow once, fast twice\", { next, slow, fast }, [slow, fast]);\n    if (slow === fast) return true;\n  }\n  return false;\n};\nconst input = [1,2,3,1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/38/07",
+      "options": [
+        "null",
+        "true",
+        "false",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on [1,2,-1] returns false. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [1,2,-1] → false"
+      },
+      "code": "const solve = (next, e = () => {\n}) => {\n  if (!next.length) return false;\n  let slow = 0, fast = 0;\n  while (fast !== -1 && next[fast] !== -1) {\n    slow = next[slow];\n    fast = next[next[fast]];\n    e(\"Advance slow once, fast twice\", { next, slow, fast }, [slow, fast]);\n    if (slow === fast) return true;\n  }\n  return false;\n};\nconst input = [1,2,-1];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/38/08",
+      "options": [
+        "0",
+        "false",
+        "null",
+        "true"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on [0] returns true. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [0] → true"
+      },
+      "code": "const solve = (next, e = () => {\n}) => {\n  if (!next.length) return false;\n  let slow = 0, fast = 0;\n  while (fast !== -1 && next[fast] !== -1) {\n    slow = next[slow];\n    fast = next[next[fast]];\n    e(\"Advance slow once, fast twice\", { next, slow, fast }, [slow, fast]);\n    if (slow === fast) return true;\n  }\n  return false;\n};\nconst input = [0];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/38/09",
+      "options": [
+        "0",
+        "null",
+        "false",
+        "true"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on [] returns false. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: [] → false"
+      },
+      "code": "const solve = (next, e = () => {\n}) => {\n  if (!next.length) return false;\n  let slow = 0, fast = 0;\n  while (fast !== -1 && next[fast] !== -1) {\n    slow = next[slow];\n    fast = next[next[fast]];\n    e(\"Advance slow once, fast twice\", { next, slow, fast }, [slow, fast]);\n    if (slow === fast) return true;\n  }\n  return false;\n};\nconst input = [];\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/38/10",
+      "options": [
+        "false",
+        "0",
+        "true",
+        "null"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 1 ([1,2,3,1])?",
+      "explanation": "The executed fixture records 3 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 3"
+      },
+      "id": "DSA-JavaScript/38/11",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 2 ([1,2,-1])?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/38/12",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 3 ([0])?",
+      "explanation": "The executed fixture records 1 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 1"
+      },
+      "id": "DSA-JavaScript/38/13",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: How many instrumented algorithm operations are recorded, excluding initial/final frames, in example 4 ([])?",
+      "explanation": "The executed fixture records 0 internal operation frame(s). Frame count is an illustration count, not a general time bound.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed frame count: 0"
+      },
+      "id": "DSA-JavaScript/38/14",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "-1"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Immediately after the first recorded step after initialization in example 1 (“Advance slow once, fast twice”), what is next?",
+      "explanation": "The actual frame records next = [1,2,3,1]. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [1,2,3,1]"
+      },
+      "id": "DSA-JavaScript/38/15",
+      "options": [
+        "[1,2,3,1]",
+        "[1,3,2,1]",
+        "[2,2,3,1]",
+        "[1,2,3]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Immediately after the first recorded step after initialization in example 2 (“Advance slow once, fast twice”), what is next?",
+      "explanation": "The actual frame records next = [1,2,-1]. If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "Recorded boundary state: [1,2,-1]"
+      },
+      "id": "DSA-JavaScript/38/16",
+      "options": [
+        "[2,2,-1]",
+        "[1,2]",
+        "[-1,2,1]",
+        "[1,2,-1]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Evaluate both proposed answers.\nA. How far does fast move? Proposed: Two links per iteration\nB. What means no cycle? Proposed: Fast reaches null\nWhich proposed answers are correct?",
+      "explanation": "A: Two links per iteration. B: Fast reaches null. Check fast and its next before jumping; meeting alone does not identify entry without the second phase.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length."
+      },
+      "id": "DSA-JavaScript/38/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Evaluate both proposed answers.\nA. What means no cycle? Proposed: Slow first reaches head\nB. Why can duplicate values not prove a cycle? Proposed: Node identity/links determine cycles\nWhich proposed answers are correct?",
+      "explanation": "A: Fast reaches null. B: Node identity/links determine cycles. Check fast and its next before jumping; meeting alone does not identify entry without the second phase.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length."
+      },
+      "id": "DSA-JavaScript/38/18",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Evaluate both proposed answers.\nA. Why can duplicate values not prove a cycle? Proposed: Node identity/links determine cycles\nB. How is cycle entry found after meeting? Proposed: Sort nodes\nWhich proposed answers are correct?",
+      "explanation": "A: Node identity/links determine cycles. B: Restart one pointer at head and move both one step until meeting. Check fast and its next before jumping; meeting alone does not identify entry without the second phase.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length."
+      },
+      "id": "DSA-JavaScript/38/19",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Fast and slow pointers: cycle detection: Evaluate both proposed answers.\nA. How is cycle entry found after meeting? Proposed: Keep fast moving twice only\nB. How far does fast move? Proposed: Three links always\nWhich proposed answers are correct?",
+      "explanation": "A: Restart one pointer at head and move both one step until meeting. B: Two links per iteration. Check fast and its next before jumping; meeting alone does not identify entry without the second phase.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/38-cycle-detection.html",
+        "section": "Concept and worked example",
+        "evidence": "If no cycle exists, fast reaches null; in a cycle the relative distance shrinks by one modulo cycle length."
+      },
+      "id": "DSA-JavaScript/38/20",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "DSA-JavaScript/10",
+  "subject": "DSA-JavaScript",
+  "phase": 16,
+  "topicNumber": 10,
+  "title": "Prefix sums and range-sum queries",
+  "questionCount": 20,
+  "lessonPaths": [
+    "DSA-JavaScript/10-prefix-sum.html"
+  ],
+  "qaPaths": [
+    "DSA-JavaScript/qa/10-prefix-sum.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Prefix sums and range-sum queries: What is prefix[0]?",
+      "explanation": "Correct: 0. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries."
+      },
+      "id": "DSA-JavaScript/10/01",
+      "options": [
+        "a[0]",
+        "0",
+        "Array length",
+        "undefined"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What is the inclusive range sum formula?",
+      "explanation": "Correct: prefix[r+1] - prefix[l]. Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries."
+      },
+      "id": "DSA-JavaScript/10/02",
+      "options": [
+        "prefix[r+1] - prefix[l]",
+        "prefix[l] + prefix[r]",
+        "prefix[r] - prefix[l]",
+        "a[l] - a[r]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: When is a static prefix array best?",
+      "explanation": "Correct: Many queries on unchanged data. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries."
+      },
+      "id": "DSA-JavaScript/10/03",
+      "options": [
+        "Many queries on unchanged data",
+        "Frequent arbitrary point updates only",
+        "A single key lookup",
+        "Sorting linked nodes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What is query work after preprocessing?",
+      "explanation": "Correct: O(1). Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Precompute prefix[0]=0 and prefix[i+1]=prefix[i]+a[i]. The inclusive range [l,r] is prefix[r+1]-prefix[l]. For many immutable range queries this trades memory and preprocessing for constant-time queries."
+      },
+      "id": "DSA-JavaScript/10/04",
+      "options": [
+        "O(log n)",
+        "O(1)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Which time-complexity description matches the implementation and its stated contract?",
+      "explanation": "Time analysis: O(n+q) — n preprocessing operations and q constant-time queries. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+q) — n preprocessing operations and q constant-time queries"
+      },
+      "id": "DSA-JavaScript/10/05",
+      "options": [
+        "O(n) — linear growth",
+        "O(log n) — logarithmic growth",
+        "O(n+q) — n preprocessing operations and q constant-time queries",
+        "O(1) — independent of input length"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Which space-complexity description matches the example, including its stated output/storage convention?",
+      "explanation": "Space analysis: O(n+q) — prefix plus returned answers. Trace recording is excluded from algorithm analysis.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "O(n+q) — prefix plus returned answers"
+      },
+      "id": "DSA-JavaScript/10/06",
+      "options": [
+        "O(n) — one value per input",
+        "O(n+q) — prefix plus returned answers",
+        "O(log n) — only logarithmic stack",
+        "O(1) — constant working state and no output copy"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What JSON value is printed for example 1?",
+      "explanation": "Running the actual algorithm on {\"a\":[2,4,1,3],\"queries\":[[1,3],[0,0]]} returns [8,2]. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[2,4,1,3],\"queries\":[[1,3],[0,0]]} → [8,2]"
+      },
+      "code": "const solve = ({ a, queries }, emit = () => {\n}) => {\n  const p = [0];\n  for (const x of a) {\n    p.push(p.at(-1) + x);\n    emit(\"Extend prefix\", { array: a, prefix: [...p] });\n  }\n  return queries.map(([l, r]) => {\n    const sum = p[r + 1] - p[l];\n    emit(\"Subtract prefixes\", { prefix: p, left: l, right: r, sum });\n    return sum;\n  });\n};\nconst input = {\"a\":[2,4,1,3],\"queries\":[[1,3],[0,0]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/10/07",
+      "options": [
+        "[]",
+        "[7]",
+        "[3]",
+        "[8,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What JSON value is printed for example 2?",
+      "explanation": "Running the actual algorithm on {\"a\":[-2,5],\"queries\":[[0,1]]} returns [3]. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[-2,5],\"queries\":[[0,1]]} → [3]"
+      },
+      "code": "const solve = ({ a, queries }, emit = () => {\n}) => {\n  const p = [0];\n  for (const x of a) {\n    p.push(p.at(-1) + x);\n    emit(\"Extend prefix\", { array: a, prefix: [...p] });\n  }\n  return queries.map(([l, r]) => {\n    const sum = p[r + 1] - p[l];\n    emit(\"Subtract prefixes\", { prefix: p, left: l, right: r, sum });\n    return sum;\n  });\n};\nconst input = {\"a\":[-2,5],\"queries\":[[0,1]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/10/08",
+      "options": [
+        "[7]",
+        "[3]",
+        "[8,2]",
+        "[]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What JSON value is printed for example 3?",
+      "explanation": "Running the actual algorithm on {\"a\":[],\"queries\":[]} returns []. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[],\"queries\":[]} → []"
+      },
+      "code": "const solve = ({ a, queries }, emit = () => {\n}) => {\n  const p = [0];\n  for (const x of a) {\n    p.push(p.at(-1) + x);\n    emit(\"Extend prefix\", { array: a, prefix: [...p] });\n  }\n  return queries.map(([l, r]) => {\n    const sum = p[r + 1] - p[l];\n    emit(\"Subtract prefixes\", { prefix: p, left: l, right: r, sum });\n    return sum;\n  });\n};\nconst input = {\"a\":[],\"queries\":[]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/10/09",
+      "options": [
+        "[]",
+        "[7]",
+        "[3]",
+        "[8,2]"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: What JSON value is printed for example 4?",
+      "explanation": "Running the actual algorithm on {\"a\":[7],\"queries\":[[0,0]]} returns [7]. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Executed fixture: {\"a\":[7],\"queries\":[[0,0]]} → [7]"
+      },
+      "code": "const solve = ({ a, queries }, emit = () => {\n}) => {\n  const p = [0];\n  for (const x of a) {\n    p.push(p.at(-1) + x);\n    emit(\"Extend prefix\", { array: a, prefix: [...p] });\n  }\n  return queries.map(([l, r]) => {\n    const sum = p[r + 1] - p[l];\n    emit(\"Subtract prefixes\", { prefix: p, left: l, right: r, sum });\n    return sum;\n  });\n};\nconst input = {\"a\":[7],\"queries\":[[0,0]]};\nconsole.log(JSON.stringify(solve(input)));",
+      "language": "javascript",
+      "id": "DSA-JavaScript/10/10",
+      "options": [
+        "[8,2]",
+        "[]",
+        "[3]",
+        "[7]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 1 with input {\"a\":[2,4,1,3],\"queries\":[[1,3],[0,0]]}, at animated step 2 (“Extend prefix”), what is array?",
+      "explanation": "Step 2 records array = [2,4,1,3]. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: array = [2,4,1,3]"
+      },
+      "id": "DSA-JavaScript/10/11",
+      "options": [
+        "[2,4,1]",
+        "[3,4,1,3]",
+        "[2,4,1,3]",
+        "[3,1,4,2]"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 1 with input {\"a\":[2,4,1,3],\"queries\":[[1,3],[0,0]]}, at animated step 2 (“Extend prefix”), what is prefix?",
+      "explanation": "Step 2 records prefix = [0,2]. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: prefix = [0,2]"
+      },
+      "id": "DSA-JavaScript/10/12",
+      "options": [
+        "[0,2,6,7]",
+        "[0,2,6]",
+        "[0,2,6,7,10]",
+        "[0,2]"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 2 with input {\"a\":[-2,5],\"queries\":[[0,1]]}, at animated step 4 (“Subtract prefixes”), what is left?",
+      "explanation": "Step 4 records left = 0. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: left = 0"
+      },
+      "id": "DSA-JavaScript/10/13",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "-1"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 4 with input {\"a\":[7],\"queries\":[[0,0]]}, at animated step 3 (“Subtract prefixes”), what is right?",
+      "explanation": "Step 3 records right = 0. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: right = 0"
+      },
+      "id": "DSA-JavaScript/10/14",
+      "options": [
+        "1",
+        "2",
+        "-1",
+        "0"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 4 with input {\"a\":[7],\"queries\":[[0,0]]}, at animated step 3 (“Subtract prefixes”), what is sum?",
+      "explanation": "Step 3 records sum = 7. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 7"
+      },
+      "id": "DSA-JavaScript/10/15",
+      "options": [
+        "7",
+        "6",
+        "0",
+        "8"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: For example 2 with input {\"a\":[-2,5],\"queries\":[[0,1]]}, at animated step 4 (“Subtract prefixes”), what is sum?",
+      "explanation": "Step 4 records sum = 3. prefix[k] is the sum of the first k elements, including the empty prefix.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "Actual trace state: sum = 3"
+      },
+      "id": "DSA-JavaScript/10/16",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Evaluate both proposed answers.\nA. What is prefix[0]? Proposed: 0\nB. What is the inclusive range sum formula? Proposed: prefix[r+1] - prefix[l]\nWhich proposed answers are correct?",
+      "explanation": "A: 0. B: prefix[r+1] - prefix[l]. The extra leading zero avoids special-casing l=0. Prefix sums become stale after updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "prefix[k] is the sum of the first k elements, including the empty prefix."
+      },
+      "id": "DSA-JavaScript/10/17",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Evaluate both proposed answers.\nA. What is the inclusive range sum formula? Proposed: prefix[r] - prefix[l]\nB. When is a static prefix array best? Proposed: Many queries on unchanged data\nWhich proposed answers are correct?",
+      "explanation": "A: prefix[r+1] - prefix[l]. B: Many queries on unchanged data. The extra leading zero avoids special-casing l=0. Prefix sums become stale after updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "prefix[k] is the sum of the first k elements, including the empty prefix."
+      },
+      "id": "DSA-JavaScript/10/18",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Evaluate both proposed answers.\nA. When is a static prefix array best? Proposed: Many queries on unchanged data\nB. What is query work after preprocessing? Proposed: O(n)\nWhich proposed answers are correct?",
+      "explanation": "A: Many queries on unchanged data. B: O(1). The extra leading zero avoids special-casing l=0. Prefix sums become stale after updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "prefix[k] is the sum of the first k elements, including the empty prefix."
+      },
+      "id": "DSA-JavaScript/10/19",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Prefix sums and range-sum queries: Evaluate both proposed answers.\nA. What is query work after preprocessing? Proposed: O(n²)\nB. What is prefix[0]? Proposed: Array length\nWhich proposed answers are correct?",
+      "explanation": "A: O(1). B: 0. The extra leading zero avoids special-casing l=0. Prefix sums become stale after updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "DSA-JavaScript/10-prefix-sum.html",
+        "section": "Concept and worked example",
+        "evidence": "prefix[k] is the sum of the first k elements, including the empty prefix."
+      },
+      "id": "DSA-JavaScript/10/20",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}
