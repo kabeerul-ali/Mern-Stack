@@ -4,6 +4,7 @@ import { loadLesson } from './api.js';
 
 export function LessonFrame({ path, revision, title, displayedTitle, onNavigate, onCopy }) {
   const iframe = useRef(null);
+  const container = useRef(null);
   const callbacks = useRef({ onNavigate, onCopy });
   callbacks.current = { onNavigate, onCopy };
   const [state, setState] = useState({ document: null, error: null, token: null });
@@ -31,7 +32,9 @@ export function LessonFrame({ path, revision, title, displayedTitle, onNavigate,
 
   function send(type, token=state.token) {
     if (!token) return;
-    iframe.current?.contentWindow?.postMessage({channel:'mern-lesson-parent',token,type},'*');
+    const width = container.current?.clientWidth;
+    iframe.current?.contentWindow?.postMessage({channel:'mern-lesson-parent',token,type,
+      ...(type === 'measure' && width > 0 ? {width} : {})},'*');
   }
 
   // Register before painting the iframe so a fast initial measure is not lost.
@@ -59,16 +62,47 @@ export function LessonFrame({ path, revision, title, displayedTitle, onNavigate,
     return () => window.removeEventListener('message',receive);
   },[state.token,path]);
 
-  // Request measurements explicitly as well as accepting child-initiated ones.
-  // A delayed or dropped message must not make a valid HTML document disappear.
+  // Always send the actual available width, including when the phone rotates
+  // or the desktop sidebar appears/disappears. Some mobile browsers delay
+  // iframe resize events or choose a larger intrinsic iframe viewport.
+  useLayoutEffect(() => {
+    if (!state.document || !container.current) return;
+    const node = container.current;
+    let lastWidth = 0;
+    const sync = () => {
+      const width = node.clientWidth;
+      if (width > 0 && width !== lastWidth) {
+        lastWidth = width;
+        send('measure',state.token);
+      }
+    };
+    sync();
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(sync) : null;
+    observer?.observe(node);
+    window.addEventListener('resize',sync);
+    window.addEventListener('orientationchange',sync);
+    const visible = () => {
+      if (!document.hidden) send('measure',state.token);
+    };
+    document.addEventListener('visibilitychange',visible);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('resize',sync);
+      window.removeEventListener('orientationchange',sync);
+      document.removeEventListener('visibilitychange',visible);
+    };
+  },[state.document,state.token]);
+
+  // If layout communication is delayed, still give the user a full readable
+  // frame and keep retrying at a slower rate until it recovers automatically.
   useEffect(() => {
-    if (!state.document || phase !== 'loading') return;
+    if (!state.document || phase === 'ready') return;
     const request = () => send('measure',state.token);
     request();
-    const interval = setInterval(request,400);
-    const timeout = setTimeout(() => {
+    const interval = setInterval(request,phase === 'fallback' ? 1800 : 400);
+    const timeout = phase === 'loading' ? setTimeout(() => {
       setPhase(previous => previous === 'ready' ? previous : 'fallback');
-    },10000);
+    },3500) : undefined;
     return () => {clearInterval(interval);clearTimeout(timeout);};
   },[state.document,state.token,phase]);
 
@@ -85,7 +119,7 @@ export function LessonFrame({ path, revision, title, displayedTitle, onNavigate,
     </div>
   );
   return (
-    <section className="lesson-frame-wrap" aria-label={title} aria-busy={!ready&&!fallback}>
+    <section ref={container} className="lesson-frame-wrap" aria-label={title} aria-busy={!ready&&!fallback} data-layout={phase}>
       {!state.document && <div className="lesson-loading" role="status"><span className="loading-dot" /> Loading lesson…</div>}
       {fallback && <div className="lesson-layout-notice" role="status">
         <span>The lesson is loaded. Scroll inside it if automatic sizing is unavailable.</span>
@@ -97,7 +131,7 @@ export function LessonFrame({ path, revision, title, displayedTitle, onNavigate,
         sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
         allow="clipboard-write" referrerPolicy="no-referrer"
         onLoad={()=>send('measure')}
-        style={{height:ready?height+'px':'clamp(360px, 70dvh, 700px)'}}
+        style={ready?{height:height+'px'}:undefined}
       />}
     </section>
   );

@@ -41,13 +41,13 @@ Selected HTML documents → sandboxed lesson / Q&A / project
 
 The frontend reads the latest branch revision and tracker, then fetches only the selected documents at the same commit SHA. A short-lived catalog and bounded in-memory cache avoid redundant requests; reloading the page requests the current branch revision. No token or HTML is saved in browser storage. Only subject, topic and view selection is persisted. If GitHub is unreachable, the app displays an error with retry controls.
 
-Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions. The iframe layout handshake retries dropped/delayed size messages and does not depend on animation callbacks. If automatic sizing is temporarily unavailable, the loaded lesson remains readable in a scrollable frame with a Fit lesson control.
+Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions. The iframe layout handshake retries dropped/delayed size messages and does not depend on animation callbacks. The parent sends the available content width on load, resize, and phone rotation, so mobile lesson styles do not depend solely on the iframe viewport. If automatic sizing is temporarily unavailable, the loaded lesson uses a viewport-height scrollable frame and automatically retries; a Fit lesson control is also available.
 
 ## Learning experience
 
 - Sticky, horizontally scrollable subject navigation.
 - Fixed desktop topic sidebar with topic search; tablet drawer and phone bottom-sheet topic picker.
-- Phone-friendly spacing, safe-area padding, horizontally scrollable code/tables, and stacked code editor/live output.
+- Phone-friendly compact sticky navigation, full-width reading area, safe-area padding, horizontally scrollable code/tables, and stacked code editor/live output. Landscape mode uses a single-row header.
 - Topic names and learning content, not raw Markdown/HTML filenames.
 - Previous/Next buttons at the end of content, disabled at subject boundaries.
 - Interview Q&A and phase project guides.

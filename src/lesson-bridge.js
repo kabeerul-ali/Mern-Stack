@@ -10,11 +10,29 @@ export function createLessonBridge(token) {
     let timer = 0, previous = 0, acknowledged = false;
     const main = document.querySelector('main');
     const article = document.querySelector('main article');
+    const root = document.documentElement;
+    let width = 0;
+    // The embedding viewport can be inflated by a wide table or iframe on
+    // mobile WebKit. The parent's constrained width is authoritative.
+    function fit(requested) {
+      const available = Number.isFinite(requested) && requested > 0 && requested <= 10000
+        ? Math.floor(requested) : Math.round(window.innerWidth || 0);
+      if (!root || !available || width === available) return;
+      width = available;
+      root.style.setProperty('--mern-frame-width',available + 'px');
+      root.toggleAttribute('data-mern-compact',available <= 780);
+      root.toggleAttribute('data-mern-phone',available <= 600);
+      root.toggleAttribute('data-mern-small',available <= 360);
+    }
+    fit();
     function measure(force = false) {
       if (!main) return;
       // Measure actual content, not the viewport height. This works even
       // before the frame is visible and does not depend on animation frames.
-      const height = Math.ceil(Math.max(main.getBoundingClientRect().height, main.scrollHeight)) + 2;
+      const bounds = main.getBoundingClientRect();
+      const articleBounds = article?.getBoundingClientRect?.();
+      const height = Math.ceil(Math.max(bounds.height, main.scrollHeight,
+        articleBounds ? articleBounds.bottom - bounds.top : 0)) + 2;
       if (height > 0 && (force || height !== previous)) {
         previous = height;
         send('resize', {height});
@@ -29,7 +47,7 @@ export function createLessonBridge(token) {
     window.addEventListener('message', event => {
       const data = event.data;
       if (event.source !== parent || data?.channel !== 'mern-lesson-parent' || data?.token !== token) return;
-      if (data.type === 'measure') measure(true);
+      if (data.type === 'measure') { fit(data.width); measure(true); }
       if (data.type === 'ack') acknowledged = true;
     });
     if (typeof ResizeObserver === 'function') {
@@ -57,7 +75,7 @@ export function createLessonBridge(token) {
       if (href[0] === '#') {
         const id = decodeURIComponent(href.slice(1));
         const target = document.getElementById(id);
-        if (target) send('anchor',{offset:target.getBoundingClientRect().top});
+        if (target) send('anchor',{offset:target.getBoundingClientRect().top + window.scrollY});
       } else if (!/^[a-z][a-z0-9+.-]*:/i.test(href) && !href.startsWith('//')) {
         send('navigate',{href});
       }

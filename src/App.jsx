@@ -32,19 +32,21 @@ function Topbar({catalog,selection,onSubject,onMenu,drawerOpen}) {
   };
   const ensureActive = () => {
     const node = rail.current;
+    if (!node) return;
     const active = node.querySelector('[aria-current="true"]');
     if (active) {
-      const left = active.offsetLeft;
-      if (left < node.scrollLeft) node.scrollLeft = Math.max(0,left-12);
-      else if (left+active.offsetWidth > node.scrollLeft+node.clientWidth) node.scrollLeft=left+active.offsetWidth-node.clientWidth+12;
+      const a = active.getBoundingClientRect(), b = node.getBoundingClientRect();
+      if (a.left < b.left+8) node.scrollLeft += a.left-b.left-8;
+      else if (a.right > b.right-8) node.scrollLeft += a.right-b.right+8;
     }
     measure();
   };
   useLayoutEffect(ensureActive,[selection.subject]);
   useEffect(() => {
-    const observer = new ResizeObserver(ensureActive);
-    observer.observe(rail.current);
-    return () => observer.disconnect();
+    const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(ensureActive) : null;
+    if (rail.current) observer?.observe(rail.current);
+    window.addEventListener('resize',ensureActive);
+    return () => { observer?.disconnect(); window.removeEventListener('resize',ensureActive); };
   },[]);
   const slide = direction => rail.current.scrollBy({left:direction*Math.max(160,rail.current.clientWidth*.65),behavior:'smooth'});
   return <header className="topbar">
@@ -168,7 +170,7 @@ function LearningApp({catalog}){
   useLayoutEffect(()=>{
     if(location.hash!==route)history.replaceState(null,'',route);
     try{localStorage.setItem(storageKey,JSON.stringify(selection))}catch{}
-    window.scrollTo({top:0,left:0,behavior:'instant'});
+    window.scrollTo({top:0,left:0,behavior:'auto'});
     document.title=(selection.view==='project'?'Project guide':topic.title)+' | MERN Stack by Kabeerul';
   },[route]);
   useEffect(()=>()=>clearTimeout(timeout.current),[]);
@@ -179,7 +181,7 @@ function LearningApp({catalog}){
     if(location.hash!==hash)history.pushState(null,'',hash);
     setSelection(resolved);
     setDrawer(false);
-    if(hash===route)window.scrollTo({top:0,left:0,behavior:'instant'});
+    if(hash===route)window.scrollTo({top:0,left:0,behavior:'auto'});
   }
   function onTopic(id){navigate({subject:subject.id,topic:id,view:'notes'});}
   function notification(message){
