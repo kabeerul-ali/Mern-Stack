@@ -1,8 +1,17 @@
-import { createGitHubContent } from './github-content.js';
+import { ContentError, createGitHubContent } from './github-content.js';
 
-// Local-use-only: VITE_ values are part of the browser bundle.
-// Use a fine-grained, read-only token, and never publish a token-bearing build.
-const content = createGitHubContent({token: import.meta.env.VITE_GITHUB_TOKEN || ''});
+// Production uses a same-origin server function; local Vite uses public GitHub.
+const local = createGitHubContent();
+async function request(action, params = {}) {
+  const response = await fetch('/.netlify/functions/github-content?' + new URLSearchParams({action,...params}));
+  const data = await response.json();
+  if (!response.ok) throw new ContentError(response.status,data.message,data.retryAfter);
+  return data;
+}
+const content = import.meta.env.DEV ? local : {
+  getCatalog: () => request('catalog'),
+  getLesson: (path,revision) => request('lesson',{path,revision}),
+};
 
 // Each caller can cancel its wait independently without cancelling shared,
 // bounded GitHub requests that may still serve another mounted lesson.
