@@ -40,8 +40,6 @@ export function LessonFrame({ path, revision, title, displayedTitle, onNavigate,
         window.scrollTo({top:Math.max(0,top-header-16),behavior:'auto'});
       } else if (type === 'copy' && typeof text === 'string' && text.length < 200000) {
         callbacks.current.onCopy(text);
-      } else if (type === 'ready') {
-        setReady(true);
       }
     }
     window.addEventListener('message',receive);

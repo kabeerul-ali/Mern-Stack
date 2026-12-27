@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { loadCatalog } from './api.js';
 import { defaultSelection, resolveSelection, parseHash, toHash, subjectSelection, stepSelection, selectionForPath, storageKey } from './navigation.js';
 import { LessonFrame } from './LessonFrame.jsx';
@@ -12,6 +12,7 @@ function Icon({name,size=20,...props}) {
     code:<><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></>,
     list:<><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01" strokeWidth="3"/></>,
     book:<><path d="M4 5.5h6a2 2 0 0 1 2 2V20a3 3 0 0 0-3-3H4zM20 5.5h-6a2 2 0 0 0-2 2V20a3 3 0 0 1 3-3h5z"/></>,
+    search:<><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></>,
     check:<path d="m5 12 4 4L19 6"/>,
   };
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>{paths[name]}</svg>;
@@ -22,7 +23,7 @@ function initialSelection(catalog) {
   try { return resolveSelection(catalog,JSON.parse(localStorage.getItem(storageKey))); }
   catch { return defaultSelection(catalog); }
 }
-function Topbar({catalog,selection,onSubject,onMenu}) {
+function Topbar({catalog,selection,onSubject,onMenu,drawerOpen}) {
   const rail = useRef(null);
   const [edges,setEdges] = useState({left:false,right:true});
   const measure = () => {
@@ -52,7 +53,7 @@ function Topbar({catalog,selection,onSubject,onMenu}) {
         <span className="brand-mark"><Icon name="code" size={24}/></span>
         <span><strong>MERN Stack</strong><small>by Kabeerul</small></span>
       </div>
-      <button type="button" className="mobile-topics" onClick={onMenu} aria-label="Open topics"><Icon name="list" size={19}/> Topics</button>
+      <button type="button" className="mobile-topics" onClick={onMenu} aria-label="Open topics" aria-expanded={drawerOpen} aria-controls="mobile-topic-drawer"><Icon name="list" size={19}/><span>Topics</span></button>
     </div>
     <div className="subject-strip">
       <button type="button" className="rail-arrow" aria-label="Scroll subjects left" disabled={!edges.left} onClick={()=>slide(-1)}><Icon name="left" size={18}/></button>
@@ -63,34 +64,47 @@ function Topbar({catalog,selection,onSubject,onMenu}) {
     </div>
   </header>;
 }
-function Topics({subject,selection,onSelect,mobile=false}) {
+function Topics({subject,selection,onSelect,mobile=false,visible=true}) {
   const listRef=useRef(null);
-  useLayoutEffect(()=>{
-    const list=listRef.current;
-    const active=list?.querySelector('[aria-current="page"]');
-    if (active) {
-      const a=active.getBoundingClientRect(),b=list.getBoundingClientRect();
-      if(a.top<b.top)list.scrollTop-=b.top-a.top+8;
-      else if(a.bottom>b.bottom)list.scrollTop+=a.bottom-b.bottom+8;
-    }
-  },[subject.id,selection.topic,mobile]);
+  const [query,setQuery]=useState('');
+  const value=query.trim().toLowerCase();
+  const topics=subject.topics.map((topic,index)=>({...topic,index})).filter(topic=>!value||topic.title.toLowerCase().includes(value)||String(topic.index+1)===value);
+  useEffect(()=>{
+    if(!visible)return;
+    const frame=requestAnimationFrame(()=>{
+      const list=listRef.current;
+      const active=list?.querySelector('[aria-current="page"]');
+      if(active){
+        const a=active.getBoundingClientRect(),b=list.getBoundingClientRect();
+        if(a.top<b.top)list.scrollTop-=b.top-a.top+8;
+        else if(a.bottom>b.bottom)list.scrollTop+=a.bottom-b.bottom+8;
+      }
+    });
+    return()=>cancelAnimationFrame(frame);
+  },[subject.id,selection.topic,visible,value]);
   return <>
     <div className="sidebar-heading">
       <span className="subject-label"><Icon name="book" size={19}/> {subject.label}</span>
-      <span className="topic-count">{subject.topics.length} topics</span>
+      <span className="topic-count">{value?topics.length+' of '+subject.topics.length:subject.topics.length} topics</span>
+    </div>
+    <div className="topic-search">
+      <Icon name="search" size={18}/>
+      <input type="search" aria-label={'Search '+subject.label+' topics'} placeholder="Find a topic" value={query} onChange={e=>setQuery(e.target.value)} autoComplete="off"/>
+      {query&&<button type="button" className="search-clear" aria-label="Clear topic search" onClick={()=>setQuery('')}><Icon name="close" size={16}/></button>}
     </div>
     <nav className="topic-list" aria-label={subject.label+' topics'} ref={listRef}>
-      {subject.topics.map((topic,index)=><button
+      {topics.map(topic=><button
         type="button" key={topic.id} className="topic-item"
         aria-current={topic.id===selection.topic?'page':undefined}
-        onClick={()=>onSelect(topic.id)}
-      ><span className="topic-number">{String(index+1).padStart(2,'0')}</span><span>{topic.title}</span></button>)}
+        onClick={()=>{setQuery('');onSelect(topic.id);}}
+      ><span className="topic-number">{String(topic.index+1).padStart(2,'0')}</span><span className="topic-text">{topic.title}</span></button>)}
+      {!topics.length&&<div className="no-topics" role="status"><p>No matching topics.</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>}
     </nav>
   </>;
 }
 function MobileDrawer({open,onClose,subject,selection,onSelect}) {
   const ref=useRef(null);
-  useEffect(()=>{
+  useLayoutEffect(()=>{
     const dialog=ref.current;
     if(open&&!dialog.open)dialog.showModal();
     if(!open&&dialog.open)dialog.close();
@@ -98,15 +112,15 @@ function MobileDrawer({open,onClose,subject,selection,onSelect}) {
     return ()=>document.body.classList.remove('drawer-open');
   },[open]);
   useEffect(()=>{
-    const query=matchMedia('(min-width: 901px)');
+    const query=matchMedia('(min-width: 1024px)');
     const handle=e=>{if(e.matches)onClose()};
     query.addEventListener('change',handle);
     return ()=>query.removeEventListener('change',handle);
   },[onClose]);
-  return <dialog className="mobile-drawer" ref={ref} aria-label={subject.label+' topic navigation'} onClose={onClose} onCancel={onClose} onClick={e=>{if(e.target===ref.current)onClose()}}>
+  return <dialog id="mobile-topic-drawer" className="mobile-drawer" ref={ref} aria-label={subject.label+' topic navigation'} onClose={onClose} onCancel={onClose} onClick={e=>{if(e.target===ref.current)onClose()}}>
     <div className="drawer-panel">
-      <div className="drawer-title"><strong>Topics</strong><button type="button" className="icon-button" aria-label="Close topics" onClick={onClose}><Icon name="close"/></button></div>
-      <Topics subject={subject} selection={selection} onSelect={onSelect} mobile/>
+      <div className="drawer-title"><strong>Choose a topic</strong><button type="button" className="icon-button" aria-label="Close topics" onClick={onClose}><Icon name="close"/></button></div>
+      {open&&<Topics key={subject.id} subject={subject} selection={selection} onSelect={onSelect} mobile visible={open}/>}
     </div>
   </dialog>;
 }
@@ -134,6 +148,7 @@ export default function App(){
 function LearningApp({catalog}){
   const [selection,setSelection]=useState(()=>initialSelection(catalog));
   const [drawer,setDrawer]=useState(false);
+  const closeDrawer=useCallback(()=>setDrawer(false),[]);
   const [notice,setNotice]=useState('');
   const heading=useRef(null);
   const timeout=useRef(null);
@@ -187,14 +202,14 @@ function LearningApp({catalog}){
   }
   return <>
     <a className="skip-link" href="#main-content" onClick={e=>{e.preventDefault();heading.current?.focus();}}>Skip to lesson</a>
-    <Topbar catalog={catalog} selection={selection} onSubject={id=>navigate(subjectSelection(catalog,id))} onMenu={()=>setDrawer(true)}/>
-    <aside className="desktop-sidebar"><Topics subject={subject} selection={selection} onSelect={onTopic}/></aside>
-    <MobileDrawer open={drawer} onClose={()=>setDrawer(false)} subject={subject} selection={selection} onSelect={onTopic}/>
+    <Topbar catalog={catalog} selection={selection} onSubject={id=>navigate(subjectSelection(catalog,id))} onMenu={()=>setDrawer(true)} drawerOpen={drawer}/>
+    <aside className="desktop-sidebar"><Topics key={subject.id} subject={subject} selection={selection} onSelect={onTopic}/></aside>
+    <MobileDrawer open={drawer} onClose={closeDrawer} subject={subject} selection={selection} onSelect={onTopic}/>
     <main className="main" id="main-content" tabIndex={-1} ref={heading}>
       <div className="lesson-column">
         <div className="lesson-toolbar">
           <div className="breadcrumb"><span>{subject.label}</span><Icon name="right" size={15}/><span>Topic {index+1} of {subject.topics.length}</span></div>
-          <div className="view-tabs" aria-label="Lesson content">
+          <div className="view-tabs" role="group" aria-label="Lesson content">
             <button type="button" aria-pressed={selection.view==='notes'} onClick={()=>navigate({...selection,view:'notes'})}>Lesson</button>
             <button type="button" aria-pressed={selection.view==='qa'} onClick={()=>navigate({...selection,view:'qa'})}>Interview Q&amp;A</button>
             {subject.projectGuide && index===subject.topics.length-1 && <button type="button" aria-pressed={selection.view==='project'} onClick={()=>navigate({...selection,view:'project'})}>Project guide</button>}

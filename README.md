@@ -46,7 +46,8 @@ Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, wit
 ## Learning experience
 
 - Sticky, horizontally scrollable subject navigation.
-- Fixed desktop topic sidebar; responsive mobile drawer.
+- Fixed desktop topic sidebar with topic search; tablet drawer and phone bottom-sheet topic picker.
+- Phone-friendly spacing, safe-area padding, horizontally scrollable code/tables, and stacked code editor/live output.
 - Topic names and learning content, not raw Markdown/HTML filenames.
 - Previous/Next buttons at the end of content, disabled at subject boundaries.
 - Interview Q&A and phase project guides.
