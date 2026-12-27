@@ -22,6 +22,8 @@ test('authenticate direct requests, pin content, cache and coalesce requests',as
   const [catalog,same]=await Promise.all([service.getCatalog(),service.getCatalog()]);
   assert.deepEqual(catalog,same);assert.equal(requests.length,2);
   assert.equal(catalog.source.revision,revision);
+  assert.equal(catalog.source.branch,'main');
+  assert.ok(requests[0].url.endsWith('/git/ref/heads/main'));
   assert.equal(catalog.subjects.length,16);
   const path=catalog.subjects[0].topics[0].notes[0];
   assert.equal(await service.getLesson(path,revision),sampleHtml);

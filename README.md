@@ -1,6 +1,6 @@
 # MERN Stack by Kabeerul
 
-A local **React + Vite frontend only** learning platform. Subjects, topics, HTML lessons, interview Q&A and project guides load directly from the GitHub REST API for the `clear-clean-explain` branch of `kabeerul-ali/Mern-Stack`.
+A local **React + Vite frontend only** learning platform. Subjects, topics, HTML lessons, interview Q&A and project guides load directly from the GitHub REST API for the `main` branch of `kabeerul-ali/Mern-Stack`.
 
 ## Run locally
 
@@ -34,7 +34,7 @@ Restart Vite after changing the file. **VITE_ environment variables are visible 
 ```text
 React + Vite frontend
   ↓ direct GitHub REST API (optional read-only token)
-  ↓ clear-clean-explain branch commit SHA
+  ↓ main branch commit SHA
 ROADMAP-CONTENT-TRACKER.json → subjects/topics
 Selected HTML documents → sandboxed lesson / Q&A / project
 ```

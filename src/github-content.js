@@ -1,9 +1,4 @@
-import { makeCatalog, contentPaths, safePath } from './content-model.js';
-const githubSource = Object.freeze({
-  owner: 'kabeerul-ali',
-  repo: 'Mern-Stack',
-  branch: 'clear-clean-explain',
-});
+import { makeCatalog, contentPaths, safePath, githubSource } from './content-model.js';
 
 export class ContentError extends Error {
   constructor(status, message, retryAfter) {

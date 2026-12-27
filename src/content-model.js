@@ -1,3 +1,9 @@
+export const githubSource = Object.freeze({
+  owner: 'kabeerul-ali',
+  repo: 'Mern-Stack',
+  branch: 'main',
+});
+
 const subjects = [
   ['web-foundations', 'Web Foundations'], ['html', 'HTML'], ['css', 'CSS'],
   ['javascript', 'JavaScript'], ['browser-javascript', 'Browser JavaScript'],
@@ -30,7 +36,7 @@ export function makeCatalog(tracker, revision) {
     });
     return { id, label, name: phase.name, topics, ...(phase.projectGuide ? { projectGuide: phase.projectGuide } : {}) };
   });
-  const catalog = { source: { repository: 'kabeerul-ali/Mern-Stack', branch: 'clear-clean-explain', revision }, subjects: phases };
+  const catalog = { source: { repository: githubSource.owner+'/'+githubSource.repo, branch: githubSource.branch, revision }, subjects: phases };
   const paths = contentPaths(catalog);
   if (!paths.every(safePath)) throw new Error('Unsafe HTML path in tracker');
   if (phases.reduce((sum, p) => sum + p.topics.length, 0) !== tracker.counts?.roadmapTopics) throw new Error('Roadmap count mismatch');
