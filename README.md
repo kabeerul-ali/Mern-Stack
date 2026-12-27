@@ -1,74 +1,91 @@
 # MERN Stack by Kabeerul
 
-A responsive React + Vite study platform for the complete MERN learning roadmap. The subject selector is sticky at the top, the desktop topic sidebar is fixed on the left, and the lesson is the only main scrollable document. On mobile, topics open in an accessible drawer.
+A responsive React + Vite learning platform backed by the live GitHub content API. The canonical lessons are fetched from the `clear-clean-explain` branch of `kabeerul-ali/Mern-Stack`.
 
-## Start
+## Run locally
 
-Use Node.js 22 LTS or newer (at least Node 20.19).
+Use Node.js 22 LTS or newer (or Node 20.19+).
 
-```bash
+```powershell
 git clone -b mern-stack-platform --single-branch https://github.com/kabeerul-ali/Mern-Stack.git
 cd Mern-Stack
 npm ci
+Copy-Item .env.example .env
+notepad .env
 npm run dev
 ```
 
-Open http://localhost:5173 (Vite prints the actual port). No API keys, database or backend are needed to read the notes. Run server/React/MongoDB examples in the separate environments described in the lessons.
+Open http://localhost:5173 (or the port Vite prints). The React app and API run together; no separate dev server or database is needed.
+
+## GitHub token
+
+Create a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) with access to the Mern-Stack repository and **Contents: Read-only** permission. Put it in your local `.env`:
+
+```dotenv
+GITHUB_TOKEN=your_personal_access_token
+PORT=4173
+```
+
+Do not share the token, commit `.env`, or prefix the token variable with `VITE_`. The server uses the token in its Authorization header; browser responses do not include it. Because the content repository is public, an empty token also works in unauthenticated mode, but with lower API rate limits. No secret is included in this repository.
+
+## Live content architecture
+
+```text
+React UI
+   ↓ same-origin /api/catalog and /api/lesson
+Node.js API (server-side token, fixed repository allowlist)
+   ↓ GitHub REST API
+clear-clean-explain branch
+   ├── ROADMAP-CONTENT-TRACKER.json
+   └── HTML lessons / interview Q&A / project guides
+```
+
+The API reads the latest source branch commit and tracker. On selection, it requests only the needed HTML files at that commit SHA. It holds a short-lived catalog and bounded HTML cache in server memory to avoid excess API calls. No local lesson snapshot or bundled catalog is used. Source updates become visible on reload after the catalog cache expires (up to 60 seconds). If GitHub is unreachable, the app shows a retryable error rather than serving an outdated local copy.
+
+The API checks requested paths against the loaded tracker. Returned HTML is served as text and rendered in an isolated, sandboxed iframe with its original CSP, Canvas animations and browser code labs.
 
 ## Learning experience
 
-- All 16 roadmap subjects and 226 topic entries are indexed in roadmap order, with friendly names rather than filenames.
-- The first visit begins at the first Web Foundations topic. Selecting a subject opens its first topic.
-- The URL hash and browser storage preserve the active subject, topic, and content view.
-- Previous/Next controls are positioned after all lesson sections. They stay within the current subject and are disabled at the corresponding endpoints.
-- Interview Q&A is a dedicated view. The project guide is available on the final topic of its phase.
-- Original lesson documents are served locally and rendered in sandboxed, height-synchronized iframes. Their Canvas diagrams and browser code labs retain their original scripts; arbitrary server-dependent snippets require local tools. Copy buttons have a selection fallback.
-- Mobile users get the same scrollable subject navigation and an optional topic drawer instead of a persistent sidebar.
+- All roadmap subjects and their topics appear in roadmap order, using friendly names rather than filenames.
+- The first visit begins at the first Web Foundations topic. Selecting a new subject opens its first topic.
+- The selected subject, topic and content view restore via URL hash and browser storage.
+- Previous/Next controls appear after the lesson and are disabled at the first/last topic of a subject.
+- Interview Q&A and the phase project guide remain available within their own views.
+- The top navigation stays sticky, the desktop sidebar fixed, and mobile topics open in a drawer.
+
+## Production
+
+```bash
+npm test
+npm run check:content
+npm run build
+npm start
+```
+
+Open http://localhost:4173, or set `PORT` on your host. Deploy to a Node.js-capable host with `GITHUB_TOKEN` configured as a server environment variable. Unlike a static-only deployment, a running backend is required to keep the token private.
+
+`npm run check:content` checks the real GitHub catalog and loads a sample lesson; it uses the configured token if present. `npm test` uses mocked GitHub responses and tests routing, authentication headers, cache, and input validation, without consuming GitHub quota.
 
 ## Project structure
 
 ```text
 src/
-  App.jsx               Platform navigation and layout
-  LessonFrame.jsx       Load and display an isolated lesson
-  lesson-document.js    Sandbox height and navigation bridge
-  navigation.js         Routing and topic selection
-  styles.css            Desktop/mobile layouts
-  data/catalog.json     Generated subject/topic index
-public/
-  content/              Synchronized HTML lesson snapshot
+  App.jsx                 Learning layout and live catalog
+  api.js                  Same-origin frontend requests
+  LessonFrame.jsx         Sandbox lesson renderer
+  lesson-document.js      Height/navigation bridge
+  navigation.js           Topic routing
+server/
+  github-content.mjs      GitHub API requests, validation and cache
+  content-model.mjs       Roadmap mapping
+  api.mjs                 HTTP API endpoints
+  index.mjs               Production server
+  config.mjs              Server-only environment and source repository
 scripts/
-  sync-content.mjs      Read-only sync from the content branch
-  check-content.mjs     Verify all referenced documents
-  content-model.mjs     Validate the roadmap and generate the index
+  check-content.mjs       Live source check
 tests/
-  navigation.test.js    Topic routing and boundary tests
+  github-api.test.js      API tests
+  navigation.test.js      Topic navigation tests
 ```
 
-## Update learning content
-
-The canonical content remains on the `clear-clean-explain` branch. This platform contains a verified, local snapshot, so normal browsing does not require GitHub network requests.
-
-From this branch, after the source lessons have been updated and committed:
-
-```bash
-npm run sync:content
-npm run check:content
-npm test
-npm run build
-```
-
-The sync fetches the source branch and reads its `ROADMAP-CONTENT-TRACKER.json`. It replaces only the generated snapshot and catalog after checking that the mapped documents exist. Review and commit those changes on `mern-stack-platform`; it does not push or edit the source branch.
-
-## Production
-
-```bash
-npm run check:content
-npm test
-npm run build
-npm run preview
-```
-
-Deploy the generated `dist/` directory to a static host. The app uses hash-based routes and relative assets, so there is no client-route rewrite or backend requirement.
-
-Content availability is not learner mastery or proof that phase projects have been built or deployed.
+Content availability does not mean learner mastery or proof that phase projects have been built/deployed. Server/database examples still require the environment described in each lesson.

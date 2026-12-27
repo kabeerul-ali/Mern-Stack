@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { makeLessonDocument } from './lesson-document.js';
+import { loadLesson } from './api.js';
 
-export function LessonFrame({ path, title, displayedTitle, onNavigate, onCopy }) {
+export function LessonFrame({ path, revision, title, displayedTitle, onNavigate, onCopy }) {
   const iframe = useRef(null);
   const callbacks = useRef({ onNavigate, onCopy });
   callbacks.current = { onNavigate, onCopy };
@@ -15,12 +16,7 @@ export function LessonFrame({ path, title, displayedTitle, onNavigate, onCopy })
     setState({document:null,error:null,token});
     setReady(false);
     setHeight(350);
-    const url = import.meta.env.BASE_URL + 'content/' + path.split('/').map(encodeURIComponent).join('/');
-    fetch(url,{signal: controller.signal})
-      .then(response => {
-        if (!response.ok) throw new Error('Lesson file is unavailable (' + response.status + ').');
-        return response.text();
-      })
+    loadLesson(path,revision,controller.signal)
       .then(html => {
         if (!controller.signal.aborted) setState({document:makeLessonDocument(html,token,displayedTitle),error:null,token});
       })
@@ -28,7 +24,7 @@ export function LessonFrame({ path, title, displayedTitle, onNavigate, onCopy })
         if (!controller.signal.aborted) setState({document:null,error:error.message,token});
       });
     return () => controller.abort();
-  },[path,attempt,displayedTitle]);
+  },[path,revision,attempt,displayedTitle]);
   useEffect(() => {
     function receive(event) {
       if (event.source !== iframe.current?.contentWindow || event.data?.channel !== 'mern-lesson' || event.data?.token !== state.token) return;
@@ -61,7 +57,7 @@ export function LessonFrame({ path, title, displayedTitle, onNavigate, onCopy })
     <div className="lesson-error" role="alert">
       <h2>Could not load this lesson</h2><p>{state.error}</p>
       <button className="primary" type="button" onClick={() => setAttempt(n => n+1)}>Try again</button>
-      <a href={import.meta.env.BASE_URL + 'content/' + path.split('/').map(encodeURIComponent).join('/')} target="_blank" rel="noreferrer">Open original HTML</a>
+      <a href={'https://github.com/kabeerul-ali/Mern-Stack/blob/' + revision + '/' + path.split('/').map(encodeURIComponent).join('/')} target="_blank" rel="noreferrer">View source on GitHub</a>
     </div>
   );
   return (

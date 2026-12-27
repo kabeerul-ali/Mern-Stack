@@ -129,3 +129,9 @@ button:disabled:focus-visible {outline:none}
  .previous{text-align:left}.next{text-align:right}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.catalog-state {min-height:100dvh;display:grid;place-items:center;padding:24px;background:#f7f9f9}
+.catalog-panel {width:min(480px,100%);background:white;border:1px solid var(--border);border-radius:14px;padding:28px;box-shadow:0 8px 40px #1b383516}
+.catalog-panel h1{font-size:22px;letter-spacing:-.03em;margin-top:26px}
+.catalog-panel p{color:var(--muted);line-height:1.6}
+.catalog-wait {display:flex;align-items:center;gap:10px;margin-top:24px}

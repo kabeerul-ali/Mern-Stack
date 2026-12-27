@@ -1,11 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { makeCatalog } from '../server/content-model.mjs';
+import { tracker, revision } from './fixtures/mock-tracker.js';
 import { defaultSelection, resolveSelection, parseHash, toHash, subjectSelection, stepSelection, selectionForPath } from '../src/navigation.js';
-const catalog = JSON.parse(await readFile(new URL('../src/data/catalog.json',import.meta.url),'utf8'));
-test('all 226 topics and 16 subjects are present', () => {
+const catalog = makeCatalog(tracker,revision);
+test('catalog maps all mock topics and 16 subjects', () => {
   assert.equal(catalog.subjects.length,16);
-  assert.equal(catalog.subjects.reduce((sum,s)=>sum+s.topics.length,0),226);
+  assert.equal(catalog.subjects.reduce((sum,s)=>sum+s.topics.length,0),48);
 });
 test('default and invalid routes use the first topic', () => {
   assert.deepEqual(defaultSelection(catalog),{subject:'web-foundations',topic:'01',view:'notes'});

@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import catalog from './data/catalog.json';
+import { loadCatalog } from './api.js';
 import { defaultSelection, resolveSelection, parseHash, toHash, subjectSelection, stepSelection, selectionForPath, storageKey } from './navigation.js';
 import { LessonFrame } from './LessonFrame.jsx';
 
@@ -16,13 +16,13 @@ function Icon({name,size=20,...props}) {
   };
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>{paths[name]}</svg>;
 }
-function initialSelection() {
+function initialSelection(catalog) {
   const fromURL = parseHash(location.hash);
   if (fromURL) return resolveSelection(catalog,fromURL);
   try { return resolveSelection(catalog,JSON.parse(localStorage.getItem(storageKey))); }
   catch { return defaultSelection(catalog); }
 }
-function Topbar({selection,onSubject,onMenu}) {
+function Topbar({catalog,selection,onSubject,onMenu}) {
   const rail = useRef(null);
   const [edges,setEdges] = useState({left:false,right:true});
   const measure = () => {
@@ -111,7 +111,28 @@ function MobileDrawer({open,onClose,subject,selection,onSelect}) {
   </dialog>;
 }
 export default function App(){
-  const [selection,setSelection]=useState(initialSelection);
+  const [catalog,setCatalog]=useState(null);
+  const [error,setError]=useState('');
+  const [attempt,setAttempt]=useState(0);
+  useEffect(()=>{
+    const controller=new AbortController();
+    setError('');setCatalog(null);
+    loadCatalog(controller.signal).then(data=>{
+      if(!data?.subjects?.length||!data?.source?.revision)throw new Error('Invalid GitHub content catalog.');
+      if(!controller.signal.aborted)setCatalog(data);
+    }).catch(e=>{if(!controller.signal.aborted)setError(e.message);});
+    return()=>controller.abort();
+  },[attempt]);
+  if(!catalog)return <div className="catalog-state">
+    <div className="catalog-panel">
+      <div className="brand"><span className="brand-mark"><Icon name="code" size={24}/></span><span><strong>MERN Stack</strong><small>by Kabeerul</small></span></div>
+      {error?<div role="alert"><h1>Could not connect to GitHub</h1><p>{error}</p><button className="primary" type="button" onClick={()=>setAttempt(n=>n+1)}>Try again</button></div>:<p className="catalog-wait" role="status"><span className="loading-dot"/> Loading subjects from GitHub…</p>}
+    </div>
+  </div>;
+  return <LearningApp key={catalog.source.revision} catalog={catalog}/>;
+}
+function LearningApp({catalog}){
+  const [selection,setSelection]=useState(()=>initialSelection(catalog));
   const [drawer,setDrawer]=useState(false);
   const [notice,setNotice]=useState('');
   const heading=useRef(null);
@@ -166,7 +187,7 @@ export default function App(){
   }
   return <>
     <a className="skip-link" href="#main-content" onClick={e=>{e.preventDefault();heading.current?.focus();}}>Skip to lesson</a>
-    <Topbar selection={selection} onSubject={id=>navigate(subjectSelection(catalog,id))} onMenu={()=>setDrawer(true)}/>
+    <Topbar catalog={catalog} selection={selection} onSubject={id=>navigate(subjectSelection(catalog,id))} onMenu={()=>setDrawer(true)}/>
     <aside className="desktop-sidebar"><Topics subject={subject} selection={selection} onSelect={onTopic}/></aside>
     <MobileDrawer open={drawer} onClose={()=>setDrawer(false)} subject={subject} selection={selection} onSelect={onTopic}/>
     <main className="main" id="main-content" tabIndex={-1} ref={heading}>
@@ -181,7 +202,7 @@ export default function App(){
         </div>
         <h1 className="current-title">{selection.view==='project'?subject.label+' — Project Guide':topic.title}</h1>
         <div className="lesson-documents" key={route}>
-          {documents.map((path,i)=><LessonFrame key={path} path={path} title={(selection.view==='project'?'Project guide':topic.title)+(documents.length>1?' — Part '+(i+1):'')} displayedTitle={i===0&&selection.view==='notes'?topic.title:undefined} onNavigate={onLink} onCopy={onCopy}/>)}
+          {documents.map((path,i)=><LessonFrame key={path} path={path} revision={catalog.source.revision} title={(selection.view==='project'?'Project guide':topic.title)+(documents.length>1?' — Part '+(i+1):'')} displayedTitle={i===0&&selection.view==='notes'?topic.title:undefined} onNavigate={onLink} onCopy={onCopy}/>)}
         </div>
         <nav className="lesson-navigation" aria-label="Previous and next topic">
           <button type="button" className="topic-nav previous" disabled={!previous} onClick={()=>navigate(previous)}>

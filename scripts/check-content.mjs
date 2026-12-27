@@ -1,25 +1,16 @@
-import { readFile, readdir } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
-import { resolve, join, relative } from 'node:path';
-import assert from 'node:assert/strict';
-import { contentPaths, safePath } from './content-model.mjs';
-const root = fileURLToPath(new URL('..', import.meta.url));
-const catalog = JSON.parse(await readFile(resolve(root, 'src/data/catalog.json'), 'utf8'));
-const paths = contentPaths(catalog);
-const content = resolve(root, 'public/content');
-for (const path of paths) {
-  assert.ok(safePath(path), 'Invalid path: ' + path);
-  const html = await readFile(resolve(content, path), 'utf8');
-  assert.match(html, /^\s*<!doctype html>/i, path);
-}
-async function walk(dir) {
-  const result = [];
-  for (const entry of await readdir(dir,{withFileTypes:true})) {
-    const file = join(dir, entry.name);
-    if (entry.isDirectory()) result.push(...await walk(file));
-    else result.push(relative(content,file).split('\\').join('/'));
-  }
-  return result.sort();
-}
-assert.deepEqual(await walk(content), paths, 'Snapshot should contain exactly the catalog documents');
-console.log('Content verified: ' + catalog.subjects.length + ' subjects, ' + catalog.subjects.reduce((s,p)=>s+p.topics.length,0) + ' topics, ' + paths.length + ' HTML documents.');
+import { loadServerEnv } from '../server/config.mjs';
+import { createGitHubContent } from '../server/github-content.mjs';
+import { contentPaths } from '../server/content-model.mjs';
+
+const env=loadServerEnv();
+const service=createGitHubContent({token:env.GITHUB_TOKEN});
+try{
+  const catalog=await service.getCatalog();
+  const paths=contentPaths(catalog);
+  // Check one lesson without requesting hundreds of files or consuming quota.
+  const first=catalog.subjects[0].topics[0].notes[0];
+  const lesson=await service.getLesson(first,catalog.source.revision);
+  console.log('GitHub source:',catalog.source.repository+' / '+catalog.source.branch+' @ '+catalog.source.revision.slice(0,12));
+  console.log('Catalog:',catalog.subjects.length+' subjects, '+catalog.subjects.reduce((sum,s)=>sum+s.topics.length,0)+' topics, '+paths.length+' referenced documents.');
+  console.log('Sample HTML loaded:',first,'('+Buffer.byteLength(lesson)+' bytes)');
+}catch(error){console.error(error.message);process.exitCode=1;}
