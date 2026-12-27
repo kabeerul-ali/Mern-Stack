@@ -24,7 +24,9 @@
 
 ## Lessons
 
-- [Lesson 01 — Introduction, Syntax and Selectors](./01-introduction-selectors.md)
+- **[Lesson 01 — Introduction, Syntax and Selectors (interactive HTML)](./01-introduction-selectors.html)** — Canvas diagrams, live HTML/CSS coding labs, a profile-card practice project and a quiz.
+  - [Original Markdown reference](./01-introduction-selectors.md)
+  - To run locally, clone this branch and open `CSS/01-introduction-selectors.html` in a modern browser. No installation or build is required.
 - [Lesson 02 — Cascade, Inheritance and Specificity](./02-cascade-inheritance-specificity.md)
 - [Lesson 03 — Colors, Units, Variables and Typography](./03-colors-units-variables-typography.md)
 - [Lesson 04 — Box Model and Sizing](./04-box-model-sizing.md)
