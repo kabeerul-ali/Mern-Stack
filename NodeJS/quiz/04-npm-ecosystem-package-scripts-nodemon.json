@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/04",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 4,
+  "title": "npm ecosystem, package scripts, nodemon",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/04-npm-scripts-nodemon.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/04-npm-scripts-nodemon.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid using nodemon as a ____ process supervisor.",
+      "options": [
+        "development",
+        "production",
+        "staging",
+        "test"
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid using nodemon as a production process supervisor.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Avoid using nodemon as a production process supervisor."
+      },
+      "id": "NodeJS/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____, lockfile, npm ci in CI and documented commands.",
+      "options": [
+        "index.html",
+        "package.json",
+        ".gitignore",
+        "vite.config.js"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use .gitignore, lockfile, npm ci in CI and documented commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Reproducibility",
+        "evidence": "Use .gitignore, lockfile, npm ci in CI and documented commands."
+      },
+      "id": "NodeJS/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnpm init creates manifest; install package for runtime, -D for ____.",
+      "options": [
+        "production",
+        "preview",
+        "staging",
+        "development"
+      ],
+      "answerIndex": 3,
+      "explanation": "npm init creates manifest; install package for runtime, -D for development.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Project setup",
+        "evidence": "npm init creates manifest; install package for runtime, -D for development."
+      },
+      "id": "NodeJS/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nScripts execute local binary tools through ____.",
+      "options": [
+        "VS Code",
+        "Node.js",
+        "Vite",
+        "npm"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scripts execute local binary tools through npm.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Project setup",
+        "evidence": "Scripts execute local binary tools through npm."
+      },
+      "id": "NodeJS/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRestarts a development Node process on watched ____ changes.",
+      "options": [
+        "file",
+        "radio",
+        "checkbox",
+        "email"
+      ],
+      "answerIndex": 0,
+      "explanation": "Restarts a development Node process on watched file changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interview practice",
+        "evidence": "Restarts a development Node process on watched file changes."
+      },
+      "id": "NodeJS/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Watch mode”?",
+      "options": [
+        "Production and development do not have different lifecycle and tooling requirements.",
+        "Prefer using nodemon as a production process supervisor.",
+        "Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands."
+      ],
+      "answerIndex": 2,
+      "explanation": "Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change. The other choices reverse or contradict the lesson’s guidance: Avoid using nodemon as a production process supervisor.; Production and development have different lifecycle and tooling requirements.; Use .gitignore, lockfile, npm ci in CI and documented commands..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change."
+      },
+      "id": "NodeJS/04/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Restart on edits”?",
+      "options": [
+        "Dev watch",
+        "Install",
+        "Start",
+        "Package manifest"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dev watch: Restart on edits. Process: Package manifest → Install → Dev watch → Start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interactive diagram",
+        "evidence": "Dev watch | Restart on edits"
+      },
+      "id": "NodeJS/04/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Project setup”?",
+      "options": [
+        "npm init creates manifest; install package for runtime, -D for development.",
+        "Production and development do not have different lifecycle and tooling requirements.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change."
+      ],
+      "answerIndex": 0,
+      "explanation": "npm init creates manifest; install package for runtime, -D for development. The other choices reverse or contradict the lesson’s guidance: Use .gitignore, lockfile, npm ci in CI and documented commands.; Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Production and development have different lifecycle and tooling requirements..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Project setup",
+        "evidence": "npm init creates manifest; install package for runtime, -D for development."
+      },
+      "id": "NodeJS/04/08"
+    },
+    {
+      "prompt": "For npm ecosystem, package scripts, nodemon:\nWhich statement matches the lesson’s guidance in “Watch mode”?",
+      "options": [
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+        "Prefer using nodemon as a production process supervisor.",
+        "Both restart runtime state, not persist in-memory data.",
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change."
+      ],
+      "answerIndex": 2,
+      "explanation": "Both restart runtime state, not persist in-memory data. The other choices reverse or contradict the lesson’s guidance: Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Avoid using nodemon as a production process supervisor.; Use .gitignore, lockfile, npm ci in CI and documented commands..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Both restart runtime state, not persist in-memory data."
+      },
+      "id": "NodeJS/04/09"
+    },
+    {
+      "prompt": "For npm ecosystem, package scripts, nodemon:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Production and development do not have different lifecycle and tooling requirements.",
+        "Restarts a development Node process on watched file changes.",
+        "Prefer using nodemon as a production process supervisor.",
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change."
+      ],
+      "answerIndex": 1,
+      "explanation": "Restarts a development Node process on watched file changes. The other choices reverse or contradict the lesson’s guidance: Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Production and development have different lifecycle and tooling requirements.; Avoid using nodemon as a production process supervisor..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interview practice",
+        "evidence": "Restarts a development Node process on watched file changes."
+      },
+      "id": "NodeJS/04/10"
+    },
+    {
+      "prompt": "For npm ecosystem, package scripts, nodemon:\nWhich statement matches the lesson’s guidance in “Project setup”?",
+      "options": [
+        "Scripts execute local binary tools through npm.",
+        "Production and development do not have different lifecycle and tooling requirements.",
+        "Prefer using nodemon as a production process supervisor.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands."
+      ],
+      "answerIndex": 0,
+      "explanation": "Scripts execute local binary tools through npm. The other choices reverse or contradict the lesson’s guidance: Use .gitignore, lockfile, npm ci in CI and documented commands.; Production and development have different lifecycle and tooling requirements.; Avoid using nodemon as a production process supervisor..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Project setup",
+        "evidence": "Scripts execute local binary tools through npm."
+      },
+      "id": "NodeJS/04/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Reproducibility”?",
+      "options": [
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change.",
+        "Pin an appropriate Node engine/version policy.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+        "Production and development do not have different lifecycle and tooling requirements."
+      ],
+      "answerIndex": 1,
+      "explanation": "Pin an appropriate Node engine/version policy. The other choices reverse or contradict the lesson’s guidance: Use .gitignore, lockfile, npm ci in CI and documented commands.; Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Production and development have different lifecycle and tooling requirements..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Reproducibility",
+        "evidence": "Pin an appropriate Node engine/version policy."
+      },
+      "id": "NodeJS/04/12"
+    },
+    {
+      "prompt": "For npm ecosystem, package scripts, nodemon:\nWhich statement matches the lesson’s guidance in “Reproducibility”?",
+      "options": [
+        "Prefer using nodemon as a production process supervisor.",
+        "Review install scripts, package health and dependency updates.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change."
+      ],
+      "answerIndex": 1,
+      "explanation": "Review install scripts, package health and dependency updates. The other choices reverse or contradict the lesson’s guidance: Use .gitignore, lockfile, npm ci in CI and documented commands.; Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Avoid using nodemon as a production process supervisor..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Reproducibility",
+        "evidence": "Review install scripts, package health and dependency updates."
+      },
+      "id": "NodeJS/04/13"
+    },
+    {
+      "prompt": "For npm ecosystem, package scripts, nodemon:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Prefer using nodemon as a production process supervisor.",
+        "Production and development have different lifecycle and tooling requirements.",
+        "Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+        "Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change."
+      ],
+      "answerIndex": 1,
+      "explanation": "Production and development have different lifecycle and tooling requirements. The other choices reverse or contradict the lesson’s guidance: Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.; Avoid using nodemon as a production process supervisor.; Use .gitignore, lockfile, npm ci in CI and documented commands..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interview practice",
+        "evidence": "Production and development have different lifecycle and tooling requirements."
+      },
+      "id": "NodeJS/04/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Local dependencies”?",
+      "options": [
+        "Package manifest",
+        "Dev watch",
+        "Install",
+        "Start"
+      ],
+      "answerIndex": 2,
+      "explanation": "Install: Local dependencies. Process: Package manifest → Install → Dev watch → Start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interactive diagram",
+        "evidence": "Install | Local dependencies"
+      },
+      "id": "NodeJS/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid using nodemon as a production process supervisor.\nB. Production and development have different lifecycle and tooling requirements.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid using nodemon as a production process supervisor.\nB — Production and development have different lifecycle and tooling requirements.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Avoid using nodemon as a production process supervisor."
+      },
+      "secondarySource": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interview practice",
+        "evidence": "Production and development have different lifecycle and tooling requirements."
+      },
+      "id": "NodeJS/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.\nB. Avoid using nodemon as a production process supervisor.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.\nB — Avoid using nodemon as a production process supervisor.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change."
+      },
+      "secondarySource": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Avoid using nodemon as a production process supervisor."
+      },
+      "id": "NodeJS/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid .gitignore, lockfile, npm ci in CI and documented commands.\nB. Production and development do not have different lifecycle and tooling requirements.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use .gitignore, lockfile, npm ci in CI and documented commands.\nB — Production and development have different lifecycle and tooling requirements.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Reproducibility",
+        "evidence": "Use .gitignore, lockfile, npm ci in CI and documented commands."
+      },
+      "secondarySource": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Interview practice",
+        "evidence": "Production and development have different lifecycle and tooling requirements."
+      },
+      "id": "NodeJS/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Node supports watch in suitable versions; nodemon is not a development tool that restarts processes when relevant files change.\nB. Avoid .gitignore, lockfile, npm ci in CI and documented commands.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change.\nB — Use .gitignore, lockfile, npm ci in CI and documented commands.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Watch mode",
+        "evidence": "Node supports watch in suitable versions; nodemon is a development tool that restarts processes when relevant files change."
+      },
+      "secondarySource": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Reproducibility",
+        "evidence": "Use .gitignore, lockfile, npm ci in CI and documented commands."
+      },
+      "id": "NodeJS/04/19"
+    },
+    {
+      "prompt": "Which tool typically restarts a development Node server after saved file changes?",
+      "options": [
+        "MongoDB Compass",
+        "git diff",
+        "bcrypt",
+        "nodemon"
+      ],
+      "answerIndex": 3,
+      "explanation": "nodemon watches files and restarts the process during development.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/04-npm-scripts-nodemon.html",
+        "section": "Applied practice",
+        "evidence": "nodemon watches files and restarts the process during development."
+      },
+      "id": "NodeJS/04/20"
+    }
+  ]
+}

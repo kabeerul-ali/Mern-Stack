@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/07",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 7,
+  "title": "AbortController, loading/error/empty states",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/07-abort-controller-ui-states.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/07-abort-controller-ui-states.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore ____ only for the active request.",
+      "options": [
+        "empty",
+        "loading",
+        "success",
+        "idle"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Model asynchronous UI states",
+        "evidence": "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request."
+      },
+      "id": "Browser-JavaScript/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn React cleanup cancel obsolete requests; backend should still ____ and handle client disconnects.",
+      "options": [
+        "type",
+        "enum",
+        "required",
+        "validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects."
+      },
+      "id": "Browser-JavaScript/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn ____ UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+      "options": [
+        "limit",
+        "page",
+        "search",
+        "cursor"
+      ],
+      "answerIndex": 2,
+      "explanation": "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results."
+      },
+      "id": "Browser-JavaScript/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. ____ should restore loading only for the active request.",
+      "options": [
+        "finally",
+        "try",
+        "catch",
+        "throw"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Model asynchronous UI states",
+        "evidence": "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request."
+      },
+      "id": "Browser-JavaScript/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation.",
+      "options": [
+        "setTimeout",
+        "AbortSignal",
+        "AbortController",
+        "Promise"
+      ],
+      "answerIndex": 2,
+      "explanation": "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation."
+      },
+      "id": "Browser-JavaScript/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Error handling and cleanup”?",
+      "options": [
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.",
+        "Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.",
+        "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does automatically undo a committed server mutation.",
+        "Avoid a bounded timeout where needed and clear timers on completion."
+      ],
+      "answerIndex": 1,
+      "explanation": "Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash. The other choices reverse or contradict the lesson’s guidance: In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation.; Use a bounded timeout where needed and clear timers on completion..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash."
+      },
+      "id": "Browser-JavaScript/07/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “AbortController and asynchronous UI states”?",
+      "options": [
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does automatically undo a committed server mutation.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects."
+      ],
+      "answerIndex": 2,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation.; In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "AbortController and asynchronous UI states",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/07/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Abort request 1”?",
+      "options": [
+        "New search",
+        "Render",
+        "Request 2",
+        "Start search"
+      ],
+      "answerIndex": 0,
+      "explanation": "New search: Abort request 1. Process: Start search → New search → Request 2 → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Interactive diagram",
+        "evidence": "New search | Abort request 1"
+      },
+      "id": "Browser-JavaScript/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Cancellation and stale results”?",
+      "options": [
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "Handle AbortError separately from unexpected failures; do present intentional cancellation as a server crash.",
+        "Avoid a bounded timeout where needed and clear timers on completion.",
+        "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation."
+      ],
+      "answerIndex": 3,
+      "explanation": "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation. The other choices reverse or contradict the lesson’s guidance: Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.; In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.; Use a bounded timeout where needed and clear timers on completion..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation."
+      },
+      "id": "Browser-JavaScript/07/09"
+    },
+    {
+      "prompt": "For AbortController, loading/error/empty states:\nWhich statement matches the lesson’s guidance in “Error handling and cleanup”?",
+      "options": [
+        "Use a bounded timeout where needed and clear timers on completion.",
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.",
+        "Handle AbortError separately from unexpected failures; do present intentional cancellation as a server crash."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use a bounded timeout where needed and clear timers on completion. The other choices reverse or contradict the lesson’s guidance: Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.; In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "Use a bounded timeout where needed and clear timers on completion."
+      },
+      "id": "Browser-JavaScript/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Model asynchronous UI states”?",
+      "options": [
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should not restore loading only for the active request.",
+        "Distinguish idle, pending, success, empty, error and canceled.",
+        "Avoid a bounded timeout where needed and clear timers on completion."
+      ],
+      "answerIndex": 2,
+      "explanation": "Distinguish idle, pending, success, empty, error and canceled. The other choices reverse or contradict the lesson’s guidance: Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.; Use a bounded timeout where needed and clear timers on completion.; In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Model asynchronous UI states",
+        "evidence": "Distinguish idle, pending, success, empty, error and canceled."
+      },
+      "id": "Browser-JavaScript/07/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Ignore stale response”?",
+      "options": [
+        "New search",
+        "Start search",
+        "Request 2",
+        "Render"
+      ],
+      "answerIndex": 3,
+      "explanation": "Render: Ignore stale response. Process: Start search → New search → Request 2 → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Ignore stale response"
+      },
+      "id": "Browser-JavaScript/07/12"
+    },
+    {
+      "prompt": "For AbortController, loading/error/empty states:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does automatically undo a committed server mutation.",
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.",
+        "Abort obsolete requests and/or compare a sequence ID before updating state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Abort obsolete requests and/or compare a sequence ID before updating state. The other choices reverse or contradict the lesson’s guidance: In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.; In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Interview practice",
+        "evidence": "Abort obsolete requests and/or compare a sequence ID before updating state."
+      },
+      "id": "Browser-JavaScript/07/13"
+    },
+    {
+      "prompt": "For AbortController, loading/error/empty states:\nWhich statement matches the lesson’s guidance in “Cancellation and stale results”?",
+      "options": [
+        "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should not restore loading only for the active request.",
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.",
+        "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does automatically undo a committed server mutation."
+      ],
+      "answerIndex": 0,
+      "explanation": "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results. The other choices reverse or contradict the lesson’s guidance: Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.; In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results."
+      },
+      "id": "Browser-JavaScript/07/14"
+    },
+    {
+      "prompt": "For AbortController, loading/error/empty states:\nWhich statement matches the lesson’s guidance in “Model asynchronous UI states”?",
+      "options": [
+        "In search UI, previous requests cannot finish after newer requests; cancel prior work and/or compare request IDs before committing results.",
+        "In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.",
+        "Debounce input when interactions would generate excessive requests.",
+        "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should not restore loading only for the active request."
+      ],
+      "answerIndex": 2,
+      "explanation": "Debounce input when interactions would generate excessive requests. The other choices reverse or contradict the lesson’s guidance: Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.; In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.; In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Model asynchronous UI states",
+        "evidence": "Debounce input when interactions would generate excessive requests."
+      },
+      "id": "Browser-JavaScript/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.\nB. Avoid a bounded timeout where needed and clear timers on completion.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results.\nB — Use a bounded timeout where needed and clear timers on completion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "In search UI, previous requests can finish after newer requests; cancel prior work and/or compare request IDs before committing results."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "Use a bounded timeout where needed and clear timers on completion."
+      },
+      "id": "Browser-JavaScript/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.\nB. AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does automatically undo a committed server mutation.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.\nB — AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Cancellation and stale results",
+        "evidence": "AbortController exposes a signal passed to fetch and other cooperating operations. abort signals cancellation; it does not automatically undo a committed server mutation."
+      },
+      "id": "Browser-JavaScript/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. In React cleanup cancel obsolete requests; backend should not still validate and handle client disconnects.\nB. Handle AbortError separately from unexpected failures; do present intentional cancellation as a server crash.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.\nB — Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "Handle AbortError separately from unexpected failures; do not present intentional cancellation as a server crash."
+      },
+      "id": "Browser-JavaScript/07/18"
+    },
+    {
+      "prompt": "A user types another search term before the first fetch finishes. Which API can cancel the old request?",
+      "options": [
+        "localStorage",
+        "AbortController",
+        "setInterval",
+        "history.replaceState"
+      ],
+      "answerIndex": 1,
+      "explanation": "An AbortController supplies an AbortSignal used by fetch to abort unnecessary work.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Applied practice",
+        "evidence": "An AbortController supplies an AbortSignal used by fetch to abort unnecessary work."
+      },
+      "id": "Browser-JavaScript/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.\nB. Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects.\nB — Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Error handling and cleanup",
+        "evidence": "In React cleanup cancel obsolete requests; backend should still validate and handle client disconnects."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/07-abort-controller-ui-states.html",
+        "section": "Model asynchronous UI states",
+        "evidence": "Keep existing results when appropriate, show status accessibly, and avoid replacing data with stale responses. finally should restore loading only for the active request."
+      },
+      "id": "Browser-JavaScript/07/20"
+    }
+  ]
+}

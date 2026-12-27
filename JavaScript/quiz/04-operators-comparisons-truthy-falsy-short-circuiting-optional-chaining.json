@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/04",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 4,
+  "title": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/04-operators.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n?. safely accesses a property or calls a method when the value before it is ____ or undefined.",
+      "options": [
+        "null",
+        "symbol",
+        "number",
+        "bigint"
+      ],
+      "answerIndex": 0,
+      "explanation": "?. safely accesses a property or calls a method when the value before it is null or undefined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Optional chaining",
+        "evidence": "?. safely accesses a property or calls a method when the value before it is null or undefined."
+      },
+      "id": "JavaScript/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA conditional ____: condition ? valueIfTrue : valueIfFalse.",
+      "options": [
+        "method",
+        "expression",
+        "callback function",
+        "declaration"
+      ],
+      "answerIndex": 1,
+      "explanation": "A conditional expression: condition ? valueIfTrue : valueIfFalse.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "A conditional expression: condition ? valueIfTrue : valueIfFalse."
+      },
+      "id": "JavaScript/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEvaluation stops when the left operand determines the ____ of && or ||.",
+      "options": [
+        "STAR",
+        "situation",
+        "task",
+        "result"
+      ],
+      "answerIndex": 3,
+      "explanation": "Evaluation stops when the left operand determines the result of && or ||.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "Evaluation stops when the left operand determines the result of && or ||."
+      },
+      "id": "JavaScript/04/03"
+    },
+    {
+      "prompt": "What is the result of 0 || 10?",
+      "options": [
+        "0, because zero is not null or undefined.",
+        "No; resolving an undeclared identifier can still throw ReferenceError.",
+        "The first truthy operand, or the last operand if all are falsy.",
+        "10, because zero is falsy."
+      ],
+      "answerIndex": 3,
+      "explanation": "10, because zero is falsy.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "10, because zero is falsy."
+      },
+      "id": "JavaScript/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nOperator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/____.",
+      "options": [
+        "undefined",
+        "false",
+        "Infinity",
+        "NaN"
+      ],
+      "answerIndex": 0,
+      "explanation": "Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Evaluation and short-circuiting",
+        "evidence": "Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined."
+      },
+      "id": "JavaScript/04/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nLogical operators can return an operand, not necessarily a ____.",
+      "options": [
+        "boolean",
+        "null",
+        "undefined",
+        "function"
+      ],
+      "answerIndex": 0,
+      "explanation": "Logical operators can return an operand, not necessarily a boolean.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Logical operators and short-circuiting",
+        "evidence": "Logical operators can return an operand, not necessarily a boolean."
+      },
+      "id": "JavaScript/04/06"
+    },
+    {
+      "prompt": "What is the result of \"hello\" && 42?",
+      "options": [
+        "Evaluation stops when the left operand determines the result of && or ||.",
+        "42, because the left operand is truthy and && returns the right operand.",
+        "The first truthy operand, or the last operand if all are falsy.",
+        "It returns the first falsy operand or the final operand, not necessarily a boolean."
+      ],
+      "answerIndex": 1,
+      "explanation": "42, because the left operand is truthy and && returns the right operand.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "42, because the left operand is truthy and && returns the right operand."
+      },
+      "id": "JavaScript/04/07"
+    },
+    {
+      "prompt": "What are arithmetic operators?",
+      "options": [
+        "It returns the first falsy operand or the final operand, not necessarily a boolean.",
+        "No; resolving an undeclared identifier can still throw ReferenceError.",
+        "== allows equality coercion; === compares without coercion.",
+        "Operators such as +, -, *, /, %, and ** used for numeric calculations."
+      ],
+      "answerIndex": 3,
+      "explanation": "Operators such as +, -, *, /, %, and ** used for numeric calculations.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "Operators such as +, -, *, /, %, and ** used for numeric calculations."
+      },
+      "id": "JavaScript/04/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Operators, comparisons, truthy/falsy, short-circuiting, optional chaining”?",
+      "options": [
+        "The first truthy operand, or the last operand if all are not falsy.",
+        "Operator precedence and associativity determine grouping, while individual operand evaluation does not have its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.",
+        "Evaluation stops when the left operand determines the result of && or ||.",
+        "Logical operators cannot return an operand, not necessarily a boolean."
+      ],
+      "answerIndex": 2,
+      "explanation": "Evaluation stops when the left operand determines the result of && or ||. The other choices reverse or contradict the lesson’s guidance: The first truthy operand, or the last operand if all are falsy.; Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.; Logical operators can return an operand, not necessarily a boolean..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "Evaluation stops when the left operand determines the result of && or ||."
+      },
+      "id": "JavaScript/04/09"
+    },
+    {
+      "prompt": "For Operators, comparisons, truthy/falsy, short-circuiting, optional chaining:\nWhich statement matches the lesson’s guidance in “Operators, comparisons, truthy/falsy, short-circuiting, optional chaining”?",
+      "options": [
+        "Prefer chained comparisons such as 1 < x < 10; use &&.",
+        "Operators such as +, -, *, /, %, and ** used for numeric calculations.",
+        "Relational comparisons may compare strings lexicographically if both operands are strings; mixed numeric comparisons cannot coerce.",
+        "The first truthy operand, or the last operand if all are not falsy."
+      ],
+      "answerIndex": 1,
+      "explanation": "Operators such as +, -, *, /, %, and ** used for numeric calculations. The other choices reverse or contradict the lesson’s guidance: The first truthy operand, or the last operand if all are falsy.; Relational comparisons may compare strings lexicographically if both operands are strings; mixed numeric comparisons can coerce.; Avoid chained comparisons such as 1 < x < 10; use &&..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "Operators such as +, -, *, /, %, and ** used for numeric calculations."
+      },
+      "id": "JavaScript/04/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "undefined",
+        "symbol",
+        "number",
+        "object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined. In the example the missing token is undefined.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Optional chaining",
+        "evidence": "const account = { profile: { name: \"Kabeer\" } };\nconsole.log(account.profile?.name); // Kabeer\nconst missing = null;\nconsole.log(missing?.profile?.name); // undefined"
+      },
+      "code": "const account = { profile: { name: \"Kabeer\" } };\nconsole.log(account.profile?.name); // Kabeer\nconst missing = null;\nconsole.log(missing?.profile?.name); // ____",
+      "language": "js",
+      "id": "JavaScript/04/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Read values”?",
+      "options": [
+        "Operator",
+        "Operands",
+        "Return",
+        "Short circuit?"
+      ],
+      "answerIndex": 1,
+      "explanation": "Operands: Read values. Process: Operands → Operator → Short circuit? → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Interactive diagram",
+        "evidence": "Operands | Read values"
+      },
+      "id": "JavaScript/04/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "!=",
+        "!==",
+        ">=",
+        "=="
+      ],
+      "answerIndex": 2,
+      "explanation": ">, <, >=, <=, ===, !== compare values and produce booleans. In the example the missing token is >=.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Ternary operator",
+        "evidence": "const age = 20;\nconst access = age >= 18 ? \"Allowed\" : \"Denied\";\nconsole.log(access); // Allowed"
+      },
+      "code": "const age = 20;\nconst access = age ____ 18 ? \"Allowed\" : \"Denied\";\nconsole.log(access); // Allowed",
+      "language": "js",
+      "id": "JavaScript/04/13"
+    },
+    {
+      "prompt": "For Operators, comparisons, truthy/falsy, short-circuiting, optional chaining:\nWhich statement matches the lesson’s guidance in “Operators, comparisons, truthy/falsy, short-circuiting, optional chaining”?\n(Review item 14)",
+      "options": [
+        "Optional chaining is a substitute for validating required data before using it.",
+        "Operator precedence and associativity determine grouping, while individual operand evaluation does not have its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.",
+        "Logical operators cannot return an operand, not necessarily a boolean.",
+        "The first truthy operand, or the last operand if all are falsy."
+      ],
+      "answerIndex": 3,
+      "explanation": "The first truthy operand, or the last operand if all are falsy. The other choices reverse or contradict the lesson’s guidance: Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.; Logical operators can return an operand, not necessarily a boolean.; Optional chaining is not a substitute for validating required data before using it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "The first truthy operand, or the last operand if all are falsy."
+      },
+      "id": "JavaScript/04/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Check types and precedence”?",
+      "options": [
+        "Operator",
+        "Short circuit?",
+        "Return",
+        "Operands"
+      ],
+      "answerIndex": 0,
+      "explanation": "Operator: Check types and precedence. Process: Operands → Operator → Short circuit? → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Interactive diagram",
+        "evidence": "Operator | Check types and precedence"
+      },
+      "id": "JavaScript/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid chained comparisons such as 1 < x < 10; use &&.\nB. Operator precedence and associativity determine grouping, while individual operand evaluation does not have its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Avoid chained comparisons such as 1 < x < 10; use &&.\nB — Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Numeric and comparison pitfalls",
+        "evidence": "Avoid chained comparisons such as 1 < x < 10; use &&."
+      },
+      "secondarySource": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Evaluation and short-circuiting",
+        "evidence": "Operator precedence and associativity determine grouping, while individual operand evaluation has its own rules. && returns the first falsy operand or the last operand; || returns the first truthy operand or last; ?? checks only null/undefined."
+      },
+      "id": "JavaScript/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The + operator can also concatenate strings.\nB. Optional chaining is a substitute for validating required data before using it.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — The + operator can also concatenate strings.\nB — Optional chaining is not a substitute for validating required data before using it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Arithmetic operators",
+        "evidence": "The + operator can also concatenate strings."
+      },
+      "secondarySource": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Optional chaining",
+        "evidence": "Optional chaining is not a substitute for validating required data before using it."
+      },
+      "id": "JavaScript/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer strict equality (===) because it does not perform equality coercion.\nB. The first truthy operand, or the last operand if all are not falsy.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Prefer strict equality (===) because it does not perform equality coercion.\nB — The first truthy operand, or the last operand if all are falsy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Comparison operators",
+        "evidence": "Prefer strict equality (===) because it does not perform equality coercion."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "The first truthy operand, or the last operand if all are falsy."
+      },
+      "id": "JavaScript/04/18"
+    },
+    {
+      "prompt": "What value is assigned to n?",
+      "options": [
+        "10",
+        "undefined",
+        "0",
+        "null"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nullish coalescing uses its right operand only for null or undefined; 0 is not nullish.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Applied practice",
+        "evidence": "Nullish coalescing uses its right operand only for null or undefined; 0 is not nullish."
+      },
+      "code": "const n = 0 ?? 10;",
+      "language": "javascript",
+      "id": "JavaScript/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The first truthy operand, or the last operand if all are falsy.\nB. Short-circuiting means the right side is evaluated only when needed.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — The first truthy operand, or the last operand if all are falsy.\nB — Short-circuiting means the right side is evaluated only when needed.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/04-operators.html",
+        "section": "Operators, comparisons, truthy/falsy, short-circuiting, optional chaining",
+        "evidence": "The first truthy operand, or the last operand if all are falsy."
+      },
+      "secondarySource": {
+        "path": "JavaScript/04-operators-comparisons-short-circuit-optional-chaining.html",
+        "section": "Logical operators and short-circuiting",
+        "evidence": "Short-circuiting means the right side is evaluated only when needed."
+      },
+      "id": "JavaScript/04/20"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/03",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 3,
+  "title": "Data types, primitive vs reference, typeof, type conversion/coercion",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/03-data-types-primitives-references-coercion.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/03-data-types.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What does dynamically typed mean?",
+      "options": [
+        "It is a historical JavaScript compatibility bug.",
+        "It checks specifically for the NaN number without coercing unrelated values.",
+        "Values have runtime types, and a variable can be assigned values of different types.",
+        "Arguments are passed by value; object values can identify the same object, allowing mutation through shared identity."
+      ],
+      "answerIndex": 2,
+      "explanation": "Values have runtime types, and a variable can be assigned values of different types.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "Values have runtime types, and a variable can be assigned values of different types."
+      },
+      "id": "JavaScript/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA special numeric value indicating an invalid numeric ____; check with Number.isNaN.",
+      "options": [
+        "result",
+        "STAR",
+        "task",
+        "situation"
+      ],
+      "answerIndex": 0,
+      "explanation": "A special numeric value indicating an invalid numeric result; check with Number.isNaN.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "A special numeric value indicating an invalid numeric result; check with Number.isNaN."
+      },
+      "id": "JavaScript/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReassigning a ____ does not reassign the caller's variable, but mutating the referenced object can be visible to the caller.",
+      "options": [
+        "argument",
+        "rest parameter",
+        "parameter",
+        "spread syntax"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reassigning a parameter does not reassign the caller's variable, but mutating the referenced object can be visible to the caller.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Primitive value vs object reference",
+        "evidence": "Reassigning a parameter does not reassign the caller's variable, but mutating the referenced object can be visible to the caller."
+      },
+      "id": "JavaScript/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA special numeric value indicating an invalid numeric result; check with ____.",
+      "options": [
+        "Object.is",
+        "Number.isNaN",
+        "instanceof",
+        "Array.isArray"
+      ],
+      "answerIndex": 1,
+      "explanation": "A special numeric value indicating an invalid numeric result; check with Number.isNaN.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "A special numeric value indicating an invalid numeric result; check with Number.isNaN."
+      },
+      "id": "JavaScript/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; mixed arithmetic throws ____.",
+      "options": [
+        "Error",
+        "RangeError",
+        "TypeError",
+        "SyntaxError"
+      ],
+      "answerIndex": 2,
+      "explanation": "No; mixed arithmetic throws TypeError.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "No; mixed arithmetic throws TypeError."
+      },
+      "id": "JavaScript/03/05"
+    },
+    {
+      "prompt": "How should null be checked?",
+      "options": [
+        "No, NaN === NaN is false.",
+        "Array.isArray(value).",
+        "No, both are truthy.",
+        "value === null."
+      ],
+      "answerIndex": 3,
+      "explanation": "value === null.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "value === null."
+      },
+      "id": "JavaScript/03/06"
+    },
+    {
+      "prompt": "What does \"5\" - 2 produce?",
+      "options": [
+        "It checks specifically for the NaN number without coercing unrelated values.",
+        "3, because subtraction converts operands numerically.",
+        "Arguments are passed by value; object values can identify the same object, allowing mutation through shared identity.",
+        "\"52\", because + concatenates when string conversion applies."
+      ],
+      "answerIndex": 1,
+      "explanation": "3, because subtraction converts operands numerically.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "3, because subtraction converts operands numerically."
+      },
+      "id": "JavaScript/03/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNumber returns NaN; ____ parses the leading integer 25.",
+      "options": [
+        "Boolean",
+        "parseInt",
+        "String",
+        "BigInt"
+      ],
+      "answerIndex": 1,
+      "explanation": "Number returns NaN; parseInt parses the leading integer 25.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "Number returns NaN; parseInt parses the leading integer 25."
+      },
+      "id": "JavaScript/03/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Data types, primitive vs reference, typeof, type conversion/coercion”?",
+      "options": [
+        "Use Array.isArray(value) to test arrays and value === null to test null. typeof alone can distinguish arrays from ordinary objects.",
+        "Values have runtime types, and a variable cannot be assigned values of different types.",
+        "JavaScript is dynamically typed: values have types, while a binding cannot be assigned values of different types.",
+        "The binding cannot be reassigned; its properties may still mutate."
+      ],
+      "answerIndex": 3,
+      "explanation": "The binding cannot be reassigned; its properties may still mutate. The other choices reverse or contradict the lesson’s guidance: Values have runtime types, and a variable can be assigned values of different types.; JavaScript is dynamically typed: values have types, while a binding can be assigned values of different types.; Use Array.isArray(value) to test arrays and value === null to test null. typeof alone cannot distinguish arrays from ordinary objects..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "The binding cannot be reassigned; its properties may still mutate."
+      },
+      "id": "JavaScript/03/09"
+    },
+    {
+      "prompt": "For Data types, primitive vs reference, typeof, type conversion/coercion:\nWhich statement matches the lesson’s guidance in “Data types, primitive vs reference, typeof, type conversion/coercion”?",
+      "options": [
+        "String, Number, BigInt, Boolean, Undefined, Symbol and Null.",
+        "Truthiness includes empty string, 0, -0, 0n, null, undefined, NaN and false; empty arrays/objects are not truthy.",
+        "Primitive types are not undefined, null, boolean, number, bigint, string and symbol.",
+        "The language does not have seven primitive types: string, number, bigint, boolean, undefined, symbol, null."
+      ],
+      "answerIndex": 0,
+      "explanation": "String, Number, BigInt, Boolean, Undefined, Symbol and Null. The other choices reverse or contradict the lesson’s guidance: The language has seven primitive types: string, number, bigint, boolean, undefined, symbol, null.; Primitive types are undefined, null, boolean, number, bigint, string and symbol.; Truthiness includes empty string, 0, -0, 0n, null, undefined, NaN and false; empty arrays/objects are truthy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "String, Number, BigInt, Boolean, Undefined, Symbol and Null."
+      },
+      "id": "JavaScript/03/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Primitive or object”?",
+      "options": [
+        "Result",
+        "Compare",
+        "Value",
+        "Operation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Value: Primitive or object. Process: Value → Operation → Compare → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Interactive diagram",
+        "evidence": "Value | Primitive or object"
+      },
+      "id": "JavaScript/03/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Conversion if needed”?",
+      "options": [
+        "Operation",
+        "Value",
+        "Result",
+        "Compare"
+      ],
+      "answerIndex": 0,
+      "explanation": "Operation: Conversion if needed. Process: Value → Operation → Compare → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Interactive diagram",
+        "evidence": "Operation | Conversion if needed"
+      },
+      "id": "JavaScript/03/12"
+    },
+    {
+      "prompt": "For Data types, primitive vs reference, typeof, type conversion/coercion:\nWhich statement matches the lesson’s guidance in “Data types, primitive vs reference, typeof, type conversion/coercion”?\n(Review item 13)",
+      "options": [
+        "Values have runtime types, and a variable cannot be assigned values of different types.",
+        "Name the seven primitive types.",
+        "The language does not have seven primitive types: string, number, bigint, boolean, undefined, symbol, null.",
+        "Primitive types are not undefined, null, boolean, number, bigint, string and symbol."
+      ],
+      "answerIndex": 1,
+      "explanation": "Name the seven primitive types. The other choices reverse or contradict the lesson’s guidance: The language has seven primitive types: string, number, bigint, boolean, undefined, symbol, null.; Values have runtime types, and a variable can be assigned values of different types.; Primitive types are undefined, null, boolean, number, bigint, string and symbol..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "Name the seven primitive types."
+      },
+      "id": "JavaScript/03/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "undefined",
+        "Infinity",
+        "NaN",
+        "false"
+      ],
+      "answerIndex": 0,
+      "explanation": "String, Number, BigInt, Boolean, Undefined, Symbol and Null. In the example the missing token is undefined.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Primitive types",
+        "evidence": "const name = \"Kabeer\";       // string\nconst age = 24;               // number\nconst large = 9007199254740993n; // bigint\nconst active = true;          // boolean\nlet result;                    // undefined\nconst missing = null;          // null\nconst token = Symbol(\"id\");    // symbol"
+      },
+      "code": "const name = \"Kabeer\";       // string\nconst age = 24;               // number\nconst large = 9007199254740993n; // bigint\nconst active = true;          // boolean\nlet result;                    // ____\nconst missing = null;          // null\nconst token = Symbol(\"id\");    // symbol",
+      "language": "js",
+      "id": "JavaScript/03/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Infinity",
+        "false",
+        "NaN",
+        "null"
+      ],
+      "answerIndex": 3,
+      "explanation": "String, Number, BigInt, Boolean, Undefined, Symbol and Null. In the example the missing token is null.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "typeof and its quirks",
+        "evidence": "typeof \"x\";          // \"string\"\ntypeof 1;            // \"number\"\ntypeof true;         // \"boolean\"\ntypeof undefined;    // \"undefined\"\ntypeof 1n;           // \"bigint\"\ntypeof Symbol();     // \"symbol\"\ntypeof {};            // \"object\"\ntypeof [];            // \"object\"\ntypeof null;          // \"object\" — historical compatibility quirk\ntypeof (() => {});    // \"function\""
+      },
+      "code": "typeof \"x\";          // \"string\"\ntypeof 1;            // \"number\"\ntypeof true;         // \"boolean\"\ntypeof undefined;    // \"undefined\"\ntypeof 1n;           // \"bigint\"\ntypeof Symbol();     // \"symbol\"\ntypeof {};            // \"object\"\ntypeof [];            // \"object\"\ntypeof ____;          // \"object\" — historical compatibility quirk\ntypeof (() => {});    // \"function\"",
+      "language": "js",
+      "id": "JavaScript/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The plus operator cannot concatenate or add, depending on operands.\nB. Primitive types are not undefined, null, boolean, number, bigint, string and symbol.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The plus operator can concatenate or add, depending on operands.\nB — Primitive types are undefined, null, boolean, number, bigint, string and symbol.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Conversion and coercion",
+        "evidence": "The plus operator can concatenate or add, depending on operands."
+      },
+      "secondarySource": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Values, identity and representation",
+        "evidence": "Primitive types are undefined, null, boolean, number, bigint, string and symbol."
+      },
+      "id": "JavaScript/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Object assignment copies the reference value, so both variables can refer to the same object:\nB. When the value is an object reference, the copied value refers to that same object.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Object assignment copies the reference value, so both variables can refer to the same object:\nB — When the value is an object reference, the copied value refers to that same object.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Primitive value vs object reference",
+        "evidence": "Object assignment copies the reference value, so both variables can refer to the same object:"
+      },
+      "secondarySource": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Primitive value vs object reference",
+        "evidence": "When the value is an object reference, the copied value refers to that same object."
+      },
+      "id": "JavaScript/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JavaScript is dynamically typed: values have types, while a binding cannot be assigned values of different types.\nB. The language has seven primitive types: string, number, bigint, boolean, undefined, symbol, null.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — JavaScript is dynamically typed: values have types, while a binding can be assigned values of different types.\nB — The language has seven primitive types: string, number, bigint, boolean, undefined, symbol, null.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "JavaScript type system",
+        "evidence": "JavaScript is dynamically typed: values have types, while a binding can be assigned values of different types."
+      },
+      "secondarySource": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "JavaScript type system",
+        "evidence": "The language has seven primitive types: string, number, bigint, boolean, undefined, symbol, null."
+      },
+      "id": "JavaScript/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Values have runtime types, and a variable cannot be assigned values of different types.\nB. BigInt handles integers beyond Number's safe integer range; do not mix BigInt and Number in arithmetic without explicit conversion.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Values have runtime types, and a variable can be assigned values of different types.\nB — BigInt handles integers beyond Number's safe integer range; do not mix BigInt and Number in arithmetic without explicit conversion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/03-data-types.html",
+        "section": "Data types, primitive vs reference, typeof, type conversion/coercion",
+        "evidence": "Values have runtime types, and a variable can be assigned values of different types."
+      },
+      "secondarySource": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Primitive types",
+        "evidence": "BigInt handles integers beyond Number's safe integer range; do not mix BigInt and Number in arithmetic without explicit conversion."
+      },
+      "id": "JavaScript/03/19"
+    },
+    {
+      "prompt": "What does this expression return?",
+      "options": [
+        "\"undefined\"",
+        "\"object\"",
+        "\"null\"",
+        "\"boolean\""
+      ],
+      "answerIndex": 1,
+      "explanation": "JavaScript's historical typeof behavior reports object for null, although null is a primitive.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/03-data-types-primitives-references-coercion.html",
+        "section": "Applied practice",
+        "evidence": "JavaScript's historical typeof behavior reports object for null, although null is a primitive."
+      },
+      "code": "typeof null",
+      "language": "javascript",
+      "id": "JavaScript/03/20"
+    }
+  ]
+}

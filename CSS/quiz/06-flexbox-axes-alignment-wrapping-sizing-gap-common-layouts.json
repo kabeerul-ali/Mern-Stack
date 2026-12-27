@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/06",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 6,
+  "title": "Flexbox: axes, alignment, wrapping, sizing, gap, common layouts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/06-flexbox.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/06-flexbox.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nFlexbox is primarily one-dimensional; ____ is designed for two-dimensional row-and-column layouts.",
+      "options": [
+        "flex",
+        "Grid",
+        "inline-block",
+        "block"
+      ],
+      "answerIndex": 1,
+      "explanation": "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/06-flexbox.html",
+        "section": "Flexbox vs Grid?",
+        "evidence": "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts."
+      },
+      "id": "CSS/06/01"
+    },
+    {
+      "prompt": "Flexbox vs Grid?",
+      "options": [
+        "A one-dimensional CSS layout system that aligns and distributes items along a row or column.",
+        "It distributes flex lines; a single line or no spare cross-axis space offers nothing to distribute.",
+        "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts. They can be combined.",
+        "It establishes the starting main size used before distributing free space."
+      ],
+      "answerIndex": 2,
+      "explanation": "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts. They can be combined.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/06-flexbox.html",
+        "section": "Flexbox vs Grid?",
+        "evidence": "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts. They can be combined."
+      },
+      "id": "CSS/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nalign-self: overrides the container's ____ for one item.",
+      "options": [
+        "gap",
+        "align-items",
+        "flex-direction",
+        "flex-wrap"
+      ],
+      "answerIndex": 1,
+      "explanation": "align-self: overrides the container's align-items for one item.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "align-self: overrides the container's align-items for one item."
+      },
+      "id": "CSS/06/03"
+    },
+    {
+      "prompt": "justify-content vs align-items?",
+      "options": [
+        "The main axis is determined by flex-direction; the cross axis is perpendicular to it.",
+        "align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space.",
+        "A one-dimensional CSS layout system that aligns and distributes items along a row or column.",
+        "justify-content aligns/distributes items along the main axis. align-items sets their default alignment on the cross axis."
+      ],
+      "answerIndex": 3,
+      "explanation": "justify-content aligns/distributes items along the main axis. align-items sets their default alignment on the cross axis.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/06-flexbox.html",
+        "section": "justify-content vs align-items?",
+        "evidence": "justify-content aligns/distributes items along the main axis. align-items sets their default alignment on the cross axis."
+      },
+      "id": "CSS/06/04"
+    },
+    {
+      "prompt": "What is Flexbox?",
+      "options": [
+        "align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space.",
+        "Flexbox is primarily one-dimensional; Grid is designed for two-dimensional row-and-column layouts. They can be combined.",
+        "A one-dimensional CSS layout system that aligns and distributes items along a row or column.",
+        "justify-content aligns/distributes items along the main axis. align-items sets their default alignment on the cross axis."
+      ],
+      "answerIndex": 2,
+      "explanation": "A one-dimensional CSS layout system that aligns and distributes items along a row or column.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/06-flexbox.html",
+        "section": "What is Flexbox?",
+        "evidence": "A one-dimensional CSS layout system that aligns and distributes items along a row or column."
+      },
+      "id": "CSS/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nChanging direction changes which axis is main; it does not change the meaning of ____ or align-items.",
+      "options": [
+        "gap",
+        "align-content",
+        "justify-content",
+        "flex-direction"
+      ],
+      "answerIndex": 2,
+      "explanation": "Changing direction changes which axis is main; it does not change the meaning of justify-content or align-items.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Axes and direction",
+        "evidence": "Changing direction changes which axis is main; it does not change the meaning of justify-content or align-items."
+      },
+      "id": "CSS/06/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\norder: changes visual order, not DOM/____; avoid confusing keyboard and screen-reader order.",
+      "options": [
+        "inheritance",
+        "source order",
+        "importance",
+        "cascade"
+      ],
+      "answerIndex": 1,
+      "explanation": "order: changes visual order, not DOM/source order; avoid confusing keyboard and screen-reader order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "order: changes visual order, not DOM/source order; avoid confusing keyboard and screen-reader order."
+      },
+      "id": "CSS/06/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____: initial main-size basis before free-space distribution.",
+      "options": [
+        "flex-basis",
+        "gap",
+        "flex-grow",
+        "flex-shrink"
+      ],
+      "answerIndex": 0,
+      "explanation": "flex-basis: initial main-size basis before free-space distribution.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "flex-basis: initial main-size basis before free-space distribution."
+      },
+      "id": "CSS/06/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "grid",
+        "inline",
+        "block",
+        "flex"
+      ],
+      "answerIndex": 3,
+      "explanation": "flex-direction chooses the main axis, and the cross axis is perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space. In the example the missing token is flex.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Common layouts",
+        "evidence": ".parent {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 300px;\n}"
+      },
+      "code": ".parent {\n  display: ____;\n  justify-content: center;\n  align-items: center;\n  min-height: 300px;\n}",
+      "language": "css",
+      "id": "CSS/06/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Flex item sizing”?",
+      "options": [
+        "flex: shorthand for grow, shrink and basis; flex: 1 is commonly used for equal flexible space.",
+        "Positive free space is not distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.",
+        "flex-shrink: how it participates in shrinking when space is not insufficient.",
+        "align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is not extra space."
+      ],
+      "answerIndex": 0,
+      "explanation": "flex: shorthand for grow, shrink and basis; flex: 1 is commonly used for equal flexible space. The other choices reverse or contradict the lesson’s guidance: Positive free space is distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.; flex-shrink: how it participates in shrinking when space is insufficient.; align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "flex: shorthand for grow, shrink and basis; flex: 1 is commonly used for equal flexible space."
+      },
+      "id": "CSS/06/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Container main axis”?",
+      "options": [
+        "Grow or shrink",
+        "Available width",
+        "Basis",
+        "Align"
+      ],
+      "answerIndex": 1,
+      "explanation": "Available width: Container main axis. Process: Available width → Basis → Grow or shrink → Align.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Interactive diagram",
+        "evidence": "Available width | Container main axis"
+      },
+      "id": "CSS/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Container properties”?",
+      "options": [
+        "flex-direction chooses the main axis, and the cross axis is not perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space.",
+        "align-content: distribution of multiple flex lines on cross axis; applies when there are not multiple lines and extra cross-axis space.",
+        "justify-content: distribution/alignment along main axis (flex-start, flex-end, center, space-between, space-around, space-evenly).",
+        "Changing direction changes which axis is main; it does change the meaning of justify-content or align-items."
+      ],
+      "answerIndex": 2,
+      "explanation": "justify-content: distribution/alignment along main axis (flex-start, flex-end, center, space-between, space-around, space-evenly). The other choices reverse or contradict the lesson’s guidance: align-content: distribution of multiple flex lines on cross axis; applies when there are multiple lines and extra cross-axis space.; flex-direction chooses the main axis, and the cross axis is perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space.; Changing direction changes which axis is main; it does not change the meaning of justify-content or align-items..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Container properties",
+        "evidence": "justify-content: distribution/alignment along main axis (flex-start, flex-end, center, space-between, space-around, space-evenly)."
+      },
+      "id": "CSS/06/12"
+    },
+    {
+      "prompt": "For Flexbox: axes, alignment, wrapping, sizing, gap, common layouts:\nWhich statement matches the lesson’s guidance in “Flex item sizing”?",
+      "options": [
+        "flex-grow: how an item receives positive free space.",
+        "Positive free space is not distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.",
+        "flex: shorthand for grow, shrink and basis; flex: 1 is not commonly used for equal flexible space.",
+        "flex-shrink: how it participates in shrinking when space is not insufficient."
+      ],
+      "answerIndex": 0,
+      "explanation": "flex-grow: how an item receives positive free space. The other choices reverse or contradict the lesson’s guidance: Positive free space is distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.; flex: shorthand for grow, shrink and basis; flex: 1 is commonly used for equal flexible space.; flex-shrink: how it participates in shrinking when space is insufficient..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "flex-grow: how an item receives positive free space."
+      },
+      "id": "CSS/06/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "flex-wrap",
+        "align-items",
+        "justify-content",
+        "flex-direction"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use gap for spacing instead of incidental margins, flex-wrap for chips, margin-inline-start:auto for pushing a group, and min-width:0 for shrinkable text. In the example the missing token is flex-wrap.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Common layouts",
+        "evidence": ".cards {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 1.25rem;\n}\n.card {\n  flex: 1 1 250px;\n}"
+      },
+      "code": ".cards {\n  display: flex;\n  ____: wrap;\n  gap: 1.25rem;\n}\n.card {\n  flex: 1 1 250px;\n}",
+      "language": "css",
+      "id": "CSS/06/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Initial sizes”?",
+      "options": [
+        "Grow or shrink",
+        "Basis",
+        "Available width",
+        "Align"
+      ],
+      "answerIndex": 1,
+      "explanation": "Basis: Initial sizes. Process: Available width → Basis → Grow or shrink → Align.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Interactive diagram",
+        "evidence": "Basis | Initial sizes"
+      },
+      "id": "CSS/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid gap for spacing instead of incidental margins, flex-wrap for chips, margin-inline-start:auto for pushing a group, and min-width:0 for shrinkable text.\nB. Avoid gap rather than spacing hacks.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use gap for spacing instead of incidental margins, flex-wrap for chips, margin-inline-start:auto for pushing a group, and min-width:0 for shrinkable text.\nB — Use gap rather than spacing hacks.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Real layout patterns",
+        "evidence": "Use gap for spacing instead of incidental margins, flex-wrap for chips, margin-inline-start:auto for pushing a group, and min-width:0 for shrinkable text."
+      },
+      "secondarySource": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Practice",
+        "evidence": "Use gap rather than spacing hacks."
+      },
+      "id": "CSS/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. flex-shrink: how it participates in shrinking when space is not insufficient.\nB. Positive free space is not distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — flex-shrink: how it participates in shrinking when space is insufficient.\nB — Positive free space is distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Flex item sizing",
+        "evidence": "flex-shrink: how it participates in shrinking when space is insufficient."
+      },
+      "secondarySource": {
+        "path": "CSS/06-flexbox.html",
+        "section": "How flexible sizing works",
+        "evidence": "Positive free space is distributed by grow factors; negative free space is distributed by shrink factors weighted by basis. min/max sizes and intrinsic minimums constrain the result. flex:1 commonly expands from a zero basis; flex:auto uses auto basis."
+      },
+      "id": "CSS/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Cross axis is not perpendicular to the main axis.\nB. flex-direction chooses the main axis, and the cross axis is perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Cross axis is perpendicular to the main axis.\nB — flex-direction chooses the main axis, and the cross axis is perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Axes and direction",
+        "evidence": "Cross axis is perpendicular to the main axis."
+      },
+      "secondarySource": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Main and cross axes",
+        "evidence": "flex-direction chooses the main axis, and the cross axis is perpendicular. justify-content distributes remaining main-axis space; align-items aligns items on the cross axis. align-content works on multiple flex lines with leftover cross-axis space."
+      },
+      "id": "CSS/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space.\nB. align-content: distribution of multiple flex lines on cross axis; applies when there are multiple lines and extra cross-axis space.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space.\nB — align-content: distribution of multiple flex lines on cross axis; applies when there are multiple lines and extra cross-axis space.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/06-flexbox.html",
+        "section": "align-items vs align-content?",
+        "evidence": "align-items aligns items within their line. align-content distributes multiple flex lines in the cross axis when there is extra space."
+      },
+      "secondarySource": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Container properties",
+        "evidence": "align-content: distribution of multiple flex lines on cross axis; applies when there are multiple lines and extra cross-axis space."
+      },
+      "id": "CSS/06/19"
+    },
+    {
+      "prompt": "Which property centers items along the main axis of a row flex container?",
+      "options": [
+        "flex-wrap: wrap",
+        "align-items: center",
+        "align-content: center",
+        "justify-content: center"
+      ],
+      "answerIndex": 3,
+      "explanation": "justify-content distributes space along the main axis; align-items aligns along the cross axis.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/06-flexbox.html",
+        "section": "Applied practice",
+        "evidence": "justify-content distributes space along the main axis; align-items aligns along the cross axis."
+      },
+      "id": "CSS/06/20"
+    }
+  ]
+}

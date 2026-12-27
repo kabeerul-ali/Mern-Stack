@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/07",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 7,
+  "title": "EventEmitter, streams, buffers",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/07-events-streams-buffers.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/07-events-streams-buffers.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nListeners normally execute synchronously in ____ order.",
+      "options": [
+        "logout",
+        "login",
+        "registration",
+        "password reset"
+      ],
+      "answerIndex": 2,
+      "explanation": "Listeners normally execute synchronously in registration order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "Listeners normally execute synchronously in registration order."
+      },
+      "id": "NodeJS/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReadable produces chunks, Writable consumes, Duplex does both, ____ changes streamed data.",
+      "options": [
+        "animation",
+        "Transform",
+        "transition",
+        "keyframes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data."
+      },
+      "id": "NodeJS/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse pipeline to propagate stream errors and backpressure rather than accumulating a giant ____ in memory.",
+      "options": [
+        "checkbox",
+        "email",
+        "file",
+        "reset"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory."
+      },
+      "id": "NodeJS/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIf a consumer cannot keep up, producer should slow down; writable.write returning ____ signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+      "options": [
+        "null",
+        "false",
+        "NaN",
+        "undefined"
+      ],
+      "answerIndex": 1,
+      "explanation": "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Backpressure",
+        "evidence": "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams."
+      },
+      "id": "NodeJS/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ registers listeners with on/once and emits named events.",
+      "options": [
+        "Transform",
+        "EventEmitter",
+        "Buffer",
+        "Writable"
+      ],
+      "answerIndex": 1,
+      "explanation": "EventEmitter registers listeners with on/once and emits named events.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "EventEmitter registers listeners with on/once and emits named events."
+      },
+      "id": "NodeJS/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Events”?",
+      "options": [
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+        "Streams are not event-oriented abstractions for gradual data processing.",
+        "If a consumer can keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+        "Listeners normally execute synchronously in registration order."
+      ],
+      "answerIndex": 3,
+      "explanation": "Listeners normally execute synchronously in registration order. The other choices reverse or contradict the lesson’s guidance: Streams are event-oriented abstractions for gradual data processing.; If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "Listeners normally execute synchronously in registration order."
+      },
+      "id": "NodeJS/07/06"
+    },
+    {
+      "prompt": "For EventEmitter, streams, buffers:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "If a consumer can keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data.",
+        "Flow control preventing a fast producer from overwhelming a slower consumer."
+      ],
+      "answerIndex": 3,
+      "explanation": "Flow control preventing a fast producer from overwhelming a slower consumer. The other choices reverse or contradict the lesson’s guidance: If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.; Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Interview practice",
+        "evidence": "Flow control preventing a fast producer from overwhelming a slower consumer."
+      },
+      "id": "NodeJS/07/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Produce chunks”?",
+      "options": [
+        "Writable",
+        "Transform",
+        "Buffer",
+        "Readable"
+      ],
+      "answerIndex": 3,
+      "explanation": "Readable: Produce chunks. Process: Readable → Buffer → Transform → Writable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Interactive diagram",
+        "evidence": "Readable | Produce chunks"
+      },
+      "id": "NodeJS/07/08"
+    },
+    {
+      "prompt": "For EventEmitter, streams, buffers:\nWhich statement matches the lesson’s guidance in “Events”?",
+      "options": [
+        "If a consumer can keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+        "EventEmitter registers listeners with on/once and emits named events.",
+        "Streams are not event-oriented abstractions for gradual data processing.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data."
+      ],
+      "answerIndex": 1,
+      "explanation": "EventEmitter registers listeners with on/once and emits named events. The other choices reverse or contradict the lesson’s guidance: Streams are event-oriented abstractions for gradual data processing.; Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "EventEmitter registers listeners with on/once and emits named events."
+      },
+      "id": "NodeJS/07/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Optional processing”?",
+      "options": [
+        "Transform",
+        "Buffer",
+        "Writable",
+        "Readable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Transform: Optional processing. Process: Readable → Buffer → Transform → Writable.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Interactive diagram",
+        "evidence": "Transform | Optional processing"
+      },
+      "id": "NodeJS/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Streams and buffers”?",
+      "options": [
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+        "Streams are not event-oriented abstractions for gradual data processing.",
+        "Buffer represents bytes, not a Unicode character string; encoding determines conversion.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Buffer represents bytes, not a Unicode character string; encoding determines conversion. The other choices reverse or contradict the lesson’s guidance: Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.; Streams are event-oriented abstractions for gradual data processing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Buffer represents bytes, not a Unicode character string; encoding determines conversion."
+      },
+      "id": "NodeJS/07/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Backpressure”?",
+      "options": [
+        "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data.",
+        "Prefer loading unbounded input or ignoring stream errors.",
+        "Streams are not event-oriented abstractions for gradual data processing."
+      ],
+      "answerIndex": 0,
+      "explanation": "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams. The other choices reverse or contradict the lesson’s guidance: Avoid loading unbounded input or ignoring stream errors.; Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; Streams are event-oriented abstractions for gradual data processing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Backpressure",
+        "evidence": "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams."
+      },
+      "id": "NodeJS/07/12"
+    },
+    {
+      "prompt": "For EventEmitter, streams, buffers:\nWhich statement matches the lesson’s guidance in “Events”?\n(Review item 13)",
+      "options": [
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+        "If a consumer can keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data.",
+        "Streams are event-oriented abstractions for gradual data processing."
+      ],
+      "answerIndex": 3,
+      "explanation": "Streams are event-oriented abstractions for gradual data processing. The other choices reverse or contradict the lesson’s guidance: Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "Streams are event-oriented abstractions for gradual data processing."
+      },
+      "id": "NodeJS/07/13"
+    },
+    {
+      "prompt": "For EventEmitter, streams, buffers:\nWhich statement matches the lesson’s guidance in “Events”?\n(Review item 14)",
+      "options": [
+        "Handle error events intentionally and remove listeners when no longer needed.",
+        "Streams are not event-oriented abstractions for gradual data processing.",
+        "Prefer loading unbounded input or ignoring stream errors.",
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory."
+      ],
+      "answerIndex": 0,
+      "explanation": "Handle error events intentionally and remove listeners when no longer needed. The other choices reverse or contradict the lesson’s guidance: Streams are event-oriented abstractions for gradual data processing.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.; Avoid loading unbounded input or ignoring stream errors..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "Handle error events intentionally and remove listeners when no longer needed."
+      },
+      "id": "NodeJS/07/14"
+    },
+    {
+      "prompt": "For EventEmitter, streams, buffers:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+        "Streams are not event-oriented abstractions for gradual data processing.",
+        "A Node representation of binary data/bytes with explicit encoding conversion.",
+        "Readable produces chunks, Writable consumes, Duplex does not both, Transform changes streamed data."
+      ],
+      "answerIndex": 2,
+      "explanation": "A Node representation of binary data/bytes with explicit encoding conversion. The other choices reverse or contradict the lesson’s guidance: Streams are event-oriented abstractions for gradual data processing.; Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.; Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Interview practice",
+        "evidence": "A Node representation of binary data/bytes with explicit encoding conversion."
+      },
+      "id": "NodeJS/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid loading unbounded input or ignoring stream errors.\nB. If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid loading unbounded input or ignoring stream errors.\nB — If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Backpressure",
+        "evidence": "Avoid loading unbounded input or ignoring stream errors."
+      },
+      "secondarySource": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Backpressure",
+        "evidence": "If a consumer cannot keep up, producer should slow down; writable.write returning false signals waiting for drain in manual handling. pipeline manages this for supported streams."
+      },
+      "id": "NodeJS/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.\nB. Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.\nB — Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data."
+      },
+      "secondarySource": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory."
+      },
+      "id": "NodeJS/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid loading unbounded input or ignoring stream errors.\nB. Avoid pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid loading unbounded input or ignoring stream errors.\nB — Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Backpressure",
+        "evidence": "Avoid loading unbounded input or ignoring stream errors."
+      },
+      "secondarySource": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Use pipeline to propagate stream errors and backpressure rather than accumulating a giant file in memory."
+      },
+      "id": "NodeJS/07/18"
+    },
+    {
+      "prompt": "Which pattern is suitable for reading a large file without loading it entirely into memory?",
+      "options": [
+        "Buffer.alloc of the file size always",
+        "readFileSync for the entire file",
+        "createReadStream",
+        "JSON.stringify on the whole file"
+      ],
+      "answerIndex": 2,
+      "explanation": "Streams process chunks and can manage backpressure.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Applied practice",
+        "evidence": "Streams process chunks and can manage backpressure."
+      },
+      "id": "NodeJS/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.\nB. Streams are event-oriented abstractions for gradual data processing.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data.\nB — Streams are event-oriented abstractions for gradual data processing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Streams and buffers",
+        "evidence": "Readable produces chunks, Writable consumes, Duplex does both, Transform changes streamed data."
+      },
+      "secondarySource": {
+        "path": "NodeJS/07-events-streams-buffers.html",
+        "section": "Events",
+        "evidence": "Streams are event-oriented abstractions for gradual data processing."
+      },
+      "id": "NodeJS/07/20"
+    }
+  ]
+}

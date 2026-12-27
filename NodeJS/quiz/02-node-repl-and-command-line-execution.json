@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/02",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 2,
+  "title": "Node REPL and command-line execution",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/02-node-repl-cli-execution.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/02-node-repl-cli-execution.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRunning node alone starts a read-eval-print ____ for exploratory expressions.",
+      "options": [
+        "controls",
+        "muted",
+        "preload",
+        "loop"
+      ],
+      "answerIndex": 3,
+      "explanation": "Running node alone starts a read-eval-print loop for exploratory expressions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "REPL",
+        "evidence": "Running node alone starts a read-eval-print loop for exploratory expressions."
+      },
+      "id": "NodeJS/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnode file.mjs executes a file; relative imports resolve according to ____ type.",
+      "options": [
+        "async",
+        "module",
+        "defer",
+        "stylesheet"
+      ],
+      "answerIndex": 1,
+      "explanation": "node file.mjs executes a file; relative imports resolve according to module type.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "node file.mjs executes a file; relative imports resolve according to module type."
+      },
+      "id": "NodeJS/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNode uses process.cwd() for current ____, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+      "options": [
+        "working directory",
+        "root directory",
+        "relative path",
+        "absolute path"
+      ],
+      "answerIndex": 0,
+      "explanation": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments."
+      },
+      "id": "NodeJS/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnode file.mjs executes a file; ____ imports resolve according to module type.",
+      "options": [
+        "relative",
+        "absolute",
+        "fixed",
+        "sticky"
+      ],
+      "answerIndex": 0,
+      "explanation": "node file.mjs executes a file; relative imports resolve according to module type.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "node file.mjs executes a file; relative imports resolve according to module type."
+      },
+      "id": "NodeJS/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNode uses process.cwd() for current working directory, which can differ from script directory. process.argv ____ executable and script paths followed by user arguments.",
+      "options": [
+        "split",
+        "substring",
+        "substr",
+        "includes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments."
+      },
+      "id": "NodeJS/02/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ containing invocation details and command-line args.",
+      "options": [
+        "Map",
+        "Set",
+        "WeakMap",
+        "Array"
+      ],
+      "answerIndex": 3,
+      "explanation": "Array containing invocation details and command-line args.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interview practice",
+        "evidence": "Array containing invocation details and command-line args."
+      },
+      "id": "NodeJS/02/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Invoke node”?",
+      "options": [
+        "Script",
+        "Process",
+        "Output",
+        "Shell"
+      ],
+      "answerIndex": 3,
+      "explanation": "Shell: Invoke node. Process: Shell → Process → Script → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interactive diagram",
+        "evidence": "Shell | Invoke node"
+      },
+      "id": "NodeJS/02/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate arguments”?",
+      "options": [
+        "Script",
+        "Output",
+        "Process",
+        "Shell"
+      ],
+      "answerIndex": 0,
+      "explanation": "Script: Validate arguments. Process: Shell → Process → Script → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interactive diagram",
+        "evidence": "Script | Validate arguments"
+      },
+      "id": "NodeJS/02/08"
+    },
+    {
+      "prompt": "For Node REPL and command-line execution:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Prefer process.exitCode when outstanding output/cleanup should not finish.",
+        "Avoid .help or .exit where supported.",
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+        "Save as cli.mjs, run node cli.mjs Ali and without args."
+      ],
+      "answerIndex": 3,
+      "explanation": "Save as cli.mjs, run node cli.mjs Ali and without args. The other choices reverse or contradict the lesson’s guidance: Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.; Prefer process.exitCode when outstanding output/cleanup should finish.; Use .help or .exit where supported..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/qa/02-node-repl-cli-execution.html",
+        "section": "Practical scenario",
+        "evidence": "Save as cli.mjs, run node cli.mjs Ali and without args."
+      },
+      "id": "NodeJS/02/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Read argv”?",
+      "options": [
+        "Output",
+        "Shell",
+        "Process",
+        "Script"
+      ],
+      "answerIndex": 2,
+      "explanation": "Process: Read argv. Process: Shell → Process → Script → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interactive diagram",
+        "evidence": "Process | Read argv"
+      },
+      "id": "NodeJS/02/10"
+    },
+    {
+      "prompt": "For Node REPL and command-line execution:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+        "Array containing invocation details and command-line args.",
+        "Prefer process.exitCode when outstanding output/cleanup should not finish.",
+        "Avoid .help or .exit where supported."
+      ],
+      "answerIndex": 1,
+      "explanation": "Array containing invocation details and command-line args. The other choices reverse or contradict the lesson’s guidance: Use .help or .exit where supported.; Prefer process.exitCode when outstanding output/cleanup should finish.; Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interview practice",
+        "evidence": "Array containing invocation details and command-line args."
+      },
+      "id": "NodeJS/02/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Exit code and output”?",
+      "options": [
+        "Avoid .help or .exit where supported.",
+        "console.log writes standard output and console.error standard error.",
+        "Prefer process.exitCode when outstanding output/cleanup should not finish.",
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments."
+      ],
+      "answerIndex": 1,
+      "explanation": "console.log writes standard output and console.error standard error. The other choices reverse or contradict the lesson’s guidance: Prefer process.exitCode when outstanding output/cleanup should finish.; Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.; Use .help or .exit where supported..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Exit code and output",
+        "evidence": "console.log writes standard output and console.error standard error."
+      },
+      "id": "NodeJS/02/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Result/exit code”?",
+      "options": [
+        "Script",
+        "Process",
+        "Output",
+        "Shell"
+      ],
+      "answerIndex": 2,
+      "explanation": "Output: Result/exit code. Process: Shell → Process → Script → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Interactive diagram",
+        "evidence": "Output | Result/exit code"
+      },
+      "id": "NodeJS/02/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Script execution”?",
+      "options": [
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+        "node file.mjs executes a file; relative imports resolve according to module type.",
+        "Prefer process.exitCode when outstanding output/cleanup should not finish.",
+        "Avoid .help or .exit where supported."
+      ],
+      "answerIndex": 1,
+      "explanation": "node file.mjs executes a file; relative imports resolve according to module type. The other choices reverse or contradict the lesson’s guidance: Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.; Use .help or .exit where supported.; Prefer process.exitCode when outstanding output/cleanup should finish..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "node file.mjs executes a file; relative imports resolve according to module type."
+      },
+      "id": "NodeJS/02/14"
+    },
+    {
+      "prompt": "For Node REPL and command-line execution:\nWhich statement matches the lesson’s guidance in “Exit code and output”?",
+      "options": [
+        "Avoid .help or .exit where supported.",
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+        "Successful CLI generally exits with code 0, failures nonzero.",
+        "Prefer process.exitCode when outstanding output/cleanup should not finish."
+      ],
+      "answerIndex": 2,
+      "explanation": "Successful CLI generally exits with code 0, failures nonzero. The other choices reverse or contradict the lesson’s guidance: Prefer process.exitCode when outstanding output/cleanup should finish.; Use .help or .exit where supported.; Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Exit code and output",
+        "evidence": "Successful CLI generally exits with code 0, failures nonzero."
+      },
+      "id": "NodeJS/02/15"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “REPL”?",
+      "options": [
+        "Prefer process.exitCode when outstanding output/cleanup should not finish.",
+        "Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.",
+        "Running node alone starts a read-eval-print loop for exploratory expressions.",
+        "Avoid .help or .exit where supported."
+      ],
+      "answerIndex": 2,
+      "explanation": "Running node alone starts a read-eval-print loop for exploratory expressions. The other choices reverse or contradict the lesson’s guidance: Use .help or .exit where supported.; Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.; Prefer process.exitCode when outstanding output/cleanup should finish..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "REPL",
+        "evidence": "Running node alone starts a read-eval-print loop for exploratory expressions."
+      },
+      "id": "NodeJS/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Node uses process.cwd() for current working directory, which cannot differ from script directory. process.argv includes executable and script paths followed by user arguments.\nB. Prefer process.exitCode when outstanding output/cleanup should finish.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.\nB — Prefer process.exitCode when outstanding output/cleanup should finish.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments."
+      },
+      "secondarySource": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Exit code and output",
+        "evidence": "Prefer process.exitCode when outstanding output/cleanup should finish."
+      },
+      "id": "NodeJS/02/17"
+    },
+    {
+      "prompt": "Which command runs a local Node.js script named app.js?",
+      "options": [
+        "node app.js",
+        "node_modules app.js",
+        "git run app.js",
+        "npm init app.js"
+      ],
+      "answerIndex": 0,
+      "explanation": "The node executable runs a JavaScript entry file.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Applied practice",
+        "evidence": "The node executable runs a JavaScript entry file."
+      },
+      "id": "NodeJS/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.\nB. Avoid .help or .exit where supported.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments.\nB — Use .help or .exit where supported.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Script execution",
+        "evidence": "Node uses process.cwd() for current working directory, which can differ from script directory. process.argv includes executable and script paths followed by user arguments."
+      },
+      "secondarySource": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "REPL",
+        "evidence": "Use .help or .exit where supported."
+      },
+      "id": "NodeJS/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer process.exitCode when outstanding output/cleanup should not finish.\nB. Avoid .help or .exit where supported.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Prefer process.exitCode when outstanding output/cleanup should finish.\nB — Use .help or .exit where supported.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "Exit code and output",
+        "evidence": "Prefer process.exitCode when outstanding output/cleanup should finish."
+      },
+      "secondarySource": {
+        "path": "NodeJS/02-node-repl-cli-execution.html",
+        "section": "REPL",
+        "evidence": "Use .help or .exit where supported."
+      },
+      "id": "NodeJS/02/20"
+    }
+  ]
+}

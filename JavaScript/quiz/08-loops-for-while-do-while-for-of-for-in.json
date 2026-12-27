@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/08",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 8,
+  "title": "Loops: for, while, do-while, for...of, for...in",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/08-loops.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/08-loops.html"
+  ],
+  "questions": [
+    {
+      "prompt": "for...of vs for...in?",
+      "options": [
+        "It enumerates property keys and can include inherited enumerable properties, not just iterable values.",
+        "for...of iterates iterable values; for...in enumerates string keys.",
+        "It yields keys, may enumerate inherited properties, and isn't intended as array-value iteration.",
+        "A control-flow construct that repeats code based on a condition or iterable."
+      ],
+      "answerIndex": 1,
+      "explanation": "for...of iterates iterable values; for...in enumerates string keys.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "for...of iterates iterable values; for...in enumerates string keys."
+      },
+      "id": "JavaScript/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nServer-side loops can transform records; for larger datasets, use database queries/____ and pagination rather than loading everything into memory.",
+      "options": [
+        "projection",
+        "sorting",
+        "aggregation",
+        "filtering"
+      ],
+      "answerIndex": 2,
+      "explanation": "Server-side loops can transform records; for larger datasets, use database queries/aggregation and pagination rather than loading everything into memory.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "MERN relevance",
+        "evidence": "Server-side loops can transform records; for larger datasets, use database queries/aggregation and pagination rather than loading everything into memory."
+      },
+      "id": "JavaScript/08/02"
+    },
+    {
+      "prompt": "break vs continue?",
+      "options": [
+        "It yields keys, may enumerate inherited properties, and isn't intended as array-value iteration.",
+        "break exits the nearest loop; continue skips the current iteration.",
+        "It enumerates property keys and can include inherited enumerable properties, not just iterable values.",
+        "No; returned promises are ignored by forEach."
+      ],
+      "answerIndex": 1,
+      "explanation": "break exits the nearest loop; continue skips the current iteration.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "break exits the nearest loop; continue skips the current iteration."
+      },
+      "id": "JavaScript/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIts termination condition never becomes ____, often because its state isn't updated.",
+      "options": [
+        "false",
+        "NaN",
+        "null",
+        "Infinity"
+      ],
+      "answerIndex": 0,
+      "explanation": "Its termination condition never becomes false, often because its state isn't updated.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "Its termination condition never becomes false, often because its state isn't updated."
+      },
+      "id": "JavaScript/08/04"
+    },
+    {
+      "prompt": "Difference between while and do...while?",
+      "options": [
+        "while tests before its body; do...while tests after and executes at least once.",
+        "It enumerates property keys and can include inherited enumerable properties, not just iterable values.",
+        "No; returned promises are ignored by forEach.",
+        "No, the update expression executes before the next condition check."
+      ],
+      "answerIndex": 0,
+      "explanation": "while tests before its body; do...while tests after and executes at least once.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "while tests before its body; do...while tests after and executes at least once."
+      },
+      "id": "JavaScript/08/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTypically use array methods such as map to return ____ JSX; loops remain useful for general processing.",
+      "options": [
+        "procedural",
+        "reactive",
+        "declarative",
+        "imperative"
+      ],
+      "answerIndex": 2,
+      "explanation": "Typically use array methods such as map to return declarative JSX; loops remain useful for general processing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "Typically use array methods such as map to return declarative JSX; loops remain useful for general processing."
+      },
+      "id": "JavaScript/08/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nLoops repeat a ____ while a condition holds or while an iterable has values.",
+      "options": [
+        "block",
+        "grid",
+        "inline-block",
+        "inline"
+      ],
+      "answerIndex": 0,
+      "explanation": "Loops repeat a block while a condition holds or while an iterable has values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Looping",
+        "evidence": "Loops repeat a block while a condition holds or while an iterable has values."
+      },
+      "id": "JavaScript/08/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA single pass over n elements is generally O(n), two full nested passes O(n²). break may reduce particular-case work. forEach does not await async callback returns; a for...of loop with await supports sequential processing, while ____ can run independent bounded tasks concurrently.",
+      "options": [
+        "Promise.any",
+        "Promise.reject",
+        "Promise.all",
+        "Promise.allSettled"
+      ],
+      "answerIndex": 2,
+      "explanation": "A single pass over n elements is generally O(n), two full nested passes O(n²). break may reduce particular-case work. forEach does not await async callback returns; a for...of loop with await supports sequential processing, while Promise.all can run independent bounded tasks concurrently.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Complexity and asynchronous loops",
+        "evidence": "A single pass over n elements is generally O(n), two full nested passes O(n²). break may reduce particular-case work. forEach does not await async callback returns; a for...of loop with await supports sequential processing, while Promise.all can run independent bounded tasks concurrently."
+      },
+      "id": "JavaScript/08/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "do-while",
+        "for",
+        "while",
+        "for...in"
+      ],
+      "answerIndex": 2,
+      "explanation": "Loops repeat a block while a condition holds or while an iterable has values. In the example the missing token is while.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "while",
+        "evidence": "let n = 3;\nwhile (n > 0) {\n  console.log(n);\n  n--;\n}"
+      },
+      "code": "let n = 3;\n____ (n > 0) {\n  console.log(n);\n  n--;\n}",
+      "language": "js",
+      "id": "JavaScript/08/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Process item”?",
+      "options": [
+        "Update",
+        "Initialization",
+        "Condition",
+        "Body"
+      ],
+      "answerIndex": 3,
+      "explanation": "Body: Process item. Process: Initialization → Condition → Body → Update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Interactive diagram",
+        "evidence": "Body | Process item"
+      },
+      "id": "JavaScript/08/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for",
+        "while",
+        "do-while",
+        "for...in"
+      ],
+      "answerIndex": 0,
+      "explanation": "for uses initializer, condition and update; while tests before each iteration; do...while runs at least once. break exits a loop; continue skips to the next iteration. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Examples",
+        "evidence": "for (const item of inventory) {\n  if (!item.available) continue;\n  console.log(item.name);\n}"
+      },
+      "code": "____ (const item of inventory) {\n  if (!item.available) continue;\n  console.log(item.name);\n}",
+      "language": "js",
+      "id": "JavaScript/08/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Continue?”?",
+      "options": [
+        "Update",
+        "Body",
+        "Condition",
+        "Initialization"
+      ],
+      "answerIndex": 2,
+      "explanation": "Condition: Continue?. Process: Initialization → Condition → Body → Update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Interactive diagram",
+        "evidence": "Condition | Continue?"
+      },
+      "id": "JavaScript/08/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Loops: for, while, do-while, for...of, for...in”?",
+      "options": [
+        "A boundary mistake, such as iterating through index length when the last valid index is length - 1.",
+        "Choose for when index/control is not useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys.",
+        "Its termination condition always becomes false, often because its state isn't updated.",
+        "Avoid i < array.length, because arrays are zero-indexed and their last index is length - 1."
+      ],
+      "answerIndex": 0,
+      "explanation": "A boundary mistake, such as iterating through index length when the last valid index is length - 1. The other choices reverse or contradict the lesson’s guidance: Use i < array.length, because arrays are zero-indexed and their last index is length - 1.; Its termination condition never becomes false, often because its state isn't updated.; Choose for when index/control is useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "A boundary mistake, such as iterating through index length when the last valid index is length - 1."
+      },
+      "id": "JavaScript/08/13"
+    },
+    {
+      "prompt": "For Loops: for, while, do-while, for...of, for...in:\nWhich statement matches the lesson’s guidance in “Loops: for, while, do-while, for...of, for...in”?",
+      "options": [
+        "Choose for when index/control is not useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys.",
+        "Iterating an object's own enumerable string-keyed key/value pairs.",
+        "Its termination condition always becomes false, often because its state isn't updated.",
+        "A boundary mistake, such as iterating through index length when the last valid index is not length - 1."
+      ],
+      "answerIndex": 1,
+      "explanation": "Iterating an object's own enumerable string-keyed key/value pairs. The other choices reverse or contradict the lesson’s guidance: A boundary mistake, such as iterating through index length when the last valid index is length - 1.; Its termination condition never becomes false, often because its state isn't updated.; Choose for when index/control is useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "Iterating an object's own enumerable string-keyed key/value pairs."
+      },
+      "id": "JavaScript/08/14"
+    },
+    {
+      "prompt": "For Loops: for, while, do-while, for...of, for...in:\nWhich statement matches the lesson’s guidance in “Loops: for, while, do-while, for...of, for...in”?\n(Review item 15)",
+      "options": [
+        "A boundary mistake, such as iterating through index length when the last valid index is not length - 1.",
+        "Loops repeat a block while a condition holds or while an iterable does not have values.",
+        "Its termination condition always becomes false, often because its state isn't updated.",
+        "A control-flow construct that repeats code based on a condition or iterable."
+      ],
+      "answerIndex": 3,
+      "explanation": "A control-flow construct that repeats code based on a condition or iterable. The other choices reverse or contradict the lesson’s guidance: Its termination condition never becomes false, often because its state isn't updated.; Loops repeat a block while a condition holds or while an iterable has values.; A boundary mistake, such as iterating through index length when the last valid index is length - 1..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "A control-flow construct that repeats code based on a condition or iterable."
+      },
+      "id": "JavaScript/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Initialization executes once; condition is not tested before each pass; update executes after the body.\nB. Body executes first, then condition is checked; therefore it never executes at least once.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Initialization executes once; condition is tested before each pass; update executes after the body.\nB — Body executes first, then condition is checked; therefore it always executes at least once.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "for",
+        "evidence": "Initialization executes once; condition is tested before each pass; update executes after the body."
+      },
+      "secondarySource": {
+        "path": "JavaScript/08-loops.html",
+        "section": "do...while",
+        "evidence": "Body executes first, then condition is checked; therefore it always executes at least once."
+      },
+      "id": "JavaScript/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Consider whether a Map/Set cannot avoid repeated searching.\nB. Loops can process API data, but React list rendering normally uses map() to produce JSX.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Consider whether a Map/Set can avoid repeated searching.\nB — Loops can process API data, but React list rendering normally uses map() to produce JSX.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Nested loops and complexity",
+        "evidence": "Consider whether a Map/Set can avoid repeated searching."
+      },
+      "secondarySource": {
+        "path": "JavaScript/08-loops.html",
+        "section": "MERN relevance",
+        "evidence": "Loops can process API data, but React list rendering normally uses map() to produce JSX."
+      },
+      "id": "JavaScript/08/17"
+    },
+    {
+      "prompt": "What is printed?",
+      "options": [
+        "false",
+        "0",
+        "undefined",
+        "1"
+      ],
+      "answerIndex": 3,
+      "explanation": "A do-while executes its body at least once because the condition is checked afterward.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Applied practice",
+        "evidence": "A do-while executes its body at least once because the condition is checked afterward."
+      },
+      "code": "let n = 0;\ndo { n++; } while (false);\nconsole.log(n);",
+      "language": "javascript",
+      "id": "JavaScript/08/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Choose for when index/control is useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys.\nB. Condition is checked before the body.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Choose for when index/control is useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys.\nB — Condition is checked before the body.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Recap",
+        "evidence": "Choose for when index/control is useful, while for condition-driven repetition, do...while when one execution is required, for...of for iterable values, and for...in for enumerable keys."
+      },
+      "secondarySource": {
+        "path": "JavaScript/08-loops.html",
+        "section": "while",
+        "evidence": "Condition is checked before the body."
+      },
+      "id": "JavaScript/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A termination condition must progress toward false.\nB. A boundary mistake, such as iterating through index length when the last valid index is length - 1.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A termination condition must progress toward false.\nB — A boundary mistake, such as iterating through index length when the last valid index is length - 1.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/08-loops.html",
+        "section": "Iteration mechanics",
+        "evidence": "A termination condition must progress toward false."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/08-loops.html",
+        "section": "Loops: for, while, do-while, for...of, for...in",
+        "evidence": "A boundary mistake, such as iterating through index length when the last valid index is length - 1."
+      },
+      "id": "JavaScript/08/20"
+    }
+  ]
+}

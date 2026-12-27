@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/05",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 5,
+  "title": "Built-in modules: fs, path, os, http, events, crypto, process",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/05-node-built-in-modules.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/05-node-built-in-modules.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate untrusted path inputs and keep data out of public directories; path normalization alone is not ____.",
+      "options": [
+        "identification",
+        "authorization",
+        "auditing",
+        "authentication"
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization."
+      },
+      "id": "NodeJS/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nOS information and ____ can contain sensitive details; log only necessary values.",
+      "options": [
+        "process.cwd",
+        "process.env",
+        "process.exit",
+        "process.argv"
+      ],
+      "answerIndex": 1,
+      "explanation": "OS information and process.env can contain sensitive details; log only necessary values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "OS information and process.env can contain sensitive details; log only necessary values."
+      },
+      "id": "NodeJS/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse crypto.randomBytes/randomUUID for suitable random IDs rather than ____.",
+      "options": [
+        "Math.min",
+        "Math.random",
+        "Math.max",
+        "Math.floor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      },
+      "id": "NodeJS/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnode:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements ____; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle.",
+      "options": [
+        "Transform",
+        "Duplex",
+        "EventEmitter",
+        "Buffer"
+      ],
+      "answerIndex": 2,
+      "explanation": "node:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements EventEmitter; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Built-ins",
+        "evidence": "node:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements EventEmitter; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle."
+      },
+      "id": "NodeJS/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.",
+      "options": [
+        "path.basename",
+        "path.resolve",
+        "path.join",
+        "path.extname"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      },
+      "id": "NodeJS/05/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Async result”?",
+      "options": [
+        "Handle",
+        "Await",
+        "Call",
+        "Import"
+      ],
+      "answerIndex": 1,
+      "explanation": "Await: Async result. Process: Import → Call → Await → Handle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Await | Async result"
+      },
+      "id": "NodeJS/05/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Security and platform nuances”?",
+      "options": [
+        "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+        "Do build your own password hashing/token protocol; use vetted libraries.",
+        "OS information and process.env cannot contain sensitive details; log only necessary values.",
+        "Built-ins do require npm install."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random. The other choices reverse or contradict the lesson’s guidance: OS information and process.env can contain sensitive details; log only necessary values.; Do not build your own password hashing/token protocol; use vetted libraries.; Built-ins do not require npm install..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      },
+      "id": "NodeJS/05/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “File paths and asynchronous work”?",
+      "options": [
+        "Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is authorization.",
+        "Do build your own password hashing/token protocol; use vetted libraries.",
+        "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling. The other choices reverse or contradict the lesson’s guidance: Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.; Do not build your own password hashing/token protocol; use vetted libraries.; Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      },
+      "id": "NodeJS/05/08"
+    },
+    {
+      "prompt": "For Built-in modules: fs, path, os, http, events, crypto, process:\nWhich statement matches the lesson’s guidance in “Security and platform nuances”?",
+      "options": [
+        "OS information and process.env cannot contain sensitive details; log only necessary values.",
+        "Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is authorization.",
+        "Do not build your own password hashing/token protocol; use vetted libraries."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not build your own password hashing/token protocol; use vetted libraries. The other choices reverse or contradict the lesson’s guidance: Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.; OS information and process.env can contain sensitive details; log only necessary values.; Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Do not build your own password hashing/token protocol; use vetted libraries."
+      },
+      "id": "NodeJS/05/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Errors safely”?",
+      "options": [
+        "Await",
+        "Call",
+        "Handle",
+        "Import"
+      ],
+      "answerIndex": 2,
+      "explanation": "Handle: Errors safely. Process: Import → Call → Await → Handle.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Handle | Errors safely"
+      },
+      "id": "NodeJS/05/10"
+    },
+    {
+      "prompt": "For Built-in modules: fs, path, os, http, events, crypto, process:\nWhich statement matches the lesson’s guidance in “File paths and asynchronous work”?",
+      "options": [
+        "Avoid path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.",
+        "OS information and process.env cannot contain sensitive details; log only necessary values.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.",
+        "Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      ],
+      "answerIndex": 2,
+      "explanation": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization. The other choices reverse or contradict the lesson’s guidance: Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.; Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.; OS information and process.env can contain sensitive details; log only necessary values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization."
+      },
+      "id": "NodeJS/05/11"
+    },
+    {
+      "prompt": "For Built-in modules: fs, path, os, http, events, crypto, process:\nWhich statement matches the lesson’s guidance in “Security and platform nuances”?\n(Review item 12)",
+      "options": [
+        "Do build your own password hashing/token protocol; use vetted libraries.",
+        "OS information and process.env can contain sensitive details; log only necessary values.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is authorization.",
+        "Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      ],
+      "answerIndex": 1,
+      "explanation": "OS information and process.env can contain sensitive details; log only necessary values. The other choices reverse or contradict the lesson’s guidance: Do not build your own password hashing/token protocol; use vetted libraries.; Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.; Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "OS information and process.env can contain sensitive details; log only necessary values."
+      },
+      "id": "NodeJS/05/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Built-ins”?",
+      "options": [
+        "Built-ins do not require npm install.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is authorization.",
+        "Do build your own password hashing/token protocol; use vetted libraries.",
+        "Avoid path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      ],
+      "answerIndex": 0,
+      "explanation": "Built-ins do not require npm install. The other choices reverse or contradict the lesson’s guidance: Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.; Do not build your own password hashing/token protocol; use vetted libraries.; Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Built-ins",
+        "evidence": "Built-ins do not require npm install."
+      },
+      "id": "NodeJS/05/13"
+    },
+    {
+      "prompt": "For Built-in modules: fs, path, os, http, events, crypto, process:\nWhich statement matches the lesson’s guidance in “Built-ins”?",
+      "options": [
+        "node:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements EventEmitter; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle.",
+        "Built-ins do require npm install.",
+        "Validate untrusted path inputs and keep data out of public directories; path normalization alone is authorization.",
+        "Avoid path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      ],
+      "answerIndex": 0,
+      "explanation": "node:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements EventEmitter; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle. The other choices reverse or contradict the lesson’s guidance: Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.; Built-ins do not require npm install.; Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Built-ins",
+        "evidence": "node:fs and node:fs/promises read/write files; node:path resolves platform-safe paths; node:os reports environment; node:http creates HTTP servers/clients; node:events implements EventEmitter; node:crypto provides cryptographic primitives; node:process exposes process info and lifecycle."
+      },
+      "id": "NodeJS/05/14"
+    },
+    {
+      "prompt": "Which built-in Node module provides functions for joining filesystem paths?",
+      "options": [
+        "node:path",
+        "node:http",
+        "node:crypto",
+        "node:events"
+      ],
+      "answerIndex": 0,
+      "explanation": "The path module implements portable filesystem path operations.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Applied practice",
+        "evidence": "The path module implements portable filesystem path operations."
+      },
+      "id": "NodeJS/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.\nB. Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.\nB — Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization."
+      },
+      "secondarySource": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      },
+      "id": "NodeJS/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.\nB. OS information and process.env can contain sensitive details; log only necessary values.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling.\nB — OS information and process.env can contain sensitive details; log only necessary values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Use path.join/resolve with trusted bases, file URLs for module-relative files, and async fs operations for request handling."
+      },
+      "secondarySource": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "OS information and process.env can contain sensitive details; log only necessary values."
+      },
+      "id": "NodeJS/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not build your own password hashing/token protocol; use vetted libraries.\nB. Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not build your own password hashing/token protocol; use vetted libraries.\nB — Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Do not build your own password hashing/token protocol; use vetted libraries."
+      },
+      "secondarySource": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "File paths and asynchronous work",
+        "evidence": "Validate untrusted path inputs and keep data out of public directories; path normalization alone is not authorization."
+      },
+      "id": "NodeJS/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Built-ins do require npm install.\nB. Avoid crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Built-ins do not require npm install.\nB — Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Built-ins",
+        "evidence": "Built-ins do not require npm install."
+      },
+      "secondarySource": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "Use crypto.randomBytes/randomUUID for suitable random IDs rather than Math.random."
+      },
+      "id": "NodeJS/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Built-ins do not require npm install.\nB. OS information and process.env cannot contain sensitive details; log only necessary values.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Built-ins do not require npm install.\nB — OS information and process.env can contain sensitive details; log only necessary values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Built-ins",
+        "evidence": "Built-ins do not require npm install."
+      },
+      "secondarySource": {
+        "path": "NodeJS/05-node-built-in-modules.html",
+        "section": "Security and platform nuances",
+        "evidence": "OS information and process.env can contain sensitive details; log only necessary values."
+      },
+      "id": "NodeJS/05/20"
+    }
+  ]
+}

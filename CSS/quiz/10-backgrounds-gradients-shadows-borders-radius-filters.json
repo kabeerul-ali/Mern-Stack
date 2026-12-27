@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/10",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 10,
+  "title": "Backgrounds, gradients, shadows, borders, radius, filters",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/10-backgrounds-gradients-shadows-borders.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/10-backgrounds-gradients-shadows-borders.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is the difference between background-image and an img element?",
+      "options": [
+        "Text may blend into bright or detailed imagery. Use a suitable overlay, gradient, solid surface or text shadow and verify contrast.",
+        "No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.",
+        "Opacity affects the rendered element and descendants as a group, often creating a stacking context. Alpha in a background color makes only that color translucent, leaving foreground content opaque.",
+        "Background imagery is generally decorative and doesn't provide alternative text. An img is content, supports alt, intrinsic sizing and accessibility semantics."
+      ],
+      "answerIndex": 3,
+      "explanation": "Background imagery is generally decorative and doesn't provide alternative text. An img is content, supports alt, intrinsic sizing and accessibility semantics.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "What is the difference between background-image and an img element?",
+        "evidence": "Background imagery is generally decorative and doesn't provide alternative text. An img is content, supports alt, intrinsic sizing and accessibility semantics."
+      },
+      "id": "CSS/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBorder shorthand ____ is width, style, color (the components can be written in other orders).",
+      "options": [
+        "flex-shrink",
+        "gap",
+        "flex-basis",
+        "order"
+      ],
+      "answerIndex": 3,
+      "explanation": "Border shorthand order is width, style, color (the components can be written in other orders).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Borders and radius",
+        "evidence": "Border shorthand order is width, style, color (the components can be written in other orders)."
+      },
+      "id": "CSS/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBorder contributes to layout; radius rounds border and ____ corners.",
+      "options": [
+        "background",
+        "text-shadow",
+        "radial-gradient",
+        "filter"
+      ],
+      "answerIndex": 0,
+      "explanation": "Border contributes to layout; radius rounds border and background corners.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Borders and alpha",
+        "evidence": "Border contributes to layout; radius rounds border and background corners."
+      },
+      "id": "CSS/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAssuming shadows/borders create extra layout spacing; ____ does affect box size unless box-sizing is accounted for, shadow does not.",
+      "options": [
+        "padding",
+        "content",
+        "border",
+        "margin"
+      ],
+      "answerIndex": 2,
+      "explanation": "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Common pitfalls",
+        "evidence": "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not."
+      },
+      "id": "CSS/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nGradients are CSS-generated images with color stops; linear direction, radial shape/____ and conic angles control how colors interpolate.",
+      "options": [
+        "position",
+        "visibility",
+        "z-index",
+        "overflow"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gradients are CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Gradients and shadows",
+        "evidence": "Gradients are CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate."
+      },
+      "id": "CSS/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA border style such as solid/dashed/dotted is needed for a ____ conventional border.",
+      "options": [
+        "auto",
+        "visible",
+        "hidden",
+        "scroll"
+      ],
+      "answerIndex": 1,
+      "explanation": "A border style such as solid/dashed/dotted is needed for a visible conventional border.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Borders and radius",
+        "evidence": "A border style such as solid/dashed/dotted is needed for a visible conventional border."
+      },
+      "id": "CSS/10/06"
+    },
+    {
+      "prompt": "What is a common contrast issue with hero backgrounds?",
+      "options": [
+        "It scales the image until the background painting area is completely covered. The aspect ratio is preserved, so parts may be cropped.",
+        "Background imagery is generally decorative and doesn't provide alternative text. An img is content, supports alt, intrinsic sizing and accessibility semantics.",
+        "Text may blend into bright or detailed imagery. Use a suitable overlay, gradient, solid surface or text shadow and verify contrast.",
+        "Cover fills the destination area and may crop; contain shows all of the image and may leave unused space."
+      ],
+      "answerIndex": 2,
+      "explanation": "Text may blend into bright or detailed imagery. Use a suitable overlay, gradient, solid surface or text shadow and verify contrast.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "What is a common contrast issue with hero backgrounds?",
+        "evidence": "Text may blend into bright or detailed imagery. Use a suitable overlay, gradient, solid surface or text shadow and verify contrast."
+      },
+      "id": "CSS/10/07"
+    },
+    {
+      "prompt": "What does background-size: cover do?",
+      "options": [
+        "It scales the image so its entire image area fits inside the container, preserving its aspect ratio; unused space can remain.",
+        "Use a layered background: a translucent linear-gradient as the first layer, followed by the image URL as the lower layer.",
+        "It scales the image until the background painting area is completely covered. The aspect ratio is preserved, so parts may be cropped.",
+        "Cover fills the destination area and may crop; contain shows all of the image and may leave unused space."
+      ],
+      "answerIndex": 2,
+      "explanation": "It scales the image until the background painting area is completely covered. The aspect ratio is preserved, so parts may be cropped.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "What does background-size: cover do?",
+        "evidence": "It scales the image until the background painting area is completely covered. The aspect ratio is preserved, so parts may be cropped."
+      },
+      "id": "CSS/10/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "srcset",
+        "width",
+        "decoding",
+        "sizes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Border shorthand order is width, style, color (the components can be written in other orders). In the example the missing token is width.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Borders and radius",
+        "evidence": ".card { border: 1px solid #30364a; border-radius: 16px; }\n.circle { width: 100px; aspect-ratio: 1; border-radius: 50%; }"
+      },
+      "code": ".card { border: 1px solid #30364a; border-radius: 16px; }\n.circle { ____: 100px; aspect-ratio: 1; border-radius: 50%; }",
+      "language": "css",
+      "id": "CSS/10/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Does box-shadow affect layout dimensions?”?",
+      "options": [
+        "No; it is not painted outside/inside the box and doesn't reserve layout space.",
+        "Borders, unlike shadows, participate in box sizing.",
+        "No; it is not painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.",
+        "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does."
+      ],
+      "answerIndex": 1,
+      "explanation": "Borders, unlike shadows, participate in box sizing. The other choices reverse or contradict the lesson’s guidance: No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.; Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.; No; it is painted outside/inside the box and doesn't reserve layout space..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Does box-shadow affect layout dimensions?",
+        "evidence": "Borders, unlike shadows, participate in box sizing."
+      },
+      "id": "CSS/10/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "overflow",
+        "opacity",
+        "display",
+        "position"
+      ],
+      "answerIndex": 1,
+      "explanation": "opacity — affects whole element including descendants. In the example the missing token is opacity.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Opacity vs alpha channel",
+        "evidence": ".whole { opacity: .5; }\n.translucent-bg { background-color: rgb(255 255 255 / 12%); }"
+      },
+      "code": ".whole { ____: .5; }\n.translucent-bg { background-color: rgb(255 255 255 / 12%); }",
+      "language": "css",
+      "id": "CSS/10/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Rounded edge”?",
+      "options": [
+        "Shadow",
+        "Background color",
+        "Gradient",
+        "Border radius"
+      ],
+      "answerIndex": 3,
+      "explanation": "Border radius: Rounded edge. Process: Background color → Gradient → Border radius → Shadow.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Interactive diagram",
+        "evidence": "Border radius | Rounded edge"
+      },
+      "id": "CSS/10/12"
+    },
+    {
+      "prompt": "For Backgrounds, gradients, shadows, borders, radius, filters:\nWhich statement matches the lesson’s guidance in “Does box-shadow affect layout dimensions?”?",
+      "options": [
+        "No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.",
+        "Backgrounds provide layered visual surfaces; gradients are not generated images; borders define edges; radius rounds corners; shadows suggest elevation.",
+        "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does.",
+        "No; it is not painted outside/inside the box and doesn't reserve layout space."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing. The other choices reverse or contradict the lesson’s guidance: No; it is painted outside/inside the box and doesn't reserve layout space.; Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.; Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Does box-shadow affect layout dimensions?",
+        "evidence": "No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing."
+      },
+      "id": "CSS/10/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Back layer”?",
+      "options": [
+        "Shadow",
+        "Border radius",
+        "Gradient",
+        "Background color"
+      ],
+      "answerIndex": 3,
+      "explanation": "Background color: Back layer. Process: Background color → Gradient → Border radius → Shadow.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Interactive diagram",
+        "evidence": "Background color | Back layer"
+      },
+      "id": "CSS/10/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Recap”?",
+      "options": [
+        "Gradients are not CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate.",
+        "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does.",
+        "Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation.",
+        "Shadows are visual decoration and do change layout dimensions."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation. The other choices reverse or contradict the lesson’s guidance: Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.; Shadows are visual decoration and do not change layout dimensions.; Gradients are CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Recap",
+        "evidence": "Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation."
+      },
+      "id": "CSS/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Multiple background layers are not comma-separated.\nB. Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Multiple background layers are comma-separated.\nB — Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Layered backgrounds and overlays",
+        "evidence": "Multiple background layers are comma-separated."
+      },
+      "secondarySource": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Common pitfalls",
+        "evidence": "Assuming shadows/borders create extra layout spacing; border does affect box size unless box-sizing is accounted for, shadow does not."
+      },
+      "id": "CSS/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The first layer is not painted on top.\nB. No; it is not painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The first layer is painted on top.\nB — No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Layered backgrounds and overlays",
+        "evidence": "The first layer is painted on top."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Does box-shadow affect layout dimensions?",
+        "evidence": "No; it is painted outside/inside the box and doesn't reserve layout space. Borders, unlike shadows, participate in box sizing."
+      },
+      "id": "CSS/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Gradients are not CSS image values, not ordinary solid colors.\nB. Gradients are not CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Gradients are CSS image values, not ordinary solid colors.\nB — Gradients are CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Gradients",
+        "evidence": "Gradients are CSS image values, not ordinary solid colors."
+      },
+      "secondarySource": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Gradients and shadows",
+        "evidence": "Gradients are CSS-generated images with color stops; linear direction, radial shape/position and conic angles control how colors interpolate."
+      },
+      "id": "CSS/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer low contrast and excessive blur that makes text hard to read.\nB. Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid low contrast and excessive blur that makes text hard to read.\nB — Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Borders and alpha",
+        "evidence": "Avoid low contrast and excessive blur that makes text hard to read."
+      },
+      "secondarySource": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Recap",
+        "evidence": "Backgrounds provide layered visual surfaces; gradients are generated images; borders define edges; radius rounds corners; shadows suggest elevation."
+      },
+      "id": "CSS/10/19"
+    },
+    {
+      "prompt": "Which property creates a shadow around an element's box rather than only its text?",
+      "options": [
+        "letter-spacing",
+        "border-radius",
+        "box-shadow",
+        "text-shadow"
+      ],
+      "answerIndex": 2,
+      "explanation": "box-shadow paints a shadow around the element box.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/10-backgrounds-gradients-shadows-borders.html",
+        "section": "Applied practice",
+        "evidence": "box-shadow paints a shadow around the element box."
+      },
+      "id": "CSS/10/20"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/08",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 8,
+  "title": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/08-responsive-design.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/08-responsive-design.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nHow do percentages, vw and rem differ?Percentages depend on the relevant containing ____; vw is viewport-width based; rem is root-font-size based.",
+      "options": [
+        "block",
+        "none",
+        "grid",
+        "inline-block"
+      ],
+      "answerIndex": 0,
+      "explanation": "How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based."
+      },
+      "id": "CSS/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is ____ design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.",
+      "options": [
+        "responsive",
+        "fixed-width",
+        "desktop-first",
+        "mobile-first"
+      ],
+      "answerIndex": 0,
+      "explanation": "What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions."
+      },
+      "id": "CSS/08/02"
+    },
+    {
+      "prompt": "How does a container query differ from media query?",
+      "options": [
+        "Default narrow-layout styles enhanced with min-width queries as more room becomes available.",
+        "It tests an ancestor query container’s size or supported state rather than just canonical conditions.",
+        "It tests an ancestor query container’s size or supported state rather than just viewport conditions.",
+        "It tests an ancestor query container’s size or supported state rather than just description conditions."
+      ],
+      "answerIndex": 2,
+      "explanation": "It tests an ancestor query container’s size or supported state rather than just viewport conditions.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Interview practice",
+        "evidence": "It tests an ancestor query container’s size or supported state rather than just viewport conditions."
+      },
+      "id": "CSS/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat does ____: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.",
+      "options": [
+        "clip-path",
+        "object-fit",
+        "aspect-ratio",
+        "object-position"
+      ],
+      "answerIndex": 1,
+      "explanation": "What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary."
+      },
+      "id": "CSS/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHow do you prevent images from overflowing?Common baseline: max-width: 100%; ____: auto;.",
+      "options": [
+        "alt",
+        "width",
+        "height",
+        "loading"
+      ],
+      "answerIndex": 2,
+      "explanation": "How do you prevent images from overflowing?Common baseline: max-width: 100%; height: auto;.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "How do you prevent images from overflowing?Common baseline: max-width: 100%; height: auto;."
+      },
+      "id": "CSS/08/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDifference between min-width and max-width?A min-width condition applies at or above that ____; max-width applies at or below it.",
+      "options": [
+        "alt",
+        "sizes",
+        "height",
+        "width"
+      ],
+      "answerIndex": 3,
+      "explanation": "Difference between min-width and max-width?A min-width condition applies at or above that width; max-width applies at or below it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "Difference between min-width and max-width?A min-width condition applies at or above that width; max-width applies at or below it."
+      },
+      "id": "CSS/08/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsive design: viewport, media queries, mobile-first, fluid sizing”?",
+      "options": [
+        "What does not clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max).",
+        "Difference between min-width and max-width?A min-width condition applies at or above that width; max-width applies at or below it.",
+        "What does not the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale.",
+        "What is not a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match."
+      ],
+      "answerIndex": 1,
+      "explanation": "Difference between min-width and max-width?A min-width condition applies at or above that width; max-width applies at or below it. The other choices reverse or contradict the lesson’s guidance: What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.; What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max).; What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "Difference between min-width and max-width?A min-width condition applies at or above that width; max-width applies at or below it."
+      },
+      "id": "CSS/08/07"
+    },
+    {
+      "prompt": "For Responsive design: viewport, media queries, mobile-first, fluid sizing:\nWhich statement matches the lesson’s guidance in “Responsive design: viewport, media queries, mobile-first, fluid sizing”?",
+      "options": [
+        "What is not responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.",
+        "Verify viewport meta is not present.",
+        "What is not a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.",
+        "What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale."
+      ],
+      "answerIndex": 3,
+      "explanation": "What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale. The other choices reverse or contradict the lesson’s guidance: What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.; What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.; Verify viewport meta is present..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale."
+      },
+      "id": "CSS/08/08"
+    },
+    {
+      "prompt": "For Responsive design: viewport, media queries, mobile-first, fluid sizing:\nWhich statement matches the lesson’s guidance in “Responsive design: viewport, media queries, mobile-first, fluid sizing”?\n(Review item 9)",
+      "options": [
+        "How do you debug horizontal overflow?Inspect oversized fixed widths, long unbreakable content, grid/flex min-size behavior, margins and viewport units; correct the source rather than hiding overflow globally.",
+        "Avoid max-width, percentages, flex/grid minmax and clamp instead of fixed desktop pixel widths.",
+        "Avoid minmax(0, 1fr) for flexible Grid tracks when long content might force them wider.",
+        "What is not responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions."
+      ],
+      "answerIndex": 0,
+      "explanation": "How do you debug horizontal overflow?Inspect oversized fixed widths, long unbreakable content, grid/flex min-size behavior, margins and viewport units; correct the source rather than hiding overflow globally. The other choices reverse or contradict the lesson’s guidance: Use max-width, percentages, flex/grid minmax and clamp instead of fixed desktop pixel widths.; What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.; Prefer minmax(0, 1fr) for flexible Grid tracks when long content might force them wider..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "How do you debug horizontal overflow?Inspect oversized fixed widths, long unbreakable content, grid/flex min-size behavior, margins and viewport units; correct the source rather than hiding overflow globally."
+      },
+      "id": "CSS/08/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Zoom and overflow”?",
+      "options": [
+        "Narrow layout",
+        "Content grows",
+        "Wide layout",
+        "Test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Test: Zoom and overflow. Process: Narrow layout → Content grows → Wide layout → Test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Test | Zoom and overflow"
+      },
+      "id": "CSS/08/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "contain",
+        "cover",
+        "none",
+        "scale-down"
+      ],
+      "answerIndex": 1,
+      "explanation": "What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary. In the example the missing token is cover.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Responsive images",
+        "evidence": "img {\n  display: block;\n  max-width: 100%;\n  height: auto;\n}\n.card-image {\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  object-fit: cover;\n}"
+      },
+      "code": "img {\n  display: block;\n  max-width: 100%;\n  height: auto;\n}\n.card-image {\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  object-fit: ____;\n}",
+      "language": "css",
+      "id": "CSS/08/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "min-width",
+        "content-box",
+        "max-width",
+        "inline-size"
+      ],
+      "answerIndex": 2,
+      "explanation": "How do you prevent images from overflowing?Common baseline: max-width: 100%; height: auto;. In the example the missing token is max-width.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Responsive images",
+        "evidence": "img {\n  display: block;\n  max-width: 100%;\n  height: auto;\n}\n.card-image {\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  object-fit: cover;\n}"
+      },
+      "code": "img {\n  display: block;\n  ____: 100%;\n  height: auto;\n}\n.card-image {\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  object-fit: cover;\n}",
+      "language": "css",
+      "id": "CSS/08/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “One column”?",
+      "options": [
+        "Narrow layout",
+        "Wide layout",
+        "Content grows",
+        "Test"
+      ],
+      "answerIndex": 0,
+      "explanation": "Narrow layout: One column. Process: Narrow layout → Content grows → Wide layout → Test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Narrow layout | One column"
+      },
+      "id": "CSS/08/13"
+    },
+    {
+      "prompt": "For Responsive design: viewport, media queries, mobile-first, fluid sizing:\nWhich statement matches the lesson’s guidance in “Responsive design: viewport, media queries, mobile-first, fluid sizing”?\n(Review item 14)",
+      "options": [
+        "How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is not viewport-width based; rem is root-font-size based.",
+        "What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max).",
+        "What does not the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale.",
+        "What does not object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary."
+      ],
+      "answerIndex": 1,
+      "explanation": "What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max). The other choices reverse or contradict the lesson’s guidance: How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based.; What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.; What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max)."
+      },
+      "id": "CSS/08/14"
+    },
+    {
+      "prompt": "For Responsive design: viewport, media queries, mobile-first, fluid sizing:\nWhich statement matches the lesson’s guidance in “Responsive design: viewport, media queries, mobile-first, fluid sizing”?\n(Review item 15)",
+      "options": [
+        "What does not object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.",
+        "Explain mobile-first.Start with the narrow-screen baseline, then add enhancements at larger min-width breakpoints.",
+        "How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is not viewport-width based; rem is root-font-size based.",
+        "What is not responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions."
+      ],
+      "answerIndex": 1,
+      "explanation": "Explain mobile-first.Start with the narrow-screen baseline, then add enhancements at larger min-width breakpoints. The other choices reverse or contradict the lesson’s guidance: What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.; What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.; How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "Explain mobile-first.Start with the narrow-screen baseline, then add enhancements at larger min-width breakpoints."
+      },
+      "id": "CSS/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.\nB. What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.\nB — What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What is responsive design?A design approach where layout and content adapt fluidly to varying viewport sizes and conditions."
+      },
+      "id": "CSS/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based.\nB. What does not the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based.\nB — What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "How do percentages, vw and rem differ?Percentages depend on the relevant containing block; vw is viewport-width based; rem is root-font-size based."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does the viewport meta tag do?It instructs mobile browsers to use the device-width viewport and specified initial scale."
+      },
+      "id": "CSS/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.\nB. What does not clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max).",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match.\nB — What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What is a media query?A conditional CSS rule that applies styles when media features, such as viewport width, match."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does clamp() do?It bounds a preferred fluid value between a minimum and maximum: clamp(min, preferred, max)."
+      },
+      "id": "CSS/08/18"
+    },
+    {
+      "prompt": "Which approach begins with styles for small screens and adds enhancements as the viewport grows?",
+      "options": [
+        "Desktop-first using only fixed widths",
+        "Absolute positioning for all elements",
+        "Mobile-first using min-width media queries",
+        "One 1920px wide canvas"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mobile-first provides a small-screen base and progressively enhances it.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Applied practice",
+        "evidence": "Mobile-first provides a small-screen base and progressively enhances it."
+      },
+      "id": "CSS/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not hide essential content on small screens.\nB. What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not hide essential content on small screens.\nB — What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/08-responsive-design.html",
+        "section": "Responsive media and interaction",
+        "evidence": "Do not hide essential content on small screens."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/08-responsive-design.html",
+        "section": "Responsive design: viewport, media queries, mobile-first, fluid sizing",
+        "evidence": "What does object-fit: cover do?Fills the replaced element's box while preserving aspect ratio, cropping excess content if necessary."
+      },
+      "id": "CSS/08/20"
+    }
+  ]
+}

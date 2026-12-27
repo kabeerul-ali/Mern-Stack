@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/10",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 10,
+  "title": "Clipboard, Geolocation and other browser APIs (permissions and security)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/10-clipboard-geolocation-permissions.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/10-clipboard-geolocation-permissions.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not ____ fabricated permissions or coordinates.",
+      "options": [
+        "opacity",
+        "display",
+        "overflow",
+        "visibility"
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not display fabricated permissions or coordinates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Do not display fabricated permissions or coordinates."
+      },
+      "id": "Browser-JavaScript/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNever request permissions merely because a ____ opens; explain the benefit before requesting.",
+      "options": [
+        "offset",
+        "filter",
+        "limit",
+        "page"
+      ],
+      "answerIndex": 3,
+      "explanation": "Never request permissions merely because a page opens; explain the benefit before requesting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Never request permissions merely because a page opens; explain the benefit before requesting."
+      },
+      "id": "Browser-JavaScript/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClipboard writeText is commonly available in secure contexts and may ____ user activation; reading generally has stricter requirements.",
+      "options": [
+        "CommonJS",
+        "export",
+        "import",
+        "require"
+      ],
+      "answerIndex": 3,
+      "explanation": "Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard and geolocation boundaries",
+        "evidence": "Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements."
+      },
+      "id": "Browser-JavaScript/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDevice APIs and when they work depend on ____ policy and embedded context.",
+      "options": [
+        "DNS resolver",
+        "router",
+        "client",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Device APIs and when they work depend on browser policy and embedded context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Device APIs and when they work depend on browser policy and embedded context."
+      },
+      "id": "Browser-JavaScript/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign a manual copy/____ fallback and a manually entered region when permissions are denied.",
+      "options": [
+        "option",
+        "textarea",
+        "select",
+        "fieldset"
+      ],
+      "answerIndex": 2,
+      "explanation": "Design a manual copy/select fallback and a manually entered region when permissions are denied.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Design a manual copy/select fallback and a manually entered region when permissions are denied."
+      },
+      "id": "Browser-JavaScript/10/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Granted / denied”?",
+      "options": [
+        "Result",
+        "Permission",
+        "User action",
+        "Fallback"
+      ],
+      "answerIndex": 1,
+      "explanation": "Permission: Granted / denied. Process: User action → Permission → Result → Fallback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Interactive diagram",
+        "evidence": "Permission | Granted / denied"
+      },
+      "id": "Browser-JavaScript/10/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Clipboard and geolocation boundaries”?",
+      "options": [
+        "Geolocation returns coordinates with reported accuracy, not necessarily a precise address.",
+        "Clipboard writeText is not commonly available in secure contexts and may require user activation; reading generally has stricter requirements.",
+        "Do display fabricated permissions or coordinates.",
+        "Use the minimum location needed; prefer retaining location or copying sensitive data without user intent."
+      ],
+      "answerIndex": 0,
+      "explanation": "Geolocation returns coordinates with reported accuracy, not necessarily a precise address. The other choices reverse or contradict the lesson’s guidance: Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.; Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements.; Do not display fabricated permissions or coordinates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard and geolocation boundaries",
+        "evidence": "Geolocation returns coordinates with reported accuracy, not necessarily a precise address."
+      },
+      "id": "Browser-JavaScript/10/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Permission-gated web APIs”?",
+      "options": [
+        "Never request permissions merely because a page opens; explain the benefit before requesting.",
+        "Never feature-detect availability and handle reject/denied/timeout cases.",
+        "Do display fabricated permissions or coordinates.",
+        "Geolocation, clipboard and devices are not sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts."
+      ],
+      "answerIndex": 0,
+      "explanation": "Never request permissions merely because a page opens; explain the benefit before requesting. The other choices reverse or contradict the lesson’s guidance: Always feature-detect availability and handle reject/denied/timeout cases.; Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts.; Do not display fabricated permissions or coordinates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Never request permissions merely because a page opens; explain the benefit before requesting."
+      },
+      "id": "Browser-JavaScript/10/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Graceful fallback”?",
+      "options": [
+        "Device APIs and when they work depend on browser policy and embedded context.",
+        "Do display fabricated permissions or coordinates.",
+        "Never feature-detect availability and handle reject/denied/timeout cases.",
+        "Design a manual copy/select fallback and a manually entered region when permissions are not denied."
+      ],
+      "answerIndex": 0,
+      "explanation": "Device APIs and when they work depend on browser policy and embedded context. The other choices reverse or contradict the lesson’s guidance: Do not display fabricated permissions or coordinates.; Design a manual copy/select fallback and a manually entered region when permissions are denied.; Always feature-detect availability and handle reject/denied/timeout cases..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Device APIs and when they work depend on browser policy and embedded context."
+      },
+      "id": "Browser-JavaScript/10/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Use only needed data”?",
+      "options": [
+        "Result",
+        "Permission",
+        "User action",
+        "Fallback"
+      ],
+      "answerIndex": 0,
+      "explanation": "Result: Use only needed data. Process: User action → Permission → Result → Fallback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Interactive diagram",
+        "evidence": "Result | Use only needed data"
+      },
+      "id": "Browser-JavaScript/10/10"
+    },
+    {
+      "prompt": "For Clipboard, Geolocation and other browser APIs (permissions and security):\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Design a manual copy/select fallback and a manually entered region when permissions are not denied.",
+        "Use the minimum location needed; prefer retaining location or copying sensitive data without user intent.",
+        "Always request permissions merely because a page opens; explain the benefit before requesting.",
+        "Explain permission denial and give a manual fallback; do not ask for location in this demo."
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain permission denial and give a manual fallback; do not ask for location in this demo. The other choices reverse or contradict the lesson’s guidance: Design a manual copy/select fallback and a manually entered region when permissions are denied.; Never request permissions merely because a page opens; explain the benefit before requesting.; Use the minimum location needed; avoid retaining location or copying sensitive data without user intent..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/10-clipboard-geolocation-permissions.html",
+        "section": "Practical scenario",
+        "evidence": "Explain permission denial and give a manual fallback; do not ask for location in this demo."
+      },
+      "id": "Browser-JavaScript/10/11"
+    },
+    {
+      "prompt": "For Clipboard, Geolocation and other browser APIs (permissions and security):\nWhich statement matches the lesson’s guidance in “Clipboard and geolocation boundaries”?",
+      "options": [
+        "Use the minimum location needed; prefer retaining location or copying sensitive data without user intent.",
+        "Geolocation, clipboard and devices are not sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts.",
+        "Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements.",
+        "Do display fabricated permissions or coordinates."
+      ],
+      "answerIndex": 2,
+      "explanation": "Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements. The other choices reverse or contradict the lesson’s guidance: Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts.; Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.; Do not display fabricated permissions or coordinates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard and geolocation boundaries",
+        "evidence": "Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements."
+      },
+      "id": "Browser-JavaScript/10/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Clipboard, Geolocation and browser permissions”?",
+      "options": [
+        "Explain permission denial and give a manual fallback; do ask for location in this demo.",
+        "Always request permissions merely because a page opens; explain the benefit before requesting.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "Do display fabricated permissions or coordinates."
+      ],
+      "answerIndex": 2,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Never request permissions merely because a page opens; explain the benefit before requesting.; Explain permission denial and give a manual fallback; do not ask for location in this demo.; Do not display fabricated permissions or coordinates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard, Geolocation and browser permissions",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/10/13"
+    },
+    {
+      "prompt": "For Clipboard, Geolocation and other browser APIs (permissions and security):\nWhich statement matches the lesson’s guidance in “Permission-gated web APIs”?",
+      "options": [
+        "Clipboard writeText is not commonly available in secure contexts and may require user activation; reading generally has stricter requirements.",
+        "Use the minimum location needed; prefer retaining location or copying sensitive data without user intent.",
+        "Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts.",
+        "Always request permissions merely because a page opens; explain the benefit before requesting."
+      ],
+      "answerIndex": 2,
+      "explanation": "Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts. The other choices reverse or contradict the lesson’s guidance: Clipboard writeText is commonly available in secure contexts and may require user activation; reading generally has stricter requirements.; Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.; Never request permissions merely because a page opens; explain the benefit before requesting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts."
+      },
+      "id": "Browser-JavaScript/10/14"
+    },
+    {
+      "prompt": "For Clipboard, Geolocation and other browser APIs (permissions and security):\nWhich statement matches the lesson’s guidance in “Graceful fallback”?",
+      "options": [
+        "Design a manual copy/select fallback and a manually entered region when permissions are not denied.",
+        "Permissions API support varies across capabilities and browsers.",
+        "Do display fabricated permissions or coordinates.",
+        "Geolocation, clipboard and devices are not sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts."
+      ],
+      "answerIndex": 1,
+      "explanation": "Permissions API support varies across capabilities and browsers. The other choices reverse or contradict the lesson’s guidance: Design a manual copy/select fallback and a manually entered region when permissions are denied.; Do not display fabricated permissions or coordinates.; Geolocation, clipboard and devices are sensitive capabilities requiring supported environments, user interaction/permission and often secure contexts..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Permissions API support varies across capabilities and browsers."
+      },
+      "id": "Browser-JavaScript/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always request permissions merely because a page opens; explain the benefit before requesting.\nB. Never feature-detect availability and handle reject/denied/timeout cases.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Never request permissions merely because a page opens; explain the benefit before requesting.\nB — Always feature-detect availability and handle reject/denied/timeout cases.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Never request permissions merely because a page opens; explain the benefit before requesting."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Always feature-detect availability and handle reject/denied/timeout cases."
+      },
+      "id": "Browser-JavaScript/10/16"
+    },
+    {
+      "prompt": "A browser denies geolocation permission. What should the app do?",
+      "options": [
+        "Read another site's location directly",
+        "Handle the denial and offer a manual fallback",
+        "Assume the coordinates are zero",
+        "Keep requesting in an unbounded loop"
+      ],
+      "answerIndex": 1,
+      "explanation": "Permission failures are expected; handle them transparently and provide an alternative.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Applied practice",
+        "evidence": "Permission failures are expected; handle them transparently and provide an alternative."
+      },
+      "id": "Browser-JavaScript/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain permission denial and give a manual fallback; do not ask for location in this demo.\nB. Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Explain permission denial and give a manual fallback; do not ask for location in this demo.\nB — Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/qa/10-clipboard-geolocation-permissions.html",
+        "section": "Practical scenario",
+        "evidence": "Explain permission denial and give a manual fallback; do not ask for location in this demo."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard and geolocation boundaries",
+        "evidence": "Use the minimum location needed; avoid retaining location or copying sensitive data without user intent."
+      },
+      "id": "Browser-JavaScript/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not display fabricated permissions or coordinates.\nB. Design a manual copy/select fallback and a manually entered region when permissions are not denied.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not display fabricated permissions or coordinates.\nB — Design a manual copy/select fallback and a manually entered region when permissions are denied.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Do not display fabricated permissions or coordinates."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Graceful fallback",
+        "evidence": "Design a manual copy/select fallback and a manually entered region when permissions are denied."
+      },
+      "id": "Browser-JavaScript/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.\nB. Always feature-detect availability and handle reject/denied/timeout cases.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use the minimum location needed; avoid retaining location or copying sensitive data without user intent.\nB — Always feature-detect availability and handle reject/denied/timeout cases.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Clipboard and geolocation boundaries",
+        "evidence": "Use the minimum location needed; avoid retaining location or copying sensitive data without user intent."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/10-clipboard-geolocation-permissions.html",
+        "section": "Permission-gated web APIs",
+        "evidence": "Always feature-detect availability and handle reject/denied/timeout cases."
+      },
+      "id": "Browser-JavaScript/10/20"
+    }
+  ]
+}

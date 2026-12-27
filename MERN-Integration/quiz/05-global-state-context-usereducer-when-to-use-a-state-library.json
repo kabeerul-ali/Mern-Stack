@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/05",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 5,
+  "title": "Global state: Context/useReducer; when to use a state library",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/05-global-state-context-reducer-store.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/05-global-state-context-reducer-store.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nNot necessarily; dedicated ____/query handling may fit better.",
+      "options": [
+        "invalidation",
+        "cache",
+        "optimistic update",
+        "refetch"
+      ],
+      "answerIndex": 1,
+      "explanation": "Not necessarily; dedicated cache/query handling may fit better.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Interview practice",
+        "evidence": "Not necessarily; dedicated cache/query handling may fit better."
+      },
+      "id": "MERN-Integration/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ frequently changing state from stable config, avoid duplicating server results.",
+      "options": [
+        "slice",
+        "Split",
+        "replace",
+        "substr"
+      ],
+      "answerIndex": 1,
+      "explanation": "Split frequently changing state from stable config, avoid duplicating server results.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Split frequently changing state from stable config, avoid duplicating server results."
+      },
+      "id": "MERN-Integration/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReducer expresses pure ____ transitions; context supplies state/dispatch across subtree.",
+      "options": [
+        "result",
+        "task",
+        "STAR",
+        "action"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree."
+      },
+      "id": "MERN-Integration/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA state library does not replace server cache/____.",
+      "options": [
+        "authentication",
+        "authorization",
+        "schema validation",
+        "sanitization"
+      ],
+      "answerIndex": 1,
+      "explanation": "A state library does not replace server cache/authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Persistence",
+        "evidence": "A state library does not replace server cache/authorization."
+      },
+      "id": "MERN-Integration/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ expresses pure action transitions; context supplies state/dispatch across subtree.",
+      "options": [
+        "Consumer",
+        "prop drilling",
+        "Reducer",
+        "Provider"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree."
+      },
+      "id": "MERN-Integration/05/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Persistence”?",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "Avoid selector-enabled store for larger cross-feature update needs when measured.",
+        "A state library does replace server cache/authorization.",
+        "Persist only suitable non-sensitive preferences/drafts, validate on restore, reset private data on logout."
+      ],
+      "answerIndex": 3,
+      "explanation": "Persist only suitable non-sensitive preferences/drafts, validate on restore, reset private data on logout. The other choices reverse or contradict the lesson’s guidance: A state library does not replace server cache/authorization.; Split frequently changing state from stable config, avoid duplicating server results.; Use selector-enabled store for larger cross-feature update needs when measured..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Persistence",
+        "evidence": "Persist only suitable non-sensitive preferences/drafts, validate on restore, reset private data on logout."
+      },
+      "id": "MERN-Integration/05/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “State categories”?",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "Keep state close to usage; lifting state or context is enough for many cases.",
+        "A state library does replace server cache/authorization.",
+        "Avoid selector-enabled store for larger cross-feature update needs when measured."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep state close to usage; lifting state or context is enough for many cases. The other choices reverse or contradict the lesson’s guidance: A state library does not replace server cache/authorization.; Split frequently changing state from stable config, avoid duplicating server results.; Use selector-enabled store for larger cross-feature update needs when measured..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "State categories",
+        "evidence": "Keep state close to usage; lifting state or context is enough for many cases."
+      },
+      "id": "MERN-Integration/05/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Component”?",
+      "options": [
+        "Local",
+        "Server cache",
+        "Shared",
+        "URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Local: Component. Process: Local → Shared → Server cache → URL.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Interactive diagram",
+        "evidence": "Local | Component"
+      },
+      "id": "MERN-Integration/05/08"
+    },
+    {
+      "prompt": "For Global state: Context/useReducer; when to use a state library:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "A state library does replace server cache/authorization.",
+        "When many related components need shared client state.",
+        "Do not keep state close to usage; lifting state or context is enough for many cases."
+      ],
+      "answerIndex": 2,
+      "explanation": "When many related components need shared client state. The other choices reverse or contradict the lesson’s guidance: Keep state close to usage; lifting state or context is enough for many cases.; A state library does not replace server cache/authorization.; Split frequently changing state from stable config, avoid duplicating server results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Interview practice",
+        "evidence": "When many related components need shared client state."
+      },
+      "id": "MERN-Integration/05/09"
+    },
+    {
+      "prompt": "For Global state: Context/useReducer; when to use a state library:\nWhich statement matches the lesson’s guidance in “State categories”?",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "A state library does replace server cache/authorization.",
+        "Distinguish local UI (modal/draft), shared client state (theme/session/cart), URL state (filters) and server cache (fetched entities).",
+        "Do not keep state close to usage; lifting state or context is enough for many cases."
+      ],
+      "answerIndex": 2,
+      "explanation": "Distinguish local UI (modal/draft), shared client state (theme/session/cart), URL state (filters) and server cache (fetched entities). The other choices reverse or contradict the lesson’s guidance: A state library does not replace server cache/authorization.; Keep state close to usage; lifting state or context is enough for many cases.; Split frequently changing state from stable config, avoid duplicating server results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "State categories",
+        "evidence": "Distinguish local UI (modal/draft), shared client state (theme/session/cart), URL state (filters) and server cache (fetched entities)."
+      },
+      "id": "MERN-Integration/05/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Reducer/context”?",
+      "options": [
+        "A state library does replace server cache/authorization.",
+        "Do not keep state close to usage; lifting state or context is enough for many cases.",
+        "Use selector-enabled store for larger cross-feature update needs when measured.",
+        "Split frequently changing state from stable config, prefer duplicating server results."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use selector-enabled store for larger cross-feature update needs when measured. The other choices reverse or contradict the lesson’s guidance: Split frequently changing state from stable config, avoid duplicating server results.; Keep state close to usage; lifting state or context is enough for many cases.; A state library does not replace server cache/authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Use selector-enabled store for larger cross-feature update needs when measured."
+      },
+      "id": "MERN-Integration/05/11"
+    },
+    {
+      "prompt": "For Global state: Context/useReducer; when to use a state library:\nWhich statement matches the lesson’s guidance in “Reducer/context”?",
+      "options": [
+        "Reducer expresses pure action transitions; context supplies state/dispatch across subtree.",
+        "Do not keep state close to usage; lifting state or context is enough for many cases.",
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "Avoid selector-enabled store for larger cross-feature update needs when measured."
+      ],
+      "answerIndex": 0,
+      "explanation": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree. The other choices reverse or contradict the lesson’s guidance: Split frequently changing state from stable config, avoid duplicating server results.; Keep state close to usage; lifting state or context is enough for many cases.; Use selector-enabled store for larger cross-feature update needs when measured..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Reducer expresses pure action transitions; context supplies state/dispatch across subtree."
+      },
+      "id": "MERN-Integration/05/12"
+    },
+    {
+      "prompt": "For Global state: Context/useReducer; when to use a state library:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "A state library does replace server cache/authorization.",
+        "Do not keep state close to usage; lifting state or context is enough for many cases.",
+        "Classify state for e-commerce, keep filters URL and server products separate, test cart reset."
+      ],
+      "answerIndex": 3,
+      "explanation": "Classify state for e-commerce, keep filters URL and server products separate, test cart reset. The other choices reverse or contradict the lesson’s guidance: Keep state close to usage; lifting state or context is enough for many cases.; Split frequently changing state from stable config, avoid duplicating server results.; A state library does not replace server cache/authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/qa/05-global-state-context-reducer-store.html",
+        "section": "Practical scenario",
+        "evidence": "Classify state for e-commerce, keep filters URL and server products separate, test cart reset."
+      },
+      "id": "MERN-Integration/05/13"
+    },
+    {
+      "prompt": "For Global state: Context/useReducer; when to use a state library:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Split frequently changing state from stable config, prefer duplicating server results.",
+        "A state library does replace server cache/authorization.",
+        "Do not keep state close to usage; lifting state or context is enough for many cases.",
+        "Not necessarily; dedicated cache/query handling may fit better."
+      ],
+      "answerIndex": 3,
+      "explanation": "Not necessarily; dedicated cache/query handling may fit better. The other choices reverse or contradict the lesson’s guidance: A state library does not replace server cache/authorization.; Split frequently changing state from stable config, avoid duplicating server results.; Keep state close to usage; lifting state or context is enough for many cases..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Interview practice",
+        "evidence": "Not necessarily; dedicated cache/query handling may fit better."
+      },
+      "id": "MERN-Integration/05/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Remote data”?",
+      "options": [
+        "Local",
+        "Server cache",
+        "URL",
+        "Shared"
+      ],
+      "answerIndex": 1,
+      "explanation": "Server cache: Remote data. Process: Local → Shared → Server cache → URL.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Interactive diagram",
+        "evidence": "Server cache | Remote data"
+      },
+      "id": "MERN-Integration/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A state library does replace server cache/authorization.\nB. Keep state close to usage; lifting state or context is enough for many cases.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A state library does not replace server cache/authorization.\nB — Keep state close to usage; lifting state or context is enough for many cases.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Persistence",
+        "evidence": "A state library does not replace server cache/authorization."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "State categories",
+        "evidence": "Keep state close to usage; lifting state or context is enough for many cases."
+      },
+      "id": "MERN-Integration/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep state close to usage; lifting state or context is enough for many cases.\nB. Split frequently changing state from stable config, avoid duplicating server results.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep state close to usage; lifting state or context is enough for many cases.\nB — Split frequently changing state from stable config, avoid duplicating server results.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "State categories",
+        "evidence": "Keep state close to usage; lifting state or context is enough for many cases."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Split frequently changing state from stable config, avoid duplicating server results."
+      },
+      "id": "MERN-Integration/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use selector-enabled store for larger cross-feature update needs when measured.\nB. A state library does replace server cache/authorization.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use selector-enabled store for larger cross-feature update needs when measured.\nB — A state library does not replace server cache/authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Use selector-enabled store for larger cross-feature update needs when measured."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Persistence",
+        "evidence": "A state library does not replace server cache/authorization."
+      },
+      "id": "MERN-Integration/05/18"
+    },
+    {
+      "prompt": "When several unrelated components need coordinated state transitions, which approach can centralize those transitions?",
+      "options": [
+        "Context with a reducer",
+        "One DOM attribute for all state",
+        "A separate database password per component",
+        "Duplicate independent counters everywhere"
+      ],
+      "answerIndex": 0,
+      "explanation": "Context provides shared access and a reducer defines predictable action-driven transitions.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Applied practice",
+        "evidence": "Context provides shared access and a reducer defines predictable action-driven transitions."
+      },
+      "id": "MERN-Integration/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Split frequently changing state from stable config, avoid duplicating server results.\nB. Avoid selector-enabled store for larger cross-feature update needs when measured.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Split frequently changing state from stable config, avoid duplicating server results.\nB — Use selector-enabled store for larger cross-feature update needs when measured.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Split frequently changing state from stable config, avoid duplicating server results."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/05-global-state-context-reducer-store.html",
+        "section": "Reducer/context",
+        "evidence": "Use selector-enabled store for larger cross-feature update needs when measured."
+      },
+      "id": "MERN-Integration/05/20"
+    }
+  ]
+}

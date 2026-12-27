@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/02",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 2,
+  "title": "Variables: var, let, const; scope and hoisting",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/02-variables-scope-hoisting-tdz.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/02-variables-scope-hoisting-tdz.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why does let behave differently in a for loop?",
+      "options": [
+        "It supplies a distinct per-iteration binding captured by each callback.",
+        "Its lexical binding is created during scope setup, but it cannot be accessed before initialization because of the TDZ.",
+        "The callbacks close over one shared var binding; by callback execution, the loop has usually finished and the binding holds its final value.",
+        "The loop creates per-iteration lexical bindings, allowing each callback to capture its iteration's value."
+      ],
+      "answerIndex": 3,
+      "explanation": "The loop creates per-iteration lexical bindings, allowing each callback to capture its iteration's value.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/02-variables-scope-hoisting-tdz.html",
+        "section": "Why does let behave differently in a for loop?",
+        "evidence": "The loop creates per-iteration lexical bindings, allowing each callback to capture its iteration's value."
+      },
+      "id": "JavaScript/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA binding is visible only within its enclosing block and nested scopes. let and const have ____.",
+      "options": [
+        "global scope",
+        "module scope",
+        "lexical scope",
+        "block scope"
+      ],
+      "answerIndex": 3,
+      "explanation": "A binding is visible only within its enclosing block and nested scopes. let and const have block scope.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/02-variables-scope-hoisting-tdz.html",
+        "section": "What is block scope?",
+        "evidence": "A binding is visible only within its enclosing block and nested scopes. let and const have block scope."
+      },
+      "id": "JavaScript/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ — Function or global-script — Block — Block",
+      "options": [
+        "headers",
+        "rowspan",
+        "caption",
+        "Scope"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scope — Function or global-script — Block — Block",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "var, let and const",
+        "evidence": "Scope — Function or global-script — Block — Block"
+      },
+      "id": "JavaScript/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIdentifier lookup follows lexical nesting. var is function/____ scoped; let and const are block scoped.",
+      "options": [
+        "local",
+        "global",
+        "derived",
+        "controlled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Identifier lookup follows lexical nesting. var is function/global scoped; let and const are block scoped.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Bindings and scope resolution",
+        "evidence": "Identifier lookup follows lexical nesting. var is function/global scoped; let and const are block scoped."
+      },
+      "id": "JavaScript/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAccess before ____ — undefined (when in same var scope) — ReferenceError (TDZ) — ReferenceError (TDZ)",
+      "options": [
+        "method",
+        "callback function",
+        "declaration",
+        "expression"
+      ],
+      "answerIndex": 2,
+      "explanation": "Access before declaration — undefined (when in same var scope) — ReferenceError (TDZ) — ReferenceError (TDZ)",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "var, let and const",
+        "evidence": "Access before declaration — undefined (when in same var scope) — ReferenceError (TDZ) — ReferenceError (TDZ)"
+      },
+      "id": "JavaScript/02/05"
+    },
+    {
+      "prompt": "Why can let fix loop callback output?",
+      "options": [
+        "The loop creates per-iteration lexical bindings, allowing each callback to capture its iteration's value.",
+        "The callbacks close over one shared var binding; by callback execution, the loop has usually finished and the binding holds its final value.",
+        "It supplies a distinct per-iteration binding captured by each callback.",
+        "Declaration introduces the binding; initialization supplies its first value; assignment stores a value; reassignment changes an already initialized binding."
+      ],
+      "answerIndex": 2,
+      "explanation": "It supplies a distinct per-iteration binding captured by each callback.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Interview recap",
+        "evidence": "It supplies a distinct per-iteration binding captured by each callback."
+      },
+      "id": "JavaScript/02/06"
+    },
+    {
+      "prompt": "var vs let vs const?",
+      "options": [
+        "var is function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment.",
+        "Declaration introduces the binding; initialization supplies its first value; assignment stores a value; reassignment changes an already initialized binding.",
+        "A binding declared with var inside a function is available throughout that function, not merely inside the nearest block.",
+        "A binding is visible only within its enclosing block and nested scopes. let and const have block scope."
+      ],
+      "answerIndex": 0,
+      "explanation": "var is function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/02-variables-scope-hoisting-tdz.html",
+        "section": "var vs let vs const?",
+        "evidence": "var is function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment."
+      },
+      "id": "JavaScript/02/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn a ____ classic script, top-level var can become a property of the global object; top-level let/const do not.",
+      "options": [
+        "database",
+        "load balancer",
+        "browser",
+        "client"
+      ],
+      "answerIndex": 2,
+      "explanation": "In a browser classic script, top-level var can become a property of the global object; top-level let/const do not.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Global / top-level scope",
+        "evidence": "In a browser classic script, top-level var can become a property of the global object; top-level let/const do not."
+      },
+      "id": "JavaScript/02/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “let and const”?",
+      "options": [
+        "Callback",
+        "Function scope",
+        "Block scope",
+        "Outer environment"
+      ],
+      "answerIndex": 2,
+      "explanation": "Block scope: let and const. Process: Outer environment → Function scope → Block scope → Callback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Interactive diagram",
+        "evidence": "Block scope | let and const"
+      },
+      "id": "JavaScript/02/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "script",
+        "doctype",
+        "meta",
+        "link"
+      ],
+      "answerIndex": 0,
+      "explanation": "In a browser classic script, top-level var can become a property of the global object; top-level let/const do not. In the example the missing token is script.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Block scope",
+        "evidence": "if (true) {\n  let local = 10;\n  const fixed = 20;\n  var leaksOut = 30;\n}\n// local and fixed are inaccessible here\nconsole.log(leaksOut); // 30 (assuming same containing function/global script)"
+      },
+      "code": "if (true) {\n  let local = 10;\n  const fixed = 20;\n  var leaksOut = 30;\n}\n// local and fixed are inaccessible here\nconsole.log(leaksOut); // 30 (assuming same containing function/global ____)",
+      "language": "js",
+      "id": "JavaScript/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Global / module”?",
+      "options": [
+        "Callback",
+        "Function scope",
+        "Block scope",
+        "Outer environment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Outer environment: Global / module. Process: Outer environment → Function scope → Block scope → Callback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Interactive diagram",
+        "evidence": "Outer environment | Global / module"
+      },
+      "id": "JavaScript/02/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “var, let and const”?",
+      "options": [
+        "Same-scope redeclaration — Allowed — Not allowed — Not allowed",
+        "Prefer const by default, let when reassignment is needed, and prefer var in new code.",
+        "Its lexical binding is created during scope setup, but it can be accessed before initialization because of the TDZ.",
+        "var is not function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment."
+      ],
+      "answerIndex": 0,
+      "explanation": "Same-scope redeclaration — Allowed — Not allowed — Not allowed The other choices reverse or contradict the lesson’s guidance: var is function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment.; Prefer const by default, let when reassignment is needed, and avoid var in new code.; Its lexical binding is created during scope setup, but it cannot be accessed before initialization because of the TDZ..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "var, let and const",
+        "evidence": "Same-scope redeclaration — Allowed — Not allowed — Not allowed"
+      },
+      "id": "JavaScript/02/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “What is the recommended declaration style?”?",
+      "options": [
+        "Prefer const by default, let when reassignment is needed, and prefer var in new code.",
+        "Prefer const, use let when reassignment is necessary, and avoid var in modern code.",
+        "var is not function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment.",
+        "In a browser classic script, top-level var can become a property of the global object; top-level let/const do."
+      ],
+      "answerIndex": 1,
+      "explanation": "Prefer const, use let when reassignment is necessary, and avoid var in modern code. The other choices reverse or contradict the lesson’s guidance: Prefer const by default, let when reassignment is needed, and avoid var in new code.; var is function/global-script scoped and allows same-scope redeclaration and reassignment. let is block-scoped, permits reassignment but not same-scope redeclaration. const is block-scoped, requires initialization and disallows reassignment.; In a browser classic script, top-level var can become a property of the global object; top-level let/const do not..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/02-variables-scope-hoisting-tdz.html",
+        "section": "What is the recommended declaration style?",
+        "evidence": "Prefer const, use let when reassignment is necessary, and avoid var in modern code."
+      },
+      "id": "JavaScript/02/13"
+    },
+    {
+      "prompt": "For Variables: var, let, const; scope and hoisting:\nWhich statement matches the lesson’s guidance in “var, let and const”?",
+      "options": [
+        "Hoisted — Yes; initialized to undefined — Binding created, uninitialized until declaration — Binding created, uninitialized until declaration",
+        "Yes, its lexical binding is not created during scope setup.",
+        "The TDZ is not the interval from entering a lexical binding's scope until that binding is initialized.",
+        "Function declarations are not initialized during setup, var starts undefined, and lexical declarations remain uninitialized until evaluation reaches them."
+      ],
+      "answerIndex": 0,
+      "explanation": "Hoisted — Yes; initialized to undefined — Binding created, uninitialized until declaration — Binding created, uninitialized until declaration The other choices reverse or contradict the lesson’s guidance: Function declarations are initialized during setup, var starts undefined, and lexical declarations remain uninitialized until evaluation reaches them.; The TDZ is the interval from entering a lexical binding's scope until that binding is initialized.; Yes, its lexical binding is created during scope setup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "var, let and const",
+        "evidence": "Hoisted — Yes; initialized to undefined — Binding created, uninitialized until declaration — Binding created, uninitialized until declaration"
+      },
+      "id": "JavaScript/02/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "bigint",
+        "undefined",
+        "number",
+        "function"
+      ],
+      "answerIndex": 1,
+      "explanation": "Access before declaration — undefined (when in same var scope) — ReferenceError (TDZ) — ReferenceError (TDZ) In the example the missing token is undefined.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Hoisting",
+        "evidence": "console.log(status); // undefined\nvar status = \"ready\";"
+      },
+      "code": "console.log(status); // ____\nvar status = \"ready\";",
+      "language": "js",
+      "id": "JavaScript/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Yes, its lexical binding is not created during scope setup.\nB. In a browser classic script, top-level var can become a property of the global object; top-level let/const do not.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Yes, its lexical binding is created during scope setup.\nB — In a browser classic script, top-level var can become a property of the global object; top-level let/const do not.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/02-variables-scope-hoisting-tdz.html",
+        "section": "Is let hoisted?",
+        "evidence": "Yes, its lexical binding is created during scope setup."
+      },
+      "secondarySource": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Global / top-level scope",
+        "evidence": "In a browser classic script, top-level var can become a property of the global object; top-level let/const do not."
+      },
+      "id": "JavaScript/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Function declarations have their own hoisting behavior; do not assume that function expressions assigned to variables can be called before initialization.\nB. Lexical declarations using let/const are also established before execution reaches their declaration, but remain uninitialized during the TDZ.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Function declarations have their own hoisting behavior; do not assume that function expressions assigned to variables can be called before initialization.\nB — Lexical declarations using let/const are also established before execution reaches their declaration, but remain uninitialized during the TDZ.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Hoisting",
+        "evidence": "Function declarations have their own hoisting behavior; do not assume that function expressions assigned to variables can be called before initialization."
+      },
+      "secondarySource": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Hoisting",
+        "evidence": "Lexical declarations using let/const are also established before execution reaches their declaration, but remain uninitialized during the TDZ."
+      },
+      "id": "JavaScript/02/17"
+    },
+    {
+      "prompt": "What does this code print?",
+      "options": [
+        "2",
+        "1",
+        "ReferenceError",
+        "undefined"
+      ],
+      "answerIndex": 1,
+      "explanation": "The inner let belongs to its own block scope and shadows, rather than changes, the outer x.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Applied practice",
+        "evidence": "The inner let belongs to its own block scope and shadows, rather than changes, the outer x."
+      },
+      "code": "let x = 1;\n{ let x = 2; }\nconsole.log(x);",
+      "language": "javascript",
+      "id": "JavaScript/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Function declarations are not initialized during setup, var starts undefined, and lexical declarations remain uninitialized until evaluation reaches them.\nB. Identifier lookup follows lexical nesting. var is not function/global scoped; let and const are block scoped.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Function declarations are initialized during setup, var starts undefined, and lexical declarations remain uninitialized until evaluation reaches them.\nB — Identifier lookup follows lexical nesting. var is function/global scoped; let and const are block scoped.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Hoisting and temporal dead zone",
+        "evidence": "Function declarations are initialized during setup, var starts undefined, and lexical declarations remain uninitialized until evaluation reaches them."
+      },
+      "secondarySource": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Bindings and scope resolution",
+        "evidence": "Identifier lookup follows lexical nesting. var is function/global scoped; let and const are block scoped."
+      },
+      "id": "JavaScript/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer const by default, let when reassignment is needed, and prefer var in new code.\nB. let and const are not scoped to their nearest enclosing block:",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Prefer const by default, let when reassignment is needed, and avoid var in new code.\nB — let and const are scoped to their nearest enclosing block:",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "var, let and const",
+        "evidence": "Prefer const by default, let when reassignment is needed, and avoid var in new code."
+      },
+      "secondarySource": {
+        "path": "JavaScript/02-variables-scope-hoisting-tdz.html",
+        "section": "Block scope",
+        "evidence": "let and const are scoped to their nearest enclosing block:"
+      },
+      "id": "JavaScript/02/20"
+    }
+  ]
+}

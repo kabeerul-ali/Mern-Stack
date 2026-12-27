@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/05",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 5,
+  "title": "HTTP request/response lifecycle, REST conventions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/05-http-rest-lifecycle.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/05-http-rest-lifecycle.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA successful transport can ____ an application error status.",
+      "options": [
+        "return",
+        "throw",
+        "next(error)",
+        "next"
+      ],
+      "answerIndex": 0,
+      "explanation": "A successful transport can return an application error status.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "A successful transport can return an application error status."
+      },
+      "id": "Developer-Workflow/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is stateless at the protocol model; sessions/cookies or tokens provide application context.",
+      "options": [
+        "TCP",
+        "HTTP",
+        "HTTPS",
+        "DNS"
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "HTTP model",
+        "evidence": "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context."
+      },
+      "id": "Developer-Workflow/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nGET is safe; PUT and ____ are intended to be idempotent in terms of resource state.",
+      "options": [
+        "POST",
+        "DELETE",
+        "PATCH",
+        "HEAD"
+      ],
+      "answerIndex": 1,
+      "explanation": "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state."
+      },
+      "id": "Developer-Workflow/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nGET retrieves, POST typically creates, PUT replaces, ____ partially updates, DELETE removes.",
+      "options": [
+        "PATCH",
+        "minor",
+        "major",
+        "prerelease"
+      ],
+      "answerIndex": 0,
+      "explanation": "GET retrieves, POST typically creates, PUT replaces, PATCH partially updates, DELETE removes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "GET retrieves, POST typically creates, PUT replaces, PATCH partially updates, DELETE removes."
+      },
+      "id": "Developer-Workflow/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nREST is an architectural ____ commonly implemented using HTTP.",
+      "options": [
+        "data-*",
+        "style",
+        "id",
+        "hidden"
+      ],
+      "answerIndex": 1,
+      "explanation": "REST is an architectural style commonly implemented using HTTP.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Interview practice",
+        "evidence": "REST is an architectural style commonly implemented using HTTP."
+      },
+      "id": "Developer-Workflow/05/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “HTTP model”?",
+      "options": [
+        "HTTP is not stateless at the protocol model; sessions/cookies or tokens provide application context.",
+        "Server parses, routes, validates, performs work and returns status, headers and body.",
+        "Avoid meaningful status codes, pagination, validation and stable response shapes.",
+        "A successful transport cannot return an application error status."
+      ],
+      "answerIndex": 1,
+      "explanation": "Server parses, routes, validates, performs work and returns status, headers and body. The other choices reverse or contradict the lesson’s guidance: HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.; Use meaningful status codes, pagination, validation and stable response shapes.; A successful transport can return an application error status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "HTTP model",
+        "evidence": "Server parses, routes, validates, performs work and returns status, headers and body."
+      },
+      "id": "Developer-Workflow/05/06"
+    },
+    {
+      "prompt": "For HTTP request/response lifecycle, REST conventions:\nWhich statement matches the lesson’s guidance in “HTTP model”?",
+      "options": [
+        "A successful transport cannot return an application error status.",
+        "HTTP is not stateless at the protocol model; sessions/cookies or tokens provide application context.",
+        "Avoid timeouts/cancellation and retries only when safe (or with idempotency guarantees).",
+        "Client sends method, URL, headers and optional body."
+      ],
+      "answerIndex": 3,
+      "explanation": "Client sends method, URL, headers and optional body. The other choices reverse or contradict the lesson’s guidance: HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.; Use timeouts/cancellation and retries only when safe (or with idempotency guarantees).; A successful transport can return an application error status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "HTTP model",
+        "evidence": "Client sends method, URL, headers and optional body."
+      },
+      "id": "Developer-Workflow/05/07"
+    },
+    {
+      "prompt": "For HTTP request/response lifecycle, REST conventions:\nWhich statement matches the lesson’s guidance in “HTTP model”?\n(Review item 8)",
+      "options": [
+        "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.",
+        "REST is not an architectural style commonly implemented using HTTP.",
+        "A successful transport cannot return an application error status.",
+        "GET is not safe; PUT and DELETE are intended to be idempotent in terms of resource state."
+      ],
+      "answerIndex": 0,
+      "explanation": "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context. The other choices reverse or contradict the lesson’s guidance: A successful transport can return an application error status.; REST is an architectural style commonly implemented using HTTP.; GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "HTTP model",
+        "evidence": "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context."
+      },
+      "id": "Developer-Workflow/05/08"
+    },
+    {
+      "prompt": "For HTTP request/response lifecycle, REST conventions:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "A successful transport cannot return an application error status.",
+        "HTTP is not stateless at the protocol model; sessions/cookies or tokens provide application context.",
+        "Avoid meaningful status codes, pagination, validation and stable response shapes.",
+        "Design a notes API contract with 5 endpoints, validation and status codes."
+      ],
+      "answerIndex": 3,
+      "explanation": "Design a notes API contract with 5 endpoints, validation and status codes. The other choices reverse or contradict the lesson’s guidance: Use meaningful status codes, pagination, validation and stable response shapes.; A successful transport can return an application error status.; HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/qa/05-http-rest-lifecycle.html",
+        "section": "Practical scenario",
+        "evidence": "Design a notes API contract with 5 endpoints, validation and status codes."
+      },
+      "id": "Developer-Workflow/05/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Status/JSON”?",
+      "options": [
+        "Response",
+        "Client",
+        "Service",
+        "Router"
+      ],
+      "answerIndex": 0,
+      "explanation": "Response: Status/JSON. Process: Client → Router → Service → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Response | Status/JSON"
+      },
+      "id": "Developer-Workflow/05/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Resilience”?",
+      "options": [
+        "Avoid timeouts/cancellation and retries only when safe (or with idempotency guarantees).",
+        "REST is not an architectural style commonly implemented using HTTP.",
+        "Use meaningful status codes, pagination, validation and stable response shapes.",
+        "A successful transport cannot return an application error status."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use meaningful status codes, pagination, validation and stable response shapes. The other choices reverse or contradict the lesson’s guidance: A successful transport can return an application error status.; Use timeouts/cancellation and retries only when safe (or with idempotency guarantees).; REST is an architectural style commonly implemented using HTTP..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "Use meaningful status codes, pagination, validation and stable response shapes."
+      },
+      "id": "Developer-Workflow/05/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resource/method”?",
+      "options": [
+        "Service",
+        "Response",
+        "Router",
+        "Client"
+      ],
+      "answerIndex": 2,
+      "explanation": "Router: Resource/method. Process: Client → Router → Service → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Router | Resource/method"
+      },
+      "id": "Developer-Workflow/05/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “REST conventions”?",
+      "options": [
+        "GET is not safe; PUT and DELETE are intended to be idempotent in terms of resource state.",
+        "A successful transport cannot return an application error status.",
+        "Represent resources with nouns such as /notes and /notes/:id.",
+        "REST is not an architectural style commonly implemented using HTTP."
+      ],
+      "answerIndex": 2,
+      "explanation": "Represent resources with nouns such as /notes and /notes/:id. The other choices reverse or contradict the lesson’s guidance: GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state.; A successful transport can return an application error status.; REST is an architectural style commonly implemented using HTTP..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "Represent resources with nouns such as /notes and /notes/:id."
+      },
+      "id": "Developer-Workflow/05/13"
+    },
+    {
+      "prompt": "For HTTP request/response lifecycle, REST conventions:\nWhich statement matches the lesson’s guidance in “REST conventions”?",
+      "options": [
+        "Avoid timeouts/cancellation and retries only when safe (or with idempotency guarantees).",
+        "REST is not an architectural style commonly implemented using HTTP.",
+        "A successful transport cannot return an application error status.",
+        "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state."
+      ],
+      "answerIndex": 3,
+      "explanation": "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state. The other choices reverse or contradict the lesson’s guidance: Use timeouts/cancellation and retries only when safe (or with idempotency guarantees).; A successful transport can return an application error status.; REST is an architectural style commonly implemented using HTTP..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state."
+      },
+      "id": "Developer-Workflow/05/14"
+    },
+    {
+      "prompt": "For HTTP request/response lifecycle, REST conventions:\nWhich statement matches the lesson’s guidance in “REST conventions”?\n(Review item 15)",
+      "options": [
+        "REST is not an architectural style commonly implemented using HTTP.",
+        "GET is not safe; PUT and DELETE are intended to be idempotent in terms of resource state.",
+        "HTTP is not stateless at the protocol model; sessions/cookies or tokens provide application context.",
+        "GET retrieves, POST typically creates, PUT replaces, PATCH partially updates, DELETE removes."
+      ],
+      "answerIndex": 3,
+      "explanation": "GET retrieves, POST typically creates, PUT replaces, PATCH partially updates, DELETE removes. The other choices reverse or contradict the lesson’s guidance: GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state.; HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.; REST is an architectural style commonly implemented using HTTP..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "GET retrieves, POST typically creates, PUT replaces, PATCH partially updates, DELETE removes."
+      },
+      "id": "Developer-Workflow/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid timeouts/cancellation and retries only when safe (or with idempotency guarantees).\nB. HTTP is not stateless at the protocol model; sessions/cookies or tokens provide application context.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use timeouts/cancellation and retries only when safe (or with idempotency guarantees).\nB — HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "Use timeouts/cancellation and retries only when safe (or with idempotency guarantees)."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "HTTP model",
+        "evidence": "HTTP is stateless at the protocol model; sessions/cookies or tokens provide application context."
+      },
+      "id": "Developer-Workflow/05/16"
+    },
+    {
+      "prompt": "Which method normally retrieves a resource without changing its server state?",
+      "options": [
+        "PATCH",
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "answerIndex": 1,
+      "explanation": "GET has safe semantics and is intended for retrieval.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "GET has safe semantics and is intended for retrieval."
+      },
+      "id": "Developer-Workflow/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A successful transport cannot return an application error status.\nB. REST is an architectural style commonly implemented using HTTP.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A successful transport can return an application error status.\nB — REST is an architectural style commonly implemented using HTTP.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "A successful transport can return an application error status."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Interview practice",
+        "evidence": "REST is an architectural style commonly implemented using HTTP."
+      },
+      "id": "Developer-Workflow/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid timeouts/cancellation and retries only when safe (or with idempotency guarantees).\nB. GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use timeouts/cancellation and retries only when safe (or with idempotency guarantees).\nB — GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "Use timeouts/cancellation and retries only when safe (or with idempotency guarantees)."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "REST conventions",
+        "evidence": "GET is safe; PUT and DELETE are intended to be idempotent in terms of resource state."
+      },
+      "id": "Developer-Workflow/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. REST is an architectural style commonly implemented using HTTP.\nB. Use meaningful status codes, pagination, validation and stable response shapes.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — REST is an architectural style commonly implemented using HTTP.\nB — Use meaningful status codes, pagination, validation and stable response shapes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Interview practice",
+        "evidence": "REST is an architectural style commonly implemented using HTTP."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/05-http-rest-lifecycle.html",
+        "section": "Resilience",
+        "evidence": "Use meaningful status codes, pagination, validation and stable response shapes."
+      },
+      "id": "Developer-Workflow/05/20"
+    }
+  ]
+}

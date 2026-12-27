@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/01",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 1,
+  "title": "Node.js runtime, V8, libuv, browser JS vs Node.js",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/01-node-runtime-v8-libuv.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/01-node-runtime-v8-libuv.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nJS callbacks generally execute on one event-loop thread per process, ____ I/O can progress concurrently.",
+      "options": [
+        "while",
+        "for...in",
+        "do-while",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently."
+      },
+      "id": "NodeJS/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; it is a ____ runtime with host APIs.",
+      "options": [
+        "JSON",
+        "HTML",
+        "JavaScript",
+        "SVG"
+      ],
+      "answerIndex": 2,
+      "explanation": "No; it is a JavaScript runtime with host APIs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interview practice",
+        "evidence": "No; it is a JavaScript runtime with host APIs."
+      },
+      "id": "NodeJS/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHandle errors and terminate gracefully rather than depending on ____ mutable state for request isolation.",
+      "options": [
+        "controlled",
+        "global",
+        "local",
+        "uncontrolled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Handle errors and terminate gracefully rather than depending on global mutable state for request isolation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Server lifecycle",
+        "evidence": "Handle errors and terminate gracefully rather than depending on global mutable state for request isolation."
+      },
+      "id": "NodeJS/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNode.js hosts ECMAScript with V8 and native bindings. libuv coordinates ____ and asynchronous I/O; some operations use OS facilities or thread pool.",
+      "options": [
+        "web API",
+        "microtask queue",
+        "task queue",
+        "event loop"
+      ],
+      "answerIndex": 3,
+      "explanation": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Runtime architecture",
+        "evidence": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool."
+      },
+      "id": "NodeJS/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNode.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and ____; some operations use OS facilities or thread pool.",
+      "options": [
+        "synchronous I/O",
+        "non-blocking I/O",
+        "asynchronous I/O",
+        "blocking I/O"
+      ],
+      "answerIndex": 2,
+      "explanation": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Runtime architecture",
+        "evidence": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool."
+      },
+      "id": "NodeJS/01/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Server lifecycle”?",
+      "options": [
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Process starts, evaluates modules, starts listeners and handles callbacks until no referenced work remains or shutdown occurs.",
+        "Explain why document is not unavailable, and contrast asynchronous I/O with CPU-intensive loops."
+      ],
+      "answerIndex": 2,
+      "explanation": "Process starts, evaluates modules, starts listeners and handles callbacks until no referenced work remains or shutdown occurs. The other choices reverse or contradict the lesson’s guidance: JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.; JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads.; Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Server lifecycle",
+        "evidence": "Process starts, evaluates modules, starts listeners and handles callbacks until no referenced work remains or shutdown occurs."
+      },
+      "id": "NodeJS/01/06"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "No; it is not a JavaScript runtime with host APIs.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads."
+      ],
+      "answerIndex": 3,
+      "explanation": "JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads. The other choices reverse or contradict the lesson’s guidance: JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.; No; it is a JavaScript runtime with host APIs.; Node has environment-specific timer/nextTick scheduling, not identical to a browser..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interview practice",
+        "evidence": "JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads."
+      },
+      "id": "NodeJS/01/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Native bindings”?",
+      "options": [
+        "JS source",
+        "Node APIs",
+        "Event loop",
+        "libuv / OS"
+      ],
+      "answerIndex": 1,
+      "explanation": "Node APIs: Native bindings. Process: JS source → Node APIs → libuv / OS → Event loop.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interactive diagram",
+        "evidence": "Node APIs | Native bindings"
+      },
+      "id": "NodeJS/01/08"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+        "No; it is not a JavaScript runtime with host APIs.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser."
+      ],
+      "answerIndex": 0,
+      "explanation": "Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops. The other choices reverse or contradict the lesson’s guidance: Node has environment-specific timer/nextTick scheduling, not identical to a browser.; JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads.; No; it is a JavaScript runtime with host APIs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/qa/01-node-runtime-v8-libuv.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops."
+      },
+      "id": "NodeJS/01/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Concurrency”?",
+      "options": [
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Explain why document is not unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+        "Node has environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads."
+      ],
+      "answerIndex": 2,
+      "explanation": "Node has environment-specific timer/nextTick scheduling, not identical to a browser. The other choices reverse or contradict the lesson’s guidance: JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.; Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.; JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "Node has environment-specific timer/nextTick scheduling, not identical to a browser."
+      },
+      "id": "NodeJS/01/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Runtime architecture”?",
+      "options": [
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool."
+      ],
+      "answerIndex": 3,
+      "explanation": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool. The other choices reverse or contradict the lesson’s guidance: JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads.; Node has environment-specific timer/nextTick scheduling, not identical to a browser.; JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Runtime architecture",
+        "evidence": "Node.js hosts ECMAScript with V8 and native bindings. libuv coordinates event loop and asynchronous I/O; some operations use OS facilities or thread pool."
+      },
+      "id": "NodeJS/01/11"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Runtime architecture”?",
+      "options": [
+        "Explain why document is not unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "Unlike browsers Node supplies fs, process, networking, streams and command-line APIs, not a default document/window DOM.",
+        "No; it is not a JavaScript runtime with host APIs."
+      ],
+      "answerIndex": 2,
+      "explanation": "Unlike browsers Node supplies fs, process, networking, streams and command-line APIs, not a default document/window DOM. The other choices reverse or contradict the lesson’s guidance: Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.; No; it is a JavaScript runtime with host APIs.; JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Runtime architecture",
+        "evidence": "Unlike browsers Node supplies fs, process, networking, streams and command-line APIs, not a default document/window DOM."
+      },
+      "id": "NodeJS/01/12"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Concurrency”?",
+      "options": [
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "Heavy synchronous work blocks other callbacks; a worker thread or separate job process may handle CPU-bound tasks."
+      ],
+      "answerIndex": 3,
+      "explanation": "Heavy synchronous work blocks other callbacks; a worker thread or separate job process may handle CPU-bound tasks. The other choices reverse or contradict the lesson’s guidance: JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.; JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads.; Node has environment-specific timer/nextTick scheduling, not identical to a browser..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "Heavy synchronous work blocks other callbacks; a worker thread or separate job process may handle CPU-bound tasks."
+      },
+      "id": "NodeJS/01/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Run callbacks”?",
+      "options": [
+        "Event loop",
+        "JS source",
+        "Node APIs",
+        "libuv / OS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Event loop: Run callbacks. Process: JS source → Node APIs → libuv / OS → Event loop.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interactive diagram",
+        "evidence": "Event loop | Run callbacks"
+      },
+      "id": "NodeJS/01/14"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Concurrency”?\n(Review item 15)",
+      "options": [
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.",
+        "JS typically runs on one event-loop thread per process, but host I/O and workers cannot use other threads.",
+        "No; it is not a JavaScript runtime with host APIs."
+      ],
+      "answerIndex": 1,
+      "explanation": "JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently. The other choices reverse or contradict the lesson’s guidance: JS typically runs on one event-loop thread per process, but host I/O and workers can use other threads.; Node has environment-specific timer/nextTick scheduling, not identical to a browser.; No; it is a JavaScript runtime with host APIs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently."
+      },
+      "id": "NodeJS/01/15"
+    },
+    {
+      "prompt": "For Node.js runtime, V8, libuv, browser JS vs Node.js:\nWhich statement matches the lesson’s guidance in “Server lifecycle”?",
+      "options": [
+        "Handle errors and terminate gracefully rather than depending on global mutable state for request isolation.",
+        "Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.",
+        "JS callbacks generally execute on one event-loop thread per process, while I/O cannot progress concurrently.",
+        "Explain why document is not unavailable, and contrast asynchronous I/O with CPU-intensive loops."
+      ],
+      "answerIndex": 0,
+      "explanation": "Handle errors and terminate gracefully rather than depending on global mutable state for request isolation. The other choices reverse or contradict the lesson’s guidance: JS callbacks generally execute on one event-loop thread per process, while I/O can progress concurrently.; Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.; Node has environment-specific timer/nextTick scheduling, not identical to a browser..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Server lifecycle",
+        "evidence": "Handle errors and terminate gracefully rather than depending on global mutable state for request isolation."
+      },
+      "id": "NodeJS/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. No; it is a JavaScript runtime with host APIs.\nB. Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — No; it is a JavaScript runtime with host APIs.\nB — Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interview practice",
+        "evidence": "No; it is a JavaScript runtime with host APIs."
+      },
+      "secondarySource": {
+        "path": "NodeJS/qa/01-node-runtime-v8-libuv.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops."
+      },
+      "id": "NodeJS/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Node does not have environment-specific timer/nextTick scheduling, not identical to a browser.\nB. Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Node has environment-specific timer/nextTick scheduling, not identical to a browser.\nB — Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "Node has environment-specific timer/nextTick scheduling, not identical to a browser."
+      },
+      "secondarySource": {
+        "path": "NodeJS/qa/01-node-runtime-v8-libuv.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why document is unavailable, and contrast asynchronous I/O with CPU-intensive loops."
+      },
+      "id": "NodeJS/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. No; it is not a JavaScript runtime with host APIs.\nB. Node has environment-specific timer/nextTick scheduling, not identical to a browser.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — No; it is a JavaScript runtime with host APIs.\nB — Node has environment-specific timer/nextTick scheduling, not identical to a browser.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Interview practice",
+        "evidence": "No; it is a JavaScript runtime with host APIs."
+      },
+      "secondarySource": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Concurrency",
+        "evidence": "Node has environment-specific timer/nextTick scheduling, not identical to a browser."
+      },
+      "id": "NodeJS/01/19"
+    },
+    {
+      "prompt": "Which part of Node.js executes JavaScript language code?",
+      "options": [
+        "libuv alone",
+        "V8",
+        "Express",
+        "MongoDB"
+      ],
+      "answerIndex": 1,
+      "explanation": "V8 is the JavaScript engine; libuv supplies event-loop and asynchronous I/O facilities.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/01-node-runtime-v8-libuv.html",
+        "section": "Applied practice",
+        "evidence": "V8 is the JavaScript engine; libuv supplies event-loop and asynchronous I/O facilities."
+      },
+      "id": "NodeJS/01/20"
+    }
+  ]
+}

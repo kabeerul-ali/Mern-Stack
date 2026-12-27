@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "React/06",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 6,
+  "title": "State, useState, updates, batching, derived state",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/06-state-usestate-batching-derived.html"
+  ],
+  "qaPaths": [
+    "React/qa/06-state-usestate-batching-derived.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nReact uses identity and position to preserve component state; changing a key can intentionally ____ state.",
+      "options": [
+        "number",
+        "email",
+        "reset",
+        "checkbox"
+      ],
+      "answerIndex": 2,
+      "explanation": "React uses identity and position to preserve component state; changing a key can intentionally reset state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "React uses identity and position to preserve component state; changing a key can intentionally reset state."
+      },
+      "id": "React/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact uses identity and ____ to preserve component state; changing a key can intentionally reset state.",
+      "options": [
+        "z-index",
+        "opacity",
+        "position",
+        "visibility"
+      ],
+      "answerIndex": 2,
+      "explanation": "React uses identity and position to preserve component state; changing a key can intentionally reset state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "React uses identity and position to preserve component state; changing a key can intentionally reset state."
+      },
+      "id": "React/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ returns a value for the current render and a setter.",
+      "options": [
+        "useContext",
+        "useState",
+        "useRef",
+        "useMemo"
+      ],
+      "answerIndex": 1,
+      "explanation": "useState returns a value for the current render and a setter.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "useState returns a value for the current render and a setter."
+      },
+      "id": "React/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact uses identity and position to preserve ____ state; changing a key can intentionally reset state.",
+      "options": [
+        "context",
+        "element",
+        "prop",
+        "component"
+      ],
+      "answerIndex": 3,
+      "explanation": "React uses identity and position to preserve component state; changing a key can intentionally reset state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "React uses identity and position to preserve component state; changing a key can intentionally reset state."
+      },
+      "id": "React/06/04"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Compute next state”?",
+      "options": [
+        "Render snapshot",
+        "Render",
+        "Queue update",
+        "Commit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Render: Compute next state. Process: Render snapshot → Queue update → Render → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Compute next state"
+      },
+      "id": "React/06/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “State snapshots”?",
+      "options": [
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state.",
+        "Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+        "Use functional updates when computing from previous state.",
+        "State should not describe minimal information that changes independently."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use functional updates when computing from previous state. The other choices reverse or contradict the lesson’s guidance: Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.; State should describe minimal information that changes independently.; React uses identity and position to preserve component state; changing a key can intentionally reset state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "Use functional updates when computing from previous state."
+      },
+      "id": "React/06/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Identity and update queues”?",
+      "options": [
+        "State should not describe minimal information that changes independently.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state.",
+        "Explain batching and do store double separately.",
+        "Do not rely on reading the new value immediately after setter."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not rely on reading the new value immediately after setter. The other choices reverse or contradict the lesson’s guidance: React uses identity and position to preserve component state; changing a key can intentionally reset state.; State should describe minimal information that changes independently.; Explain batching and do not store double separately..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "Do not rely on reading the new value immediately after setter."
+      },
+      "id": "React/06/07"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “State snapshots”?",
+      "options": [
+        "Avoid functional updates when computing from previous state.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state.",
+        "Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+        "Mutate neither objects nor arrays stored in state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Mutate neither objects nor arrays stored in state. The other choices reverse or contradict the lesson’s guidance: Use functional updates when computing from previous state.; React uses identity and position to preserve component state; changing a key can intentionally reset state.; Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "Mutate neither objects nor arrays stored in state."
+      },
+      "id": "React/06/08"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “State snapshots”?\n(Review item 9)",
+      "options": [
+        "Setters schedule updates; a handler sees the snapshot from its render.",
+        "Avoid functional updates when computing from previous state.",
+        "State should not describe minimal information that changes independently.",
+        "Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge."
+      ],
+      "answerIndex": 0,
+      "explanation": "Setters schedule updates; a handler sees the snapshot from its render. The other choices reverse or contradict the lesson’s guidance: Use functional updates when computing from previous state.; Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.; State should describe minimal information that changes independently..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "Setters schedule updates; a handler sees the snapshot from its render."
+      },
+      "id": "React/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Updater functions”?",
+      "options": [
+        "Queue update",
+        "Commit",
+        "Render snapshot",
+        "Render"
+      ],
+      "answerIndex": 0,
+      "explanation": "Queue update: Updater functions. Process: Render snapshot → Queue update → Render → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Interactive diagram",
+        "evidence": "Queue update | Updater functions"
+      },
+      "id": "React/06/10"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “Identity and update queues”?",
+      "options": [
+        "Do rely on reading the new value immediately after setter.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state.",
+        "Updates with the same value may be skipped.",
+        "Avoid functional updates when computing from previous state."
+      ],
+      "answerIndex": 2,
+      "explanation": "Updates with the same value may be skipped. The other choices reverse or contradict the lesson’s guidance: Do not rely on reading the new value immediately after setter.; React uses identity and position to preserve component state; changing a key can intentionally reset state.; Use functional updates when computing from previous state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "Updates with the same value may be skipped."
+      },
+      "id": "React/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Derived state”?",
+      "options": [
+        "Avoid functional updates when computing from previous state.",
+        "Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+        "State should not describe minimal information that changes independently.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge. The other choices reverse or contradict the lesson’s guidance: State should describe minimal information that changes independently.; Use functional updates when computing from previous state.; React uses identity and position to preserve component state; changing a key can intentionally reset state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge."
+      },
+      "id": "React/06/12"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “Derived state”?",
+      "options": [
+        "State should describe minimal information that changes independently.",
+        "Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+        "Avoid functional updates when computing from previous state.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state."
+      ],
+      "answerIndex": 0,
+      "explanation": "State should describe minimal information that changes independently. The other choices reverse or contradict the lesson’s guidance: Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.; Use functional updates when computing from previous state.; React uses identity and position to preserve component state; changing a key can intentionally reset state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "State should describe minimal information that changes independently."
+      },
+      "id": "React/06/13"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “State snapshots”?\n(Review item 14)",
+      "options": [
+        "Avoid functional updates when computing from previous state.",
+        "Do rely on reading the new value immediately after setter.",
+        "Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+        "useState returns a value for the current render and a setter."
+      ],
+      "answerIndex": 3,
+      "explanation": "useState returns a value for the current render and a setter. The other choices reverse or contradict the lesson’s guidance: Do not rely on reading the new value immediately after setter.; Use functional updates when computing from previous state.; Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "useState returns a value for the current render and a setter."
+      },
+      "id": "React/06/14"
+    },
+    {
+      "prompt": "For State, useState, updates, batching, derived state:\nWhich statement matches the lesson’s guidance in “State snapshots”?\n(Review item 15)",
+      "options": [
+        "Avoid functional updates when computing from previous state.",
+        "React batches updates when applicable.",
+        "Explain batching and do store double separately.",
+        "React uses identity and position to preserve component state; changing a key cannot intentionally reset state."
+      ],
+      "answerIndex": 1,
+      "explanation": "React batches updates when applicable. The other choices reverse or contradict the lesson’s guidance: Use functional updates when computing from previous state.; React uses identity and position to preserve component state; changing a key can intentionally reset state.; Explain batching and do not store double separately..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "React batches updates when applicable."
+      },
+      "id": "React/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain batching and do store double separately.\nB. Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Explain batching and do not store double separately.\nB — Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/06-state-usestate-batching-derived.html",
+        "section": "Practical scenario",
+        "evidence": "Explain batching and do not store double separately."
+      },
+      "secondarySource": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge."
+      },
+      "id": "React/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do rely on reading the new value immediately after setter.\nB. Avoid storing values that cannot be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not rely on reading the new value immediately after setter.\nB — Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Identity and update queues",
+        "evidence": "Do not rely on reading the new value immediately after setter."
+      },
+      "secondarySource": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "Avoid storing values that can be calculated from props/state, such as filtered lists or totals, because duplicated state can diverge."
+      },
+      "id": "React/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid functional updates when computing from previous state.\nB. State should describe minimal information that changes independently.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use functional updates when computing from previous state.\nB — State should describe minimal information that changes independently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "State snapshots",
+        "evidence": "Use functional updates when computing from previous state."
+      },
+      "secondarySource": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "State should describe minimal information that changes independently."
+      },
+      "id": "React/06/18"
+    },
+    {
+      "prompt": "What is the next count after this handler runs once, starting at count = 0?",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "NaN"
+      ],
+      "answerIndex": 0,
+      "explanation": "Functional updates receive the queued prior state. Both increments are applied even when updates are batched.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Applied practice",
+        "evidence": "Functional updates receive the queued prior state. Both increments are applied even when updates are batched."
+      },
+      "code": "setCount(c => c + 1);\nsetCount(c => c + 1);",
+      "language": "javascript",
+      "id": "React/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain batching and do not store double separately.\nB. State should not describe minimal information that changes independently.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Explain batching and do not store double separately.\nB — State should describe minimal information that changes independently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/06-state-usestate-batching-derived.html",
+        "section": "Practical scenario",
+        "evidence": "Explain batching and do not store double separately."
+      },
+      "secondarySource": {
+        "path": "React/06-state-usestate-batching-derived.html",
+        "section": "Derived state",
+        "evidence": "State should describe minimal information that changes independently."
+      },
+      "id": "React/06/20"
+    }
+  ]
+}

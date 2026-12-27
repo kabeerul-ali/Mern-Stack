@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "React/03",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 3,
+  "title": "JSX rules, expressions, fragments, rendering",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/03-jsx-expressions-fragments-rendering.html"
+  ],
+  "qaPaths": [
+    "React/qa/03-jsx-expressions-fragments-rendering.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nStatements such as if cannot be directly placed inside ____ braces.",
+      "options": [
+        "declaration",
+        "arrow function",
+        "expression",
+        "method"
+      ],
+      "answerIndex": 2,
+      "explanation": "Statements such as if cannot be directly placed inside expression braces.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Statements such as if cannot be directly placed inside expression braces."
+      },
+      "id": "React/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ describes React elements using JavaScript-like markup.",
+      "options": [
+        "JSX",
+        "CSS",
+        "JavaScript",
+        "SVG"
+      ],
+      "answerIndex": 0,
+      "explanation": "JSX describes React elements using JavaScript-like markup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "JSX describes React elements using JavaScript-like markup."
+      },
+      "id": "React/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse one returned root element or a Fragment; close tags, use camelCase DOM props like ____/onClick, and braces for expressions.",
+      "options": [
+        "style",
+        "children",
+        "className",
+        "key"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions."
+      },
+      "id": "React/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nObjects are not valid ____ directly.",
+      "options": [
+        "ref",
+        "props",
+        "state",
+        "children"
+      ],
+      "answerIndex": 3,
+      "explanation": "Objects are not valid children directly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Rendering values",
+        "evidence": "Objects are not valid children directly."
+      },
+      "id": "React/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStrings, numbers, elements and arrays of renderable nodes can display; null/____/booleans generally render nothing.",
+      "options": [
+        "undefined",
+        "false",
+        "Infinity",
+        "NaN"
+      ],
+      "answerIndex": 0,
+      "explanation": "Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Rendering values",
+        "evidence": "Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing."
+      },
+      "id": "React/03/05"
+    },
+    {
+      "prompt": "For JSX rules, expressions, fragments, rendering:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Statements such as if can be directly placed inside expression braces.",
+        "Avoid one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+        "JSX is transformed by tooling; do call components directly as ordinary functions when they need React lifecycle/hooks.",
+        "Not directly; braces take expressions. Compute outside or use an expression."
+      ],
+      "answerIndex": 3,
+      "explanation": "Not directly; braces take expressions. Compute outside or use an expression. The other choices reverse or contradict the lesson’s guidance: Statements such as if cannot be directly placed inside expression braces.; Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.; JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Not directly; braces take expressions. Compute outside or use an expression."
+      },
+      "id": "React/03/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resolve children”?",
+      "options": [
+        "Render",
+        "JSX",
+        "Transform",
+        "Commit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Render: Resolve children. Process: JSX → Transform → Render → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Resolve children"
+      },
+      "id": "React/03/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Component identity”?",
+      "options": [
+        "Statements such as if can be directly placed inside expression braces.",
+        "Avoid one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+        "Fragments avoid unnecessary DOM wrappers.",
+        "JSX is transformed by tooling; do call components directly as ordinary functions when they need React lifecycle/hooks."
+      ],
+      "answerIndex": 2,
+      "explanation": "Fragments avoid unnecessary DOM wrappers. The other choices reverse or contradict the lesson’s guidance: JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.; Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.; Statements such as if cannot be directly placed inside expression braces..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "Fragments avoid unnecessary DOM wrappers."
+      },
+      "id": "React/03/08"
+    },
+    {
+      "prompt": "For JSX rules, expressions, fragments, rendering:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 9)",
+      "options": [
+        "Avoid one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+        "Group sibling nodes without introducing a wrapper DOM element.",
+        "Fragments prefer unnecessary DOM wrappers.",
+        "Strings, numbers, elements and arrays of renderable nodes cannot display; null/undefined/booleans generally render nothing."
+      ],
+      "answerIndex": 1,
+      "explanation": "Group sibling nodes without introducing a wrapper DOM element. The other choices reverse or contradict the lesson’s guidance: Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.; Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing.; Fragments avoid unnecessary DOM wrappers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Group sibling nodes without introducing a wrapper DOM element."
+      },
+      "id": "React/03/09"
+    },
+    {
+      "prompt": "For JSX rules, expressions, fragments, rendering:\nWhich statement matches the lesson’s guidance in “Component identity”?",
+      "options": [
+        "Capitalized tags refer to component variables, lower-case tags to host elements.",
+        "Avoid one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+        "Fragments prefer unnecessary DOM wrappers.",
+        "JSX is transformed by tooling; do call components directly as ordinary functions when they need React lifecycle/hooks."
+      ],
+      "answerIndex": 0,
+      "explanation": "Capitalized tags refer to component variables, lower-case tags to host elements. The other choices reverse or contradict the lesson’s guidance: Fragments avoid unnecessary DOM wrappers.; JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.; Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "Capitalized tags refer to component variables, lower-case tags to host elements."
+      },
+      "id": "React/03/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Rendering values”?",
+      "options": [
+        "JSX escapes ordinary text interpolation, unlike unsafe raw HTML insertion.",
+        "JSX is transformed by tooling; do call components directly as ordinary functions when they need React lifecycle/hooks.",
+        "Objects are valid children directly.",
+        "Strings, numbers, elements and arrays of renderable nodes cannot display; null/undefined/booleans generally render nothing."
+      ],
+      "answerIndex": 0,
+      "explanation": "JSX escapes ordinary text interpolation, unlike unsafe raw HTML insertion. The other choices reverse or contradict the lesson’s guidance: JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.; Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing.; Objects are not valid children directly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Rendering values",
+        "evidence": "JSX escapes ordinary text interpolation, unlike unsafe raw HTML insertion."
+      },
+      "id": "React/03/11"
+    },
+    {
+      "prompt": "For JSX rules, expressions, fragments, rendering:\nWhich statement matches the lesson’s guidance in “Component identity”?\n(Review item 12)",
+      "options": [
+        "Fragments prefer unnecessary DOM wrappers.",
+        "Statements such as if can be directly placed inside expression braces.",
+        "JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.",
+        "Objects are valid children directly."
+      ],
+      "answerIndex": 2,
+      "explanation": "JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks. The other choices reverse or contradict the lesson’s guidance: Fragments avoid unnecessary DOM wrappers.; Objects are not valid children directly.; Statements such as if cannot be directly placed inside expression braces..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks."
+      },
+      "id": "React/03/12"
+    },
+    {
+      "prompt": "For JSX rules, expressions, fragments, rendering:\nWhich statement matches the lesson’s guidance in “Rendering values”?",
+      "options": [
+        "Objects are valid children directly.",
+        "Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing.",
+        "Fragments prefer unnecessary DOM wrappers.",
+        "Statements such as if can be directly placed inside expression braces."
+      ],
+      "answerIndex": 1,
+      "explanation": "Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing. The other choices reverse or contradict the lesson’s guidance: Objects are not valid children directly.; Fragments avoid unnecessary DOM wrappers.; Statements such as if cannot be directly placed inside expression braces..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Rendering values",
+        "evidence": "Strings, numbers, elements and arrays of renderable nodes can display; null/undefined/booleans generally render nothing."
+      },
+      "id": "React/03/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "style",
+        "className",
+        "children",
+        "key"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions. In the example the missing token is className.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Worked example",
+        "evidence": "export default function App(){\n const name=\"Kabeerul\"; const done=true;\n return <><h2 className=\"title\">Hello {name}</h2><p>{done?\"Complete\":\"Pending\"}</p></>;\n}"
+      },
+      "code": "export default function App(){\n const name=\"Kabeerul\"; const done=true;\n return <><h2 ____=\"title\">Hello {name}</h2><p>{done?\"Complete\":\"Pending\"}</p></>;\n}",
+      "language": "jsx",
+      "id": "React/03/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Source expression”?",
+      "options": [
+        "Render",
+        "JSX",
+        "Commit",
+        "Transform"
+      ],
+      "answerIndex": 1,
+      "explanation": "JSX: Source expression. Process: JSX → Transform → Render → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "JSX | Source expression"
+      },
+      "id": "React/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Fragments avoid unnecessary DOM wrappers.\nB. Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Fragments avoid unnecessary DOM wrappers.\nB — Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "Fragments avoid unnecessary DOM wrappers."
+      },
+      "secondarySource": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions."
+      },
+      "id": "React/03/16"
+    },
+    {
+      "prompt": "How do you render a JavaScript expression inside JSX?",
+      "options": [
+        "Wrap it in HTML comments",
+        "Use square brackets around the JSX tag",
+        "Use a CSS selector",
+        "Wrap it in curly braces"
+      ],
+      "answerIndex": 3,
+      "explanation": "JSX curly braces embed JavaScript expressions.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Applied practice",
+        "evidence": "JSX curly braces embed JavaScript expressions."
+      },
+      "id": "React/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.\nB. Avoid one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks.\nB — Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "JSX is transformed by tooling; do not call components directly as ordinary functions when they need React lifecycle/hooks."
+      },
+      "secondarySource": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Use one returned root element or a Fragment; close tags, use camelCase DOM props like className/onClick, and braces for expressions."
+      },
+      "id": "React/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Objects are not valid children directly.\nB. Statements such as if cannot be directly placed inside expression braces.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Objects are not valid children directly.\nB — Statements such as if cannot be directly placed inside expression braces.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Rendering values",
+        "evidence": "Objects are not valid children directly."
+      },
+      "secondarySource": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Statements such as if cannot be directly placed inside expression braces."
+      },
+      "id": "React/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Fragments prefer unnecessary DOM wrappers.\nB. Statements such as if can be directly placed inside expression braces.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Fragments avoid unnecessary DOM wrappers.\nB — Statements such as if cannot be directly placed inside expression braces.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "Component identity",
+        "evidence": "Fragments avoid unnecessary DOM wrappers."
+      },
+      "secondarySource": {
+        "path": "React/03-jsx-expressions-fragments-rendering.html",
+        "section": "JSX syntax",
+        "evidence": "Statements such as if cannot be directly placed inside expression braces."
+      },
+      "id": "React/03/20"
+    }
+  ]
+}

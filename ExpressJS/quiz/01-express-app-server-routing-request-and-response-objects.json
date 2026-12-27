@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/01",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 1,
+  "title": "Express app, server, routing, request and response objects",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/01-express-app-routing-req-res.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/01-express-app-routing-req-res.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress provides routing and middleware on top of Node HTTP. app or ____ maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server.",
+      "options": [
+        "database",
+        "load balancer",
+        "DNS resolver",
+        "router"
+      ],
+      "answerIndex": 3,
+      "explanation": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server."
+      },
+      "id": "ExpressJS/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress provides routing and ____ on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server.",
+      "options": [
+        "middleware",
+        "route handler",
+        "service",
+        "controller"
+      ],
+      "answerIndex": 0,
+      "explanation": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server."
+      },
+      "id": "ExpressJS/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse Express 5 in an ESM Node project; define bounded ____ for JSON payloads and a final 404 handler.",
+      "options": [
+        "app.use",
+        "app.get",
+        "express.Router",
+        "express.json"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler."
+      },
+      "id": "ExpressJS/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA handler must send/finish a response or pass control with ____.",
+      "options": [
+        "return",
+        "next",
+        "throw",
+        "next(error)"
+      ],
+      "answerIndex": 1,
+      "explanation": "A handler must send/finish a response or pass control with next.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "A handler must send/finish a response or pass control with next."
+      },
+      "id": "ExpressJS/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStop ____ server after practice.",
+      "options": [
+        "global",
+        "uncontrolled",
+        "local",
+        "derived"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stop local server after practice.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/01-express-app-routing-req-res.html",
+        "section": "Practical scenario",
+        "evidence": "Stop local server after practice."
+      },
+      "id": "ExpressJS/01/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Method/path”?",
+      "options": [
+        "Request",
+        "Response",
+        "Route",
+        "Middleware"
+      ],
+      "answerIndex": 0,
+      "explanation": "Request: Method/path. Process: Request → Middleware → Route → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Method/path"
+      },
+      "id": "ExpressJS/01/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Express application”?",
+      "options": [
+        "Return after early response to prefer double sends.",
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+        "A handler must not send/finish a response or pass control with next.",
+        "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server."
+      ],
+      "answerIndex": 3,
+      "explanation": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server. The other choices reverse or contradict the lesson’s guidance: A handler must send/finish a response or pass control with next.; Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.; Return after early response to avoid double sends..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "Express provides routing and middleware on top of Node HTTP. app or router maps method/path to handler; req contains incoming data and res exposes response methods. listen starts server."
+      },
+      "id": "ExpressJS/01/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Request and response”?",
+      "options": [
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+        "Do not keep server binding/config separate for testability.",
+        "Return after early response to avoid double sends.",
+        "A handler must not send/finish a response or pass control with next."
+      ],
+      "answerIndex": 2,
+      "explanation": "Return after early response to avoid double sends. The other choices reverse or contradict the lesson’s guidance: A handler must send/finish a response or pass control with next.; Keep server binding/config separate for testability.; Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Request and response",
+        "evidence": "Return after early response to avoid double sends."
+      },
+      "id": "ExpressJS/01/08"
+    },
+    {
+      "prompt": "For Express app, server, routing, request and response objects:\nWhich statement matches the lesson’s guidance in “Request and response”?",
+      "options": [
+        "Return after early response to prefer double sends.",
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+        "req.method, path, params, query, headers and body provide different inputs. res.status sets status, res.json serializes and sets JSON content type, res.send sends supported representations.",
+        "A handler must not send/finish a response or pass control with next."
+      ],
+      "answerIndex": 2,
+      "explanation": "req.method, path, params, query, headers and body provide different inputs. res.status sets status, res.json serializes and sets JSON content type, res.send sends supported representations. The other choices reverse or contradict the lesson’s guidance: Return after early response to avoid double sends.; Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.; A handler must send/finish a response or pass control with next..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Request and response",
+        "evidence": "req.method, path, params, query, headers and body provide different inputs. res.status sets status, res.json serializes and sets JSON content type, res.send sends supported representations."
+      },
+      "id": "ExpressJS/01/09"
+    },
+    {
+      "prompt": "For Express app, server, routing, request and response objects:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+        "A handler must not send/finish a response or pass control with next.",
+        "Routing, middleware composition and convenient request/response helpers.",
+        "Return after early response to prefer double sends."
+      ],
+      "answerIndex": 2,
+      "explanation": "Routing, middleware composition and convenient request/response helpers. The other choices reverse or contradict the lesson’s guidance: A handler must send/finish a response or pass control with next.; Return after early response to avoid double sends.; Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Interview practice",
+        "evidence": "Routing, middleware composition and convenient request/response helpers."
+      },
+      "id": "ExpressJS/01/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Parse/inspect”?",
+      "options": [
+        "Request",
+        "Middleware",
+        "Route",
+        "Response"
+      ],
+      "answerIndex": 1,
+      "explanation": "Middleware: Parse/inspect. Process: Request → Middleware → Route → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Interactive diagram",
+        "evidence": "Middleware | Parse/inspect"
+      },
+      "id": "ExpressJS/01/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "429",
+        "404",
+        "401",
+        "422"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler. In the example the missing token is 404.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Worked example",
+        "evidence": "import express from \"express\";\nconst app=express();\napp.use(express.json({limit:\"16kb\"}));\napp.get(\"/health\",(req,res)=>res.json({ok:true}));\napp.use((req,res)=>res.status(404).json({error:\"Not found\"}));\napp.listen(3000,\"127.0.0.1\");"
+      },
+      "code": "import express from \"express\";\nconst app=express();\napp.use(express.json({limit:\"16kb\"}));\napp.get(\"/health\",(req,res)=>res.json({ok:true}));\napp.use((req,res)=>res.status(____).json({error:\"Not found\"}));\napp.listen(3000,\"127.0.0.1\");",
+      "language": "express",
+      "id": "ExpressJS/01/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "res.end",
+        "res.status",
+        "res.send",
+        "res.redirect"
+      ],
+      "answerIndex": 1,
+      "explanation": "req.method, path, params, query, headers and body provide different inputs. res.status sets status, res.json serializes and sets JSON content type, res.send sends supported representations. In the example the missing token is res.status.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Worked example",
+        "evidence": "import express from \"express\";\nconst app=express();\napp.use(express.json({limit:\"16kb\"}));\napp.get(\"/health\",(req,res)=>res.json({ok:true}));\napp.use((req,res)=>res.status(404).json({error:\"Not found\"}));\napp.listen(3000,\"127.0.0.1\");"
+      },
+      "code": "import express from \"express\";\nconst app=express();\napp.use(express.json({limit:\"16kb\"}));\napp.get(\"/health\",(req,res)=>res.json({ok:true}));\napp.use((req,res)=>____(404).json({error:\"Not found\"}));\napp.listen(3000,\"127.0.0.1\");",
+      "language": "express",
+      "id": "ExpressJS/01/13"
+    },
+    {
+      "prompt": "For Express app, server, routing, request and response objects:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Stop local server after practice.",
+        "Do not keep server binding/config separate for testability.",
+        "Return after early response to prefer double sends.",
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler."
+      ],
+      "answerIndex": 0,
+      "explanation": "Stop local server after practice. The other choices reverse or contradict the lesson’s guidance: Keep server binding/config separate for testability.; Return after early response to avoid double sends.; Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/01-express-app-routing-req-res.html",
+        "section": "Practical scenario",
+        "evidence": "Stop local server after practice."
+      },
+      "id": "ExpressJS/01/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Local setup”?",
+      "options": [
+        "Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.",
+        "Keep server binding/config separate for testability.",
+        "A handler must not send/finish a response or pass control with next.",
+        "Return after early response to prefer double sends."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep server binding/config separate for testability. The other choices reverse or contradict the lesson’s guidance: Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.; A handler must send/finish a response or pass control with next.; Return after early response to avoid double sends..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Keep server binding/config separate for testability."
+      },
+      "id": "ExpressJS/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A handler must not send/finish a response or pass control with next.\nB. Do not keep server binding/config separate for testability.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A handler must send/finish a response or pass control with next.\nB — Keep server binding/config separate for testability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "A handler must send/finish a response or pass control with next."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Keep server binding/config separate for testability."
+      },
+      "id": "ExpressJS/01/16"
+    },
+    {
+      "prompt": "Which object represents the HTTP response in an Express route handler?",
+      "options": [
+        "next",
+        "app.locals",
+        "req",
+        "res"
+      ],
+      "answerIndex": 3,
+      "explanation": "res provides methods for setting the status, headers and response body.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Applied practice",
+        "evidence": "res provides methods for setting the status, headers and response body."
+      },
+      "id": "ExpressJS/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.\nB. A handler must not send/finish a response or pass control with next.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.\nB — A handler must send/finish a response or pass control with next.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Express application",
+        "evidence": "A handler must send/finish a response or pass control with next."
+      },
+      "id": "ExpressJS/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.\nB. Return after early response to prefer double sends.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler.\nB — Return after early response to avoid double sends.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Use Express 5 in an ESM Node project; define bounded express.json for JSON payloads and a final 404 handler."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Request and response",
+        "evidence": "Return after early response to avoid double sends."
+      },
+      "id": "ExpressJS/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Return after early response to avoid double sends.\nB. Keep server binding/config separate for testability.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Return after early response to avoid double sends.\nB — Keep server binding/config separate for testability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Request and response",
+        "evidence": "Return after early response to avoid double sends."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/01-express-app-routing-req-res.html",
+        "section": "Local setup",
+        "evidence": "Keep server binding/config separate for testability."
+      },
+      "id": "ExpressJS/01/20"
+    }
+  ]
+}

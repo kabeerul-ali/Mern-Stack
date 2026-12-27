@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/01",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 1,
+  "title": "JavaScript runtime, execution, adding scripts, strict mode",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/01-runtime-execution-script-loading-strict-mode.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/01-runtime-execution.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is strict mode?",
+      "options": [
+        "A stricter language mode that disallows or changes selected legacy behaviors and makes certain errors visible. It is not a security sandbox or static type system.",
+        "JavaScript is a high-level programming language used to add behavior to web pages and also to build servers, tools and applications. In a browser it can interact with the DOM, respond to events, request data and update UI. Outside browsers, runtimes such as Node.js expose APIs for filesystem, networking and process operations.",
+        "It disallows certain error-prone behavior and turns some silent failures into errors; modules are strict automatically.",
+        "The standardized language specification that defines core JavaScript syntax and semantics. Browser and Node APIs are specified by other platform/runtime standards."
+      ],
+      "answerIndex": 0,
+      "explanation": "A stricter language mode that disallows or changes selected legacy behaviors and makes certain errors visible. It is not a security sandbox or static type system.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/01-runtime-execution.html",
+        "section": "What is strict mode?",
+        "evidence": "A stricter language mode that disallows or changes selected legacy behaviors and makes certain errors visible. It is not a security sandbox or static type system."
+      },
+      "id": "JavaScript/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFor classic scripts, place \"use strict\"; at the beginning of the ____ or function body.",
+      "options": [
+        "meta",
+        "script",
+        "title",
+        "link"
+      ],
+      "answerIndex": 1,
+      "explanation": "For classic scripts, place \"use strict\"; at the beginning of the script or function body.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "For classic scripts, place \"use strict\"; at the beginning of the script or function body."
+      },
+      "id": "JavaScript/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is the language; an engine executes it; a runtime adds host APIs.",
+      "options": [
+        "CSS",
+        "Markdown",
+        "JavaScript",
+        "JSON"
+      ],
+      "answerIndex": 2,
+      "explanation": "JavaScript is the language; an engine executes it; a runtime adds host APIs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Key takeaway",
+        "evidence": "JavaScript is the language; an engine executes it; a runtime adds host APIs."
+      },
+      "id": "JavaScript/01/03"
+    },
+    {
+      "prompt": "What is the difference between a JavaScript engine and runtime?",
+      "options": [
+        "No. The DOM is a web platform API exposed by browsers. JavaScript can use it because the browser host provides it.",
+        "An engine parses/executes JavaScript and manages language-level operations. A runtime combines the engine with host APIs and environment integration such as browser DOM APIs or Node filesystem/network APIs.",
+        "JavaScript is a high-level programming language used to add behavior to web pages and also to build servers, tools and applications. In a browser it can interact with the DOM, respond to events, request data and update UI. Outside browsers, runtimes such as Node.js expose APIs for filesystem, networking and process operations.",
+        "The standardized language specification that defines core JavaScript syntax and semantics. Browser and Node APIs are specified by other platform/runtime standards."
+      ],
+      "answerIndex": 1,
+      "explanation": "An engine parses/executes JavaScript and manages language-level operations. A runtime combines the engine with host APIs and environment integration such as browser DOM APIs or Node filesystem/network APIs.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/01-runtime-execution.html",
+        "section": "What is the difference between a JavaScript engine and runtime?",
+        "evidence": "An engine parses/executes JavaScript and manages language-level operations. A runtime combines the engine with host APIs and environment integration such as browser DOM APIs or Node filesystem/network APIs."
+      },
+      "id": "JavaScript/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPlain-function this is not automatically substituted with the global object; it remains ____.",
+      "options": [
+        "null",
+        "NaN",
+        "false",
+        "undefined"
+      ],
+      "answerIndex": 3,
+      "explanation": "Plain-function this is not automatically substituted with the global object; it remains undefined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "Plain-function this is not automatically substituted with the global object; it remains undefined."
+      },
+      "id": "JavaScript/01/05"
+    },
+    {
+      "prompt": "What does strict mode change?",
+      "options": [
+        "Yes, module scripts are deferred by default in browser documents and support import/export. They execute in module scope and are strict automatically.",
+        "It disallows certain error-prone behavior and turns some silent failures into errors; modules are strict automatically.",
+        "A stricter language mode that disallows or changes selected legacy behaviors and makes certain errors visible. It is not a security sandbox or static type system.",
+        "No. A classic script needs a \"use strict\" directive (or strict function body). ES modules are strict automatically."
+      ],
+      "answerIndex": 1,
+      "explanation": "It disallows certain error-prone behavior and turns some silent failures into errors; modules are strict automatically.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Interview practice",
+        "evidence": "It disallows certain error-prone behavior and turns some silent failures into errors; modules are strict automatically."
+      },
+      "id": "JavaScript/01/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA top-level browser classic script differs from a module: modules have ____ and strict mode.",
+      "options": [
+        "block scope",
+        "lexical scope",
+        "function scope",
+        "module scope"
+      ],
+      "answerIndex": 3,
+      "explanation": "A top-level browser classic script differs from a module: modules have module scope and strict mode.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Execution and binding setup",
+        "evidence": "A top-level browser classic script differs from a module: modules have module scope and strict mode."
+      },
+      "id": "JavaScript/01/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAccidental ____ to undeclared identifiers throws instead of creating a global.",
+      "options": [
+        "initialization",
+        "assignment",
+        "temporal dead zone",
+        "declaration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Accidental assignment to undeclared identifiers throws instead of creating a global.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "Accidental assignment to undeclared identifiers throws instead of creating a global."
+      },
+      "id": "JavaScript/01/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "module",
+        "defer",
+        "blocking",
+        "async"
+      ],
+      "answerIndex": 3,
+      "explanation": "Using async when script execution order matters. In the example the missing token is async.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Async script",
+        "evidence": "<script src=\"./analytics.js\" async></script>"
+      },
+      "code": "<script src=\"./analytics.js\" ____></script>",
+      "language": "html",
+      "id": "JavaScript/01/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Strict mode”?",
+      "options": [
+        "Strict mode enables stricter parsing/runtime behavior and catches some silent mistakes.",
+        "ES modules are not strict automatically.",
+        "Strict mode does make code secure or type-safe.",
+        "Strict mode catches selected mistakes and is not automatic for modules."
+      ],
+      "answerIndex": 0,
+      "explanation": "Strict mode enables stricter parsing/runtime behavior and catches some silent mistakes. The other choices reverse or contradict the lesson’s guidance: Strict mode catches selected mistakes and is automatic for modules.; Strict mode does not make code secure or type-safe.; ES modules are strict automatically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "Strict mode enables stricter parsing/runtime behavior and catches some silent mistakes."
+      },
+      "id": "JavaScript/01/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Execution context”?",
+      "options": [
+        "Evaluate",
+        "Parse source",
+        "Host APIs",
+        "Set up bindings"
+      ],
+      "answerIndex": 3,
+      "explanation": "Set up bindings: Execution context. Process: Parse source → Set up bindings → Evaluate → Host APIs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Interactive diagram",
+        "evidence": "Set up bindings | Execution context"
+      },
+      "id": "JavaScript/01/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Loading and execution timing”?",
+      "options": [
+        "Strict mode does make code secure or type-safe.",
+        "Modules are not deferred by default, use strict mode automatically, and support import/export.",
+        "Strict mode catches many accidental operations, like assigning an undeclared variable.",
+        "Strict mode catches selected mistakes and is not automatic for modules."
+      ],
+      "answerIndex": 2,
+      "explanation": "Strict mode catches many accidental operations, like assigning an undeclared variable. The other choices reverse or contradict the lesson’s guidance: Strict mode catches selected mistakes and is automatic for modules.; Modules are deferred by default, use strict mode automatically, and support import/export.; Strict mode does not make code secure or type-safe..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Loading and execution timing",
+        "evidence": "Strict mode catches many accidental operations, like assigning an undeclared variable."
+      },
+      "id": "JavaScript/01/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “How does async differ from defer?”?",
+      "options": [
+        "Normal classic scripts cannot block HTML parsing; defer scripts execute after parsing in document order, async scripts when available, modules after their dependencies are resolved and normally after parsing.",
+        "Async scripts execute as soon as they finish downloading; order is not guaranteed and execution may interrupt parsing.",
+        "An async external script executes as soon as it is ready; execution order is guaranteed.",
+        "Async scripts execute as soon as they finish downloading; order is guaranteed and execution may interrupt parsing. Defer waits until parsing is complete and preserves order among deferred classic scripts."
+      ],
+      "answerIndex": 1,
+      "explanation": "Async scripts execute as soon as they finish downloading; order is not guaranteed and execution may interrupt parsing. The other choices reverse or contradict the lesson’s guidance: Async scripts execute as soon as they finish downloading; order is not guaranteed and execution may interrupt parsing. Defer waits until parsing is complete and preserves order among deferred classic scripts.; An async external script executes as soon as it is ready; execution order is not guaranteed.; Normal classic scripts can block HTML parsing; defer scripts execute after parsing in document order, async scripts when available, modules after their dependencies are resolved and normally after parsing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/01-runtime-execution.html",
+        "section": "How does async differ from defer?",
+        "evidence": "Async scripts execute as soon as they finish downloading; order is not guaranteed and execution may interrupt parsing."
+      },
+      "id": "JavaScript/01/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "module",
+        "defer",
+        "blocking",
+        "stylesheet"
+      ],
+      "answerIndex": 0,
+      "explanation": "A top-level browser classic script differs from a module: modules have module scope and strict mode. In the example the missing token is module.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "ES module",
+        "evidence": "<script type=\"module\" src=\"./main.js\"></script>"
+      },
+      "code": "<script type=\"____\" src=\"./main.js\"></script>",
+      "language": "html",
+      "id": "JavaScript/01/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Check syntax”?",
+      "options": [
+        "Parse source",
+        "Set up bindings",
+        "Host APIs",
+        "Evaluate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Parse source: Check syntax. Process: Parse source → Set up bindings → Evaluate → Host APIs.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Interactive diagram",
+        "evidence": "Parse source | Check syntax"
+      },
+      "id": "JavaScript/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Certain duplicate parameter names are disallowed.\nB. Some legacy syntax is prohibited.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Certain duplicate parameter names are disallowed.\nB — Some legacy syntax is prohibited.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "Certain duplicate parameter names are disallowed."
+      },
+      "secondarySource": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "Some legacy syntax is prohibited."
+      },
+      "id": "JavaScript/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Modules are deferred by default, use strict mode automatically, and support import/export.\nB. ES modules are not strict automatically.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Modules are deferred by default, use strict mode automatically, and support import/export.\nB — ES modules are strict automatically.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "ES module",
+        "evidence": "Modules are deferred by default, use strict mode automatically, and support import/export."
+      },
+      "secondarySource": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Strict mode",
+        "evidence": "ES modules are strict automatically."
+      },
+      "id": "JavaScript/01/17"
+    },
+    {
+      "prompt": "What happens when this strict-mode function runs?",
+      "options": [
+        "SyntaxError",
+        "Creates a global variable",
+        "Returns 1",
+        "ReferenceError"
+      ],
+      "answerIndex": 3,
+      "explanation": "Strict mode prevents assignment to an undeclared identifier; the assignment throws ReferenceError.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Applied practice",
+        "evidence": "Strict mode prevents assignment to an undeclared identifier; the assignment throws ReferenceError."
+      },
+      "code": "'use strict';\nfunction run() { missing = 1; }\nrun();",
+      "language": "javascript",
+      "id": "JavaScript/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Yes, module scripts are deferred by default in browser documents and support import/export.\nB. The standardized language specification that defines core JavaScript syntax and semantics. Browser and Node APIs are not specified by other platform/runtime standards.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Yes, module scripts are deferred by default in browser documents and support import/export.\nB — The standardized language specification that defines core JavaScript syntax and semantics. Browser and Node APIs are specified by other platform/runtime standards.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/01-runtime-execution.html",
+        "section": "Are ES modules deferred by default?",
+        "evidence": "Yes, module scripts are deferred by default in browser documents and support import/export."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/01-runtime-execution.html",
+        "section": "What is ECMAScript?",
+        "evidence": "The standardized language specification that defines core JavaScript syntax and semantics. Browser and Node APIs are specified by other platform/runtime standards."
+      },
+      "id": "JavaScript/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Normal classic scripts cannot block HTML parsing; defer scripts execute after parsing in document order, async scripts when available, modules after their dependencies are resolved and normally after parsing.\nB. Strict mode catches selected mistakes and is automatic for modules.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Normal classic scripts can block HTML parsing; defer scripts execute after parsing in document order, async scripts when available, modules after their dependencies are resolved and normally after parsing.\nB — Strict mode catches selected mistakes and is automatic for modules.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Loading and execution timing",
+        "evidence": "Normal classic scripts can block HTML parsing; defer scripts execute after parsing in document order, async scripts when available, modules after their dependencies are resolved and normally after parsing."
+      },
+      "secondarySource": {
+        "path": "JavaScript/01-runtime-execution-script-loading-strict-mode.html",
+        "section": "Key takeaway",
+        "evidence": "Strict mode catches selected mistakes and is automatic for modules."
+      },
+      "id": "JavaScript/01/20"
+    }
+  ]
+}

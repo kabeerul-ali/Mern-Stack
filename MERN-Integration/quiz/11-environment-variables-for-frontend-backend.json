@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/11",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 11,
+  "title": "Environment variables for frontend/backend",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/11-frontend-backend-env.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/11-frontend-backend-env.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nPrefer same-origin /api where ____ supports it.",
+      "options": [
+        "problem",
+        "decision",
+        "architecture",
+        "trade-off"
+      ],
+      "answerIndex": 2,
+      "explanation": "Prefer same-origin /api where architecture supports it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "Prefer same-origin /api where architecture supports it."
+      },
+      "id": "MERN-Integration/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVITE_API_BASE and other public values can be embedded during build; changing provider env may ____ rebuild depending on host.",
+      "options": [
+        "export",
+        "module.exports",
+        "require",
+        "import"
+      ],
+      "answerIndex": 2,
+      "explanation": "VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host."
+      },
+      "id": "MERN-Integration/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate at startup and use different dev/____/prod values.",
+      "options": [
+        "staging",
+        "development",
+        "preview",
+        "production"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate at startup and use different dev/staging/prod values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Validate at startup and use different dev/staging/prod values."
+      },
+      "id": "MERN-Integration/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPrevent test actions from impacting ____.",
+      "options": [
+        "staging",
+        "preview",
+        "development",
+        "production"
+      ],
+      "answerIndex": 3,
+      "explanation": "Prevent test actions from impacting production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interview practice",
+        "evidence": "Prevent test actions from impacting production."
+      },
+      "id": "MERN-Integration/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDB URI/session secret/provider keys belong only on backend ____ config.",
+      "options": [
+        "backup",
+        "release",
+        "migration",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "DB URI/session secret/provider keys belong only on backend deployment config.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "DB URI/session secret/provider keys belong only on backend deployment config."
+      },
+      "id": "MERN-Integration/11/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Server config”?",
+      "options": [
+        "Always expose in response, client env or logs.",
+        "DB URI/session secret/provider keys belong only on backend deployment config.",
+        "Do not validate at startup and use different dev/staging/prod values.",
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host."
+      ],
+      "answerIndex": 1,
+      "explanation": "DB URI/session secret/provider keys belong only on backend deployment config. The other choices reverse or contradict the lesson’s guidance: Validate at startup and use different dev/staging/prod values.; Never expose in response, client env or logs.; VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "DB URI/session secret/provider keys belong only on backend deployment config."
+      },
+      "id": "MERN-Integration/11/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Frontend build”?",
+      "options": [
+        "Avoid same-origin /api where architecture supports it.",
+        "Client variables used in frontend build are not public.",
+        "VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.",
+        "Avoid .env.example with safe names, ignore real env, separate test credentials and document env names."
+      ],
+      "answerIndex": 2,
+      "explanation": "VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host. The other choices reverse or contradict the lesson’s guidance: Client variables used in frontend build are public.; Prefer same-origin /api where architecture supports it.; Use .env.example with safe names, ignore real env, separate test credentials and document env names..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host."
+      },
+      "id": "MERN-Integration/11/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Release verification”?",
+      "options": [
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host.",
+        "Use .env.example with safe names, ignore real env, separate test credentials and document env names.",
+        "Always expose in response, client env or logs.",
+        "Client variables used in frontend build are not public."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use .env.example with safe names, ignore real env, separate test credentials and document env names. The other choices reverse or contradict the lesson’s guidance: VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.; Never expose in response, client env or logs.; Client variables used in frontend build are public..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Release verification",
+        "evidence": "Use .env.example with safe names, ignore real env, separate test credentials and document env names."
+      },
+      "id": "MERN-Integration/11/08"
+    },
+    {
+      "prompt": "For Environment variables for frontend/backend:\nWhich statement matches the lesson’s guidance in “Frontend build”?",
+      "options": [
+        "Avoid .env.example with safe names, ignore real env, separate test credentials and document env names.",
+        "Client variables used in frontend build are not public.",
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host.",
+        "Prefer same-origin /api where architecture supports it."
+      ],
+      "answerIndex": 3,
+      "explanation": "Prefer same-origin /api where architecture supports it. The other choices reverse or contradict the lesson’s guidance: VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.; Use .env.example with safe names, ignore real env, separate test credentials and document env names.; Client variables used in frontend build are public..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "Prefer same-origin /api where architecture supports it."
+      },
+      "id": "MERN-Integration/11/09"
+    },
+    {
+      "prompt": "For Environment variables for frontend/backend:\nWhich statement matches the lesson’s guidance in “Server config”?",
+      "options": [
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host.",
+        "Validate at startup and use different dev/staging/prod values.",
+        "Avoid .env.example with safe names, ignore real env, separate test credentials and document env names.",
+        "Always expose in response, client env or logs."
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate at startup and use different dev/staging/prod values. The other choices reverse or contradict the lesson’s guidance: Never expose in response, client env or logs.; VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.; Use .env.example with safe names, ignore real env, separate test credentials and document env names..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Validate at startup and use different dev/staging/prod values."
+      },
+      "id": "MERN-Integration/11/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Startup/build”?",
+      "options": [
+        "Backend",
+        "Deploy",
+        "Validate",
+        "Frontend"
+      ],
+      "answerIndex": 2,
+      "explanation": "Validate: Startup/build. Process: Frontend → Backend → Validate → Deploy.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interactive diagram",
+        "evidence": "Validate | Startup/build"
+      },
+      "id": "MERN-Integration/11/11"
+    },
+    {
+      "prompt": "For Environment variables for frontend/backend:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prevent test actions from impacting production.",
+        "Client variables used in frontend build are not public.",
+        "Avoid .env.example with safe names, ignore real env, separate test credentials and document env names.",
+        "Avoid same-origin /api where architecture supports it."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prevent test actions from impacting production. The other choices reverse or contradict the lesson’s guidance: Client variables used in frontend build are public.; Use .env.example with safe names, ignore real env, separate test credentials and document env names.; Prefer same-origin /api where architecture supports it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interview practice",
+        "evidence": "Prevent test actions from impacting production."
+      },
+      "id": "MERN-Integration/11/12"
+    },
+    {
+      "prompt": "For Environment variables for frontend/backend:\nWhich statement matches the lesson’s guidance in “Server config”?\n(Review item 13)",
+      "options": [
+        "Do not validate at startup and use different dev/staging/prod values.",
+        "Avoid .env.example with safe names, ignore real env, separate test credentials and document env names.",
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host.",
+        "Never expose in response, client env or logs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Never expose in response, client env or logs. The other choices reverse or contradict the lesson’s guidance: Validate at startup and use different dev/staging/prod values.; VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.; Use .env.example with safe names, ignore real env, separate test credentials and document env names..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Never expose in response, client env or logs."
+      },
+      "id": "MERN-Integration/11/13"
+    },
+    {
+      "prompt": "For Environment variables for frontend/backend:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Always expose in response, client env or logs.",
+        "Avoid same-origin /api where architecture supports it.",
+        "Client variables used in frontend build are public.",
+        "VITE_API_BASE and other public values cannot be embedded during build; changing provider env may require rebuild depending on host."
+      ],
+      "answerIndex": 2,
+      "explanation": "Client variables used in frontend build are public. The other choices reverse or contradict the lesson’s guidance: VITE_API_BASE and other public values can be embedded during build; changing provider env may require rebuild depending on host.; Never expose in response, client env or logs.; Prefer same-origin /api where architecture supports it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interview practice",
+        "evidence": "Client variables used in frontend build are public."
+      },
+      "id": "MERN-Integration/11/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Public config”?",
+      "options": [
+        "Frontend",
+        "Validate",
+        "Backend",
+        "Deploy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Frontend: Public config. Process: Frontend → Backend → Validate → Deploy.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interactive diagram",
+        "evidence": "Frontend | Public config"
+      },
+      "id": "MERN-Integration/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Client variables used in frontend build are public.\nB. Avoid same-origin /api where architecture supports it.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Client variables used in frontend build are public.\nB — Prefer same-origin /api where architecture supports it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interview practice",
+        "evidence": "Client variables used in frontend build are public."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "Prefer same-origin /api where architecture supports it."
+      },
+      "id": "MERN-Integration/11/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer same-origin /api where architecture supports it.\nB. Never expose in response, client env or logs.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Prefer same-origin /api where architecture supports it.\nB — Never expose in response, client env or logs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Frontend build",
+        "evidence": "Prefer same-origin /api where architecture supports it."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Never expose in response, client env or logs."
+      },
+      "id": "MERN-Integration/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate at startup and use different dev/staging/prod values.\nB. Never expose in response, client env or logs.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Validate at startup and use different dev/staging/prod values.\nB — Never expose in response, client env or logs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Validate at startup and use different dev/staging/prod values."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Server config",
+        "evidence": "Never expose in response, client env or logs."
+      },
+      "id": "MERN-Integration/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Client variables used in frontend build are not public.\nB. Avoid .env.example with safe names, ignore real env, separate test credentials and document env names.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Client variables used in frontend build are public.\nB — Use .env.example with safe names, ignore real env, separate test credentials and document env names.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Interview practice",
+        "evidence": "Client variables used in frontend build are public."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Release verification",
+        "evidence": "Use .env.example with safe names, ignore real env, separate test credentials and document env names."
+      },
+      "id": "MERN-Integration/11/19"
+    },
+    {
+      "prompt": "Which value may safely be included in a frontend build?",
+      "options": [
+        "Payment provider secret key",
+        "Public API base URL",
+        "Database password",
+        "Private JWT signing secret"
+      ],
+      "answerIndex": 1,
+      "explanation": "Public configuration is visible to users; credentials must remain server-side.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/11-frontend-backend-env.html",
+        "section": "Applied practice",
+        "evidence": "Public configuration is visible to users; credentials must remain server-side."
+      },
+      "id": "MERN-Integration/11/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/08",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 8,
+  "title": "URL, URLSearchParams, History API",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/08-url-history-search-params.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/08-url-history-search-params.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ adds a same-origin history entry without a full navigation; replaceState edits the current entry.",
+      "options": [
+        "location",
+        "history.pushState",
+        "URL",
+        "history.replaceState"
+      ],
+      "answerIndex": 1,
+      "explanation": "history.pushState adds a same-origin history entry without a full navigation; replaceState edits the current entry.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "history.pushState adds a same-origin history entry without a full navigation; replaceState edits the current entry."
+      },
+      "id": "Browser-JavaScript/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConstruct a ____ with page, search and multiple tags; in a normal app use history to preserve filters.",
+      "options": [
+        "history.replaceState",
+        "history.pushState",
+        "URL",
+        "URLSearchParams"
+      ],
+      "answerIndex": 2,
+      "explanation": "Construct a URL with page, search and multiple tags; in a normal app use history to preserve filters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/08-url-history-search-params.html",
+        "section": "Practical scenario",
+        "evidence": "Construct a URL with page, search and multiple tags; in a normal app use history to preserve filters."
+      },
+      "id": "Browser-JavaScript/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid manually concatenating untrusted ____ strings.",
+      "options": [
+        "query",
+        "schema",
+        "collection",
+        "document"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid manually concatenating untrusted query strings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "Avoid manually concatenating untrusted query strings."
+      },
+      "id": "Browser-JavaScript/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRepeated values ____ deliberate handling.",
+      "options": [
+        "require",
+        "export",
+        "module.exports",
+        "import"
+      ],
+      "answerIndex": 0,
+      "explanation": "Repeated values require deliberate handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "Repeated values require deliberate handling."
+      },
+      "id": "Browser-JavaScript/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ supports get/getAll/set/append/delete and performs query encoding.",
+      "options": [
+        "URLSearchParams",
+        "URL",
+        "location",
+        "history.pushState"
+      ],
+      "answerIndex": 0,
+      "explanation": "URLSearchParams supports get/getAll/set/append/delete and performs query encoding.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "URLSearchParams supports get/getAll/set/append/delete and performs query encoding."
+      },
+      "id": "Browser-JavaScript/08/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “History and navigation”?",
+      "options": [
+        "A hash change is not separate from a path change.",
+        "Back/forward navigation triggers popstate for state entries; pushState itself does fire popstate.",
+        "Do not validate and normalize parameters before use.",
+        "Do not fabricate navigation for actions; keep URL and UI in sync."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not fabricate navigation for actions; keep URL and UI in sync. The other choices reverse or contradict the lesson’s guidance: Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate.; A hash change is separate from a path change.; Validate and normalize parameters before use..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "Do not fabricate navigation for actions; keep URL and UI in sync."
+      },
+      "id": "Browser-JavaScript/08/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Push or replace”?",
+      "options": [
+        "Popstate",
+        "History entry",
+        "SearchParams",
+        "URL input"
+      ],
+      "answerIndex": 1,
+      "explanation": "History entry: Push or replace. Process: URL input → SearchParams → History entry → Popstate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Interactive diagram",
+        "evidence": "History entry | Push or replace"
+      },
+      "id": "Browser-JavaScript/08/07"
+    },
+    {
+      "prompt": "For URL, URLSearchParams, History API:\nWhich statement matches the lesson’s guidance in “History and navigation”?",
+      "options": [
+        "Do fabricate navigation for actions; keep URL and UI in sync.",
+        "Do not validate and normalize parameters before use.",
+        "Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate.",
+        "A hash change is not separate from a path change."
+      ],
+      "answerIndex": 2,
+      "explanation": "Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate. The other choices reverse or contradict the lesson’s guidance: Do not fabricate navigation for actions; keep URL and UI in sync.; A hash change is separate from a path change.; Validate and normalize parameters before use..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate."
+      },
+      "id": "Browser-JavaScript/08/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “URL components and encoding”?",
+      "options": [
+        "A hash change is not separate from a path change.",
+        "Prefer manually concatenating untrusted query strings.",
+        "Do fabricate navigation for actions; keep URL and UI in sync.",
+        "URL parses a full URL relative to a base and exposes protocol, hostname, port, pathname, search and hash."
+      ],
+      "answerIndex": 3,
+      "explanation": "URL parses a full URL relative to a base and exposes protocol, hostname, port, pathname, search and hash. The other choices reverse or contradict the lesson’s guidance: Avoid manually concatenating untrusted query strings.; Do not fabricate navigation for actions; keep URL and UI in sync.; A hash change is separate from a path change..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "URL parses a full URL relative to a base and exposes protocol, hostname, port, pathname, search and hash."
+      },
+      "id": "Browser-JavaScript/08/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “URL, URLSearchParams and History API”?",
+      "options": [
+        "Prefer secrets in URLs; they may appear in logs/history.",
+        "A client SPA route may require server fallback to index HTML on reload; APIs should be hidden by a catch-all file route.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "Back/forward navigation triggers popstate for state entries; pushState itself does fire popstate."
+      ],
+      "answerIndex": 2,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: A client SPA route may require server fallback to index HTML on reload; APIs should not be hidden by a catch-all file route.; Avoid secrets in URLs; they may appear in logs/history.; Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL, URLSearchParams and History API",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/08/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Routing and persistence”?",
+      "options": [
+        "Do not validate and normalize parameters before use.",
+        "A search/catalog filter cannot live in query parameters for shareable URLs.",
+        "Prefer secrets in URLs; they may appear in logs/history.",
+        "A client SPA route may require server fallback to index HTML on reload; APIs should not be hidden by a catch-all file route."
+      ],
+      "answerIndex": 3,
+      "explanation": "A client SPA route may require server fallback to index HTML on reload; APIs should not be hidden by a catch-all file route. The other choices reverse or contradict the lesson’s guidance: Avoid secrets in URLs; they may appear in logs/history.; Validate and normalize parameters before use.; A search/catalog filter can live in query parameters for shareable URLs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Routing and persistence",
+        "evidence": "A client SPA route may require server fallback to index HTML on reload; APIs should not be hidden by a catch-all file route."
+      },
+      "id": "Browser-JavaScript/08/11"
+    },
+    {
+      "prompt": "For URL, URLSearchParams, History API:\nWhich statement matches the lesson’s guidance in “URL components and encoding”?",
+      "options": [
+        "A search/catalog filter cannot live in query parameters for shareable URLs.",
+        "URLSearchParams supports get/getAll/set/append/delete and performs query encoding.",
+        "Prefer secrets in URLs; they may appear in logs/history.",
+        "Prefer manually concatenating untrusted query strings."
+      ],
+      "answerIndex": 1,
+      "explanation": "URLSearchParams supports get/getAll/set/append/delete and performs query encoding. The other choices reverse or contradict the lesson’s guidance: Avoid manually concatenating untrusted query strings.; A search/catalog filter can live in query parameters for shareable URLs.; Avoid secrets in URLs; they may appear in logs/history..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "URLSearchParams supports get/getAll/set/append/delete and performs query encoding."
+      },
+      "id": "Browser-JavaScript/08/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Encode fields”?",
+      "options": [
+        "SearchParams",
+        "URL input",
+        "History entry",
+        "Popstate"
+      ],
+      "answerIndex": 0,
+      "explanation": "SearchParams: Encode fields. Process: URL input → SearchParams → History entry → Popstate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Interactive diagram",
+        "evidence": "SearchParams | Encode fields"
+      },
+      "id": "Browser-JavaScript/08/13"
+    },
+    {
+      "prompt": "For URL, URLSearchParams, History API:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Prefer secrets in URLs; they may appear in logs/history.",
+        "Do fabricate navigation for actions; keep URL and UI in sync.",
+        "Construct a URL with page, search and multiple tags; in a normal app use history to preserve filters.",
+        "A search/catalog filter cannot live in query parameters for shareable URLs."
+      ],
+      "answerIndex": 2,
+      "explanation": "Construct a URL with page, search and multiple tags; in a normal app use history to preserve filters. The other choices reverse or contradict the lesson’s guidance: Do not fabricate navigation for actions; keep URL and UI in sync.; Avoid secrets in URLs; they may appear in logs/history.; A search/catalog filter can live in query parameters for shareable URLs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/08-url-history-search-params.html",
+        "section": "Practical scenario",
+        "evidence": "Construct a URL with page, search and multiple tags; in a normal app use history to preserve filters."
+      },
+      "id": "Browser-JavaScript/08/14"
+    },
+    {
+      "prompt": "For URL, URLSearchParams, History API:\nWhich statement matches the lesson’s guidance in “Routing and persistence”?",
+      "options": [
+        "A search/catalog filter cannot live in query parameters for shareable URLs.",
+        "Do not validate and normalize parameters before use.",
+        "A client SPA route may require server fallback to index HTML on reload; APIs should be hidden by a catch-all file route.",
+        "Avoid secrets in URLs; they may appear in logs/history."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid secrets in URLs; they may appear in logs/history. The other choices reverse or contradict the lesson’s guidance: A client SPA route may require server fallback to index HTML on reload; APIs should not be hidden by a catch-all file route.; A search/catalog filter can live in query parameters for shareable URLs.; Validate and normalize parameters before use..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Routing and persistence",
+        "evidence": "Avoid secrets in URLs; they may appear in logs/history."
+      },
+      "id": "Browser-JavaScript/08/15"
+    },
+    {
+      "prompt": "How can a SPA change the displayed URL without loading a new document?",
+      "options": [
+        "document.write()",
+        "window.open()",
+        "location.reload()",
+        "history.pushState()"
+      ],
+      "answerIndex": 3,
+      "explanation": "pushState adds a history entry without performing a full navigation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Applied practice",
+        "evidence": "pushState adds a history entry without performing a full navigation."
+      },
+      "id": "Browser-JavaScript/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate and normalize parameters before use.\nB. A hash change is not separate from a path change.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Validate and normalize parameters before use.\nB — A hash change is separate from a path change.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Routing and persistence",
+        "evidence": "Validate and normalize parameters before use."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "A hash change is separate from a path change."
+      },
+      "id": "Browser-JavaScript/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A search/catalog filter cannot live in query parameters for shareable URLs.\nB. Do not fabricate navigation for actions; keep URL and UI in sync.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A search/catalog filter can live in query parameters for shareable URLs.\nB — Do not fabricate navigation for actions; keep URL and UI in sync.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Routing and persistence",
+        "evidence": "A search/catalog filter can live in query parameters for shareable URLs."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "Do not fabricate navigation for actions; keep URL and UI in sync."
+      },
+      "id": "Browser-JavaScript/08/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A hash change is separate from a path change.\nB. Avoid manually concatenating untrusted query strings.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A hash change is separate from a path change.\nB — Avoid manually concatenating untrusted query strings.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "A hash change is separate from a path change."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "URL components and encoding",
+        "evidence": "Avoid manually concatenating untrusted query strings."
+      },
+      "id": "Browser-JavaScript/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate.\nB. A search/catalog filter can live in query parameters for shareable URLs.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate.\nB — A search/catalog filter can live in query parameters for shareable URLs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "History and navigation",
+        "evidence": "Back/forward navigation triggers popstate for state entries; pushState itself does not fire popstate."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/08-url-history-search-params.html",
+        "section": "Routing and persistence",
+        "evidence": "A search/catalog filter can live in query parameters for shareable URLs."
+      },
+      "id": "Browser-JavaScript/08/20"
+    }
+  ]
+}

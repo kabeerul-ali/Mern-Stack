@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/14",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 14,
+  "title": "CSS architecture, naming, reusable components, maintainability",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/14-css-architecture-naming-maintainability.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/14-css-architecture-naming-maintainability.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What makes CSS maintainable?",
+      "options": [
+        "Global CSS should contain document defaults, resets, typography foundations and shared tokens. Component CSS should contain rules owned by a specific UI component.",
+        "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+        "It disrupts normal cascade control and makes later overrides difficult. Diagnose specificity, layers, source order and component ownership instead.",
+        "Clear naming, limited selector specificity, reusable tokens, small ownership boundaries, low duplication, intentional responsive rules, accessibility and regular removal of unused styles."
+      ],
+      "answerIndex": 3,
+      "explanation": "Clear naming, limited selector specificity, reusable tokens, small ownership boundaries, low duplication, intentional responsive rules, accessibility and regular removal of unused styles.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "What makes CSS maintainable?",
+        "evidence": "Clear naming, limited selector specificity, reusable tokens, small ownership boundaries, low duplication, intentional responsive rules, accessibility and regular removal of unused styles."
+      },
+      "id": "CSS/14/01"
+    },
+    {
+      "prompt": "How do you prevent CSS naming collisions?",
+      "options": [
+        "A build-tool feature that scopes class names to a module, reducing global naming collisions. In Vite, use Component.module.css and import the generated class mapping.",
+        "Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+        "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+        "No. It is a naming convention; CSS Modules or scoped tooling have separate mechanisms."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "How do you prevent CSS naming collisions?",
+        "evidence": "Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy."
+      },
+      "id": "CSS/14/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep behavior/state in ____ or JS and visual treatment in CSS.",
+      "options": [
+        "event loop",
+        "CSSOM",
+        "BOM",
+        "HTML"
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep behavior/state in HTML or JS and visual treatment in CSS.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Maintainability workflow",
+        "evidence": "Keep behavior/state in HTML or JS and visual treatment in CSS."
+      },
+      "id": "CSS/14/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ dead CSS and duplicate declarations.",
+      "options": [
+        "replaceChildren",
+        "insertBefore",
+        "Remove",
+        "prepend"
+      ],
+      "answerIndex": 2,
+      "explanation": "Remove dead CSS and duplicate declarations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Maintainability checklist",
+        "evidence": "Remove dead CSS and duplicate declarations."
+      },
+      "id": "CSS/14/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSS ____ is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.",
+      "options": [
+        "result",
+        "problem",
+        "architecture",
+        "trade-off"
+      ],
+      "answerIndex": 2,
+      "explanation": "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "What is CSS architecture?",
+        "evidence": "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows."
+      },
+      "id": "CSS/14/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA build-tool feature that scopes class names to a module, reducing global naming collisions. In Vite, use ____.module.css and import the generated class mapping.",
+      "options": [
+        "Component",
+        "element",
+        "prop",
+        "hook"
+      ],
+      "answerIndex": 0,
+      "explanation": "A build-tool feature that scopes class names to a module, reducing global naming collisions. In Vite, use Component.module.css and import the generated class mapping.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "What are CSS Modules?",
+        "evidence": "A build-tool feature that scopes class names to a module, reducing global naming collisions. In Vite, use Component.module.css and import the generated class mapping."
+      },
+      "id": "CSS/14/06"
+    },
+    {
+      "prompt": "What is CSS architecture?",
+      "options": [
+        "No. It is a naming convention; CSS Modules or scoped tooling have separate mechanisms.",
+        "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+        "Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+        "Clear naming, limited selector specificity, reusable tokens, small ownership boundaries, low duplication, intentional responsive rules, accessibility and regular removal of unused styles."
+      ],
+      "answerIndex": 1,
+      "explanation": "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "What is CSS architecture?",
+        "evidence": "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk."
+      },
+      "id": "CSS/14/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBEM is a naming convention, custom properties are reusable runtime values, ____ provide local scoping, and maintainable CSS minimizes unintended cascade interactions.",
+      "options": [
+        "CSS Modules",
+        "global styles",
+        "inline style",
+        "utility classes"
+      ],
+      "answerIndex": 0,
+      "explanation": "BEM is a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Quick recap",
+        "evidence": "BEM is a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions."
+      },
+      "id": "CSS/14/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “What is CSS architecture?”?",
+      "options": [
+        "Good architecture reduces accidental overrides, duplication and regression risk.",
+        "CSS architecture is not the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+        "CSS architecture is not the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.",
+        "Architecture is not about boundaries and consistency."
+      ],
+      "answerIndex": 0,
+      "explanation": "Good architecture reduces accidental overrides, duplication and regression risk. The other choices reverse or contradict the lesson’s guidance: CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.; CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.; Architecture is about boundaries and consistency..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "What is CSS architecture?",
+        "evidence": "Good architecture reduces accidental overrides, duplication and regression risk."
+      },
+      "id": "CSS/14/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Tokens, cascade layers and CSS Modules”?",
+      "options": [
+        "Global CSS should not stay foundational; component styles should stay component-specific.",
+        "CSS Modules in build tools scope generated class names, reducing collisions; global styles still require intentional architecture.",
+        "Avoid consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+        "CSS architecture is not the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows."
+      ],
+      "answerIndex": 1,
+      "explanation": "CSS Modules in build tools scope generated class names, reducing collisions; global styles still require intentional architecture. The other choices reverse or contradict the lesson’s guidance: Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.; CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.; Global CSS should stay foundational; component styles should stay component-specific..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Tokens, cascade layers and CSS Modules",
+        "evidence": "CSS Modules in build tools scope generated class names, reducing collisions; global styles still require intentional architecture."
+      },
+      "id": "CSS/14/10"
+    },
+    {
+      "prompt": "For CSS architecture, naming, reusable components, maintainability:\nWhich statement matches the lesson’s guidance in “What is CSS architecture?”?",
+      "options": [
+        "CSS architecture is not the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+        "CSS architecture is not the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.",
+        "BEM is not a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions.",
+        "A set of conventions and organization patterns for structuring styles, naming selectors, defining scope and sharing reusable values."
+      ],
+      "answerIndex": 3,
+      "explanation": "A set of conventions and organization patterns for structuring styles, naming selectors, defining scope and sharing reusable values. The other choices reverse or contradict the lesson’s guidance: BEM is a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions.; CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows.; CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "What is CSS architecture?",
+        "evidence": "A set of conventions and organization patterns for structuring styles, naming selectors, defining scope and sharing reusable values."
+      },
+      "id": "CSS/14/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Scoped class”?",
+      "options": [
+        "Component",
+        "Base / layout",
+        "Modifier",
+        "Tokens"
+      ],
+      "answerIndex": 0,
+      "explanation": "Component: Scoped class. Process: Tokens → Base / layout → Component → Modifier.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Interactive diagram",
+        "evidence": "Component | Scoped class"
+      },
+      "id": "CSS/14/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Shared values”?",
+      "options": [
+        "Component",
+        "Modifier",
+        "Tokens",
+        "Base / layout"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tokens: Shared values. Process: Tokens → Base / layout → Component → Modifier.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Interactive diagram",
+        "evidence": "Tokens | Shared values"
+      },
+      "id": "CSS/14/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "stylesheet",
+        "module",
+        "defer",
+        "async"
+      ],
+      "answerIndex": 1,
+      "explanation": "A build-tool feature that scopes class names to a module, reducing global naming collisions. In Vite, use Component.module.css and import the generated class mapping. In the example the missing token is module.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "CSS Modules in React/Vite",
+        "evidence": "import styles from './Button.module.css';\n\nexport default function Button() {\n  return <button className={styles.button}>Save</button>;\n}"
+      },
+      "code": "import styles from './Button.____.css';\n\nexport default function Button() {\n  return <button className={styles.button}>Save</button>;\n}",
+      "language": "jsx",
+      "id": "CSS/14/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for...of",
+        "do-while",
+        "for...in",
+        "for"
+      ],
+      "answerIndex": 3,
+      "explanation": "A set of conventions and organization patterns for structuring styles, naming selectors, defining scope and sharing reusable values. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Naming conventions and BEM",
+        "evidence": "<article class=\"card card--featured\">\n  <h2 class=\"card__title\">Starter plan</h2>\n  <p class=\"card__description\">Useful for learning.</p>\n</article>"
+      },
+      "code": "<article class=\"card card--featured\">\n  <h2 class=\"card__title\">Starter plan</h2>\n  <p class=\"card__description\">Useful ____ learning.</p>\n</article>",
+      "language": "html",
+      "id": "CSS/14/15"
+    },
+    {
+      "prompt": "A component stylesheet accidentally changes every button on the site. Which technique reduces unintended scope?",
+      "options": [
+        "Put all styles inline in JavaScript strings",
+        "Use component-specific class names or CSS Modules",
+        "Add a global button selector",
+        "Use more !important everywhere"
+      ],
+      "answerIndex": 1,
+      "explanation": "Scoped or consistently named selectors reduce unintended global cascade interactions.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Applied practice",
+        "evidence": "Scoped or consistently named selectors reduce unintended global cascade interactions."
+      },
+      "id": "CSS/14/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. One named decision cannot consistently control multiple components or themes.\nB. CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — One named decision can consistently control multiple components or themes.\nB — CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Interview practice",
+        "evidence": "One named decision can consistently control multiple components or themes."
+      },
+      "secondarySource": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "What is CSS architecture?",
+        "evidence": "CSS architecture is the way styles are organized, named, scoped and reused so a codebase remains understandable as it grows. Good architecture reduces accidental overrides, duplication and regression risk."
+      },
+      "id": "CSS/14/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Global CSS should contain document defaults, resets, typography foundations and shared tokens. Component CSS should contain rules owned by a specific UI component.\nB. Component CSS should not contain rules owned by a specific UI component.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Global CSS should contain document defaults, resets, typography foundations and shared tokens. Component CSS should contain rules owned by a specific UI component.\nB — Component CSS should contain rules owned by a specific UI component.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "What belongs in global CSS versus component CSS?",
+        "evidence": "Global CSS should contain document defaults, resets, typography foundations and shared tokens. Component CSS should contain rules owned by a specific UI component."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "What belongs in global CSS versus component CSS?",
+        "evidence": "Component CSS should contain rules owned by a specific UI component."
+      },
+      "id": "CSS/14/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid element resets/base styles, tokens, layout primitives, components and narrowly scoped utilities.\nB. BEM is not a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use element resets/base styles, tokens, layout primitives, components and narrowly scoped utilities.\nB — BEM is a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Architect by responsibility",
+        "evidence": "Use element resets/base styles, tokens, layout primitives, components and narrowly scoped utilities."
+      },
+      "secondarySource": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Quick recap",
+        "evidence": "BEM is a naming convention, custom properties are reusable runtime values, CSS Modules provide local scoping, and maintainable CSS minimizes unintended cascade interactions."
+      },
+      "id": "CSS/14/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Check keyboard focus, reduced-motion preferences and contrast.\nB. Avoid consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Check keyboard focus, reduced-motion preferences and contrast.\nB — Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/14-css-architecture-naming-maintainability.html",
+        "section": "Maintainability checklist",
+        "evidence": "Check keyboard focus, reduced-motion preferences and contrast."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/14-css-architecture-naming-maintainability.html",
+        "section": "How do you prevent CSS naming collisions?",
+        "evidence": "Use consistent conventions such as BEM, component-local styles, CSS Modules, or another explicit scoping strategy."
+      },
+      "id": "CSS/14/20"
+    }
+  ]
+}

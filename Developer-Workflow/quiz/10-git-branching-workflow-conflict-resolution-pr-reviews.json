@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/10",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 10,
+  "title": "Git branching workflow, conflict resolution, PR reviews",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/10-git-branch-conflict-pr-review.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/10-git-branch-conflict-pr-review.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nMerge preserves branch history; rebase rewrites your ____ commit chain.",
+      "options": [
+        "global",
+        "local",
+        "uncontrolled",
+        "controlled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Merge preserves branch history; rebase rewrites your local commit chain.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Merge preserves branch history; rebase rewrites your local commit chain."
+      },
+      "id": "Developer-Workflow/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep CI checks and ____ protections meaningful; delete merged branches when appropriate.",
+      "options": [
+        "tag",
+        "branch",
+        "issue",
+        "rebase"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep CI checks and branch protections meaningful; delete merged branches when appropriate.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "PR quality",
+        "evidence": "Keep CI checks and branch protections meaningful; delete merged branches when appropriate."
+      },
+      "id": "Developer-Workflow/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ remote changes before integrating.",
+      "options": [
+        "base URL",
+        "interceptor",
+        "service layer",
+        "Fetch"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fetch remote changes before integrating.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Fetch remote changes before integrating."
+      },
+      "id": "Developer-Workflow/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMerge preserves branch history; ____ rewrites your local commit chain.",
+      "options": [
+        "issue",
+        "pull request",
+        "tag",
+        "rebase"
+      ],
+      "answerIndex": 3,
+      "explanation": "Merge preserves branch history; rebase rewrites your local commit chain.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Merge preserves branch history; rebase rewrites your local commit chain."
+      },
+      "id": "Developer-Workflow/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse abort options when you need to ____ to a known clean state.",
+      "options": [
+        "next(error)",
+        "next",
+        "return",
+        "throw"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use abort options when you need to return to a known clean state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Conflict resolution",
+        "evidence": "Use abort options when you need to return to a known clean state."
+      },
+      "id": "Developer-Workflow/10/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “PR quality”?",
+      "options": [
+        "Avoid abort options when you need to return to a known clean state.",
+        "Review correctness, security, accessibility and maintainability.",
+        "Do not keep CI checks and branch protections meaningful; delete merged branches when appropriate.",
+        "Omit summary, motivation, screenshots/tests where applicable and limitations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Review correctness, security, accessibility and maintainability. The other choices reverse or contradict the lesson’s guidance: Include summary, motivation, screenshots/tests where applicable and limitations.; Keep CI checks and branch protections meaningful; delete merged branches when appropriate.; Use abort options when you need to return to a known clean state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "PR quality",
+        "evidence": "Review correctness, security, accessibility and maintainability."
+      },
+      "id": "Developer-Workflow/10/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Conflict resolution”?",
+      "options": [
+        "Git can automatically reconcile changes, requiring explicit resolution.",
+        "Prefer rebasing shared published history without agreement.",
+        "Avoid abort options when you need to return to a known clean state.",
+        "Edit conflict markers out, test, stage, and finish merge/rebase."
+      ],
+      "answerIndex": 3,
+      "explanation": "Edit conflict markers out, test, stage, and finish merge/rebase. The other choices reverse or contradict the lesson’s guidance: Use abort options when you need to return to a known clean state.; Avoid rebasing shared published history without agreement.; Git cannot automatically reconcile changes, requiring explicit resolution..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Conflict resolution",
+        "evidence": "Edit conflict markers out, test, stage, and finish merge/rebase."
+      },
+      "id": "Developer-Workflow/10/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "development",
+        "test",
+        "production",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Make conflicting edits in two test branches, merge one into the other, resolve the intended result and review git diff before commit. In the example the missing token is test.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Worked example",
+        "evidence": "git fetch origin\ngit switch main\ngit pull --ff-only origin main\ngit switch -c feature/validation\n# edit and test files\ngit add src/\ngit commit -m \"Validate note inputs\"\ngit push -u origin feature/validation"
+      },
+      "code": "git fetch origin\ngit switch main\ngit pull --ff-only origin main\ngit switch -c feature/validation\n# edit and ____ files\ngit add src/\ngit commit -m \"Validate note inputs\"\ngit push -u origin feature/validation",
+      "language": "bash",
+      "id": "Developer-Workflow/10/08"
+    },
+    {
+      "prompt": "For Git branching workflow, conflict resolution, PR reviews:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Git cannot automatically reconcile changes, requiring explicit resolution.",
+        "Prefer rebasing shared published history without agreement.",
+        "Omit summary, motivation, screenshots/tests where applicable and limitations.",
+        "Avoid abort options when you need to return to a known clean state."
+      ],
+      "answerIndex": 0,
+      "explanation": "Git cannot automatically reconcile changes, requiring explicit resolution. The other choices reverse or contradict the lesson’s guidance: Include summary, motivation, screenshots/tests where applicable and limitations.; Avoid rebasing shared published history without agreement.; Use abort options when you need to return to a known clean state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Interview practice",
+        "evidence": "Git cannot automatically reconcile changes, requiring explicit resolution."
+      },
+      "id": "Developer-Workflow/10/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Focused commits”?",
+      "options": [
+        "Update",
+        "PR",
+        "Feature",
+        "Resolve"
+      ],
+      "answerIndex": 2,
+      "explanation": "Feature: Focused commits. Process: Update → Feature → Resolve → PR.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Interactive diagram",
+        "evidence": "Feature | Focused commits"
+      },
+      "id": "Developer-Workflow/10/10"
+    },
+    {
+      "prompt": "For Git branching workflow, conflict resolution, PR reviews:\nWhich statement matches the lesson’s guidance in “Conflict resolution”?",
+      "options": [
+        "When conflicting lines occur, inspect both intended changes, not simply one side.",
+        "Prefer rebasing shared published history without agreement.",
+        "Avoid abort options when you need to return to a known clean state.",
+        "Git can automatically reconcile changes, requiring explicit resolution."
+      ],
+      "answerIndex": 0,
+      "explanation": "When conflicting lines occur, inspect both intended changes, not simply one side. The other choices reverse or contradict the lesson’s guidance: Use abort options when you need to return to a known clean state.; Git cannot automatically reconcile changes, requiring explicit resolution.; Avoid rebasing shared published history without agreement..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Conflict resolution",
+        "evidence": "When conflicting lines occur, inspect both intended changes, not simply one side."
+      },
+      "id": "Developer-Workflow/10/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "fetch",
+        "interceptor",
+        "service layer",
+        "base URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fetch remote changes before integrating. In the example the missing token is fetch.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Worked example",
+        "evidence": "git fetch origin\ngit switch main\ngit pull --ff-only origin main\ngit switch -c feature/validation\n# edit and test files\ngit add src/\ngit commit -m \"Validate note inputs\"\ngit push -u origin feature/validation"
+      },
+      "code": "git ____ origin\ngit switch main\ngit pull --ff-only origin main\ngit switch -c feature/validation\n# edit and test files\ngit add src/\ngit commit -m \"Validate note inputs\"\ngit push -u origin feature/validation",
+      "language": "bash",
+      "id": "Developer-Workflow/10/12"
+    },
+    {
+      "prompt": "For Git branching workflow, conflict resolution, PR reviews:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not keep CI checks and branch protections meaningful; delete merged branches when appropriate.",
+        "Make conflicting edits in two test branches, merge one into the other, resolve the intended result and review git diff before commit.",
+        "Git can automatically reconcile changes, requiring explicit resolution.",
+        "Omit summary, motivation, screenshots/tests where applicable and limitations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Make conflicting edits in two test branches, merge one into the other, resolve the intended result and review git diff before commit. The other choices reverse or contradict the lesson’s guidance: Git cannot automatically reconcile changes, requiring explicit resolution.; Keep CI checks and branch protections meaningful; delete merged branches when appropriate.; Include summary, motivation, screenshots/tests where applicable and limitations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/qa/10-git-branch-conflict-pr-review.html",
+        "section": "Practical scenario",
+        "evidence": "Make conflicting edits in two test branches, merge one into the other, resolve the intended result and review git diff before commit."
+      },
+      "id": "Developer-Workflow/10/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Review/merge”?",
+      "options": [
+        "Update",
+        "Resolve",
+        "PR",
+        "Feature"
+      ],
+      "answerIndex": 2,
+      "explanation": "PR: Review/merge. Process: Update → Feature → Resolve → PR.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Interactive diagram",
+        "evidence": "PR | Review/merge"
+      },
+      "id": "Developer-Workflow/10/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Branch workflow”?",
+      "options": [
+        "Do not keep CI checks and branch protections meaningful; delete merged branches when appropriate.",
+        "Omit summary, motivation, screenshots/tests where applicable and limitations.",
+        "Prefer rebasing shared published history without agreement.",
+        "Start from an updated integration branch, create a feature branch and make focused commits."
+      ],
+      "answerIndex": 3,
+      "explanation": "Start from an updated integration branch, create a feature branch and make focused commits. The other choices reverse or contradict the lesson’s guidance: Avoid rebasing shared published history without agreement.; Keep CI checks and branch protections meaningful; delete merged branches when appropriate.; Include summary, motivation, screenshots/tests where applicable and limitations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Start from an updated integration branch, create a feature branch and make focused commits."
+      },
+      "id": "Developer-Workflow/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use abort options when you need to return to a known clean state.\nB. Git can automatically reconcile changes, requiring explicit resolution.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use abort options when you need to return to a known clean state.\nB — Git cannot automatically reconcile changes, requiring explicit resolution.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Conflict resolution",
+        "evidence": "Use abort options when you need to return to a known clean state."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Interview practice",
+        "evidence": "Git cannot automatically reconcile changes, requiring explicit resolution."
+      },
+      "id": "Developer-Workflow/10/16"
+    },
+    {
+      "prompt": "Two branches modify the same lines and Git reports a conflict. What should you do?",
+      "options": [
+        "Always keep the incoming version blindly",
+        "Force-push immediately",
+        "Inspect both changes, resolve intentionally and test",
+        "Delete the entire repository"
+      ],
+      "answerIndex": 2,
+      "explanation": "Conflict resolution requires reconciling the intended changes and verifying the merged result.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Applied practice",
+        "evidence": "Conflict resolution requires reconciling the intended changes and verifying the merged result."
+      },
+      "id": "Developer-Workflow/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Omit summary, motivation, screenshots/tests where applicable and limitations.\nB. Avoid rebasing shared published history without agreement.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Include summary, motivation, screenshots/tests where applicable and limitations.\nB — Avoid rebasing shared published history without agreement.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "PR quality",
+        "evidence": "Include summary, motivation, screenshots/tests where applicable and limitations."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Avoid rebasing shared published history without agreement."
+      },
+      "id": "Developer-Workflow/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Include summary, motivation, screenshots/tests where applicable and limitations.\nB. Git can automatically reconcile changes, requiring explicit resolution.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Include summary, motivation, screenshots/tests where applicable and limitations.\nB — Git cannot automatically reconcile changes, requiring explicit resolution.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "PR quality",
+        "evidence": "Include summary, motivation, screenshots/tests where applicable and limitations."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Interview practice",
+        "evidence": "Git cannot automatically reconcile changes, requiring explicit resolution."
+      },
+      "id": "Developer-Workflow/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep CI checks and branch protections meaningful; delete merged branches when appropriate.\nB. Avoid rebasing shared published history without agreement.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep CI checks and branch protections meaningful; delete merged branches when appropriate.\nB — Avoid rebasing shared published history without agreement.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "PR quality",
+        "evidence": "Keep CI checks and branch protections meaningful; delete merged branches when appropriate."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/10-git-branch-conflict-pr-review.html",
+        "section": "Branch workflow",
+        "evidence": "Avoid rebasing shared published history without agreement."
+      },
+      "id": "Developer-Workflow/10/20"
+    }
+  ]
+}

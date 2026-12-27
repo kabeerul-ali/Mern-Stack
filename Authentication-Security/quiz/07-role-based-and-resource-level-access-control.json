@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/07",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 7,
+  "title": "Role-based and resource-level access control",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/07-role-resource-access-control.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/07-role-resource-access-control.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine explicit permissions, enforce at service or route boundary, prevent mass ____ of role/owner fields.",
+      "options": [
+        "initialization",
+        "assignment",
+        "declaration",
+        "temporal dead zone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Define explicit permissions, enforce at service or route boundary, prevent mass assignment of role/owner fields.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Least privilege",
+        "evidence": "Define explicit permissions, enforce at service or route boundary, prevent mass assignment of role/owner fields."
+      },
+      "id": "Authentication-Security/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConstruct matrix of role/action/resource and ____ permitted/denied cases for list/read/update/delete.",
+      "options": [
+        "development",
+        "test",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 1,
+      "explanation": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete."
+      },
+      "id": "Authentication-Security/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRBAC allows role actions; ownership adds resource-specific ____.",
+      "options": [
+        "scope",
+        "headers",
+        "colspan",
+        "caption"
+      ],
+      "answerIndex": 0,
+      "explanation": "RBAC allows role actions; ownership adds resource-specific scope.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interview practice",
+        "evidence": "RBAC allows role actions; ownership adds resource-specific scope."
+      },
+      "id": "Authentication-Security/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not infer ____ from a UI route or client claims.",
+      "options": [
+        "schema validation",
+        "authorization",
+        "sanitization",
+        "authentication"
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not infer authorization from a UI route or client claims.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Least privilege",
+        "evidence": "Do not infer authorization from a UI route or client claims."
+      },
+      "id": "Authentication-Security/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConstruct matrix of role/____/resource and test permitted/denied cases for list/read/update/delete.",
+      "options": [
+        "STAR",
+        "task",
+        "result",
+        "action"
+      ],
+      "answerIndex": 3,
+      "explanation": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete."
+      },
+      "id": "Authentication-Security/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Testing”?",
+      "options": [
+        "Do not ensure list queries scope actor, not just individual endpoints.",
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Do infer authorization from a UI route or client claims.",
+        "Log policy denials without exposing private records."
+      ],
+      "answerIndex": 3,
+      "explanation": "Log policy denials without exposing private records. The other choices reverse or contradict the lesson’s guidance: Ensure list queries scope actor, not just individual endpoints.; Prevent access across organizations even when IDs/roles are known.; Do not infer authorization from a UI route or client claims..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Log policy denials without exposing private records."
+      },
+      "id": "Authentication-Security/07/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “RBAC”?",
+      "options": [
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Do infer authorization from a UI route or client claims.",
+        "Do not ensure list queries scope actor, not just individual endpoints.",
+        "Resource-level checks evaluate ownership, tenant, assignment and action, not just path presence."
+      ],
+      "answerIndex": 3,
+      "explanation": "Resource-level checks evaluate ownership, tenant, assignment and action, not just path presence. The other choices reverse or contradict the lesson’s guidance: Ensure list queries scope actor, not just individual endpoints.; Prevent access across organizations even when IDs/roles are known.; Do not infer authorization from a UI route or client claims..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "RBAC",
+        "evidence": "Resource-level checks evaluate ownership, tenant, assignment and action, not just path presence."
+      },
+      "id": "Authentication-Security/07/07"
+    },
+    {
+      "prompt": "For Role-based and resource-level access control:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "RBAC allows role actions; ownership adds resource-specific scope.",
+        "Do not ensure list queries scope actor, not just individual endpoints.",
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Do infer authorization from a UI route or client claims."
+      ],
+      "answerIndex": 0,
+      "explanation": "RBAC allows role actions; ownership adds resource-specific scope. The other choices reverse or contradict the lesson’s guidance: Prevent access across organizations even when IDs/roles are known.; Ensure list queries scope actor, not just individual endpoints.; Do not infer authorization from a UI route or client claims..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interview practice",
+        "evidence": "RBAC allows role actions; ownership adds resource-specific scope."
+      },
+      "id": "Authentication-Security/07/08"
+    },
+    {
+      "prompt": "For Role-based and resource-level access control:\nIn the lesson’s process, which stage corresponds to “Allow/deny”?",
+      "options": [
+        "Actor",
+        "Resource",
+        "Role",
+        "Decision"
+      ],
+      "answerIndex": 3,
+      "explanation": "Decision: Allow/deny. Process: Actor → Role → Resource → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interactive diagram",
+        "evidence": "Decision | Allow/deny"
+      },
+      "id": "Authentication-Security/07/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Server identity”?",
+      "options": [
+        "Decision",
+        "Resource",
+        "Actor",
+        "Role"
+      ],
+      "answerIndex": 2,
+      "explanation": "Actor: Server identity. Process: Actor → Role → Resource → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interactive diagram",
+        "evidence": "Actor | Server identity"
+      },
+      "id": "Authentication-Security/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Least privilege”?",
+      "options": [
+        "Define explicit permissions, enforce at service or route boundary, prevent mass assignment of role/owner fields.",
+        "Do infer authorization from a UI route or client claims.",
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Do not ensure list queries scope actor, not just individual endpoints."
+      ],
+      "answerIndex": 0,
+      "explanation": "Define explicit permissions, enforce at service or route boundary, prevent mass assignment of role/owner fields. The other choices reverse or contradict the lesson’s guidance: Do not infer authorization from a UI route or client claims.; Prevent access across organizations even when IDs/roles are known.; Ensure list queries scope actor, not just individual endpoints..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Least privilege",
+        "evidence": "Define explicit permissions, enforce at service or route boundary, prevent mass assignment of role/owner fields."
+      },
+      "id": "Authentication-Security/07/11"
+    },
+    {
+      "prompt": "For Role-based and resource-level access control:\nWhich statement matches the lesson’s guidance in “Testing”?",
+      "options": [
+        "Do infer authorization from a UI route or client claims.",
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Do not ensure list queries scope actor, not just individual endpoints.",
+        "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete."
+      ],
+      "answerIndex": 3,
+      "explanation": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete. The other choices reverse or contradict the lesson’s guidance: Ensure list queries scope actor, not just individual endpoints.; Do not infer authorization from a UI route or client claims.; Prevent access across organizations even when IDs/roles are known..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Construct matrix of role/action/resource and test permitted/denied cases for list/read/update/delete."
+      },
+      "id": "Authentication-Security/07/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Tenant/owner”?",
+      "options": [
+        "Decision",
+        "Role",
+        "Resource",
+        "Actor"
+      ],
+      "answerIndex": 2,
+      "explanation": "Resource: Tenant/owner. Process: Actor → Role → Resource → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interactive diagram",
+        "evidence": "Resource | Tenant/owner"
+      },
+      "id": "Authentication-Security/07/13"
+    },
+    {
+      "prompt": "For Role-based and resource-level access control:\nWhich statement matches the lesson’s guidance in “RBAC”?",
+      "options": [
+        "Prevent access across organizations even when IDs/roles are not known.",
+        "Role-based access maps roles to permitted actions (user, moderator, admin); keep roles server-controlled and narrowly scoped.",
+        "Do infer authorization from a UI route or client claims.",
+        "Do not ensure list queries scope actor, not just individual endpoints."
+      ],
+      "answerIndex": 1,
+      "explanation": "Role-based access maps roles to permitted actions (user, moderator, admin); keep roles server-controlled and narrowly scoped. The other choices reverse or contradict the lesson’s guidance: Prevent access across organizations even when IDs/roles are known.; Do not infer authorization from a UI route or client claims.; Ensure list queries scope actor, not just individual endpoints..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "RBAC",
+        "evidence": "Role-based access maps roles to permitted actions (user, moderator, admin); keep roles server-controlled and narrowly scoped."
+      },
+      "id": "Authentication-Security/07/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Permission”?",
+      "options": [
+        "Role",
+        "Actor",
+        "Resource",
+        "Decision"
+      ],
+      "answerIndex": 0,
+      "explanation": "Role: Permission. Process: Actor → Role → Resource → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interactive diagram",
+        "evidence": "Role | Permission"
+      },
+      "id": "Authentication-Security/07/15"
+    },
+    {
+      "prompt": "For Role-based and resource-level access control:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Decision",
+        "Role",
+        "Actor",
+        "Resource"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Actor → Role → Resource → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interactive diagram",
+        "evidence": "Actor | Role | Resource | Decision"
+      },
+      "id": "Authentication-Security/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Ensure list queries scope actor, not just individual endpoints.\nB. Prevent access across organizations even when IDs/roles are known.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Ensure list queries scope actor, not just individual endpoints.\nB — Prevent access across organizations even when IDs/roles are known.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Ensure list queries scope actor, not just individual endpoints."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interview practice",
+        "evidence": "Prevent access across organizations even when IDs/roles are known."
+      },
+      "id": "Authentication-Security/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do infer authorization from a UI route or client claims.\nB. Prevent access across organizations even when IDs/roles are known.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not infer authorization from a UI route or client claims.\nB — Prevent access across organizations even when IDs/roles are known.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Least privilege",
+        "evidence": "Do not infer authorization from a UI route or client claims."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Interview practice",
+        "evidence": "Prevent access across organizations even when IDs/roles are known."
+      },
+      "id": "Authentication-Security/07/18"
+    },
+    {
+      "prompt": "A manager role can edit only projects belonging to that manager's team. What should the server check?",
+      "options": [
+        "Role and resource-level permission",
+        "Role name alone for all teams",
+        "Only whether a UI button is visible",
+        "Only the HTTP method"
+      ],
+      "answerIndex": 0,
+      "explanation": "Role-based rules and object-level checks jointly enforce the intended permission.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Applied practice",
+        "evidence": "Role-based rules and object-level checks jointly enforce the intended permission."
+      },
+      "id": "Authentication-Security/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not ensure list queries scope actor, not just individual endpoints.\nB. Do infer authorization from a UI route or client claims.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Ensure list queries scope actor, not just individual endpoints.\nB — Do not infer authorization from a UI route or client claims.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Testing",
+        "evidence": "Ensure list queries scope actor, not just individual endpoints."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/07-role-resource-access-control.html",
+        "section": "Least privilege",
+        "evidence": "Do not infer authorization from a UI route or client claims."
+      },
+      "id": "Authentication-Security/07/20"
+    }
+  ]
+}

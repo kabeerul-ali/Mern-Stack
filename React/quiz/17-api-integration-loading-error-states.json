@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/17",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 17,
+  "title": "API integration, loading/error states",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/17-react-api-loading-error-empty.html"
+  ],
+  "qaPaths": [
+    "React/qa/17-react-api-loading-error-empty.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not set ____ false for an outdated request.",
+      "options": [
+        "loading",
+        "success",
+        "idle",
+        "error"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not set loading false for an outdated request.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "Do not set loading false for an outdated request."
+      },
+      "id": "React/17/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ error responses commonly fulfill fetch rather than rejecting it.",
+      "options": [
+        "TLS",
+        "FTP",
+        "HTTP",
+        "HTTPS"
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTP error responses commonly fulfill fetch rather than rejecting it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Interview practice",
+        "evidence": "HTTP error responses commonly fulfill fetch rather than rejecting it."
+      },
+      "id": "React/17/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ in effects to stop obsolete requests; ignore canceled results.",
+      "options": [
+        "setTimeout",
+        "Promise",
+        "AbortSignal",
+        "AbortController"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use AbortController in effects to stop obsolete requests; ignore canceled results.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Fetch lifecycle",
+        "evidence": "Use AbortController in effects to stop obsolete requests; ignore canceled results."
+      },
+      "id": "React/17/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConfigure proxy/____ for local integration.",
+      "options": [
+        "port",
+        "scheme",
+        "path",
+        "origin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Configure proxy/origin for local integration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/qa/17-react-api-loading-error-empty.html",
+        "section": "Practical scenario",
+        "evidence": "Configure proxy/origin for local integration."
+      },
+      "id": "React/17/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse a local Express /api/notes response, test 200 ____/200 data/500/disconnect and verify cleanup.",
+      "options": [
+        "loading",
+        "empty",
+        "success",
+        "error"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/qa/17-react-api-loading-error-empty.html",
+        "section": "Practical scenario",
+        "evidence": "Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup."
+      },
+      "id": "React/17/05"
+    },
+    {
+      "prompt": "For API integration, loading/error states:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do set loading false for an outdated request.",
+        "Configure proxy/origin for local integration.",
+        "Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+        "Avoid AbortController in effects to stop obsolete requests; ignore canceled results."
+      ],
+      "answerIndex": 1,
+      "explanation": "Configure proxy/origin for local integration. The other choices reverse or contradict the lesson’s guidance: Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.; Do not set loading false for an outdated request.; Use AbortController in effects to stop obsolete requests; ignore canceled results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/17-react-api-loading-error-empty.html",
+        "section": "Practical scenario",
+        "evidence": "Configure proxy/origin for local integration."
+      },
+      "id": "React/17/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Caching and mutations”?",
+      "options": [
+        "Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+        "Do retry non-idempotent mutations blindly.",
+        "The same component cannot receive a new query before a prior request returns.",
+        "Keep server data separate from UI draft state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep server data separate from UI draft state. The other choices reverse or contradict the lesson’s guidance: Do not retry non-idempotent mutations blindly.; Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.; The same component can receive a new query before a prior request returns..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Caching and mutations",
+        "evidence": "Keep server data separate from UI draft state."
+      },
+      "id": "React/17/07"
+    },
+    {
+      "prompt": "For API integration, loading/error states:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "HTTP error responses commonly fulfill fetch rather than rejecting it.",
+        "Avoid AbortController in effects to stop obsolete requests; ignore canceled results.",
+        "Do retry non-idempotent mutations blindly.",
+        "Do not keep server data separate from UI draft state."
+      ],
+      "answerIndex": 0,
+      "explanation": "HTTP error responses commonly fulfill fetch rather than rejecting it. The other choices reverse or contradict the lesson’s guidance: Do not retry non-idempotent mutations blindly.; Keep server data separate from UI draft state.; Use AbortController in effects to stop obsolete requests; ignore canceled results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Interview practice",
+        "evidence": "HTTP error responses commonly fulfill fetch rather than rejecting it."
+      },
+      "id": "React/17/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Race handling”?",
+      "options": [
+        "Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+        "Do not set loading false for an outdated request.",
+        "Avoid AbortController in effects to stop obsolete requests; ignore canceled results.",
+        "The same component cannot receive a new query before a prior request returns."
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not set loading false for an outdated request. The other choices reverse or contradict the lesson’s guidance: The same component can receive a new query before a prior request returns.; Use AbortController in effects to stop obsolete requests; ignore canceled results.; Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "Do not set loading false for an outdated request."
+      },
+      "id": "React/17/09"
+    },
+    {
+      "prompt": "For API integration, loading/error states:\nWhich statement matches the lesson’s guidance in “Caching and mutations”?",
+      "options": [
+        "For larger apps consider a dedicated data-fetching/cache library and invalidate after mutations.",
+        "Do retry non-idempotent mutations blindly.",
+        "Do not keep server data separate from UI draft state.",
+        "Avoid AbortController in effects to stop obsolete requests; ignore canceled results."
+      ],
+      "answerIndex": 0,
+      "explanation": "For larger apps consider a dedicated data-fetching/cache library and invalidate after mutations. The other choices reverse or contradict the lesson’s guidance: Do not retry non-idempotent mutations blindly.; Keep server data separate from UI draft state.; Use AbortController in effects to stop obsolete requests; ignore canceled results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Caching and mutations",
+        "evidence": "For larger apps consider a dedicated data-fetching/cache library and invalidate after mutations."
+      },
+      "id": "React/17/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Set loading”?",
+      "options": [
+        "Cleanup",
+        "Request",
+        "Response",
+        "Data"
+      ],
+      "answerIndex": 1,
+      "explanation": "Request: Set loading. Process: Request → Response → Data → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Set loading"
+      },
+      "id": "React/17/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fetch lifecycle”?",
+      "options": [
+        "Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+        "Avoid AbortController in effects to stop obsolete requests; ignore canceled results.",
+        "Do set loading false for an outdated request.",
+        "For a query display, model idle/loading, success, empty and error separately. fetch resolves even for many HTTP error statuses, so inspect response.ok and validate shape."
+      ],
+      "answerIndex": 3,
+      "explanation": "For a query display, model idle/loading, success, empty and error separately. fetch resolves even for many HTTP error statuses, so inspect response.ok and validate shape. The other choices reverse or contradict the lesson’s guidance: Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.; Use AbortController in effects to stop obsolete requests; ignore canceled results.; Do not set loading false for an outdated request..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Fetch lifecycle",
+        "evidence": "For a query display, model idle/loading, success, empty and error separately. fetch resolves even for many HTTP error statuses, so inspect response.ok and validate shape."
+      },
+      "id": "React/17/12"
+    },
+    {
+      "prompt": "For API integration, loading/error states:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "An older request may finish later than a newer one.",
+        "Do set loading false for an outdated request.",
+        "The same component cannot receive a new query before a prior request returns.",
+        "Do retry non-idempotent mutations blindly."
+      ],
+      "answerIndex": 0,
+      "explanation": "An older request may finish later than a newer one. The other choices reverse or contradict the lesson’s guidance: The same component can receive a new query before a prior request returns.; Do not set loading false for an outdated request.; Do not retry non-idempotent mutations blindly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Interview practice",
+        "evidence": "An older request may finish later than a newer one."
+      },
+      "id": "React/17/13"
+    },
+    {
+      "prompt": "For API integration, loading/error states:\nWhich statement matches the lesson’s guidance in “Race handling”?",
+      "options": [
+        "Do set loading false for an outdated request.",
+        "The same component cannot receive a new query before a prior request returns.",
+        "Cleanup or request IDs prevent stale results overwriting current data.",
+        "Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup."
+      ],
+      "answerIndex": 2,
+      "explanation": "Cleanup or request IDs prevent stale results overwriting current data. The other choices reverse or contradict the lesson’s guidance: The same component can receive a new query before a prior request returns.; Do not set loading false for an outdated request.; Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "Cleanup or request IDs prevent stale results overwriting current data."
+      },
+      "id": "React/17/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Abort obsolete request”?",
+      "options": [
+        "Data",
+        "Request",
+        "Response",
+        "Cleanup"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cleanup: Abort obsolete request. Process: Request → Response → Data → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Interactive diagram",
+        "evidence": "Cleanup | Abort obsolete request"
+      },
+      "id": "React/17/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do retry non-idempotent mutations blindly.\nB. Use AbortController in effects to stop obsolete requests; ignore canceled results.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not retry non-idempotent mutations blindly.\nB — Use AbortController in effects to stop obsolete requests; ignore canceled results.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Caching and mutations",
+        "evidence": "Do not retry non-idempotent mutations blindly."
+      },
+      "secondarySource": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Fetch lifecycle",
+        "evidence": "Use AbortController in effects to stop obsolete requests; ignore canceled results."
+      },
+      "id": "React/17/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The same component can receive a new query before a prior request returns.\nB. Do not retry non-idempotent mutations blindly.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — The same component can receive a new query before a prior request returns.\nB — Do not retry non-idempotent mutations blindly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "The same component can receive a new query before a prior request returns."
+      },
+      "secondarySource": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Caching and mutations",
+        "evidence": "Do not retry non-idempotent mutations blindly."
+      },
+      "id": "React/17/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep server data separate from UI draft state.\nB. The same component can receive a new query before a prior request returns.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep server data separate from UI draft state.\nB — The same component can receive a new query before a prior request returns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Caching and mutations",
+        "evidence": "Keep server data separate from UI draft state."
+      },
+      "secondarySource": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "The same component can receive a new query before a prior request returns."
+      },
+      "id": "React/17/18"
+    },
+    {
+      "prompt": "An earlier search request completes after a later one. What prevents stale results overwriting current state?",
+      "options": [
+        "Make every result global",
+        "Cancel or ignore obsolete requests based on identity",
+        "Remove loading state",
+        "Always render whichever response arrives last"
+      ],
+      "answerIndex": 1,
+      "explanation": "Request identity or cancellation ensures only results for the current query are applied.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Applied practice",
+        "evidence": "Request identity or cancellation ensures only results for the current query are applied."
+      },
+      "id": "React/17/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not set loading false for an outdated request.\nB. Avoid a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not set loading false for an outdated request.\nB — Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/17-react-api-loading-error-empty.html",
+        "section": "Race handling",
+        "evidence": "Do not set loading false for an outdated request."
+      },
+      "secondarySource": {
+        "path": "React/qa/17-react-api-loading-error-empty.html",
+        "section": "Practical scenario",
+        "evidence": "Use a local Express /api/notes response, test 200 empty/200 data/500/disconnect and verify cleanup."
+      },
+      "id": "React/17/20"
+    }
+  ]
+}

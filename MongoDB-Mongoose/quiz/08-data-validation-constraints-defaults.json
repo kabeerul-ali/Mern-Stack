@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/08",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 8,
+  "title": "Data validation, constraints, defaults",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/08-validation-constraints-defaults.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/08-validation-constraints-defaults.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; unique ____ enforces uniqueness.",
+      "options": [
+        "document",
+        "collection",
+        "index",
+        "database"
+      ],
+      "answerIndex": 2,
+      "explanation": "No; unique index enforces uniqueness.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interview practice",
+        "evidence": "No; unique index enforces uniqueness."
+      },
+      "id": "MongoDB-Mongoose/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate insert and update; Mongoose ____ update validators often need runValidators and have limitations.",
+      "options": [
+        "schema",
+        "collection",
+        "document",
+        "query"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Write paths",
+        "evidence": "Validate insert and update; Mongoose query update validators often need runValidators and have limitations."
+      },
+      "id": "MongoDB-Mongoose/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ insert and update; Mongoose query update validators often need runValidators and have limitations.",
+      "options": [
+        "enum",
+        "required",
+        "type",
+        "Validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Write paths",
+        "evidence": "Validate insert and update; Mongoose query update validators often need runValidators and have limitations."
+      },
+      "id": "MongoDB-Mongoose/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRequired/type constraints and ____ indexes are different.",
+      "options": [
+        "unique",
+        "enum",
+        "validate",
+        "default"
+      ],
+      "answerIndex": 0,
+      "explanation": "Required/type constraints and unique indexes are different.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Defaults and uniqueness",
+        "evidence": "Required/type constraints and unique indexes are different."
+      },
+      "id": "MongoDB-Mongoose/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse allowed fields, not untrusted updates, and plan ____ for invalid existing data.",
+      "options": [
+        "migration",
+        "release",
+        "backup",
+        "deployment"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Write paths",
+        "evidence": "Use allowed fields, not untrusted updates, and plan migration for invalid existing data."
+      },
+      "id": "MongoDB-Mongoose/08/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; ____ index enforces uniqueness.",
+      "options": [
+        "type",
+        "unique",
+        "default",
+        "required"
+      ],
+      "answerIndex": 1,
+      "explanation": "No; unique index enforces uniqueness.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interview practice",
+        "evidence": "No; unique index enforces uniqueness."
+      },
+      "id": "MongoDB-Mongoose/08/06"
+    },
+    {
+      "prompt": "For Data validation, constraints, defaults:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Protects shape across multiple writing applications.",
+        "Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+        "Required/type constraints and unique indexes are not different.",
+        "Do not validate insert and update; Mongoose query update validators often need runValidators and have limitations."
+      ],
+      "answerIndex": 0,
+      "explanation": "Protects shape across multiple writing applications. The other choices reverse or contradict the lesson’s guidance: Required/type constraints and unique indexes are different.; Use allowed fields, not untrusted updates, and plan migration for invalid existing data.; Validate insert and update; Mongoose query update validators often need runValidators and have limitations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interview practice",
+        "evidence": "Protects shape across multiple writing applications."
+      },
+      "id": "MongoDB-Mongoose/08/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Defaults and uniqueness”?",
+      "options": [
+        "Required/type constraints and unique indexes are not different.",
+        "Defaults fill missing values according to app/schema, not necessarily invalid nulls.",
+        "Do not validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+        "Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data."
+      ],
+      "answerIndex": 1,
+      "explanation": "Defaults fill missing values according to app/schema, not necessarily invalid nulls. The other choices reverse or contradict the lesson’s guidance: Required/type constraints and unique indexes are different.; Use allowed fields, not untrusted updates, and plan migration for invalid existing data.; Validate insert and update; Mongoose query update validators often need runValidators and have limitations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Defaults and uniqueness",
+        "evidence": "Defaults fill missing values according to app/schema, not necessarily invalid nulls."
+      },
+      "id": "MongoDB-Mongoose/08/08"
+    },
+    {
+      "prompt": "For Data validation, constraints, defaults:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 9)",
+      "options": [
+        "Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+        "No; unique index enforces uniqueness.",
+        "Do not validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+        "Required/type constraints and unique indexes are not different."
+      ],
+      "answerIndex": 1,
+      "explanation": "No; unique index enforces uniqueness. The other choices reverse or contradict the lesson’s guidance: Required/type constraints and unique indexes are different.; Validate insert and update; Mongoose query update validators often need runValidators and have limitations.; Use allowed fields, not untrusted updates, and plan migration for invalid existing data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interview practice",
+        "evidence": "No; unique index enforces uniqueness."
+      },
+      "id": "MongoDB-Mongoose/08/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Database validation”?",
+      "options": [
+        "Do not validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+        "Required/type constraints and unique indexes are not different.",
+        "Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+        "Application schemas improve feedback, database validation protects multiple writers."
+      ],
+      "answerIndex": 3,
+      "explanation": "Application schemas improve feedback, database validation protects multiple writers. The other choices reverse or contradict the lesson’s guidance: Validate insert and update; Mongoose query update validators often need runValidators and have limitations.; Required/type constraints and unique indexes are different.; Use allowed fields, not untrusted updates, and plan migration for invalid existing data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Database validation",
+        "evidence": "Application schemas improve feedback, database validation protects multiple writers."
+      },
+      "id": "MongoDB-Mongoose/08/10"
+    },
+    {
+      "prompt": "For Data validation, constraints, defaults:\nWhich statement matches the lesson’s guidance in “Database validation”?",
+      "options": [
+        "Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+        "Do not validate insert and update; Mongoose query update validators often need runValidators and have limitations.",
+        "Collection validators enforce BSON types, required fields and constraints using JSON Schema/expressions.",
+        "Required/type constraints and unique indexes are not different."
+      ],
+      "answerIndex": 2,
+      "explanation": "Collection validators enforce BSON types, required fields and constraints using JSON Schema/expressions. The other choices reverse or contradict the lesson’s guidance: Required/type constraints and unique indexes are different.; Use allowed fields, not untrusted updates, and plan migration for invalid existing data.; Validate insert and update; Mongoose query update validators often need runValidators and have limitations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Database validation",
+        "evidence": "Collection validators enforce BSON types, required fields and constraints using JSON Schema/expressions."
+      },
+      "id": "MongoDB-Mongoose/08/11"
+    },
+    {
+      "prompt": "For Data validation, constraints, defaults:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Defaults",
+        "DB",
+        "Payload",
+        "Write"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Payload | Defaults | DB | Write"
+      },
+      "id": "MongoDB-Mongoose/08/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Accept/reject”?",
+      "options": [
+        "Payload",
+        "Write",
+        "DB",
+        "Defaults"
+      ],
+      "answerIndex": 1,
+      "explanation": "Write: Accept/reject. Process: Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Write | Accept/reject"
+      },
+      "id": "MongoDB-Mongoose/08/13"
+    },
+    {
+      "prompt": "Which stage follows “Defaults” in the lesson diagram?",
+      "options": [
+        "Write",
+        "DB",
+        "Defaults",
+        "Payload"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Payload | Defaults | DB | Write"
+      },
+      "id": "MongoDB-Mongoose/08/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “App schema”?",
+      "options": [
+        "Defaults",
+        "Write",
+        "DB",
+        "Payload"
+      ],
+      "answerIndex": 3,
+      "explanation": "Payload: App schema. Process: Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Payload | App schema"
+      },
+      "id": "MongoDB-Mongoose/08/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validator/index”?",
+      "options": [
+        "Write",
+        "Defaults",
+        "DB",
+        "Payload"
+      ],
+      "answerIndex": 2,
+      "explanation": "DB: Validator/index. Process: Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "DB | Validator/index"
+      },
+      "id": "MongoDB-Mongoose/08/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Normalize”?",
+      "options": [
+        "Defaults",
+        "DB",
+        "Write",
+        "Payload"
+      ],
+      "answerIndex": 0,
+      "explanation": "Defaults: Normalize. Process: Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Defaults | Normalize"
+      },
+      "id": "MongoDB-Mongoose/08/17"
+    },
+    {
+      "prompt": "Which stage follows “Payload” in the lesson diagram?",
+      "options": [
+        "DB",
+        "Write",
+        "Payload",
+        "Defaults"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Payload → Defaults → DB → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Interactive diagram",
+        "evidence": "Payload | Defaults | DB | Write"
+      },
+      "id": "MongoDB-Mongoose/08/18"
+    },
+    {
+      "prompt": "Why is a unique Mongoose schema option not a substitute for application error handling?",
+      "options": [
+        "It automatically repairs all duplicate data",
+        "It prevents any network errors",
+        "The database unique index can reject duplicate writes",
+        "It is a browser validation rule"
+      ],
+      "answerIndex": 2,
+      "explanation": "Uniqueness is enforced by the index; duplicate-key errors must be handled.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Applied practice",
+        "evidence": "Uniqueness is enforced by the index; duplicate-key errors must be handled."
+      },
+      "id": "MongoDB-Mongoose/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Required/type constraints and unique indexes are different.\nB. Avoid allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Required/type constraints and unique indexes are different.\nB — Use allowed fields, not untrusted updates, and plan migration for invalid existing data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Defaults and uniqueness",
+        "evidence": "Required/type constraints and unique indexes are different."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/08-validation-constraints-defaults.html",
+        "section": "Write paths",
+        "evidence": "Use allowed fields, not untrusted updates, and plan migration for invalid existing data."
+      },
+      "id": "MongoDB-Mongoose/08/20"
+    }
+  ]
+}

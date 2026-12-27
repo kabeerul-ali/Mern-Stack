@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Web-Foundations/05",
+  "subject": "Web-Foundations",
+  "phase": 0,
+  "topicNumber": 5,
+  "title": "Terminal basics: paths, files, folders, commands",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Web-Foundations/05-terminal-paths-files-directories.html"
+  ],
+  "qaPaths": [
+    "Web-Foundations/qa/05-terminal-paths-files-directories.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nStandard output and error are separate streams; piping passes output to another command, and ____ can overwrite files.",
+      "options": [
+        "success",
+        "redirection",
+        "client error",
+        "server error"
+      ],
+      "answerIndex": 1,
+      "explanation": "Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files."
+      },
+      "id": "Web-Foundations/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA command can take arguments, receive environment variables and ____ an exit code.",
+      "options": [
+        "case",
+        "else",
+        "if",
+        "return"
+      ],
+      "answerIndex": 3,
+      "explanation": "A command can take arguments, receive environment variables and return an exit code.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "A command can take arguments, receive environment variables and return an exit code."
+      },
+      "id": "Web-Foundations/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAbsolute paths name a location from a drive/root; ____ paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.",
+      "options": [
+        "static",
+        "sticky",
+        "relative",
+        "fixed"
+      ],
+      "answerIndex": 2,
+      "explanation": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces."
+      },
+      "id": "Web-Foundations/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhitespace otherwise may ____ it into multiple command arguments.",
+      "options": [
+        "split",
+        "substr",
+        "includes",
+        "replace"
+      ],
+      "answerIndex": 0,
+      "explanation": "Whitespace otherwise may split it into multiple command arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Interview practice",
+        "evidence": "Whitespace otherwise may split it into multiple command arguments."
+      },
+      "id": "Web-Foundations/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA shell executes commands ____ to its current directory.",
+      "options": [
+        "static",
+        "fixed",
+        "relative",
+        "absolute"
+      ],
+      "answerIndex": 2,
+      "explanation": "A shell executes commands relative to its current directory.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "A shell executes commands relative to its current directory."
+      },
+      "id": "Web-Foundations/05/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Basic operations”?",
+      "options": [
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.",
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+        "Bash alternatives include pwd, ls, cd, mkdir, cp, mv.",
+        "A command cannot take arguments, receive environment variables and return an exit code."
+      ],
+      "answerIndex": 2,
+      "explanation": "Bash alternatives include pwd, ls, cd, mkdir, cp, mv. The other choices reverse or contradict the lesson’s guidance: Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.; A command can take arguments, receive environment variables and return an exit code..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Basic operations",
+        "evidence": "Bash alternatives include pwd, ls, cd, mkdir, cp, mv."
+      },
+      "id": "Web-Foundations/05/06"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Basic operations”?",
+      "options": [
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.",
+        "PowerShell Get-Location, Get-ChildItem, Set-Location, New-Item, Copy-Item and Move-Item handle navigation and files.",
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+        "Prefer destructive commands until Get-Location confirms the target."
+      ],
+      "answerIndex": 1,
+      "explanation": "PowerShell Get-Location, Get-ChildItem, Set-Location, New-Item, Copy-Item and Move-Item handle navigation and files. The other choices reverse or contradict the lesson’s guidance: Avoid destructive commands until Get-Location confirms the target.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.; Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Basic operations",
+        "evidence": "PowerShell Get-Location, Get-ChildItem, Set-Location, New-Item, Copy-Item and Move-Item handle navigation and files."
+      },
+      "id": "Web-Foundations/05/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Working directory”?",
+      "options": [
+        "Prefer destructive commands until Get-Location confirms the target.",
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.",
+        "A command cannot take arguments, receive environment variables and return an exit code.",
+        "A shell executes commands relative to its current directory."
+      ],
+      "answerIndex": 3,
+      "explanation": "A shell executes commands relative to its current directory. The other choices reverse or contradict the lesson’s guidance: Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.; Avoid destructive commands until Get-Location confirms the target.; A command can take arguments, receive environment variables and return an exit code..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "A shell executes commands relative to its current directory."
+      },
+      "id": "Web-Foundations/05/08"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Working directory”?",
+      "options": [
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+        "A command cannot take arguments, receive environment variables and return an exit code.",
+        "Prefer destructive commands until Get-Location confirms the target.",
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces."
+      ],
+      "answerIndex": 3,
+      "explanation": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces. The other choices reverse or contradict the lesson’s guidance: A command can take arguments, receive environment variables and return an exit code.; Avoid destructive commands until Get-Location confirms the target.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces."
+      },
+      "id": "Web-Foundations/05/09"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Whitespace otherwise may split it into multiple command arguments.",
+        "Prefer destructive commands until Get-Location confirms the target.",
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+        "A command cannot take arguments, receive environment variables and return an exit code."
+      ],
+      "answerIndex": 0,
+      "explanation": "Whitespace otherwise may split it into multiple command arguments. The other choices reverse or contradict the lesson’s guidance: A command can take arguments, receive environment variables and return an exit code.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.; Avoid destructive commands until Get-Location confirms the target..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Interview practice",
+        "evidence": "Whitespace otherwise may split it into multiple command arguments."
+      },
+      "id": "Web-Foundations/05/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resolve target”?",
+      "options": [
+        "Command",
+        "Current directory",
+        "Exit status",
+        "Path"
+      ],
+      "answerIndex": 3,
+      "explanation": "Path: Resolve target. Process: Current directory → Path → Command → Exit status.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Interactive diagram",
+        "evidence": "Path | Resolve target"
+      },
+      "id": "Web-Foundations/05/11"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Avoid destructive commands until Get-Location confirms the target.",
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.",
+        "A command cannot take arguments, receive environment variables and return an exit code."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid destructive commands until Get-Location confirms the target. The other choices reverse or contradict the lesson’s guidance: A command can take arguments, receive environment variables and return an exit code.; Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/qa/05-terminal-paths-files-directories.html",
+        "section": "Practical scenario",
+        "evidence": "Avoid destructive commands until Get-Location confirms the target."
+      },
+      "id": "Web-Foundations/05/12"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "Prefer destructive commands until Get-Location confirms the target.",
+        "A command cannot take arguments, receive environment variables and return an exit code.",
+        "A path interpreted from a current/base directory.",
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces."
+      ],
+      "answerIndex": 2,
+      "explanation": "A path interpreted from a current/base directory. The other choices reverse or contradict the lesson’s guidance: Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.; A command can take arguments, receive environment variables and return an exit code.; Avoid destructive commands until Get-Location confirms the target..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Interview practice",
+        "evidence": "A path interpreted from a current/base directory."
+      },
+      "id": "Web-Foundations/05/13"
+    },
+    {
+      "prompt": "For Terminal basics: paths, files, folders, commands:\nWhich statement matches the lesson’s guidance in “Basic operations”?\n(Review item 14)",
+      "options": [
+        "Prefer destructive commands until Get-Location confirms the target.",
+        "Read errors and inspect target paths before deleting.",
+        "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.",
+        "Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files."
+      ],
+      "answerIndex": 1,
+      "explanation": "Read errors and inspect target paths before deleting. The other choices reverse or contradict the lesson’s guidance: Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.; Avoid destructive commands until Get-Location confirms the target.; Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Basic operations",
+        "evidence": "Read errors and inspect target paths before deleting."
+      },
+      "id": "Web-Foundations/05/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Locate”?",
+      "options": [
+        "Command",
+        "Current directory",
+        "Path",
+        "Exit status"
+      ],
+      "answerIndex": 1,
+      "explanation": "Current directory: Locate. Process: Current directory → Path → Command → Exit status.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Interactive diagram",
+        "evidence": "Current directory | Locate"
+      },
+      "id": "Web-Foundations/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.\nB. Avoid destructive commands until Get-Location confirms the target.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.\nB — Avoid destructive commands until Get-Location confirms the target.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/qa/05-terminal-paths-files-directories.html",
+        "section": "Practical scenario",
+        "evidence": "Avoid destructive commands until Get-Location confirms the target."
+      },
+      "id": "Web-Foundations/05/16"
+    },
+    {
+      "prompt": "You are in /work/app/src and want to move one folder up. Which command works?",
+      "options": [
+        "pwd",
+        "cd ..",
+        "ls",
+        "cd ."
+      ],
+      "answerIndex": 1,
+      "explanation": "Two dots refer to the parent directory; one dot refers to the current directory.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Applied practice",
+        "evidence": "Two dots refer to the parent directory; one dot refers to the current directory."
+      },
+      "id": "Web-Foundations/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.\nB. A command cannot take arguments, receive environment variables and return an exit code.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.\nB — A command can take arguments, receive environment variables and return an exit code.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "A command can take arguments, receive environment variables and return an exit code."
+      },
+      "id": "Web-Foundations/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A command cannot take arguments, receive environment variables and return an exit code.\nB. Standard output and error are separate streams; piping passes output to another command, and redirection cannot overwrite files.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A command can take arguments, receive environment variables and return an exit code.\nB — Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "A command can take arguments, receive environment variables and return an exit code."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Process and exit status",
+        "evidence": "Standard output and error are separate streams; piping passes output to another command, and redirection can overwrite files."
+      },
+      "id": "Web-Foundations/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is not current, .. is parent; quote paths containing spaces.\nB. Prefer destructive commands until Get-Location confirms the target.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces.\nB — Avoid destructive commands until Get-Location confirms the target.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/05-terminal-paths-files-directories.html",
+        "section": "Working directory",
+        "evidence": "Absolute paths name a location from a drive/root; relative paths begin at the current directory. . is current, .. is parent; quote paths containing spaces."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/qa/05-terminal-paths-files-directories.html",
+        "section": "Practical scenario",
+        "evidence": "Avoid destructive commands until Get-Location confirms the target."
+      },
+      "id": "Web-Foundations/05/20"
+    }
+  ]
+}

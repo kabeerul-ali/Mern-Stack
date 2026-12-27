@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/01",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 1,
+  "title": "Unit, integration, component and end-to-end testing",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/01-unit-integration-component-e2e.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/01-unit-integration-component-e2e.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUnit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests ____ realistic browser-to-backend flows.",
+      "options": [
+        "cover",
+        "contain",
+        "fill",
+        "none"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Testing levels",
+        "evidence": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows."
+      },
+      "id": "Quality-Testing/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIsolated ____ vs collaborating components.",
+      "options": [
+        "value",
+        "rule",
+        "stylesheet",
+        "selector"
+      ],
+      "answerIndex": 1,
+      "explanation": "Isolated rule vs collaborating components.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interview practice",
+        "evidence": "Isolated rule vs collaborating components."
+      },
+      "id": "Quality-Testing/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUnit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; ____ tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows.",
+      "options": [
+        "component",
+        "prop",
+        "element",
+        "hook"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Testing levels",
+        "evidence": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows."
+      },
+      "id": "Quality-Testing/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHigher cost/flakiness; ____ on critical journeys.",
+      "options": [
+        "pointer",
+        "keyboard",
+        "screen reader",
+        "focus"
+      ],
+      "answerIndex": 3,
+      "explanation": "Higher cost/flakiness; focus on critical journeys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interview practice",
+        "evidence": "Higher cost/flakiness; focus on critical journeys."
+      },
+      "id": "Quality-Testing/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.",
+      "options": [
+        "Reset",
+        "radio",
+        "email",
+        "checkbox"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Isolation",
+        "evidence": "Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network."
+      },
+      "id": "Quality-Testing/01/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Testing levels”?",
+      "options": [
+        "E2E is slower and should not target important journeys.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "Choose smallest level that proves the requirement.",
+        "Unit mocks speed checks but can prove real integration."
+      ],
+      "answerIndex": 2,
+      "explanation": "Choose smallest level that proves the requirement. The other choices reverse or contradict the lesson’s guidance: Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.; Unit mocks speed checks but cannot prove real integration.; E2E is slower and should target important journeys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Testing levels",
+        "evidence": "Choose smallest level that proves the requirement."
+      },
+      "id": "Quality-Testing/01/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “UI behavior”?",
+      "options": [
+        "E2E",
+        "Integration",
+        "Component",
+        "Unit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Component: UI behavior. Process: Unit → Integration → Component → E2E.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interactive diagram",
+        "evidence": "Component | UI behavior"
+      },
+      "id": "Quality-Testing/01/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "empty",
+        "loading",
+        "success",
+        "idle"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cover normal, empty, boundary, invalid and unauthorized cases. In the example the missing token is empty.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Worked example",
+        "evidence": "import test from \"node:test\";import assert from \"node:assert/strict\";\nconst total=items=>items.reduce((s,i)=>s+i.price,0);\ntest(\"empty cart is zero\",()=>assert.equal(total([]),0));\ntest(\"sums items\",()=>assert.equal(total([{price:2},{price:3}]),5));"
+      },
+      "code": "import test from \"node:test\";import assert from \"node:assert/strict\";\nconst total=items=>items.reduce((s,i)=>s+i.price,0);\ntest(\"____ cart is zero\",()=>assert.equal(total([]),0));\ntest(\"sums items\",()=>assert.equal(total([{price:2},{price:3}]),5));",
+      "language": "node",
+      "id": "Quality-Testing/01/08"
+    },
+    {
+      "prompt": "For Unit, integration, component and end-to-end testing:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Unit mocks speed checks but can prove real integration.",
+        "E2E is slower and should not target important journeys.",
+        "Higher cost/flakiness; focus on critical journeys.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network."
+      ],
+      "answerIndex": 2,
+      "explanation": "Higher cost/flakiness; focus on critical journeys. The other choices reverse or contradict the lesson’s guidance: E2E is slower and should target important journeys.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.; Unit mocks speed checks but cannot prove real integration..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interview practice",
+        "evidence": "Higher cost/flakiness; focus on critical journeys."
+      },
+      "id": "Quality-Testing/01/09"
+    },
+    {
+      "prompt": "For Unit, integration, component and end-to-end testing:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Explain what each catches that others miss.",
+        "Unit mocks speed checks but can prove real integration.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "E2E is slower and should not target important journeys."
+      ],
+      "answerIndex": 0,
+      "explanation": "Explain what each catches that others miss. The other choices reverse or contradict the lesson’s guidance: E2E is slower and should target important journeys.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.; Unit mocks speed checks but cannot prove real integration..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/qa/01-unit-integration-component-e2e.html",
+        "section": "Practical scenario",
+        "evidence": "Explain what each catches that others miss."
+      },
+      "id": "Quality-Testing/01/10"
+    },
+    {
+      "prompt": "For Unit, integration, component and end-to-end testing:\nWhich statement matches the lesson’s guidance in “Testing levels”?",
+      "options": [
+        "Unit mocks speed checks but can prove real integration.",
+        "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "E2E is slower and should not target important journeys."
+      ],
+      "answerIndex": 1,
+      "explanation": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows. The other choices reverse or contradict the lesson’s guidance: Unit mocks speed checks but cannot prove real integration.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.; E2E is slower and should target important journeys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Testing levels",
+        "evidence": "Unit tests verify isolated pure rules; integration tests verify collaborating modules and real boundaries; component tests verify rendered UI behavior; end-to-end tests cover realistic browser-to-backend flows."
+      },
+      "id": "Quality-Testing/01/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Test design”?",
+      "options": [
+        "Unit mocks speed checks but can prove real integration.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "E2E is slower and should not target important journeys.",
+        "Cover normal, empty, boundary, invalid and unauthorized cases."
+      ],
+      "answerIndex": 3,
+      "explanation": "Cover normal, empty, boundary, invalid and unauthorized cases. The other choices reverse or contradict the lesson’s guidance: Unit mocks speed checks but cannot prove real integration.; E2E is slower and should target important journeys.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "Cover normal, empty, boundary, invalid and unauthorized cases."
+      },
+      "id": "Quality-Testing/01/12"
+    },
+    {
+      "prompt": "For Unit, integration, component and end-to-end testing:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "E2E is slower and should not target important journeys.",
+        "Unit mocks speed checks but can prove real integration.",
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "Isolated rule vs collaborating components."
+      ],
+      "answerIndex": 3,
+      "explanation": "Isolated rule vs collaborating components. The other choices reverse or contradict the lesson’s guidance: Unit mocks speed checks but cannot prove real integration.; E2E is slower and should target important journeys.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interview practice",
+        "evidence": "Isolated rule vs collaborating components."
+      },
+      "id": "Quality-Testing/01/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Full journey”?",
+      "options": [
+        "Component",
+        "E2E",
+        "Integration",
+        "Unit"
+      ],
+      "answerIndex": 1,
+      "explanation": "E2E: Full journey. Process: Unit → Integration → Component → E2E.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interactive diagram",
+        "evidence": "E2E | Full journey"
+      },
+      "id": "Quality-Testing/01/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pure rules”?",
+      "options": [
+        "Integration",
+        "E2E",
+        "Unit",
+        "Component"
+      ],
+      "answerIndex": 2,
+      "explanation": "Unit: Pure rules. Process: Unit → Integration → Component → E2E.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Interactive diagram",
+        "evidence": "Unit | Pure rules"
+      },
+      "id": "Quality-Testing/01/15"
+    },
+    {
+      "prompt": "For Unit, integration, component and end-to-end testing:\nWhich statement matches the lesson’s guidance in “Test design”?",
+      "options": [
+        "Reset data and mocks between tests, use test-only DB/credentials, prefer sleeps/flaky network.",
+        "Arrange fixture, act on behavior, assert observable outcome.",
+        "Unit mocks speed checks but can prove real integration.",
+        "E2E is slower and should not target important journeys."
+      ],
+      "answerIndex": 1,
+      "explanation": "Arrange fixture, act on behavior, assert observable outcome. The other choices reverse or contradict the lesson’s guidance: Unit mocks speed checks but cannot prove real integration.; E2E is slower and should target important journeys.; Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "Arrange fixture, act on behavior, assert observable outcome."
+      },
+      "id": "Quality-Testing/01/16"
+    },
+    {
+      "prompt": "Which test checks collaboration between multiple real modules?",
+      "options": [
+        "A style formatter",
+        "Unit test of one pure function",
+        "A syntax-only check",
+        "Integration test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Integration tests verify interactions between components or dependencies.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Applied practice",
+        "evidence": "Integration tests verify interactions between components or dependencies."
+      },
+      "id": "Quality-Testing/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Unit mocks speed checks but can prove real integration.\nB. E2E is slower and should target important journeys.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Unit mocks speed checks but cannot prove real integration.\nB — E2E is slower and should target important journeys.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "Unit mocks speed checks but cannot prove real integration."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "E2E is slower and should target important journeys."
+      },
+      "id": "Quality-Testing/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. E2E is slower and should target important journeys.\nB. Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — E2E is slower and should target important journeys.\nB — Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "E2E is slower and should target important journeys."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Isolation",
+        "evidence": "Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network."
+      },
+      "id": "Quality-Testing/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.\nB. Unit mocks speed checks but cannot prove real integration.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network.\nB — Unit mocks speed checks but cannot prove real integration.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Isolation",
+        "evidence": "Reset data and mocks between tests, use test-only DB/credentials, avoid sleeps/flaky network."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/01-unit-integration-component-e2e.html",
+        "section": "Test design",
+        "evidence": "Unit mocks speed checks but cannot prove real integration."
+      },
+      "id": "Quality-Testing/01/20"
+    }
+  ]
+}

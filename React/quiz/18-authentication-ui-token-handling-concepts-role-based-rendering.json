@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/18",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 18,
+  "title": "Authentication UI, token handling concepts, role-based rendering",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/18-authentication-ui-token-role-rendering.html"
+  ],
+  "qaPaths": [
+    "React/qa/18-authentication-ui-token-role-rendering.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nNever trust role from editable ____ state for server permissions.",
+      "options": [
+        "database",
+        "load balancer",
+        "proxy",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Never trust role from editable browser state for server permissions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "Never trust role from editable browser state for server permissions."
+      },
+      "id": "React/18/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHandle 401, 403 and ____ distinctly; use safe redirect paths, no secrets in query strings or logs.",
+      "options": [
+        "logout",
+        "email verification",
+        "registration",
+        "password reset"
+      ],
+      "answerIndex": 0,
+      "explanation": "Handle 401, 403 and logout distinctly; use safe redirect paths, no secrets in query strings or logs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Role rendering",
+        "evidence": "Handle 401, 403 and logout distinctly; use safe redirect paths, no secrets in query strings or logs."
+      },
+      "id": "React/18/02"
+    },
+    {
+      "prompt": "What is 401 vs 403?",
+      "options": [
+        "201 means missing/invalid authentication; 403 means insufficient permission in the relevant context.",
+        "409 means missing/invalid authentication; 403 means insufficient permission in the relevant context.",
+        "500 means missing/invalid authentication; 403 means insufficient permission in the relevant context.",
+        "401 means missing/invalid authentication; 403 means insufficient permission in the relevant context."
+      ],
+      "answerIndex": 3,
+      "explanation": "401 means missing/invalid authentication; 403 means insufficient permission in the relevant context.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Interview practice",
+        "evidence": "401 means missing/invalid authentication; 403 means insufficient permission in the relevant context."
+      },
+      "id": "React/18/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nJWTs are signed, not encrypted by default; client ____ is not verification.",
+      "options": [
+        "width",
+        "loading",
+        "sizes",
+        "decoding"
+      ],
+      "answerIndex": 3,
+      "explanation": "JWTs are signed, not encrypted by default; client decoding is not verification.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "JWTs are signed, not encrypted by default; client decoding is not verification."
+      },
+      "id": "React/18/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUI should start in an unknown/loading state until server ____ validity is known.",
+      "options": [
+        "rollback",
+        "session",
+        "transaction",
+        "commit"
+      ],
+      "answerIndex": 1,
+      "explanation": "UI should start in an unknown/loading state until server session validity is known.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "UI should start in an unknown/loading state until server session validity is known."
+      },
+      "id": "React/18/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAn HttpOnly session cookie cannot be read by JavaScript; server can ____ it on credentialed requests if origin and cookie policies allow.",
+      "options": [
+        "default",
+        "validate",
+        "required",
+        "type"
+      ],
+      "answerIndex": 1,
+      "explanation": "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow."
+      },
+      "id": "React/18/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Session initialization”?",
+      "options": [
+        "UI should not start in an unknown/loading state until server session validity is known.",
+        "Always trust role from editable browser state for server permissions.",
+        "Render public login or authenticated views only after confirmation; avoid flashes of protected content.",
+        "Prefer casually storing long-lived tokens in JS-accessible storage."
+      ],
+      "answerIndex": 2,
+      "explanation": "Render public login or authenticated views only after confirmation; avoid flashes of protected content. The other choices reverse or contradict the lesson’s guidance: UI should start in an unknown/loading state until server session validity is known.; Never trust role from editable browser state for server permissions.; Avoid casually storing long-lived tokens in JS-accessible storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "Render public login or authenticated views only after confirmation; avoid flashes of protected content."
+      },
+      "id": "React/18/07"
+    },
+    {
+      "prompt": "For Authentication UI, token handling concepts, role-based rendering:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Always trust role from editable browser state for server permissions.",
+        "UI should not start in an unknown/loading state until server session validity is known.",
+        "An HttpOnly session cookie can be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+        "Verify server returns 403 for forbidden requests even if UI state is modified."
+      ],
+      "answerIndex": 3,
+      "explanation": "Verify server returns 403 for forbidden requests even if UI state is modified. The other choices reverse or contradict the lesson’s guidance: Never trust role from editable browser state for server permissions.; An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.; UI should start in an unknown/loading state until server session validity is known..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/18-authentication-ui-token-role-rendering.html",
+        "section": "Practical scenario",
+        "evidence": "Verify server returns 403 for forbidden requests even if UI state is modified."
+      },
+      "id": "React/18/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Show allowed actions”?",
+      "options": [
+        "Role UI",
+        "Server",
+        "Unknown session",
+        "API"
+      ],
+      "answerIndex": 0,
+      "explanation": "Role UI: Show allowed actions. Process: Unknown session → Server → Role UI → API.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Role UI | Show allowed actions"
+      },
+      "id": "React/18/09"
+    },
+    {
+      "prompt": "For Authentication UI, token handling concepts, role-based rendering:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "No; it only changes presentation.",
+        "UI should not start in an unknown/loading state until server session validity is known.",
+        "Always trust role from editable browser state for server permissions.",
+        "Render public login or authenticated views only after confirmation; prefer flashes of protected content."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; it only changes presentation. The other choices reverse or contradict the lesson’s guidance: Render public login or authenticated views only after confirmation; avoid flashes of protected content.; Never trust role from editable browser state for server permissions.; UI should start in an unknown/loading state until server session validity is known..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Interview practice",
+        "evidence": "No; it only changes presentation."
+      },
+      "id": "React/18/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Token and cookie decisions”?",
+      "options": [
+        "Verify server returns 403 for forbidden requests even if UI state is not modified.",
+        "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+        "UI should not start in an unknown/loading state until server session validity is known.",
+        "JWTs are signed, not encrypted by default; client decoding is verification."
+      ],
+      "answerIndex": 1,
+      "explanation": "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow. The other choices reverse or contradict the lesson’s guidance: Verify server returns 403 for forbidden requests even if UI state is modified.; UI should start in an unknown/loading state until server session validity is known.; JWTs are signed, not encrypted by default; client decoding is not verification..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow."
+      },
+      "id": "React/18/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Role rendering”?",
+      "options": [
+        "Render public login or authenticated views only after confirmation; prefer flashes of protected content.",
+        "Always trust role from editable browser state for server permissions.",
+        "Hide unauthorized actions for usability, but every protected API checks permissions.",
+        "An HttpOnly session cookie can be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow."
+      ],
+      "answerIndex": 2,
+      "explanation": "Hide unauthorized actions for usability, but every protected API checks permissions. The other choices reverse or contradict the lesson’s guidance: Render public login or authenticated views only after confirmation; avoid flashes of protected content.; Never trust role from editable browser state for server permissions.; An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Role rendering",
+        "evidence": "Hide unauthorized actions for usability, but every protected API checks permissions."
+      },
+      "id": "React/18/12"
+    },
+    {
+      "prompt": "For Authentication UI, token handling concepts, role-based rendering:\nWhich statement matches the lesson’s guidance in “Role rendering”?",
+      "options": [
+        "An HttpOnly session cookie can be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+        "Handle 401, 403 and logout distinctly; use safe redirect paths, no secrets in query strings or logs.",
+        "UI should not start in an unknown/loading state until server session validity is known.",
+        "Render public login or authenticated views only after confirmation; prefer flashes of protected content."
+      ],
+      "answerIndex": 1,
+      "explanation": "Handle 401, 403 and logout distinctly; use safe redirect paths, no secrets in query strings or logs. The other choices reverse or contradict the lesson’s guidance: UI should start in an unknown/loading state until server session validity is known.; Render public login or authenticated views only after confirmation; avoid flashes of protected content.; An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Role rendering",
+        "evidence": "Handle 401, 403 and logout distinctly; use safe redirect paths, no secrets in query strings or logs."
+      },
+      "id": "React/18/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verify identity”?",
+      "options": [
+        "API",
+        "Role UI",
+        "Server",
+        "Unknown session"
+      ],
+      "answerIndex": 2,
+      "explanation": "Server: Verify identity. Process: Unknown session → Server → Role UI → API.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Server | Verify identity"
+      },
+      "id": "React/18/14"
+    },
+    {
+      "prompt": "For Authentication UI, token handling concepts, role-based rendering:\nWhich statement matches the lesson’s guidance in “Token and cookie decisions”?",
+      "options": [
+        "Render public login or authenticated views only after confirmation; prefer flashes of protected content.",
+        "JWTs are signed, not encrypted by default; client decoding is verification.",
+        "An HttpOnly session cookie can be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+        "Avoid casually storing long-lived tokens in JS-accessible storage."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid casually storing long-lived tokens in JS-accessible storage. The other choices reverse or contradict the lesson’s guidance: JWTs are signed, not encrypted by default; client decoding is not verification.; An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.; Render public login or authenticated views only after confirmation; avoid flashes of protected content..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "Avoid casually storing long-lived tokens in JS-accessible storage."
+      },
+      "id": "React/18/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JWTs are signed, not encrypted by default; client decoding is not verification.\nB. Render public login or authenticated views only after confirmation; prefer flashes of protected content.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — JWTs are signed, not encrypted by default; client decoding is not verification.\nB — Render public login or authenticated views only after confirmation; avoid flashes of protected content.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "JWTs are signed, not encrypted by default; client decoding is not verification."
+      },
+      "secondarySource": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "Render public login or authenticated views only after confirmation; avoid flashes of protected content."
+      },
+      "id": "React/18/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. UI should start in an unknown/loading state until server session validity is known.\nB. Verify server returns 403 for forbidden requests even if UI state is not modified.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — UI should start in an unknown/loading state until server session validity is known.\nB — Verify server returns 403 for forbidden requests even if UI state is modified.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "UI should start in an unknown/loading state until server session validity is known."
+      },
+      "secondarySource": {
+        "path": "React/qa/18-authentication-ui-token-role-rendering.html",
+        "section": "Practical scenario",
+        "evidence": "Verify server returns 403 for forbidden requests even if UI state is modified."
+      },
+      "id": "React/18/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never trust role from editable browser state for server permissions.\nB. JWTs are signed, not encrypted by default; client decoding is verification.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Never trust role from editable browser state for server permissions.\nB — JWTs are signed, not encrypted by default; client decoding is not verification.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Session initialization",
+        "evidence": "Never trust role from editable browser state for server permissions."
+      },
+      "secondarySource": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "JWTs are signed, not encrypted by default; client decoding is not verification."
+      },
+      "id": "React/18/18"
+    },
+    {
+      "prompt": "The frontend hides the admin button for a regular user. What must still protect the admin API?",
+      "options": [
+        "The hidden button alone",
+        "The browser route name",
+        "Server-side authorization",
+        "A CSS display rule"
+      ],
+      "answerIndex": 2,
+      "explanation": "Client role-based rendering improves UX but is not a security boundary.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Applied practice",
+        "evidence": "Client role-based rendering improves UX but is not a security boundary."
+      },
+      "id": "React/18/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer casually storing long-lived tokens in JS-accessible storage.\nB. An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid casually storing long-lived tokens in JS-accessible storage.\nB — An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "Avoid casually storing long-lived tokens in JS-accessible storage."
+      },
+      "secondarySource": {
+        "path": "React/18-authentication-ui-token-role-rendering.html",
+        "section": "Token and cookie decisions",
+        "evidence": "An HttpOnly session cookie cannot be read by JavaScript; server can validate it on credentialed requests if origin and cookie policies allow."
+      },
+      "id": "React/18/20"
+    }
+  ]
+}

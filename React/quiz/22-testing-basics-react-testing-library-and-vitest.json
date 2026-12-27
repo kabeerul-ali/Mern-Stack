@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/22",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 22,
+  "title": "Testing basics: React Testing Library and Vitest",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/22-react-testing-library-vitest.html"
+  ],
+  "qaPaths": [
+    "React/qa/22-react-testing-library-vitest.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA Vite project can use ____ with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "options": [
+        "React Testing Library",
+        "Jest",
+        "Vitest",
+        "Playwright"
+      ],
+      "answerIndex": 2,
+      "explanation": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      },
+      "id": "React/22/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.",
+      "options": [
+        "Vitest",
+        "React Testing Library",
+        "Jest",
+        "Supertest"
+      ],
+      "answerIndex": 1,
+      "explanation": "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Behavior-driven testing",
+        "evidence": "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors."
+      },
+      "id": "React/22/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMock external requests at a meaningful boundary, use realistic ____ data, reset mocks and clean up.",
+      "options": [
+        "stub",
+        "fixture",
+        "factory",
+        "spy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mock external requests at a meaningful boundary, use realistic fixture data, reset mocks and clean up.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Mock external requests at a meaningful boundary, use realistic fixture data, reset mocks and clean up."
+      },
+      "id": "React/22/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUnit tests target pure functions; ____ tests exercise interactions.",
+      "options": [
+        "element",
+        "component",
+        "hook",
+        "state"
+      ],
+      "answerIndex": 1,
+      "explanation": "Unit tests target pure functions; component tests exercise interactions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "Unit tests target pure functions; component tests exercise interactions."
+      },
+      "id": "React/22/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine test scripts and install compatible ____ versions.",
+      "options": [
+        "peerDependency",
+        "optionalDependency",
+        "devDependency",
+        "dependency"
+      ],
+      "answerIndex": 2,
+      "explanation": "Define test scripts and install compatible devDependency versions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "Define test scripts and install compatible devDependency versions."
+      },
+      "id": "React/22/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Vitest setup”?",
+      "options": [
+        "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+        "Tests should not prove loading, error, empty and successful behavior, not only snapshots.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "Prefer network/DB access in ordinary unit tests."
+      ],
+      "answerIndex": 0,
+      "explanation": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers. The other choices reverse or contradict the lesson’s guidance: React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; Avoid network/DB access in ordinary unit tests.; Tests should prove loading, error, empty and successful behavior, not only snapshots..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      },
+      "id": "React/22/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Isolation”?",
+      "options": [
+        "Tests should not prove loading, error, empty and successful behavior, not only snapshots.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "Avoid network/DB access in ordinary unit tests.",
+        "A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid network/DB access in ordinary unit tests. The other choices reverse or contradict the lesson’s guidance: Tests should prove loading, error, empty and successful behavior, not only snapshots.; React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Avoid network/DB access in ordinary unit tests."
+      },
+      "id": "React/22/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Render component”?",
+      "options": [
+        "Act",
+        "Cleanup",
+        "Assert",
+        "Arrange"
+      ],
+      "answerIndex": 3,
+      "explanation": "Arrange: Render component. Process: Arrange → Act → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Interactive diagram",
+        "evidence": "Arrange | Render component"
+      },
+      "id": "React/22/08"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Isolation”?",
+      "options": [
+        "A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+        "Prefer network/DB access in ordinary unit tests.",
+        "Tests should prove loading, error, empty and successful behavior, not only snapshots.",
+        "Behavior cannot stay correct across implementation changes."
+      ],
+      "answerIndex": 2,
+      "explanation": "Tests should prove loading, error, empty and successful behavior, not only snapshots. The other choices reverse or contradict the lesson’s guidance: Avoid network/DB access in ordinary unit tests.; Behavior can stay correct across implementation changes.; A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Tests should prove loading, error, empty and successful behavior, not only snapshots."
+      },
+      "id": "React/22/09"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Save a .test.jsx file, configure test environment jsdom, add npm script test=vitest run and execute.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+        "Tests should not prove loading, error, empty and successful behavior, not only snapshots."
+      ],
+      "answerIndex": 0,
+      "explanation": "Save a .test.jsx file, configure test environment jsdom, add npm script test=vitest run and execute. The other choices reverse or contradict the lesson’s guidance: A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.; React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; Tests should prove loading, error, empty and successful behavior, not only snapshots..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/22-react-testing-library-vitest.html",
+        "section": "Practical scenario",
+        "evidence": "Save a .test.jsx file, configure test environment jsdom, add npm script test=vitest run and execute."
+      },
+      "id": "React/22/10"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Vitest setup”?",
+      "options": [
+        "Define test scripts and install compatible devDependency versions.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+        "Behavior cannot stay correct across implementation changes."
+      ],
+      "answerIndex": 0,
+      "explanation": "Define test scripts and install compatible devDependency versions. The other choices reverse or contradict the lesson’s guidance: A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.; React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; Behavior can stay correct across implementation changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "Define test scripts and install compatible devDependency versions."
+      },
+      "id": "React/22/11"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Vitest setup”?\n(Review item 12)",
+      "options": [
+        "Prefer network/DB access in ordinary unit tests.",
+        "Unit tests target pure functions; component tests exercise interactions.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      ],
+      "answerIndex": 1,
+      "explanation": "Unit tests target pure functions; component tests exercise interactions. The other choices reverse or contradict the lesson’s guidance: React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; Avoid network/DB access in ordinary unit tests.; A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "Unit tests target pure functions; component tests exercise interactions."
+      },
+      "id": "React/22/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Isolate tests”?",
+      "options": [
+        "Arrange",
+        "Assert",
+        "Cleanup",
+        "Act"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cleanup: Isolate tests. Process: Arrange → Act → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Interactive diagram",
+        "evidence": "Cleanup | Isolate tests"
+      },
+      "id": "React/22/13"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Tests should not prove loading, error, empty and successful behavior, not only snapshots.",
+        "Behavior can stay correct across implementation changes.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.",
+        "Prefer network/DB access in ordinary unit tests."
+      ],
+      "answerIndex": 1,
+      "explanation": "Behavior can stay correct across implementation changes. The other choices reverse or contradict the lesson’s guidance: Tests should prove loading, error, empty and successful behavior, not only snapshots.; React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.; Avoid network/DB access in ordinary unit tests..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Interview practice",
+        "evidence": "Behavior can stay correct across implementation changes."
+      },
+      "id": "React/22/14"
+    },
+    {
+      "prompt": "For Testing basics: React Testing Library and Vitest:\nWhich statement matches the lesson’s guidance in “Isolation”?\n(Review item 15)",
+      "options": [
+        "Mock external requests at a meaningful boundary, use realistic fixture data, reset mocks and clean up.",
+        "Prefer network/DB access in ordinary unit tests.",
+        "Tests should not prove loading, error, empty and successful behavior, not only snapshots.",
+        "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors."
+      ],
+      "answerIndex": 0,
+      "explanation": "Mock external requests at a meaningful boundary, use realistic fixture data, reset mocks and clean up. The other choices reverse or contradict the lesson’s guidance: Avoid network/DB access in ordinary unit tests.; Tests should prove loading, error, empty and successful behavior, not only snapshots.; React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Mock external requests at a meaningful boundary, use realistic fixture data, reset mocks and clean up."
+      },
+      "id": "React/22/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Tests should not prove loading, error, empty and successful behavior, not only snapshots.\nB. Prefer network/DB access in ordinary unit tests.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Tests should prove loading, error, empty and successful behavior, not only snapshots.\nB — Avoid network/DB access in ordinary unit tests.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Tests should prove loading, error, empty and successful behavior, not only snapshots."
+      },
+      "secondarySource": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Avoid network/DB access in ordinary unit tests."
+      },
+      "id": "React/22/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Tests should not prove loading, error, empty and successful behavior, not only snapshots.\nB. React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Tests should prove loading, error, empty and successful behavior, not only snapshots.\nB — React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Isolation",
+        "evidence": "Tests should prove loading, error, empty and successful behavior, not only snapshots."
+      },
+      "secondarySource": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Behavior-driven testing",
+        "evidence": "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors."
+      },
+      "id": "React/22/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Behavior cannot stay correct across implementation changes.\nB. A Vite project cannot use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Behavior can stay correct across implementation changes.\nB — A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Interview practice",
+        "evidence": "Behavior can stay correct across implementation changes."
+      },
+      "secondarySource": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      },
+      "id": "React/22/18"
+    },
+    {
+      "prompt": "Which query best reflects what a user sees for a Save button in React Testing Library?",
+      "options": [
+        "getByTestId('internal-state') only",
+        "document.body.children[4]",
+        "querySelector('.random-hashed-class')",
+        "getByRole('button', { name: 'Save' })"
+      ],
+      "answerIndex": 3,
+      "explanation": "Role and accessible name queries test user-facing semantics instead of implementation details.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Applied practice",
+        "evidence": "Role and accessible name queries test user-facing semantics instead of implementation details."
+      },
+      "id": "React/22/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and prefer brittle class selectors.\nB. A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors.\nB — A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Behavior-driven testing",
+        "evidence": "React Testing Library renders a component and queries by accessible role/name. user-event simulates interactions; await async screens and avoid brittle class selectors."
+      },
+      "secondarySource": {
+        "path": "React/22-react-testing-library-vitest.html",
+        "section": "Vitest setup",
+        "evidence": "A Vite project can use Vitest with a browser-like jsdom test environment plus Testing Library and jest-dom matchers."
+      },
+      "id": "React/22/20"
+    }
+  ]
+}

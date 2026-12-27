@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/06",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 6,
+  "title": "Fetch API, HTTP methods, headers, status codes, JSON",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/06-fetch-http-json.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/06-fetch-http-json.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why does fetch not throw for 404?",
+      "options": [
+        "Usually no: the body is consumed. Clone first if multiple readers are genuinely required.",
+        "The HTTP response was received successfully; inspect status/ok yourself.",
+        "The TLS response was received successfully; inspect status/ok yourself.",
+        "The DNS response was received successfully; inspect status/ok yourself."
+      ],
+      "answerIndex": 1,
+      "explanation": "The HTTP response was received successfully; inspect status/ok yourself.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Interview practice",
+        "evidence": "The HTTP response was received successfully; inspect status/ok yourself."
+      },
+      "id": "Browser-JavaScript/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nServers assign response status; 2xx ____, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.",
+      "options": [
+        "success",
+        "idle",
+        "loading",
+        "error"
+      ],
+      "answerIndex": 0,
+      "explanation": "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "HTTP request and response",
+        "evidence": "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees."
+      },
+      "id": "Browser-JavaScript/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ creates a request with method, URL, headers and optional body.",
+      "options": [
+        "Fetch",
+        "Axios",
+        "service layer",
+        "base URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fetch creates a request with method, URL, headers and optional body.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "HTTP request and response",
+        "evidence": "Fetch creates a request with method, URL, headers and optional body."
+      },
+      "id": "Browser-JavaScript/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ JSON shape before using it and handle malformed responses.",
+      "options": [
+        "Validate",
+        "type",
+        "default",
+        "unique"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate JSON shape before using it and handle malformed responses.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Validate JSON shape before using it and handle malformed responses."
+      },
+      "id": "Browser-JavaScript/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCORS rules depend on origin and ____; a no-cors opaque response cannot be read as JSON.",
+      "options": [
+        "HTML structure",
+        "server response",
+        "JavaScript behavior",
+        "CSS presentation"
+      ],
+      "answerIndex": 1,
+      "explanation": "CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "API lifecycle and safe boundaries",
+        "evidence": "CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON."
+      },
+      "id": "Browser-JavaScript/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status.",
+      "options": [
+        "fetch",
+        "XMLHttpRequest",
+        "WebSocket",
+        "EventSource"
+      ],
+      "answerIndex": 0,
+      "explanation": "fetch rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "fetch rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status."
+      },
+      "id": "Browser-JavaScript/06/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate/render”?",
+      "options": [
+        "Server",
+        "Request",
+        "Response",
+        "Parse"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parse: Validate/render. Process: Request → Server → Response → Parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Interactive diagram",
+        "evidence": "Parse | Validate/render"
+      },
+      "id": "Browser-JavaScript/06/07"
+    },
+    {
+      "prompt": "For Fetch API, HTTP methods, headers, status codes, JSON:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Usually no: the body is consumed. Clone first if multiple readers are genuinely required.",
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON.",
+        "Do not validate JSON shape before using it and handle malformed responses.",
+        "Response bodies are not streams consumed by json(), text() or another reader."
+      ],
+      "answerIndex": 0,
+      "explanation": "Usually no: the body is consumed. Clone first if multiple readers are genuinely required. The other choices reverse or contradict the lesson’s guidance: Response bodies are streams consumed by json(), text() or another reader.; Validate JSON shape before using it and handle malformed responses.; CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Interview practice",
+        "evidence": "Usually no: the body is consumed. Clone first if multiple readers are genuinely required."
+      },
+      "id": "Browser-JavaScript/06/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fetch response handling”?",
+      "options": [
+        "Response bodies are not streams consumed by json(), text() or another reader.",
+        "Do not validate JSON shape before using it and handle malformed responses.",
+        "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are not categories, not application-specific guarantees.",
+        "fetch rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status."
+      ],
+      "answerIndex": 3,
+      "explanation": "fetch rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status. The other choices reverse or contradict the lesson’s guidance: Response bodies are streams consumed by json(), text() or another reader.; Validate JSON shape before using it and handle malformed responses.; Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "fetch rejects for network/abort failures but often fulfills for HTTP 404 or 500; inspect ok/status."
+      },
+      "id": "Browser-JavaScript/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Handle resource”?",
+      "options": [
+        "Parse",
+        "Request",
+        "Response",
+        "Server"
+      ],
+      "answerIndex": 3,
+      "explanation": "Server: Handle resource. Process: Request → Server → Response → Parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Interactive diagram",
+        "evidence": "Server | Handle resource"
+      },
+      "id": "Browser-JavaScript/06/10"
+    },
+    {
+      "prompt": "For Fetch API, HTTP methods, headers, status codes, JSON:\nWhich statement matches the lesson’s guidance in “Fetch response handling”?",
+      "options": [
+        "Do not validate JSON shape before using it and handle malformed responses.",
+        "Usually no: the body is not consumed. Clone first if multiple readers are genuinely required.",
+        "Response bodies are streams consumed by json(), text() or another reader.",
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON."
+      ],
+      "answerIndex": 2,
+      "explanation": "Response bodies are streams consumed by json(), text() or another reader. The other choices reverse or contradict the lesson’s guidance: Validate JSON shape before using it and handle malformed responses.; CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.; Usually no: the body is consumed. Clone first if multiple readers are genuinely required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Response bodies are streams consumed by json(), text() or another reader."
+      },
+      "id": "Browser-JavaScript/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fetch API, HTTP and JSON”?",
+      "options": [
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON.",
+        "Response bodies are not streams consumed by json(), text() or another reader.",
+        "Usually no: the body is not consumed. Clone first if multiple readers are genuinely required.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Usually no: the body is consumed. Clone first if multiple readers are genuinely required.; Response bodies are streams consumed by json(), text() or another reader.; CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch API, HTTP and JSON",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/06/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “API lifecycle and safe boundaries”?",
+      "options": [
+        "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are not categories, not application-specific guarantees.",
+        "Do not validate JSON shape before using it and handle malformed responses.",
+        "Use safe query encoding, never embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states.",
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use safe query encoding, never embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states. The other choices reverse or contradict the lesson’s guidance: CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.; Validate JSON shape before using it and handle malformed responses.; Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "API lifecycle and safe boundaries",
+        "evidence": "Use safe query encoding, never embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states."
+      },
+      "id": "Browser-JavaScript/06/13"
+    },
+    {
+      "prompt": "For Fetch API, HTTP methods, headers, status codes, JSON:\nWhich statement matches the lesson’s guidance in “Fetch response handling”?\n(Review item 14)",
+      "options": [
+        "Response bodies are not streams consumed by json(), text() or another reader.",
+        "Content-Type describes payload format, while Accept expresses desired format.",
+        "Do not validate JSON shape before using it and handle malformed responses.",
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON."
+      ],
+      "answerIndex": 1,
+      "explanation": "Content-Type describes payload format, while Accept expresses desired format. The other choices reverse or contradict the lesson’s guidance: Validate JSON shape before using it and handle malformed responses.; Response bodies are streams consumed by json(), text() or another reader.; CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Content-Type describes payload format, while Accept expresses desired format."
+      },
+      "id": "Browser-JavaScript/06/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “HTTP request and response”?",
+      "options": [
+        "CORS rules depend on origin and server response; a no-cors opaque response can be read as JSON.",
+        "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are not categories, not application-specific guarantees.",
+        "GET normally retrieves data, POST creates/submits, PUT replaces, PATCH modifies and DELETE removes.",
+        "Usually no: the body is not consumed. Clone first if multiple readers are genuinely required."
+      ],
+      "answerIndex": 2,
+      "explanation": "GET normally retrieves data, POST creates/submits, PUT replaces, PATCH modifies and DELETE removes. The other choices reverse or contradict the lesson’s guidance: Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.; CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.; Usually no: the body is consumed. Clone first if multiple readers are genuinely required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "HTTP request and response",
+        "evidence": "GET normally retrieves data, POST creates/submits, PUT replaces, PATCH modifies and DELETE removes."
+      },
+      "id": "Browser-JavaScript/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use safe query encoding, always embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states.\nB. Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use safe query encoding, never embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states.\nB — Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "API lifecycle and safe boundaries",
+        "evidence": "Use safe query encoding, never embed secrets in frontend code, avoid unbounded retries on mutations, and handle loading/error/empty/success states."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "HTTP request and response",
+        "evidence": "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees."
+      },
+      "id": "Browser-JavaScript/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.\nB. Response bodies are not streams consumed by json(), text() or another reader.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees.\nB — Response bodies are streams consumed by json(), text() or another reader.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "HTTP request and response",
+        "evidence": "Servers assign response status; 2xx success, 4xx client errors and 5xx server errors are categories, not application-specific guarantees."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Response bodies are streams consumed by json(), text() or another reader."
+      },
+      "id": "Browser-JavaScript/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.\nB. Do not validate JSON shape before using it and handle malformed responses.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.\nB — Validate JSON shape before using it and handle malformed responses.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "API lifecycle and safe boundaries",
+        "evidence": "CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Validate JSON shape before using it and handle malformed responses."
+      },
+      "id": "Browser-JavaScript/06/18"
+    },
+    {
+      "prompt": "Fetch resolves a response with status 404. How should the caller detect failure?",
+      "options": [
+        "Parse JSON and ignore the status",
+        "Check response.ok or response.status",
+        "Assume resolved means a successful HTTP status",
+        "Rely only on a rejected fetch promise"
+      ],
+      "answerIndex": 1,
+      "explanation": "fetch normally resolves for HTTP error responses; response.ok is false for status 404. Network failures reject the promise.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Applied practice",
+        "evidence": "fetch normally resolves for HTTP error responses; response.ok is false for status 404. Network failures reject the promise."
+      },
+      "id": "Browser-JavaScript/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Response bodies are not streams consumed by json(), text() or another reader.\nB. CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Response bodies are streams consumed by json(), text() or another reader.\nB — CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "Fetch response handling",
+        "evidence": "Response bodies are streams consumed by json(), text() or another reader."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/06-fetch-http-json.html",
+        "section": "API lifecycle and safe boundaries",
+        "evidence": "CORS rules depend on origin and server response; a no-cors opaque response cannot be read as JSON."
+      },
+      "id": "Browser-JavaScript/06/20"
+    }
+  ]
+}

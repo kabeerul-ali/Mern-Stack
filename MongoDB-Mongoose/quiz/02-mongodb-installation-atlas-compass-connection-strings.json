@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/02",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 2,
+  "title": "MongoDB installation/Atlas, Compass, connection strings",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/02-mongo-atlas-compass-connections.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse configured network access and ____.",
+      "options": [
+        "TLS",
+        "HTTPS",
+        "HSTS",
+        "CSP"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use configured network access and TLS.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "Use configured network access and TLS."
+      },
+      "id": "MongoDB-Mongoose/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse a distinct restricted ____ according to role.",
+      "options": [
+        "database user",
+        "connection pool",
+        "network access",
+        "connection string"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use a distinct restricted database user according to role.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "Use a distinct restricted database user according to role."
+      },
+      "id": "MongoDB-Mongoose/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse test ____ and minimal read/write operations.",
+      "options": [
+        "field",
+        "document",
+        "index",
+        "database"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use test database and minimal read/write operations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Verification",
+        "evidence": "Use test database and minimal read/write operations."
+      },
+      "id": "MongoDB-Mongoose/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCredentials may need ____ encoding; never log or commit URI.",
+      "options": [
+        "history.replaceState",
+        "URL",
+        "history.pushState",
+        "location"
+      ],
+      "answerIndex": 1,
+      "explanation": "Credentials may need URL encoding; never log or commit URI.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "Credentials may need URL encoding; never log or commit URI."
+      },
+      "id": "MongoDB-Mongoose/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid broad ____ access and administrative accounts.",
+      "options": [
+        "test",
+        "staging",
+        "development",
+        "production"
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid broad production access and administrative accounts.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Verification",
+        "evidence": "Avoid broad production access and administrative accounts."
+      },
+      "id": "MongoDB-Mongoose/02/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Compass/mongosh”?",
+      "options": [
+        "URI",
+        "Authentication",
+        "Database",
+        "Client"
+      ],
+      "answerIndex": 3,
+      "explanation": "Client: Compass/mongosh. Process: Client → URI → Authentication → Database.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Compass/mongosh"
+      },
+      "id": "MongoDB-Mongoose/02/06"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid test database and minimal read/write operations.",
+        "MongoDB cannot run locally or on a managed Atlas cluster.",
+        "Reduce accessible attack surface and privilege.",
+        "Avoid a distinct restricted database user according to role."
+      ],
+      "answerIndex": 2,
+      "explanation": "Reduce accessible attack surface and privilege. The other choices reverse or contradict the lesson’s guidance: Use a distinct restricted database user according to role.; MongoDB can run locally or on a managed Atlas cluster.; Use test database and minimal read/write operations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Interview practice",
+        "evidence": "Reduce accessible attack surface and privilege."
+      },
+      "id": "MongoDB-Mongoose/02/07"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Avoid configured network access and TLS.",
+        "Verify ping and one synthetic document.",
+        "Avoid test database and minimal read/write operations.",
+        "Compass and mongosh are not clients, not servers."
+      ],
+      "answerIndex": 1,
+      "explanation": "Verify ping and one synthetic document. The other choices reverse or contradict the lesson’s guidance: Use test database and minimal read/write operations.; Use configured network access and TLS.; Compass and mongosh are clients, not servers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/02-mongo-atlas-compass-connections.html",
+        "section": "Practical scenario",
+        "evidence": "Verify ping and one synthetic document."
+      },
+      "id": "MongoDB-Mongoose/02/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Connection string”?",
+      "options": [
+        "Prefer broad production access and administrative accounts.",
+        "Credentials may need URL encoding; never log or commit URI.",
+        "MongoDB cannot run locally or on a managed Atlas cluster.",
+        "Avoid configured network access and TLS."
+      ],
+      "answerIndex": 1,
+      "explanation": "Credentials may need URL encoding; never log or commit URI. The other choices reverse or contradict the lesson’s guidance: Use configured network access and TLS.; Avoid broad production access and administrative accounts.; MongoDB can run locally or on a managed Atlas cluster..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "Credentials may need URL encoding; never log or commit URI."
+      },
+      "id": "MongoDB-Mongoose/02/09"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Connection string”?",
+      "options": [
+        "Avoid configured network access and TLS.",
+        "mongodb:// and mongodb+srv:// identify hosts, database and options.",
+        "MongoDB cannot run locally or on a managed Atlas cluster.",
+        "Credentials may need URL encoding; always log or commit URI."
+      ],
+      "answerIndex": 1,
+      "explanation": "mongodb:// and mongodb+srv:// identify hosts, database and options. The other choices reverse or contradict the lesson’s guidance: Use configured network access and TLS.; Credentials may need URL encoding; never log or commit URI.; MongoDB can run locally or on a managed Atlas cluster..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "mongodb:// and mongodb+srv:// identify hosts, database and options."
+      },
+      "id": "MongoDB-Mongoose/02/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Deployment choices”?",
+      "options": [
+        "Avoid configured network access and TLS.",
+        "Compass and mongosh are not clients, not servers.",
+        "MongoDB can run locally or on a managed Atlas cluster.",
+        "Avoid a distinct restricted database user according to role."
+      ],
+      "answerIndex": 2,
+      "explanation": "MongoDB can run locally or on a managed Atlas cluster. The other choices reverse or contradict the lesson’s guidance: Use a distinct restricted database user according to role.; Compass and mongosh are clients, not servers.; Use configured network access and TLS..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "MongoDB can run locally or on a managed Atlas cluster."
+      },
+      "id": "MongoDB-Mongoose/02/11"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Connection string”?\n(Review item 12)",
+      "options": [
+        "Credentials may need URL encoding; always log or commit URI.",
+        "Use configured network access and TLS.",
+        "Avoid a distinct restricted database user according to role.",
+        "Prefer broad production access and administrative accounts."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use configured network access and TLS. The other choices reverse or contradict the lesson’s guidance: Credentials may need URL encoding; never log or commit URI.; Avoid broad production access and administrative accounts.; Use a distinct restricted database user according to role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "Use configured network access and TLS."
+      },
+      "id": "MongoDB-Mongoose/02/12"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Verification”?",
+      "options": [
+        "Avoid test database and minimal read/write operations.",
+        "Avoid configured network access and TLS.",
+        "Diagnose DNS/SRV, authentication, network allowlist/TLS and permission failures separately.",
+        "Prefer broad production access and administrative accounts."
+      ],
+      "answerIndex": 2,
+      "explanation": "Diagnose DNS/SRV, authentication, network allowlist/TLS and permission failures separately. The other choices reverse or contradict the lesson’s guidance: Use configured network access and TLS.; Use test database and minimal read/write operations.; Avoid broad production access and administrative accounts..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Verification",
+        "evidence": "Diagnose DNS/SRV, authentication, network allowlist/TLS and permission failures separately."
+      },
+      "id": "MongoDB-Mongoose/02/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Host/options”?",
+      "options": [
+        "URI",
+        "Database",
+        "Client",
+        "Authentication"
+      ],
+      "answerIndex": 0,
+      "explanation": "URI: Host/options. Process: Client → URI → Authentication → Database.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Interactive diagram",
+        "evidence": "URI | Host/options"
+      },
+      "id": "MongoDB-Mongoose/02/14"
+    },
+    {
+      "prompt": "For MongoDB installation/Atlas, Compass, connection strings:\nWhich statement matches the lesson’s guidance in “Deployment choices”?",
+      "options": [
+        "Avoid test database and minimal read/write operations.",
+        "MongoDB cannot run locally or on a managed Atlas cluster.",
+        "Compass and mongosh are clients, not servers.",
+        "Avoid a distinct restricted database user according to role."
+      ],
+      "answerIndex": 2,
+      "explanation": "Compass and mongosh are clients, not servers. The other choices reverse or contradict the lesson’s guidance: Use a distinct restricted database user according to role.; MongoDB can run locally or on a managed Atlas cluster.; Use test database and minimal read/write operations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "Compass and mongosh are clients, not servers."
+      },
+      "id": "MongoDB-Mongoose/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use a distinct restricted database user according to role.\nB. Compass and mongosh are clients, not servers.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use a distinct restricted database user according to role.\nB — Compass and mongosh are clients, not servers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "Use a distinct restricted database user according to role."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "Compass and mongosh are clients, not servers."
+      },
+      "id": "MongoDB-Mongoose/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer broad production access and administrative accounts.\nB. MongoDB can run locally or on a managed Atlas cluster.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid broad production access and administrative accounts.\nB — MongoDB can run locally or on a managed Atlas cluster.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Verification",
+        "evidence": "Avoid broad production access and administrative accounts."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "MongoDB can run locally or on a managed Atlas cluster."
+      },
+      "id": "MongoDB-Mongoose/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use test database and minimal read/write operations.\nB. Compass and mongosh are not clients, not servers.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use test database and minimal read/write operations.\nB — Compass and mongosh are clients, not servers.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Verification",
+        "evidence": "Use test database and minimal read/write operations."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "Compass and mongosh are clients, not servers."
+      },
+      "id": "MongoDB-Mongoose/02/18"
+    },
+    {
+      "prompt": "Where should the Atlas connection string containing credentials be stored for an Express API?",
+      "options": [
+        "GitHub README",
+        "HTML data attribute",
+        "Server-side secret configuration",
+        "Public React bundle"
+      ],
+      "answerIndex": 2,
+      "explanation": "Database credentials are private server configuration and must not be delivered to clients.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Applied practice",
+        "evidence": "Database credentials are private server configuration and must not be delivered to clients."
+      },
+      "id": "MongoDB-Mongoose/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. MongoDB cannot run locally or on a managed Atlas cluster.\nB. Use configured network access and TLS.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — MongoDB can run locally or on a managed Atlas cluster.\nB — Use configured network access and TLS.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Deployment choices",
+        "evidence": "MongoDB can run locally or on a managed Atlas cluster."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/02-mongo-atlas-compass-connections.html",
+        "section": "Connection string",
+        "evidence": "Use configured network access and TLS."
+      },
+      "id": "MongoDB-Mongoose/02/20"
+    }
+  ]
+}

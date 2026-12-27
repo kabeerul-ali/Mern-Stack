@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/02",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 2,
+  "title": "Route parameters, query parameters, body parsing",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/02-params-query-body-parsing.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/02-params-query-body-parsing.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ parsing can produce shapes other than the string you expected, depending on configuration.",
+      "options": [
+        "document",
+        "collection",
+        "Query",
+        "schema"
+      ],
+      "answerIndex": 2,
+      "explanation": "Query parsing can produce shapes other than the string you expected, depending on configuration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "Query parsing can produce shapes other than the string you expected, depending on configuration."
+      },
+      "id": "ExpressJS/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAllowlist body fields to avoid mass ____.",
+      "options": [
+        "declaration",
+        "assignment",
+        "temporal dead zone",
+        "initialization"
+      ],
+      "answerIndex": 1,
+      "explanation": "Allowlist body fields to avoid mass assignment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Allowlist body fields to avoid mass assignment."
+      },
+      "id": "ExpressJS/02/02"
+    },
+    {
+      "prompt": "What is param vs query?",
+      "options": [
+        "Unbounded input can consume memory/CPU and degrade service.",
+        "Param is not part of matched path; query follows ? and usually represents options.",
+        "Param is part of matched path; query follows ? and usually represents options.",
+        "Param is part of matched path; model follows ? and usually represents options."
+      ],
+      "answerIndex": 2,
+      "explanation": "Param is part of matched path; query follows ? and usually represents options.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interview practice",
+        "evidence": "Param is part of matched path; query follows ? and usually represents options."
+      },
+      "id": "ExpressJS/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+      "options": [
+        "express.json",
+        "app.post",
+        "express.Router",
+        "app.get"
+      ],
+      "answerIndex": 0,
+      "explanation": "express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed."
+      },
+      "id": "ExpressJS/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA missing/malformed body should yield a clear ____.",
+      "options": [
+        "informational response",
+        "success",
+        "redirection",
+        "client error"
+      ],
+      "answerIndex": 3,
+      "explanation": "A missing/malformed body should yield a clear client error.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "A missing/malformed body should yield a clear client error."
+      },
+      "id": "ExpressJS/02/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRoute params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; ____ body typically carries create/update data.",
+      "options": [
+        "Markdown",
+        "SVG",
+        "JSON",
+        "JSX"
+      ],
+      "answerIndex": 2,
+      "explanation": "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Input locations",
+        "evidence": "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data."
+      },
+      "id": "ExpressJS/02/06"
+    },
+    {
+      "prompt": "For Route parameters, query parameters, body parsing:\nWhich statement matches the lesson’s guidance in “Validation”?",
+      "options": [
+        "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are not user-controlled; JSON body typically carries create/update data.",
+        "Never pass incoming objects directly to database selectors or trust body userId/role.",
+        "Allowlist body fields to prefer mass assignment.",
+        "Do not validate param format, strict integers and bounded query values."
+      ],
+      "answerIndex": 1,
+      "explanation": "Never pass incoming objects directly to database selectors or trust body userId/role. The other choices reverse or contradict the lesson’s guidance: Allowlist body fields to avoid mass assignment.; Validate param format, strict integers and bounded query values.; Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Never pass incoming objects directly to database selectors or trust body userId/role."
+      },
+      "id": "ExpressJS/02/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Parsing”?",
+      "options": [
+        "express.json processes supported JSON request content types and does not have configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+        "Query parsing cannot produce shapes other than the string you expected, depending on configuration.",
+        "Allowlist body fields to prefer mass assignment.",
+        "A missing/malformed body should yield a clear client error."
+      ],
+      "answerIndex": 3,
+      "explanation": "A missing/malformed body should yield a clear client error. The other choices reverse or contradict the lesson’s guidance: express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.; Query parsing can produce shapes other than the string you expected, depending on configuration.; Allowlist body fields to avoid mass assignment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "A missing/malformed body should yield a clear client error."
+      },
+      "id": "ExpressJS/02/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Parser”?",
+      "options": [
+        "Body",
+        "URL",
+        "Handler",
+        "Validate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Body: Parser. Process: URL → Body → Validate → Handler.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interactive diagram",
+        "evidence": "Body | Parser"
+      },
+      "id": "ExpressJS/02/09"
+    },
+    {
+      "prompt": "For Route parameters, query parameters, body parsing:\nWhich statement matches the lesson’s guidance in “Validation”?\n(Review item 10)",
+      "options": [
+        "Always pass incoming objects directly to database selectors or trust body userId/role.",
+        "Validate param format, strict integers and bounded query values.",
+        "Param is not part of matched path; query follows ? and usually represents options.",
+        "Allowlist body fields to prefer mass assignment."
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate param format, strict integers and bounded query values. The other choices reverse or contradict the lesson’s guidance: Param is part of matched path; query follows ? and usually represents options.; Allowlist body fields to avoid mass assignment.; Never pass incoming objects directly to database selectors or trust body userId/role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Validate param format, strict integers and bounded query values."
+      },
+      "id": "ExpressJS/02/10"
+    },
+    {
+      "prompt": "For Route parameters, query parameters, body parsing:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not validate param format, strict integers and bounded query values.",
+        "Unbounded input cannot consume memory/CPU and degrade service.",
+        "Param is part of matched path; query follows ? and usually represents options.",
+        "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are not user-controlled; JSON body typically carries create/update data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Param is part of matched path; query follows ? and usually represents options. The other choices reverse or contradict the lesson’s guidance: Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data.; Validate param format, strict integers and bounded query values.; Unbounded input can consume memory/CPU and degrade service..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interview practice",
+        "evidence": "Param is part of matched path; query follows ? and usually represents options."
+      },
+      "id": "ExpressJS/02/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Use sanitized values”?",
+      "options": [
+        "Handler",
+        "Validate",
+        "Body",
+        "URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Handler: Use sanitized values. Process: URL → Body → Validate → Handler.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interactive diagram",
+        "evidence": "Handler | Use sanitized values"
+      },
+      "id": "ExpressJS/02/12"
+    },
+    {
+      "prompt": "For Route parameters, query parameters, body parsing:\nWhich statement matches the lesson’s guidance in “Parsing”?",
+      "options": [
+        "express.json processes supported JSON request content types and does not have configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+        "A missing/malformed body should not yield a clear client error.",
+        "Param is not part of matched path; query follows ? and usually represents options.",
+        "Query parsing can produce shapes other than the string you expected, depending on configuration."
+      ],
+      "answerIndex": 3,
+      "explanation": "Query parsing can produce shapes other than the string you expected, depending on configuration. The other choices reverse or contradict the lesson’s guidance: A missing/malformed body should yield a clear client error.; express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.; Param is part of matched path; query follows ? and usually represents options..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "Query parsing can produce shapes other than the string you expected, depending on configuration."
+      },
+      "id": "ExpressJS/02/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Input locations”?",
+      "options": [
+        "A missing/malformed body should not yield a clear client error.",
+        "Always pass incoming objects directly to database selectors or trust body userId/role.",
+        "Param is not part of matched path; query follows ? and usually represents options.",
+        "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data."
+      ],
+      "answerIndex": 3,
+      "explanation": "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data. The other choices reverse or contradict the lesson’s guidance: Param is part of matched path; query follows ? and usually represents options.; A missing/malformed body should yield a clear client error.; Never pass incoming objects directly to database selectors or trust body userId/role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Input locations",
+        "evidence": "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data."
+      },
+      "id": "ExpressJS/02/14"
+    },
+    {
+      "prompt": "For Route parameters, query parameters, body parsing:\nWhich statement matches the lesson’s guidance in “Input locations”?",
+      "options": [
+        "Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are not user-controlled; JSON body typically carries create/update data.",
+        "A missing/malformed body should not yield a clear client error.",
+        "Header/cookie data also requires validation and authentication.",
+        "Do not validate param format, strict integers and bounded query values."
+      ],
+      "answerIndex": 2,
+      "explanation": "Header/cookie data also requires validation and authentication. The other choices reverse or contradict the lesson’s guidance: Route params match path placeholders (e.g. /notes/:id); query parameters represent filter/sort/page and are user-controlled; JSON body typically carries create/update data.; Validate param format, strict integers and bounded query values.; A missing/malformed body should yield a clear client error..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Input locations",
+        "evidence": "Header/cookie data also requires validation and authentication."
+      },
+      "id": "ExpressJS/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Unbounded input cannot consume memory/CPU and degrade service.\nB. A missing/malformed body should not yield a clear client error.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Unbounded input can consume memory/CPU and degrade service.\nB — A missing/malformed body should yield a clear client error.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interview practice",
+        "evidence": "Unbounded input can consume memory/CPU and degrade service."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "A missing/malformed body should yield a clear client error."
+      },
+      "id": "ExpressJS/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always pass incoming objects directly to database selectors or trust body userId/role.\nB. Query parsing can produce shapes other than the string you expected, depending on configuration.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never pass incoming objects directly to database selectors or trust body userId/role.\nB — Query parsing can produce shapes other than the string you expected, depending on configuration.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Never pass incoming objects directly to database selectors or trust body userId/role."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "Query parsing can produce shapes other than the string you expected, depending on configuration."
+      },
+      "id": "ExpressJS/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate param format, strict integers and bounded query values.\nB. Allowlist body fields to avoid mass assignment.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Validate param format, strict integers and bounded query values.\nB — Allowlist body fields to avoid mass assignment.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Validate param format, strict integers and bounded query values."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Validation",
+        "evidence": "Allowlist body fields to avoid mass assignment."
+      },
+      "id": "ExpressJS/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Unbounded input cannot consume memory/CPU and degrade service.\nB. express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Unbounded input can consume memory/CPU and degrade service.\nB — express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Interview practice",
+        "evidence": "Unbounded input can consume memory/CPU and degrade service."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Parsing",
+        "evidence": "express.json processes supported JSON request content types and has configurable maximum size; express.urlencoded handles URL-encoded forms when needed."
+      },
+      "id": "ExpressJS/02/19"
+    },
+    {
+      "prompt": "Which property contains 42 for a request to GET /users/42?",
+      "options": [
+        "req.params.id",
+        "req.query.id",
+        "req.headers.id",
+        "req.body.id"
+      ],
+      "answerIndex": 0,
+      "explanation": "Named route segments are exposed through req.params; query strings and request bodies use different properties.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "ExpressJS/02-params-query-body-parsing.html",
+        "section": "Applied practice",
+        "evidence": "Named route segments are exposed through req.params; query strings and request bodies use different properties."
+      },
+      "code": "app.get('/users/:id', (req, res) => { /* ... */ });",
+      "language": "javascript",
+      "id": "ExpressJS/02/20"
+    }
+  ]
+}

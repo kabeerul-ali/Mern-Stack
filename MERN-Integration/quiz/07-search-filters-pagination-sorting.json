@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/07",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 7,
+  "title": "Search, filters, pagination, sorting",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/07-search-filter-page-sort.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/07-search-filter-page-sort.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement search UI using local API; type quickly and ensure latest query wins; reload ____ and restore filters.",
+      "options": [
+        "host name",
+        "IP address",
+        "URL",
+        "domain name"
+      ],
+      "answerIndex": 2,
+      "explanation": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/qa/07-search-filter-page-sort.html",
+        "section": "Practical scenario",
+        "evidence": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters."
+      },
+      "id": "MERN-Integration/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBackend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/____.",
+      "options": [
+        "filter",
+        "page",
+        "limit",
+        "offset"
+      ],
+      "answerIndex": 3,
+      "explanation": "Backend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/offset.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Backend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/offset."
+      },
+      "id": "MERN-Integration/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEmpty ____ is successful state.",
+      "options": [
+        "result",
+        "STAR",
+        "task",
+        "action"
+      ],
+      "answerIndex": 0,
+      "explanation": "Empty result is successful state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Empty result is successful state."
+      },
+      "id": "MERN-Integration/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement ____ UI using local API; type quickly and ensure latest query wins; reload URL and restore filters.",
+      "options": [
+        "offset",
+        "search",
+        "page",
+        "limit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/qa/07-search-filter-page-sort.html",
+        "section": "Practical scenario",
+        "evidence": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters."
+      },
+      "id": "MERN-Integration/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCancel prior searches or compare request generation; show ____ while preserving old results if needed.",
+      "options": [
+        "rejected",
+        "settled",
+        "pending",
+        "fulfilled"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cancel prior searches or compare request generation; show pending while preserving old results if needed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Cancel prior searches or compare request generation; show pending while preserving old results if needed."
+      },
+      "id": "MERN-Integration/07/05"
+    },
+    {
+      "prompt": "Why stable sort?",
+      "options": [
+        "Prevent ambiguous item order during pagination.",
+        "Prevent ambiguous item order during projection.",
+        "Share/reload search state.",
+        "Prevent ambiguous item order during aggregation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prevent ambiguous item order during pagination.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Interview practice",
+        "evidence": "Prevent ambiguous item order during pagination."
+      },
+      "id": "MERN-Integration/07/06"
+    },
+    {
+      "prompt": "Why URL params?",
+      "options": [
+        "Prevent ambiguous item order during pagination.",
+        "Share/reload search state.",
+        "Share/reload cursor state.",
+        "Share/reload page state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Share/reload search state.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Interview practice",
+        "evidence": "Share/reload search state."
+      },
+      "id": "MERN-Integration/07/07"
+    },
+    {
+      "prompt": "For Search, filters, pagination, sorting:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prevent ambiguous item order during pagination.",
+        "Empty result is not successful state.",
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Do not return page metadata/next, optionally count."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prevent ambiguous item order during pagination. The other choices reverse or contradict the lesson’s guidance: Avoid downloading all records merely to filter huge datasets.; Return page metadata/next, optionally count.; Empty result is successful state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Interview practice",
+        "evidence": "Prevent ambiguous item order during pagination."
+      },
+      "id": "MERN-Integration/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Server queries”?",
+      "options": [
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Empty result is not successful state.",
+        "Backend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/offset.",
+        "Do not return page metadata/next, optionally count."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/offset. The other choices reverse or contradict the lesson’s guidance: Return page metadata/next, optionally count.; Avoid downloading all records merely to filter huge datasets.; Empty result is successful state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Backend validates bounds and allowed fields, scopes authorized data, uses stable sort and index-aware cursor/offset."
+      },
+      "id": "MERN-Integration/07/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Race and UX”?",
+      "options": [
+        "Do not return page metadata/next, optionally count.",
+        "Provide reset filters, keyboard access and meaningful sorting labels.",
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Empty result is not successful state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Provide reset filters, keyboard access and meaningful sorting labels. The other choices reverse or contradict the lesson’s guidance: Empty result is successful state.; Return page metadata/next, optionally count.; Avoid downloading all records merely to filter huge datasets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Provide reset filters, keyboard access and meaningful sorting labels."
+      },
+      "id": "MERN-Integration/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “URL state”?",
+      "options": [
+        "Represent search/filter/sort/page in URLSearchParams for shareability; parse/normalize allowed options, reset page on filter change.",
+        "Do not return page metadata/next, optionally count.",
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Empty result is not successful state."
+      ],
+      "answerIndex": 0,
+      "explanation": "Represent search/filter/sort/page in URLSearchParams for shareability; parse/normalize allowed options, reset page on filter change. The other choices reverse or contradict the lesson’s guidance: Return page metadata/next, optionally count.; Avoid downloading all records merely to filter huge datasets.; Empty result is successful state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "URL state",
+        "evidence": "Represent search/filter/sort/page in URLSearchParams for shareability; parse/normalize allowed options, reset page on filter change."
+      },
+      "id": "MERN-Integration/07/11"
+    },
+    {
+      "prompt": "For Search, filters, pagination, sorting:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Empty result is not successful state.",
+        "Do not return page metadata/next, optionally count.",
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters."
+      ],
+      "answerIndex": 3,
+      "explanation": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters. The other choices reverse or contradict the lesson’s guidance: Avoid downloading all records merely to filter huge datasets.; Return page metadata/next, optionally count.; Empty result is successful state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/qa/07-search-filter-page-sort.html",
+        "section": "Practical scenario",
+        "evidence": "Implement search UI using local API; type quickly and ensure latest query wins; reload URL and restore filters."
+      },
+      "id": "MERN-Integration/07/12"
+    },
+    {
+      "prompt": "For Search, filters, pagination, sorting:\nWhich statement matches the lesson’s guidance in “URL state”?",
+      "options": [
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Debounce query requests, but keep input responsive.",
+        "Do not return page metadata/next, optionally count.",
+        "Empty result is not successful state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Debounce query requests, but keep input responsive. The other choices reverse or contradict the lesson’s guidance: Empty result is successful state.; Return page metadata/next, optionally count.; Avoid downloading all records merely to filter huge datasets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "URL state",
+        "evidence": "Debounce query requests, but keep input responsive."
+      },
+      "id": "MERN-Integration/07/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Filter/page”?",
+      "options": [
+        "UI",
+        "API",
+        "URL",
+        "Input"
+      ],
+      "answerIndex": 1,
+      "explanation": "API: Filter/page. Process: Input → URL → API → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Interactive diagram",
+        "evidence": "API | Filter/page"
+      },
+      "id": "MERN-Integration/07/14"
+    },
+    {
+      "prompt": "For Search, filters, pagination, sorting:\nWhich statement matches the lesson’s guidance in “Race and UX”?",
+      "options": [
+        "Empty result is not successful state.",
+        "Prefer downloading all records merely to filter huge datasets.",
+        "Do not return page metadata/next, optionally count.",
+        "Cancel prior searches or compare request generation; show pending while preserving old results if needed."
+      ],
+      "answerIndex": 3,
+      "explanation": "Cancel prior searches or compare request generation; show pending while preserving old results if needed. The other choices reverse or contradict the lesson’s guidance: Empty result is successful state.; Avoid downloading all records merely to filter huge datasets.; Return page metadata/next, optionally count..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Cancel prior searches or compare request generation; show pending while preserving old results if needed."
+      },
+      "id": "MERN-Integration/07/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Latest result”?",
+      "options": [
+        "API",
+        "Input",
+        "URL",
+        "UI"
+      ],
+      "answerIndex": 3,
+      "explanation": "UI: Latest result. Process: Input → URL → API → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Interactive diagram",
+        "evidence": "UI | Latest result"
+      },
+      "id": "MERN-Integration/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid downloading all records merely to filter huge datasets.\nB. Return page metadata/next, optionally count.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Avoid downloading all records merely to filter huge datasets.\nB — Return page metadata/next, optionally count.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Avoid downloading all records merely to filter huge datasets."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Return page metadata/next, optionally count."
+      },
+      "id": "MERN-Integration/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Empty result is not successful state.\nB. Avoid downloading all records merely to filter huge datasets.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Empty result is successful state.\nB — Avoid downloading all records merely to filter huge datasets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Empty result is successful state."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Avoid downloading all records merely to filter huge datasets."
+      },
+      "id": "MERN-Integration/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Empty result is successful state.\nB. Do not return page metadata/next, optionally count.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Empty result is successful state.\nB — Return page metadata/next, optionally count.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Race and UX",
+        "evidence": "Empty result is successful state."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Server queries",
+        "evidence": "Return page metadata/next, optionally count."
+      },
+      "id": "MERN-Integration/07/19"
+    },
+    {
+      "prompt": "The user changes a search filter while on page 8. What should the UI usually do?",
+      "options": [
+        "Always preserve page 8 even if invalid",
+        "Fetch every record without filtering",
+        "Disable search",
+        "Reset to the first page for the new filter"
+      ],
+      "answerIndex": 3,
+      "explanation": "A changed filter changes the result set; restarting pagination avoids misleading empty pages.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/07-search-filter-page-sort.html",
+        "section": "Applied practice",
+        "evidence": "A changed filter changes the result set; restarting pagination avoids misleading empty pages."
+      },
+      "id": "MERN-Integration/07/20"
+    }
+  ]
+}

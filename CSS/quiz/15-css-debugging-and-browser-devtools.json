@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/15",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 15,
+  "title": "CSS debugging and browser DevTools",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/15-devtools-css-debugging-responsive-testing.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/15-devtools-css-debugging-responsive-testing.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is a reliable debugging sequence?",
+      "options": [
+        "Reproduce, inspect, trace winning declarations/layout constraints, test a hypothesis, fix source, then validate at relevant breakpoints and accessibility states.",
+        "Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it.",
+        "Inspect Box Model, box-sizing, width constraints, padding, border, margins and parent layout behavior.",
+        "Styles shows matching declarations and their source rules; Computed shows final resolved property values."
+      ],
+      "answerIndex": 0,
+      "explanation": "Reproduce, inspect, trace winning declarations/layout constraints, test a hypothesis, fix source, then validate at relevant breakpoints and accessibility states.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "What is a reliable debugging sequence?",
+        "evidence": "Reproduce, inspect, trace winning declarations/layout constraints, test a hypothesis, fix source, then validate at relevant breakpoints and accessibility states."
+      },
+      "id": "CSS/15/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse filename and line references to locate the real ____/component.",
+      "options": [
+        "async",
+        "stylesheet",
+        "module",
+        "defer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use filename and line references to locate the real stylesheet/component.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Vite source debugging",
+        "evidence": "Use filename and line references to locate the real stylesheet/component."
+      },
+      "id": "CSS/15/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProduction source ____ depends on build configuration.",
+      "options": [
+        "z-index",
+        "opacity",
+        "overflow",
+        "visibility"
+      ],
+      "answerIndex": 3,
+      "explanation": "Production source visibility depends on build configuration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Vite source debugging",
+        "evidence": "Production source visibility depends on build configuration."
+      },
+      "id": "CSS/15/03"
+    },
+    {
+      "prompt": "How does Network help CSS debugging?",
+      "options": [
+        "Styles shows declarations/rules; Computed shows values resolved for the selected element.",
+        "It shows whether stylesheets, images and fonts loaded, their status codes, URLs, caching and response details.",
+        "A change that fixes one viewport can regress another due to constraints or responsive rules.",
+        "Styles shows matching declarations and their source rules; Computed shows final resolved property values."
+      ],
+      "answerIndex": 1,
+      "explanation": "It shows whether stylesheets, images and fonts loaded, their status codes, URLs, caching and response details.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "How does Network help CSS debugging?",
+        "evidence": "It shows whether stylesheets, images and fonts loaded, their status codes, URLs, caching and response details."
+      },
+      "id": "CSS/15/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIdentify the winning ____ or layout constraint.",
+      "options": [
+        "temporal dead zone",
+        "initialization",
+        "declaration",
+        "hoisting"
+      ],
+      "answerIndex": 2,
+      "explanation": "Identify the winning declaration or layout constraint.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Repeatable debugging workflow",
+        "evidence": "Identify the winning declaration or layout constraint."
+      },
+      "id": "CSS/15/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReproduce the issue at a known ____.",
+      "options": [
+        "media query",
+        "fluid layout",
+        "viewport",
+        "container query"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reproduce the issue at a known viewport.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Repeatable debugging workflow",
+        "evidence": "Reproduce the issue at a known viewport."
+      },
+      "id": "CSS/15/06"
+    },
+    {
+      "prompt": "Why not use overflow-x:hidden as the first fix?",
+      "options": [
+        "Inspect Box Model, box-sizing, width constraints, padding, border, margins and parent layout behavior.",
+        "It can conceal clipped content and symptoms without addressing the underlying fixed sizing or intrinsic layout problem.",
+        "Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it.",
+        "Reproduce, inspect, trace winning declarations/layout constraints, test a hypothesis, fix source, then validate at relevant breakpoints and accessibility states."
+      ],
+      "answerIndex": 1,
+      "explanation": "It can conceal clipped content and symptoms without addressing the underlying fixed sizing or intrinsic layout problem.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Why not use overflow-x:hidden as the first fix?",
+        "evidence": "It can conceal clipped content and symptoms without addressing the underlying fixed sizing or intrinsic layout problem."
+      },
+      "id": "CSS/15/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDevTools is the browser's built-in toolkit for inspecting DOM, CSS, ____ runtime behavior, network requests and viewport layouts.",
+      "options": [
+        "Markdown",
+        "JSON",
+        "HTML",
+        "JavaScript"
+      ],
+      "answerIndex": 3,
+      "explanation": "DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Chrome DevTools",
+        "evidence": "DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts."
+      },
+      "id": "CSS/15/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Computed and box model”?",
+      "options": [
+        "Reproduce",
+        "Fix / verify",
+        "Inspect",
+        "Isolate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Inspect: Computed and box model. Process: Reproduce → Inspect → Isolate → Fix / verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Inspect | Computed and box model"
+      },
+      "id": "CSS/15/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Revision answer key”?",
+      "options": [
+        "Final resolved CSS: Computed panel.",
+        "Avoid the Box Model panel to separate content, padding, border and margin.",
+        "DevTools is not the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.",
+        "Network shows failed or stale CSS requests and response status, Console shows runtime errors, and source maps cannot connect bundled CSS to authored source."
+      ],
+      "answerIndex": 0,
+      "explanation": "Final resolved CSS: Computed panel. The other choices reverse or contradict the lesson’s guidance: Use the Box Model panel to separate content, padding, border and margin.; Network shows failed or stale CSS requests and response status, Console shows runtime errors, and source maps can connect bundled CSS to authored source.; DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Revision answer key",
+        "evidence": "Final resolved CSS: Computed panel."
+      },
+      "id": "CSS/15/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Cascade and specificity debugging”?",
+      "options": [
+        "Cascade resolution involves origin/importance, cascade layers, specificity and source order.",
+        "Usually not. Live edits are not temporary unless explicitly persisted through an applicable workflow. Make the permanent change in the project source.",
+        "Temporarily toggle or edit declarations to test a hypothesis; these live edits generally do modify your source files.",
+        "Crossed-out declarations often lose the cascade; invalid values cannot be ignored."
+      ],
+      "answerIndex": 0,
+      "explanation": "Cascade resolution involves origin/importance, cascade layers, specificity and source order. The other choices reverse or contradict the lesson’s guidance: Usually not. Live edits are temporary unless explicitly persisted through an applicable workflow. Make the permanent change in the project source.; Temporarily toggle or edit declarations to test a hypothesis; these live edits generally do not modify your source files.; Crossed-out declarations often lose the cascade; invalid values can be ignored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Cascade and specificity debugging",
+        "evidence": "Cascade resolution involves origin/importance, cascade layers, specificity and source order."
+      },
+      "id": "CSS/15/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Repeatable debugging workflow”?",
+      "options": [
+        "Do not check flex wrapping, shrink behavior, gaps, intrinsic minimum sizes and Grid track definitions.",
+        "Avoid Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it.",
+        "DevTools is not the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.",
+        "Verify desktop, intermediate and mobile sizes, keyboard behavior and neighboring components."
+      ],
+      "answerIndex": 3,
+      "explanation": "Verify desktop, intermediate and mobile sizes, keyboard behavior and neighboring components. The other choices reverse or contradict the lesson’s guidance: Check flex wrapping, shrink behavior, gaps, intrinsic minimum sizes and Grid track definitions.; DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.; Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Repeatable debugging workflow",
+        "evidence": "Verify desktop, intermediate and mobile sizes, keyboard behavior and neighboring components."
+      },
+      "id": "CSS/15/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Vite source debugging”?",
+      "options": [
+        "Usually not. Live edits are not temporary unless explicitly persisted through an applicable workflow. Make the permanent change in the project source.",
+        "During development, Sources and Styles source links commonly map back to project files.",
+        "Avoid filename and line references to locate the real stylesheet/component.",
+        "Temporarily toggle or edit declarations to test a hypothesis; these live edits generally do modify your source files."
+      ],
+      "answerIndex": 1,
+      "explanation": "During development, Sources and Styles source links commonly map back to project files. The other choices reverse or contradict the lesson’s guidance: Usually not. Live edits are temporary unless explicitly persisted through an applicable workflow. Make the permanent change in the project source.; Temporarily toggle or edit declarations to test a hypothesis; these live edits generally do not modify your source files.; Use filename and line references to locate the real stylesheet/component..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Vite source debugging",
+        "evidence": "During development, Sources and Styles source links commonly map back to project files."
+      },
+      "id": "CSS/15/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Source and regression”?",
+      "options": [
+        "Inspect",
+        "Isolate",
+        "Reproduce",
+        "Fix / verify"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fix / verify: Source and regression. Process: Reproduce → Inspect → Isolate → Fix / verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fix / verify | Source and regression"
+      },
+      "id": "CSS/15/14"
+    },
+    {
+      "prompt": "For CSS debugging and browser DevTools:\nWhich statement matches the lesson’s guidance in “Revision answer key”?",
+      "options": [
+        "Correct overflow debugging: identify offending element and constraint first.",
+        "Do blindly hide overflow; find and correct the element causing it.",
+        "Debugging is not a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.",
+        "Avoid Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints."
+      ],
+      "answerIndex": 0,
+      "explanation": "Correct overflow debugging: identify offending element and constraint first. The other choices reverse or contradict the lesson’s guidance: Do not blindly hide overflow; find and correct the element causing it.; Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.; Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Revision answer key",
+        "evidence": "Correct overflow debugging: identify offending element and constraint first."
+      },
+      "id": "CSS/15/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints.\nB. Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints.\nB — Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "How would you diagnose horizontal scrolling on mobile?",
+        "evidence": "Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints."
+      },
+      "secondarySource": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Key takeaway",
+        "evidence": "Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts."
+      },
+      "id": "CSS/15/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not blindly hide overflow; find and correct the element causing it.\nB. Live edits are not temporary unless explicitly persisted through an applicable workflow.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not blindly hide overflow; find and correct the element causing it.\nB — Live edits are temporary unless explicitly persisted through an applicable workflow.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Horizontal overflow investigation",
+        "evidence": "Do not blindly hide overflow; find and correct the element causing it."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Does DevTools editing change the source file?",
+        "evidence": "Live edits are temporary unless explicitly persisted through an applicable workflow."
+      },
+      "id": "CSS/15/17"
+    },
+    {
+      "prompt": "Which DevTools view helps identify the rule overriding an element's color?",
+      "options": [
+        "Elements styles and computed styles",
+        "Storage cookies",
+        "Console history only",
+        "Network waterfall only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Styles show matched and overridden declarations; computed style shows the resolved value.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Applied practice",
+        "evidence": "Styles show matched and overridden declarations; computed style shows the resolved value."
+      },
+      "id": "CSS/15/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it.\nB. DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it.\nB — DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/15-devtools-css-debugging-responsive-testing.html",
+        "section": "How would you diagnose horizontal scrolling on mobile?",
+        "evidence": "Use Device Toolbar, identify the overflowing node, and inspect fixed dimensions, intrinsic minimum sizes, long content, 100vw, padding and grid/flex constraints. Fix the cause instead of hiding it."
+      },
+      "secondarySource": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Chrome DevTools",
+        "evidence": "DevTools is the browser's built-in toolkit for inspecting DOM, CSS, JavaScript runtime behavior, network requests and viewport layouts."
+      },
+      "id": "CSS/15/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Network shows failed or stale CSS requests and response status, Console shows runtime errors, and source maps cannot connect bundled CSS to authored source.\nB. Debugging is not a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Network shows failed or stale CSS requests and response status, Console shows runtime errors, and source maps can connect bundled CSS to authored source.\nB — Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Find root cause and verify",
+        "evidence": "Network shows failed or stale CSS requests and response status, Console shows runtime errors, and source maps can connect bundled CSS to authored source."
+      },
+      "secondarySource": {
+        "path": "CSS/15-devtools-css-debugging-responsive-testing.html",
+        "section": "Key takeaway",
+        "evidence": "Debugging is a hypothesis-driven process: inspect evidence, identify the actual cause, test a targeted change, then validate the fix across contexts."
+      },
+      "id": "CSS/15/20"
+    }
+  ]
+}

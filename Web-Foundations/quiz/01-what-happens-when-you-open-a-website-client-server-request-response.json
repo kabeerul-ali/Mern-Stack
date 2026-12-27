@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "Web-Foundations/01",
+  "subject": "Web-Foundations",
+  "phase": 0,
+  "topicNumber": 1,
+  "title": "What happens when you open a website: client, server, request, response",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Web-Foundations/01-client-server-request-response.html"
+  ],
+  "qaPaths": [
+    "Web-Foundations/qa/01-client-server-request-response.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nCaches can eliminate some transfers; a URL may ____.",
+      "options": [
+        "session",
+        "redirect",
+        "connection",
+        "response"
+      ],
+      "answerIndex": 1,
+      "explanation": "Caches can eliminate some transfers; a URL may redirect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Caches can eliminate some transfers; a URL may redirect."
+      },
+      "id": "Web-Foundations/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe client is a ____ or API consumer.",
+      "options": [
+        "libuv",
+        "browser",
+        "V8",
+        "npm"
+      ],
+      "answerIndex": 1,
+      "explanation": "The client is a browser or API consumer.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "The client is a browser or API consumer."
+      },
+      "id": "Web-Foundations/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFrontend validation improves experience but server validation and ____ protect data.",
+      "options": [
+        "authorization",
+        "schema validation",
+        "sanitization",
+        "authentication"
+      ],
+      "answerIndex": 0,
+      "explanation": "Frontend validation improves experience but server validation and authorization protect data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Trust and failures",
+        "evidence": "Frontend validation improves experience but server validation and authorization protect data."
+      },
+      "id": "Web-Foundations/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSubsequent interactions can request ____ without reloading the document.",
+      "options": [
+        "ObjectId",
+        "Date",
+        "BSON",
+        "JSON"
+      ],
+      "answerIndex": 3,
+      "explanation": "Subsequent interactions can request JSON without reloading the document.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Subsequent interactions can request JSON without reloading the document."
+      },
+      "id": "Web-Foundations/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCaches can eliminate some transfers; a ____ may redirect.",
+      "options": [
+        "URL",
+        "IP address",
+        "domain name",
+        "DNS record"
+      ],
+      "answerIndex": 0,
+      "explanation": "Caches can eliminate some transfers; a URL may redirect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Caches can eliminate some transfers; a URL may redirect."
+      },
+      "id": "Web-Foundations/01/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA server process listens at a network endpoint and routes requests to handlers; it may call a ____ or another service.",
+      "options": [
+        "database",
+        "index",
+        "collection",
+        "field"
+      ],
+      "answerIndex": 0,
+      "explanation": "A server process listens at a network endpoint and routes requests to handlers; it may call a database or another service.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "A server process listens at a network endpoint and routes requests to handlers; it may call a database or another service."
+      },
+      "id": "Web-Foundations/01/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Web request”?",
+      "options": [
+        "The client is a browser or API consumer.",
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "Caches cannot eliminate some transfers; a URL may redirect.",
+        "Subsequent interactions cannot request JSON without reloading the document."
+      ],
+      "answerIndex": 0,
+      "explanation": "The client is a browser or API consumer. The other choices reverse or contradict the lesson’s guidance: Subsequent interactions can request JSON without reloading the document.; Caches can eliminate some transfers; a URL may redirect.; Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "The client is a browser or API consumer."
+      },
+      "id": "Web-Foundations/01/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Trust and failures”?",
+      "options": [
+        "Subsequent interactions cannot request JSON without reloading the document.",
+        "Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "Caches cannot eliminate some transfers; a URL may redirect.",
+        "The client is not a browser or API consumer."
+      ],
+      "answerIndex": 1,
+      "explanation": "Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data. The other choices reverse or contradict the lesson’s guidance: Caches can eliminate some transfers; a URL may redirect.; Subsequent interactions can request JSON without reloading the document.; The client is a browser or API consumer..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Trust and failures",
+        "evidence": "Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data."
+      },
+      "id": "Web-Foundations/01/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “From URL to pixels”?",
+      "options": [
+        "Caches cannot eliminate some transfers; a URL may redirect.",
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "Subsequent interactions can request JSON without reloading the document.",
+        "The client is not a browser or API consumer."
+      ],
+      "answerIndex": 2,
+      "explanation": "Subsequent interactions can request JSON without reloading the document. The other choices reverse or contradict the lesson’s guidance: Caches can eliminate some transfers; a URL may redirect.; The client is a browser or API consumer.; Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Subsequent interactions can request JSON without reloading the document."
+      },
+      "id": "Web-Foundations/01/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Route and business logic”?",
+      "options": [
+        "Request",
+        "Server",
+        "URL",
+        "Response"
+      ],
+      "answerIndex": 1,
+      "explanation": "Server: Route and business logic. Process: URL → Request → Server → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Interactive diagram",
+        "evidence": "Server | Route and business logic"
+      },
+      "id": "Web-Foundations/01/10"
+    },
+    {
+      "prompt": "For What happens when you open a website: client, server, request, response:\nWhich statement matches the lesson’s guidance in “From URL to pixels”?",
+      "options": [
+        "The client is not a browser or API consumer.",
+        "Subsequent interactions cannot request JSON without reloading the document.",
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "Caches can eliminate some transfers; a URL may redirect."
+      ],
+      "answerIndex": 3,
+      "explanation": "Caches can eliminate some transfers; a URL may redirect. The other choices reverse or contradict the lesson’s guidance: Subsequent interactions can request JSON without reloading the document.; The client is a browser or API consumer.; Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Caches can eliminate some transfers; a URL may redirect."
+      },
+      "id": "Web-Foundations/01/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Caches cannot eliminate some transfers; a URL may redirect.",
+        "Subsequent interactions cannot request JSON without reloading the document.",
+        "Method, target, headers and sometimes a body. Response includes a status, headers and optional body.",
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Method, target, headers and sometimes a body. Response includes a status, headers and optional body. The other choices reverse or contradict the lesson’s guidance: Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.; Subsequent interactions can request JSON without reloading the document.; Caches can eliminate some transfers; a URL may redirect..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Interview practice",
+        "evidence": "Method, target, headers and sometimes a body. Response includes a status, headers and optional body."
+      },
+      "id": "Web-Foundations/01/12"
+    },
+    {
+      "prompt": "For What happens when you open a website: client, server, request, response:\nWhich statement matches the lesson’s guidance in “Web request”?",
+      "options": [
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "The client is not a browser or API consumer.",
+        "Caches cannot eliminate some transfers; a URL may redirect.",
+        "A server process listens at a network endpoint and routes requests to handlers; it may call a database or another service."
+      ],
+      "answerIndex": 3,
+      "explanation": "A server process listens at a network endpoint and routes requests to handlers; it may call a database or another service. The other choices reverse or contradict the lesson’s guidance: The client is a browser or API consumer.; Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.; Caches can eliminate some transfers; a URL may redirect..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "A server process listens at a network endpoint and routes requests to handlers; it may call a database or another service."
+      },
+      "id": "Web-Foundations/01/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “HTTP method + path”?",
+      "options": [
+        "URL",
+        "Server",
+        "Request",
+        "Response"
+      ],
+      "answerIndex": 2,
+      "explanation": "Request: HTTP method + path. Process: URL → Request → Server → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | HTTP method + path"
+      },
+      "id": "Web-Foundations/01/14"
+    },
+    {
+      "prompt": "For What happens when you open a website: client, server, request, response:\nWhich statement matches the lesson’s guidance in “From URL to pixels”?\n(Review item 15)",
+      "options": [
+        "The client is not a browser or API consumer.",
+        "Subsequent interactions cannot request JSON without reloading the document.",
+        "A browser loads HTML, parses it into DOM nodes, fetches referenced resources, computes CSS, lays out elements, paints, and executes JavaScript.",
+        "Caches cannot eliminate some transfers; a URL may redirect."
+      ],
+      "answerIndex": 2,
+      "explanation": "A browser loads HTML, parses it into DOM nodes, fetches referenced resources, computes CSS, lays out elements, paints, and executes JavaScript. The other choices reverse or contradict the lesson’s guidance: Caches can eliminate some transfers; a URL may redirect.; Subsequent interactions can request JSON without reloading the document.; The client is a browser or API consumer..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "A browser loads HTML, parses it into DOM nodes, fetches referenced resources, computes CSS, lays out elements, paints, and executes JavaScript."
+      },
+      "id": "Web-Foundations/01/15"
+    },
+    {
+      "prompt": "For What happens when you open a website: client, server, request, response:\nWhich statement matches the lesson’s guidance in “Trust and failures”?",
+      "options": [
+        "Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.",
+        "The client is not a browser or API consumer.",
+        "Subsequent interactions cannot request JSON without reloading the document.",
+        "Frontend validation improves experience but server validation and authorization protect data."
+      ],
+      "answerIndex": 3,
+      "explanation": "Frontend validation improves experience but server validation and authorization protect data. The other choices reverse or contradict the lesson’s guidance: Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.; Subsequent interactions can request JSON without reloading the document.; The client is a browser or API consumer..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Trust and failures",
+        "evidence": "Frontend validation improves experience but server validation and authorization protect data."
+      },
+      "id": "Web-Foundations/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The client is a browser or API consumer.\nB. Subsequent interactions cannot request JSON without reloading the document.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The client is a browser or API consumer.\nB — Subsequent interactions can request JSON without reloading the document.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "The client is a browser or API consumer."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Subsequent interactions can request JSON without reloading the document."
+      },
+      "id": "Web-Foundations/01/17"
+    },
+    {
+      "prompt": "A browser receives a 404 status for /notes. Which component decides that the route was not found?",
+      "options": [
+        "The HTML parser",
+        "The DNS resolver",
+        "The server handling the HTTP request",
+        "The browser's CSS engine"
+      ],
+      "answerIndex": 2,
+      "explanation": "A server responds to the requested route with an HTTP status; DNS resolves names, not application routes.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Applied practice",
+        "evidence": "A server responds to the requested route with an HTTP status; DNS resolves names, not application routes."
+      },
+      "id": "Web-Foundations/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Network calls are asynchronous and cannot time out, fail DNS/TLS, return an error status or provide unexpected data.\nB. Subsequent interactions cannot request JSON without reloading the document.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.\nB — Subsequent interactions can request JSON without reloading the document.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Trust and failures",
+        "evidence": "Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "From URL to pixels",
+        "evidence": "Subsequent interactions can request JSON without reloading the document."
+      },
+      "id": "Web-Foundations/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.\nB. The client is a browser or API consumer.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data.\nB — The client is a browser or API consumer.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Trust and failures",
+        "evidence": "Network calls are asynchronous and can time out, fail DNS/TLS, return an error status or provide unexpected data."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/01-client-server-request-response.html",
+        "section": "Web request",
+        "evidence": "The client is a browser or API consumer."
+      },
+      "id": "Web-Foundations/01/20"
+    }
+  ]
+}

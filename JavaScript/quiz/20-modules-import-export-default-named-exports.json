@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/20",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 20,
+  "title": "Modules: import/export, default/named exports",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/19-modules.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/19-modules.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExecutes a ____ without importing bindings.",
+      "options": [
+        "defer",
+        "blocking",
+        "async",
+        "module"
+      ],
+      "answerIndex": 3,
+      "explanation": "Executes a module without importing bindings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Executes a module without importing bindings."
+      },
+      "id": "JavaScript/20/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nES modules (ESM) are standardized; ____ is traditional Node.js.",
+      "options": [
+        "module.exports",
+        "export",
+        "CommonJS",
+        "import"
+      ],
+      "answerIndex": 2,
+      "explanation": "ES modules (ESM) are standardized; CommonJS is traditional Node.js.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "ES modules (ESM) are standardized; CommonJS is traditional Node.js."
+      },
+      "id": "JavaScript/20/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRuntime ____ returning a promise of a namespace.",
+      "options": [
+        "expression",
+        "callback function",
+        "declaration",
+        "arrow function"
+      ],
+      "answerIndex": 0,
+      "explanation": "Runtime expression returning a promise of a namespace.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Runtime expression returning a promise of a namespace."
+      },
+      "id": "JavaScript/20/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEnable Node ESM? .mjs or ____ type module.",
+      "options": [
+        "package.json",
+        ".npmrc",
+        "node_modules",
+        "package-lock.json"
+      ],
+      "answerIndex": 0,
+      "explanation": "Enable Node ESM? .mjs or package.json type module.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Enable Node ESM? .mjs or package.json type module."
+      },
+      "id": "JavaScript/20/04"
+    },
+    {
+      "prompt": "What does import() return?",
+      "options": [
+        "A promise that fulfills with the defer namespace object.",
+        "They are live bindings; the importer cannot directly reassign the binding.",
+        "A promise that fulfills with the module namespace object.",
+        "A promise that fulfills with the blocking namespace object."
+      ],
+      "answerIndex": 2,
+      "explanation": "A promise that fulfills with the module namespace object.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Interview practice",
+        "evidence": "A promise that fulfills with the module namespace object."
+      },
+      "id": "JavaScript/20/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nESM syntax versus CommonJS ____ function.",
+      "options": [
+        "idle",
+        "success",
+        "error",
+        "loading"
+      ],
+      "answerIndex": 3,
+      "explanation": "ESM syntax versus CommonJS loading function.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "ESM syntax versus CommonJS loading function."
+      },
+      "id": "JavaScript/20/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Static imports”?",
+      "options": [
+        "Link graph",
+        "Import consumer",
+        "Evaluate dependencies",
+        "Entry module"
+      ],
+      "answerIndex": 3,
+      "explanation": "Entry module: Static imports. Process: Entry module → Link graph → Evaluate dependencies → Import consumer.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Entry module | Static imports"
+      },
+      "id": "JavaScript/20/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "finally",
+        "then",
+        "catch",
+        "await"
+      ],
+      "answerIndex": 3,
+      "explanation": "Barrel: export * from \"./math.js\"; export * from \"./string.js\"; Dynamic report: const {generateReport}=await import(\"./report.js\"); generateReport(); In the example the missing token is await.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Practice solutions",
+        "evidence": "export default async function fetchData(url){const response=await fetch(url);if(!response.ok)throw new Error(\"HTTP \"+response.status);return response.json();}"
+      },
+      "code": "export default async function fetchData(url){const response=____ fetch(url);if(!response.ok)throw new Error(\"HTTP \"+response.status);return response.json();}",
+      "language": "js",
+      "id": "JavaScript/20/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Modules: import/export, default/named exports”?",
+      "options": [
+        "Await directly in an ES module.",
+        "ES modules (ESM) are standardized; CommonJS is not traditional Node.js.",
+        "Avoid as for named imports; any local identifier for default.",
+        "No; imported bindings are not read-only."
+      ],
+      "answerIndex": 0,
+      "explanation": "Await directly in an ES module. The other choices reverse or contradict the lesson’s guidance: Use as for named imports; any local identifier for default.; No; imported bindings are read-only.; ES modules (ESM) are standardized; CommonJS is traditional Node.js..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Await directly in an ES module."
+      },
+      "id": "JavaScript/20/09"
+    },
+    {
+      "prompt": "For Modules: import/export, default/named exports:\nWhich statement matches the lesson’s guidance in “Modules: import/export, default/named exports”?",
+      "options": [
+        "No; imported bindings are read-only.",
+        "ES modules (ESM) are standardized; CommonJS is not traditional Node.js.",
+        "Imported bindings are not read-only to the importing module but reflect exporter changes.",
+        "Imports are not read-only live bindings; exported mutable objects may still be mutated."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; imported bindings are read-only. The other choices reverse or contradict the lesson’s guidance: Imported bindings are read-only to the importing module but reflect exporter changes.; Imports are read-only live bindings; exported mutable objects may still be mutated.; ES modules (ESM) are standardized; CommonJS is traditional Node.js..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "No; imported bindings are read-only."
+      },
+      "id": "JavaScript/20/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Load once”?",
+      "options": [
+        "Evaluate dependencies",
+        "Link graph",
+        "Entry module",
+        "Import consumer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Evaluate dependencies: Load once. Process: Entry module → Link graph → Evaluate dependencies → Import consumer.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Evaluate dependencies | Load once"
+      },
+      "id": "JavaScript/20/11"
+    },
+    {
+      "prompt": "For Modules: import/export, default/named exports:\nWhich statement matches the lesson’s guidance in “Modules: import/export, default/named exports”?\n(Review item 12)",
+      "options": [
+        "Imports are not read-only live bindings; exported mutable objects may still be mutated.",
+        "Imported bindings are not read-only to the importing module but reflect exporter changes.",
+        "Imports reflect changes to exported bindings.",
+        "Avoid as for named imports; any local identifier for default."
+      ],
+      "answerIndex": 2,
+      "explanation": "Imports reflect changes to exported bindings. The other choices reverse or contradict the lesson’s guidance: Imported bindings are read-only to the importing module but reflect exporter changes.; Imports are read-only live bindings; exported mutable objects may still be mutated.; Use as for named imports; any local identifier for default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Imports reflect changes to exported bindings."
+      },
+      "id": "JavaScript/20/12"
+    },
+    {
+      "prompt": "For Modules: import/export, default/named exports:\nWhich statement matches the lesson’s guidance in “Modules: import/export, default/named exports”?\n(Review item 13)",
+      "options": [
+        "Named imports match exported names or use aliases; default imports cannot use any local name.",
+        "Use as for named imports; any local identifier for default.",
+        "ES modules (ESM) are standardized; CommonJS is not traditional Node.js.",
+        "Multiple named exports and at most one default export are not allowed."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use as for named imports; any local identifier for default. The other choices reverse or contradict the lesson’s guidance: Named imports match exported names or use aliases; default imports can use any local name.; Multiple named exports and at most one default export are allowed.; ES modules (ESM) are standardized; CommonJS is traditional Node.js..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Use as for named imports; any local identifier for default."
+      },
+      "id": "JavaScript/20/13"
+    },
+    {
+      "prompt": "For Modules: import/export, default/named exports:\nWhich statement matches the lesson’s guidance in “Modules: import/export, default/named exports”?\n(Review item 14)",
+      "options": [
+        "ES modules (ESM) are standardized; CommonJS is not traditional Node.js.",
+        "Normally no, same resolved instance evaluates once.",
+        "No; imported bindings are not read-only.",
+        "Avoid as for named imports; any local identifier for default."
+      ],
+      "answerIndex": 1,
+      "explanation": "Normally no, same resolved instance evaluates once. The other choices reverse or contradict the lesson’s guidance: ES modules (ESM) are standardized; CommonJS is traditional Node.js.; No; imported bindings are read-only.; Use as for named imports; any local identifier for default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Normally no, same resolved instance evaluates once."
+      },
+      "id": "JavaScript/20/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "os",
+        "crypto",
+        "HTTP",
+        "path"
+      ],
+      "answerIndex": 2,
+      "explanation": "Browser: use <script type=\"module\" src=\"./app.js\"></script> and an HTTP server. In the example the missing token is HTTP.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Practice solutions",
+        "evidence": "export default async function fetchData(url){const response=await fetch(url);if(!response.ok)throw new Error(\"HTTP \"+response.status);return response.json();}"
+      },
+      "code": "export default async function fetchData(url){const response=await fetch(url);if(!response.ok)throw new Error(\"____ \"+response.status);return response.json();}",
+      "language": "js",
+      "id": "JavaScript/20/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Default dynamic exports are available as namespace.default.\nB. Multiple named exports and at most one default export are not allowed.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Default dynamic exports are available as namespace.default.\nB — Multiple named exports and at most one default export are allowed.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Static and dynamic imports",
+        "evidence": "Default dynamic exports are available as namespace.default."
+      },
+      "secondarySource": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Named and default exports",
+        "evidence": "Multiple named exports and at most one default export are allowed."
+      },
+      "id": "JavaScript/20/16"
+    },
+    {
+      "prompt": "Which import matches this named export?",
+      "options": [
+        "import { default } from './math.js';",
+        "import { add } from './math.js';",
+        "import add from './math.js';",
+        "require.default('./math.js');"
+      ],
+      "answerIndex": 1,
+      "explanation": "Named exports are imported with braces and their exported name, unless explicitly aliased.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Applied practice",
+        "evidence": "Named exports are imported with braces and their exported name, unless explicitly aliased."
+      },
+      "code": "// math.js\nexport const add = (a, b) => a + b;",
+      "language": "javascript",
+      "id": "JavaScript/20/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use as for named imports; any local identifier for default.\nB. No; imported bindings are read-only.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use as for named imports; any local identifier for default.\nB — No; imported bindings are read-only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "Use as for named imports; any local identifier for default."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "No; imported bindings are read-only."
+      },
+      "id": "JavaScript/20/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Multiple named exports and at most one default export are allowed.\nB. Named imports match exported names or use aliases; default imports can use any local name.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Multiple named exports and at most one default export are allowed.\nB — Named imports match exported names or use aliases; default imports can use any local name.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Named and default exports",
+        "evidence": "Multiple named exports and at most one default export are allowed."
+      },
+      "secondarySource": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Named and default exports",
+        "evidence": "Named imports match exported names or use aliases; default imports can use any local name."
+      },
+      "id": "JavaScript/20/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep exports focused, prefer hidden top-level side effects and use named exports when they clarify dependencies.\nB. ES modules (ESM) are standardized; CommonJS is traditional Node.js.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep exports focused, avoid hidden top-level side effects and use named exports when they clarify dependencies.\nB — ES modules (ESM) are standardized; CommonJS is traditional Node.js.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/19-modules.html",
+        "section": "ESM versus CommonJS",
+        "evidence": "Keep exports focused, avoid hidden top-level side effects and use named exports when they clarify dependencies."
+      },
+      "secondarySource": {
+        "path": "JavaScript/19-modules.html",
+        "section": "Modules: import/export, default/named exports",
+        "evidence": "ES modules (ESM) are standardized; CommonJS is traditional Node.js."
+      },
+      "id": "JavaScript/20/20"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/09",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 9,
+  "title": "Pseudo-classes, pseudo-elements, attribute selectors, combinators",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/09-pseudo-classes-elements-selectors.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/09-pseudo-classes-elements-selectors.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Difference between :is() and :where()?",
+      "options": [
+        "A pseudo-class selects elements by condition; a pseudo-element targets a part or generated box.",
+        "Both group selector alternatives. :is() adopts the highest specificity of its arguments; :where() always contributes zero specificity, making defaults easier to override.",
+        "Every third sibling position: 3, 6, 9, 12 and so on. It counts element positions among siblings, not just elements of the selector's tag type.",
+        "No. Combinators such as whitespace, >, + and ~ contribute no specificity by themselves; the selectors on either side do."
+      ],
+      "answerIndex": 1,
+      "explanation": "Both group selector alternatives. :is() adopts the highest specificity of its arguments; :where() always contributes zero specificity, making defaults easier to override.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/09-pseudo-classes-elements-selectors.html",
+        "section": "Difference between :is() and :where()?",
+        "evidence": "Both group selector alternatives. :is() adopts the highest specificity of its arguments; :where() always contributes zero specificity, making defaults easier to override."
+      },
+      "id": "CSS/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPseudo-classes match conditions; pseudo-elements ____ generated/element parts; attribute selectors inspect attributes; combinators describe relationships.",
+      "options": [
+        "onClick",
+        "style",
+        "children",
+        "htmlFor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pseudo-classes match conditions; pseudo-elements style generated/element parts; attribute selectors inspect attributes; combinators describe relationships.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Quick recap",
+        "evidence": "Pseudo-classes match conditions; pseudo-elements style generated/element parts; attribute selectors inspect attributes; combinators describe relationships."
+      },
+      "id": "CSS/09/02"
+    },
+    {
+      "prompt": "How would you style keyboard focus accessibly?",
+      "options": [
+        "A pseudo-class selects an existing element based on a state, condition or position, such as :hover, :focus, :checked or :nth-child().",
+        ":focus applies whenever an element has focus. :focus-visible applies when the browser determines a visible focus indicator is appropriate, commonly during keyboard navigation. It helps avoid unnecessary pointer-focus rings while preserving keyboard usability.",
+        "A pseudo-class selects elements by condition; a pseudo-element targets a part or generated box.",
+        "Use a visible :focus-visible outline with adequate contrast and offset. Do not remove the browser outline unless replacing it with an equally clear focus indicator."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use a visible :focus-visible outline with adequate contrast and offset. Do not remove the browser outline unless replacing it with an equally clear focus indicator.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/09-pseudo-classes-elements-selectors.html",
+        "section": "How would you style keyboard focus accessibly?",
+        "evidence": "Use a visible :focus-visible outline with adequate contrast and offset. Do not remove the browser outline unless replacing it with an equally clear focus indicator."
+      },
+      "id": "CSS/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ elements based on attributes and values:",
+      "options": [
+        "Select",
+        "fieldset",
+        "button",
+        "textarea"
+      ],
+      "answerIndex": 0,
+      "explanation": "Select elements based on attributes and values:",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Attribute selectors",
+        "evidence": "Select elements based on attributes and values:"
+      },
+      "id": "CSS/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRemember: ____() counts siblings of all element types. :nth-of-type() counts siblings of the same tag type.",
+      "options": [
+        ":checked",
+        ":first-child",
+        ":focus",
+        ":nth-child"
+      ],
+      "answerIndex": 3,
+      "explanation": "Remember: :nth-child() counts siblings of all element types. :nth-of-type() counts siblings of the same tag type.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Structural and logical pseudo-classes",
+        "evidence": "Remember: :nth-child() counts siblings of all element types. :nth-of-type() counts siblings of the same tag type."
+      },
+      "id": "CSS/09/05"
+    },
+    {
+      "prompt": "What is a pseudo-class?",
+      "options": [
+        ":focus applies whenever an element has focus. :focus-visible applies when the browser determines a visible focus indicator is appropriate, commonly during keyboard navigation. It helps avoid unnecessary pointer-focus rings while preserving keyboard usability.",
+        "A pseudo-class selects elements by condition; a pseudo-element targets a part or generated box.",
+        "Every third sibling position: 3, 6, 9, 12 and so on. It counts element positions among siblings, not just elements of the selector's tag type.",
+        "A pseudo-class selects an existing element based on a state, condition or position, such as :hover, :focus, :checked or :nth-child()."
+      ],
+      "answerIndex": 3,
+      "explanation": "A pseudo-class selects an existing element based on a state, condition or position, such as :hover, :focus, :checked or :nth-child().",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/09-pseudo-classes-elements-selectors.html",
+        "section": "What is a pseudo-class?",
+        "evidence": "A pseudo-class selects an existing element based on a state, condition or position, such as :hover, :focus, :checked or :nth-child()."
+      },
+      "id": "CSS/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDescendant, child, next-sibling (+) and subsequent-sibling (~) are relationship combinators; attribute matches can test existence, prefix, suffix or ____.",
+      "options": [
+        "trim",
+        "substr",
+        "substring",
+        "includes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Descendant, child, next-sibling (+) and subsequent-sibling (~) are relationship combinators; attribute matches can test existence, prefix, suffix or substring.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Pseudo-elements and relationships",
+        "evidence": "Descendant, child, next-sibling (+) and subsequent-sibling (~) are relationship combinators; attribute matches can test existence, prefix, suffix or substring."
+      },
+      "id": "CSS/09/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid escalating selectors just to win a cascade; use predictable component classes and ____.",
+      "options": [
+        "importance",
+        "source order",
+        "specificity",
+        "inheritance"
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid escalating selectors just to win a cascade; use predictable component classes and source order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Specificity and selector hygiene",
+        "evidence": "Avoid escalating selectors just to win a cascade; use predictable component classes and source order."
+      },
+      "id": "CSS/09/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Attribute selectors”?",
+      "options": [
+        "Do not keep selectors readable and accessible.",
+        "^=: starts with; $=: ends with; *=: contains.",
+        ":active: element is not being activated (e.g. mouse pressed).",
+        "Prefer escalating selectors just to win a cascade; use predictable component classes and source order."
+      ],
+      "answerIndex": 1,
+      "explanation": "^=: starts with; $=: ends with; *=: contains. The other choices reverse or contradict the lesson’s guidance: Keep selectors readable and accessible.; :active: element is being activated (e.g. mouse pressed).; Avoid escalating selectors just to win a cascade; use predictable component classes and source order..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Attribute selectors",
+        "evidence": "^=: starts with; $=: ends with; *=: contains."
+      },
+      "id": "CSS/09/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Choose combinator”?",
+      "options": [
+        "DOM relationship",
+        "State / position",
+        "Pseudo-element",
+        "Specificity"
+      ],
+      "answerIndex": 0,
+      "explanation": "DOM relationship: Choose combinator. Process: DOM relationship → State / position → Specificity → Pseudo-element.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Interactive diagram",
+        "evidence": "DOM relationship | Choose combinator"
+      },
+      "id": "CSS/09/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "placeholder",
+        "disabled",
+        "value",
+        "name"
+      ],
+      "answerIndex": 0,
+      "explanation": "::before and ::after generate boxes when content is set; they are not DOM children and should not contain essential meaning. ::first-letter, ::selection, ::marker and ::placeholder target particular parts. In the example the missing token is placeholder.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Pseudo-elements: style a part or generated box",
+        "evidence": ".notice::before {\n  content: \"ℹ \";\n  color: steelblue;\n}\np::first-letter { font-size: 2rem; }\np::first-line { font-weight: 700; }\n::selection { background: gold; color: #111; }\ninput::placeholder { color: #888; }"
+      },
+      "code": ".notice::before {\n  content: \"ℹ \";\n  color: steelblue;\n}\np::first-letter { font-size: 2rem; }\np::first-line { font-weight: 700; }\n::selection { background: gold; color: #111; }\ninput::____ { color: #888; }",
+      "language": "css",
+      "id": "CSS/09/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Do combinators increase specificity?”?",
+      "options": [
+        "Do not keep selectors readable and accessible.",
+        "Both group selector alternatives. :is() adopts the highest specificity of its arguments; :where() never contributes zero specificity, making defaults easier to override.",
+        "Combinators add no specificity. :is not() takes the maximum specificity among its arguments; :where() contributes zero.",
+        "Combinators such as whitespace, >, + and ~ contribute no specificity by themselves; the selectors on either side do."
+      ],
+      "answerIndex": 3,
+      "explanation": "Combinators such as whitespace, >, + and ~ contribute no specificity by themselves; the selectors on either side do. The other choices reverse or contradict the lesson’s guidance: Combinators add no specificity. :is() takes the maximum specificity among its arguments; :where() contributes zero.; Keep selectors readable and accessible.; Both group selector alternatives. :is() adopts the highest specificity of its arguments; :where() always contributes zero specificity, making defaults easier to override..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/09-pseudo-classes-elements-selectors.html",
+        "section": "Do combinators increase specificity?",
+        "evidence": "Combinators such as whitespace, >, + and ~ contribute no specificity by themselves; the selectors on either side do."
+      },
+      "id": "CSS/09/12"
+    },
+    {
+      "prompt": "For Pseudo-classes, pseudo-elements, attribute selectors, combinators:\nWhich statement matches the lesson’s guidance in “Attribute selectors”?",
+      "options": [
+        "~=: contains a whitespace-separated word; |=: exact value or starts with value followed by hyphen.",
+        "Whitespace is not the descendant combinator.",
+        ":focus applies whenever an element has focus. :focus-visible applies when the browser determines a visible focus indicator is not appropriate, commonly during keyboard navigation.",
+        "Prefer escalating selectors just to win a cascade; use predictable component classes and source order."
+      ],
+      "answerIndex": 0,
+      "explanation": "~=: contains a whitespace-separated word; |=: exact value or starts with value followed by hyphen. The other choices reverse or contradict the lesson’s guidance: Whitespace is the descendant combinator.; Avoid escalating selectors just to win a cascade; use predictable component classes and source order.; :focus applies whenever an element has focus. :focus-visible applies when the browser determines a visible focus indicator is appropriate, commonly during keyboard navigation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Attribute selectors",
+        "evidence": "~=: contains a whitespace-separated word; |=: exact value or starts with value followed by hyphen."
+      },
+      "id": "CSS/09/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Match pseudo-class”?",
+      "options": [
+        "DOM relationship",
+        "Specificity",
+        "State / position",
+        "Pseudo-element"
+      ],
+      "answerIndex": 2,
+      "explanation": "State / position: Match pseudo-class. Process: DOM relationship → State / position → Specificity → Pseudo-element.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Interactive diagram",
+        "evidence": "State / position | Match pseudo-class"
+      },
+      "id": "CSS/09/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "padding",
+        "margin",
+        "outline",
+        "border"
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not remove the browser outline unless replacing it with an equally clear focus indicator. In the example the missing token is outline.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Pseudo-class: select an element condition/state",
+        "evidence": "button:hover { background: #222; }\ninput:focus { outline: 2px solid royalblue; }\ninput:checked { accent-color: seagreen; }\nbutton:disabled { opacity: .45; cursor: not-allowed; }\na:visited { color: purple; }"
+      },
+      "code": "button:hover { background: #222; }\ninput:focus { ____: 2px solid royalblue; }\ninput:checked { accent-color: seagreen; }\nbutton:disabled { opacity: .45; cursor: not-allowed; }\na:visited { color: purple; }",
+      "language": "css",
+      "id": "CSS/09/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. ::before and ::after generate boxes when content is set; they are not DOM children and should contain essential meaning. ::first-letter, ::selection, ::marker and ::placeholder target particular parts.\nB. Combinators add no specificity. :is not() takes the maximum specificity among its arguments; :where() contributes zero.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — ::before and ::after generate boxes when content is set; they are not DOM children and should not contain essential meaning. ::first-letter, ::selection, ::marker and ::placeholder target particular parts.\nB — Combinators add no specificity. :is() takes the maximum specificity among its arguments; :where() contributes zero.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Pseudo-elements and relationships",
+        "evidence": "::before and ::after generate boxes when content is set; they are not DOM children and should not contain essential meaning. ::first-letter, ::selection, ::marker and ::placeholder target particular parts."
+      },
+      "secondarySource": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Specificity and selector hygiene",
+        "evidence": "Combinators add no specificity. :is() takes the maximum specificity among its arguments; :where() contributes zero."
+      },
+      "id": "CSS/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep selectors readable and accessible.\nB. :is(...): selector grouping; specificity equals the most specific argument in its list.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Keep selectors readable and accessible.\nB — :is(...): selector grouping; specificity equals the most specific argument in its list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Quick recap",
+        "evidence": "Keep selectors readable and accessible."
+      },
+      "secondarySource": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Structural and logical pseudo-classes",
+        "evidence": ":is(...): selector grouping; specificity equals the most specific argument in its list."
+      },
+      "id": "CSS/09/17"
+    },
+    {
+      "prompt": "Which selector matches a button only while keyboard focus should be visibly indicated?",
+      "options": [
+        "button::before",
+        "button:hover",
+        "button:first-child",
+        "button:focus-visible"
+      ],
+      "answerIndex": 3,
+      "explanation": ":focus-visible matches focus situations where the browser determines a visible indicator is appropriate.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Applied practice",
+        "evidence": ":focus-visible matches focus situations where the browser determines a visible indicator is appropriate."
+      },
+      "id": "CSS/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The child combinator > is stricter.\nB. Whitespace is the descendant combinator.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The child combinator > is stricter.\nB — Whitespace is the descendant combinator.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Combinators: express relationships",
+        "evidence": "The child combinator > is stricter."
+      },
+      "secondarySource": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Combinators: express relationships",
+        "evidence": "Whitespace is the descendant combinator."
+      },
+      "id": "CSS/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Generated content is best used decoratively.\nB. Generated content is decorative; don't put essential information or meaningful accessible text only there.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Generated content is best used decoratively.\nB — Generated content is decorative; don't put essential information or meaningful accessible text only there.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/09-pseudo-classes-elements-selectors.html",
+        "section": "Is generated content appropriate for essential text?",
+        "evidence": "Generated content is best used decoratively."
+      },
+      "secondarySource": {
+        "path": "CSS/09-pseudo-classes-elements-selectors.html",
+        "section": "Pseudo-elements: style a part or generated box",
+        "evidence": "Generated content is decorative; don't put essential information or meaningful accessible text only there."
+      },
+      "id": "CSS/09/20"
+    }
+  ]
+}

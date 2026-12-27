@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/02",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 2,
+  "title": "Text/content, attributes, classes, styles, dataset",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/02-dom-content.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/02-dom-content.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDescendant text getter/setter without ____ parsing.",
+      "options": [
+        "doctype",
+        "meta",
+        "HTML",
+        "title"
+      ],
+      "answerIndex": 2,
+      "explanation": "Descendant text getter/setter without HTML parsing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Descendant text getter/setter without HTML parsing."
+      },
+      "id": "Browser-JavaScript/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMarkup/default configuration versus ____ object state.",
+      "options": [
+        "DOM",
+        "HTML",
+        "event loop",
+        "BOM"
+      ],
+      "answerIndex": 0,
+      "explanation": "Markup/default configuration versus DOM object state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Markup/default configuration versus DOM object state."
+      },
+      "id": "Browser-JavaScript/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; client data is ____ and modifiable.",
+      "options": [
+        "hidden",
+        "scroll",
+        "auto",
+        "visible"
+      ],
+      "answerIndex": 3,
+      "explanation": "No; client data is visible and modifiable.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "No; client data is visible and modifiable."
+      },
+      "id": "Browser-JavaScript/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRemove dataset? delete element.dataset.key or ____.",
+      "options": [
+        "removeAttribute",
+        "getAttribute",
+        "classList",
+        "setAttribute"
+      ],
+      "answerIndex": 0,
+      "explanation": "Remove dataset? delete element.dataset.key or removeAttribute.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Remove dataset? delete element.dataset.key or removeAttribute."
+      },
+      "id": "Browser-JavaScript/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMarkup including the ____ itself.",
+      "options": [
+        "hook",
+        "element",
+        "context",
+        "component"
+      ],
+      "answerIndex": 1,
+      "explanation": "Markup including the element itself.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Markup including the element itself."
+      },
+      "id": "Browser-JavaScript/02/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?",
+      "options": [
+        "Pass separate arguments to add.",
+        "className reads/replaces the entire class string. classList is not a live DOMTokenList: add, remove, toggle, contains, replace, item, length and value.",
+        "Pass multiple tokens separately; duplicates are not ignored. toggle returns final presence; replace returns whether replacement occurred.",
+        "No; client data is not visible and modifiable."
+      ],
+      "answerIndex": 0,
+      "explanation": "Pass separate arguments to add. The other choices reverse or contradict the lesson’s guidance: No; client data is visible and modifiable.; Pass multiple tokens separately; duplicates are ignored. toggle returns final presence; replace returns whether replacement occurred.; className reads/replaces the entire class string. classList is a live DOMTokenList: add, remove, toggle, contains, replace, item, length and value..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Pass separate arguments to add."
+      },
+      "id": "Browser-JavaScript/02/06"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?",
+      "options": [
+        "HTML parsing versus literal text.",
+        "innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does parse HTML.",
+        "textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is not layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.",
+        "No; client data is not visible and modifiable."
+      ],
+      "answerIndex": 0,
+      "explanation": "HTML parsing versus literal text. The other choices reverse or contradict the lesson’s guidance: textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.; innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does not parse HTML.; No; client data is visible and modifiable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "HTML parsing versus literal text."
+      },
+      "id": "Browser-JavaScript/02/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resolved value”?",
+      "options": [
+        "Class / style",
+        "Attributes / properties",
+        "Computed style",
+        "DOM element"
+      ],
+      "answerIndex": 2,
+      "explanation": "Computed style: Resolved value. Process: DOM element → Attributes / properties → Class / style → Computed style.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Interactive diagram",
+        "evidence": "Computed style | Resolved value"
+      },
+      "id": "Browser-JavaScript/02/08"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?\n(Review item 9)",
+      "options": [
+        "data-* attributes associate custom data with elements. dataset is not a DOMStringMap; data-product-id maps to dataset.productId.",
+        "No; client data is not visible and modifiable.",
+        "Value, checked and disabled are not DOM properties reflecting live control state; attributes represent markup configuration and sometimes defaults.",
+        "DOMStringMap reflecting custom data attributes."
+      ],
+      "answerIndex": 3,
+      "explanation": "DOMStringMap reflecting custom data attributes. The other choices reverse or contradict the lesson’s guidance: data-* attributes associate custom data with elements. dataset is a DOMStringMap; data-product-id maps to dataset.productId.; No; client data is visible and modifiable.; Value, checked and disabled are DOM properties reflecting live control state; attributes represent markup configuration and sometimes defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "DOMStringMap reflecting custom data attributes."
+      },
+      "id": "Browser-JavaScript/02/09"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?\n(Review item 10)",
+      "options": [
+        "No; client data is not visible and modifiable.",
+        "Value, checked and disabled are not DOM properties reflecting live control state; attributes represent markup configuration and sometimes defaults.",
+        "Markup including the element itself.",
+        "innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does parse HTML."
+      ],
+      "answerIndex": 2,
+      "explanation": "Markup including the element itself. The other choices reverse or contradict the lesson’s guidance: innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does not parse HTML.; No; client data is visible and modifiable.; Value, checked and disabled are DOM properties reflecting live control state; attributes represent markup configuration and sometimes defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Markup including the element itself."
+      },
+      "id": "Browser-JavaScript/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Current markup”?",
+      "options": [
+        "Computed style",
+        "Class / style",
+        "DOM element",
+        "Attributes / properties"
+      ],
+      "answerIndex": 2,
+      "explanation": "DOM element: Current markup. Process: DOM element → Attributes / properties → Class / style → Computed style.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Interactive diagram",
+        "evidence": "DOM element | Current markup"
+      },
+      "id": "Browser-JavaScript/02/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Practice solutions”?",
+      "options": [
+        "Avoid classes for reusable styling and inline styles for calculated values.",
+        "Common mistakes: unsafe innerHTML, boolean attribute strings, overwriting classes, missing CSS units, confusing inline and resolved styles, incorrect dataset casing, string concatenation instead of numeric addition, Boolean(\"false\"), and stale references after outerHTML replacement.",
+        "Avoid classes for component state instead of scattering many individual style assignments.",
+        "innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does parse HTML."
+      ],
+      "answerIndex": 1,
+      "explanation": "Common mistakes: unsafe innerHTML, boolean attribute strings, overwriting classes, missing CSS units, confusing inline and resolved styles, incorrect dataset casing, string concatenation instead of numeric addition, Boolean(\"false\"), and stale references after outerHTML replacement. The other choices reverse or contradict the lesson’s guidance: Prefer classes for reusable styling and inline styles for calculated values.; innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does not parse HTML.; Prefer classes for component state instead of scattering many individual style assignments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Practice solutions",
+        "evidence": "Common mistakes: unsafe innerHTML, boolean attribute strings, overwriting classes, missing CSS units, confusing inline and resolved styles, incorrect dataset casing, string concatenation instead of numeric addition, Boolean(\"false\"), and stale references after outerHTML replacement."
+      },
+      "id": "Browser-JavaScript/02/12"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?\n(Review item 13)",
+      "options": [
+        "Avoid textContent for untrusted plain text.",
+        "textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is not layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.",
+        "No; client data is not visible and modifiable.",
+        "Safe plain user input? textContent."
+      ],
+      "answerIndex": 3,
+      "explanation": "Safe plain user input? textContent. The other choices reverse or contradict the lesson’s guidance: Prefer textContent for untrusted plain text.; No; client data is visible and modifiable.; textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Safe plain user input? textContent."
+      },
+      "id": "Browser-JavaScript/02/13"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?\n(Review item 14)",
+      "options": [
+        "Rendered versus all descendant text.",
+        "textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is not layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.",
+        "No; client data is not visible and modifiable.",
+        "innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does parse HTML."
+      ],
+      "answerIndex": 0,
+      "explanation": "Rendered versus all descendant text. The other choices reverse or contradict the lesson’s guidance: innerHTML reads or replaces child markup; outerHTML includes and can replace the element itself (existing references still point to the old node). innerText represents rendered text and may require layout; textContent includes hidden descendant text and does not parse HTML.; textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.; No; client data is visible and modifiable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Rendered versus all descendant text."
+      },
+      "id": "Browser-JavaScript/02/14"
+    },
+    {
+      "prompt": "For Text/content, attributes, classes, styles, dataset:\nWhich statement matches the lesson’s guidance in “Text/content, attributes, classes, styles, dataset”?\n(Review item 15)",
+      "options": [
+        "Pass multiple tokens separately; duplicates are not ignored. toggle returns final presence; replace returns whether replacement occurred.",
+        "Whole string versus individual tokens.",
+        "getAttribute returns a string or null; setAttribute adds/updates; hasAttribute checks presence; removeAttribute removes; toggleAttribute(name, force) optionally forces presence. getAttributeNames returns an array; attributes is not a live NamedNodeMap.",
+        "No; client data is not visible and modifiable."
+      ],
+      "answerIndex": 1,
+      "explanation": "Whole string versus individual tokens. The other choices reverse or contradict the lesson’s guidance: No; client data is visible and modifiable.; getAttribute returns a string or null; setAttribute adds/updates; hasAttribute checks presence; removeAttribute removes; toggleAttribute(name, force) optionally forces presence. getAttributeNames returns an array; attributes is a live NamedNodeMap.; Pass multiple tokens separately; duplicates are ignored. toggle returns final presence; replace returns whether replacement occurred..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "Whole string versus individual tokens."
+      },
+      "id": "Browser-JavaScript/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is not layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.\nB. No; client data is visible and modifiable.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings.\nB — No; client data is visible and modifiable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Text, markup and live state",
+        "evidence": "textContent reads/writes raw text for nodes and avoids HTML interpretation. innerText is layout-aware and reflects rendered text; innerHTML parses markup and is dangerous with untrusted strings."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "No; client data is visible and modifiable."
+      },
+      "id": "Browser-JavaScript/02/16"
+    },
+    {
+      "prompt": "Which operation toggles the active class on an element?",
+      "options": [
+        "element.dataset.active()",
+        "element.classList.toggle('active')",
+        "element.getAttribute('active')",
+        "element.textContent.toggle()"
+      ],
+      "answerIndex": 1,
+      "explanation": "classList exposes methods for manipulating individual class tokens.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Applied practice",
+        "evidence": "classList exposes methods for manipulating individual class tokens."
+      },
+      "id": "Browser-JavaScript/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid classes for reusable styling and inline styles for calculated values.\nB. Avoid classes for component state instead of scattering many individual style assignments.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Prefer classes for reusable styling and inline styles for calculated values.\nB — Prefer classes for component state instead of scattering many individual style assignments.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Styles",
+        "evidence": "Prefer classes for reusable styling and inline styles for calculated values."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Class and computed styles",
+        "evidence": "Prefer classes for component state instead of scattering many individual style assignments."
+      },
+      "id": "Browser-JavaScript/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. data-* attributes associate custom data with elements. dataset is a DOMStringMap; data-product-id maps to dataset.productId.\nB. Validate data-* values before numerical or authorization decisions; they are user-editable.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — data-* attributes associate custom data with elements. dataset is a DOMStringMap; data-product-id maps to dataset.productId.\nB — Validate data-* values before numerical or authorization decisions; they are user-editable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Dataset",
+        "evidence": "data-* attributes associate custom data with elements. dataset is a DOMStringMap; data-product-id maps to dataset.productId."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Attributes and dataset",
+        "evidence": "Validate data-* values before numerical or authorization decisions; they are user-editable."
+      },
+      "id": "Browser-JavaScript/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid textContent for untrusted plain text.\nB. No; client data is visible and modifiable.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Prefer textContent for untrusted plain text.\nB — No; client data is visible and modifiable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/02-dom-content.html",
+        "section": "Content",
+        "evidence": "Prefer textContent for untrusted plain text."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/02-dom-content.html",
+        "section": "Text/content, attributes, classes, styles, dataset",
+        "evidence": "No; client data is visible and modifiable."
+      },
+      "id": "Browser-JavaScript/02/20"
+    }
+  ]
+}

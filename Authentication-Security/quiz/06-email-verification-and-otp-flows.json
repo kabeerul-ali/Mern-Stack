@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/06",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 6,
+  "title": "Email verification and OTP flows",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/06-email-verification-otp.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/06-email-verification-otp.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign a test-only verification challenge with expiry and max attempts; ____ used/expired/wrong code without sending real messages.",
+      "options": [
+        "staging",
+        "production",
+        "development",
+        "test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Design a test-only verification challenge with expiry and max attempts; test used/expired/wrong code without sending real messages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/qa/06-email-verification-otp.html",
+        "section": "Practical scenario",
+        "evidence": "Design a test-only verification challenge with expiry and max attempts; test used/expired/wrong code without sending real messages."
+      },
+      "id": "Authentication-Security/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not log ____ or reveal it in API responses.",
+      "options": [
+        "expiration",
+        "attempt limit",
+        "rate limit",
+        "OTP"
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not log OTP or reveal it in API responses.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Do not log OTP or reveal it in API responses."
+      },
+      "id": "Authentication-Security/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTreat ____/SMS delivery as untrusted reliability boundary.",
+      "options": [
+        "email",
+        "reset",
+        "file",
+        "checkbox"
+      ],
+      "answerIndex": 0,
+      "explanation": "Treat email/SMS delivery as untrusted reliability boundary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Treat email/SMS delivery as untrusted reliability boundary."
+      },
+      "id": "Authentication-Security/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBind to intended account and ____.",
+      "options": [
+        "result",
+        "action",
+        "STAR",
+        "task"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bind to intended account and action.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Verification",
+        "evidence": "Bind to intended account and action."
+      },
+      "id": "Authentication-Security/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSeparate verified flag from ____.",
+      "options": [
+        "authentication",
+        "identification",
+        "authorization",
+        "auditing"
+      ],
+      "answerIndex": 2,
+      "explanation": "Separate verified flag from authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Abuse and recovery",
+        "evidence": "Separate verified flag from authorization."
+      },
+      "id": "Authentication-Security/06/05"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Verification”?",
+      "options": [
+        "Do log OTP or reveal it in API responses.",
+        "Do not treat email/SMS delivery as untrusted reliability boundary.",
+        "Combine verified flag from authorization.",
+        "Generate unpredictable single-use verification tokens using cryptographic randomness; store hashed representation and expiry."
+      ],
+      "answerIndex": 3,
+      "explanation": "Generate unpredictable single-use verification tokens using cryptographic randomness; store hashed representation and expiry. The other choices reverse or contradict the lesson’s guidance: Treat email/SMS delivery as untrusted reliability boundary.; Separate verified flag from authorization.; Do not log OTP or reveal it in API responses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Verification",
+        "evidence": "Generate unpredictable single-use verification tokens using cryptographic randomness; store hashed representation and expiry."
+      },
+      "id": "Authentication-Security/06/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Abuse and recovery”?",
+      "options": [
+        "Short numeric codes do not have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+        "Combine verified flag from authorization.",
+        "Generic responses, resend cooldown and invalidation strategy reduce enumeration/spam; verify only most recent/valid challenge according to design.",
+        "Do log OTP or reveal it in API responses."
+      ],
+      "answerIndex": 2,
+      "explanation": "Generic responses, resend cooldown and invalidation strategy reduce enumeration/spam; verify only most recent/valid challenge according to design. The other choices reverse or contradict the lesson’s guidance: Separate verified flag from authorization.; Do not log OTP or reveal it in API responses.; Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Abuse and recovery",
+        "evidence": "Generic responses, resend cooldown and invalidation strategy reduce enumeration/spam; verify only most recent/valid challenge according to design."
+      },
+      "id": "Authentication-Security/06/07"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Abuse and recovery”?",
+      "options": [
+        "Combine verified flag from authorization.",
+        "Handle delivery failure and duplicate callbacks safely.",
+        "Short numeric codes do not have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+        "Do not treat email/SMS delivery as untrusted reliability boundary."
+      ],
+      "answerIndex": 1,
+      "explanation": "Handle delivery failure and duplicate callbacks safely. The other choices reverse or contradict the lesson’s guidance: Separate verified flag from authorization.; Treat email/SMS delivery as untrusted reliability boundary.; Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Abuse and recovery",
+        "evidence": "Handle delivery failure and duplicate callbacks safely."
+      },
+      "id": "Authentication-Security/06/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Generate”?",
+      "options": [
+        "Challenge",
+        "Verify",
+        "Deliver",
+        "Consume"
+      ],
+      "answerIndex": 0,
+      "explanation": "Challenge: Generate. Process: Challenge → Deliver → Verify → Consume.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interactive diagram",
+        "evidence": "Challenge | Generate"
+      },
+      "id": "Authentication-Security/06/09"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Verification”?\n(Review item 10)",
+      "options": [
+        "Do not treat email/SMS delivery as untrusted reliability boundary.",
+        "Short numeric codes do not have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+        "Combine verified flag from authorization.",
+        "Bind to intended account and action."
+      ],
+      "answerIndex": 3,
+      "explanation": "Bind to intended account and action. The other choices reverse or contradict the lesson’s guidance: Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.; Separate verified flag from authorization.; Treat email/SMS delivery as untrusted reliability boundary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Verification",
+        "evidence": "Bind to intended account and action."
+      },
+      "id": "Authentication-Security/06/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “OTP constraints”?",
+      "options": [
+        "Short codes have limited entropy and are not vulnerable to repeated guesses.",
+        "Do not treat email/SMS delivery as untrusted reliability boundary.",
+        "Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+        "Do log OTP or reveal it in API responses."
+      ],
+      "answerIndex": 2,
+      "explanation": "Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically. The other choices reverse or contradict the lesson’s guidance: Short codes have limited entropy and are vulnerable to repeated guesses.; Do not log OTP or reveal it in API responses.; Treat email/SMS delivery as untrusted reliability boundary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically."
+      },
+      "id": "Authentication-Security/06/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Authorized channel”?",
+      "options": [
+        "Deliver",
+        "Consume",
+        "Verify",
+        "Challenge"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deliver: Authorized channel. Process: Challenge → Deliver → Verify → Consume.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interactive diagram",
+        "evidence": "Deliver | Authorized channel"
+      },
+      "id": "Authentication-Security/06/12"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not treat email/SMS delivery as untrusted reliability boundary.",
+        "No; identity evidence and authorization are distinct.",
+        "Short codes have limited entropy and are not vulnerable to repeated guesses.",
+        "Combine verified flag from authorization."
+      ],
+      "answerIndex": 1,
+      "explanation": "No; identity evidence and authorization are distinct. The other choices reverse or contradict the lesson’s guidance: Short codes have limited entropy and are vulnerable to repeated guesses.; Separate verified flag from authorization.; Treat email/SMS delivery as untrusted reliability boundary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interview practice",
+        "evidence": "No; identity evidence and authorization are distinct."
+      },
+      "id": "Authentication-Security/06/13"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Verification”?\n(Review item 14)",
+      "options": [
+        "Short numeric codes do not have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+        "No; identity evidence and authorization are not distinct.",
+        "Do not treat email/SMS delivery as untrusted reliability boundary.",
+        "Email verification establishes control of a mailbox, not full identity."
+      ],
+      "answerIndex": 3,
+      "explanation": "Email verification establishes control of a mailbox, not full identity. The other choices reverse or contradict the lesson’s guidance: No; identity evidence and authorization are distinct.; Treat email/SMS delivery as untrusted reliability boundary.; Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Verification",
+        "evidence": "Email verification establishes control of a mailbox, not full identity."
+      },
+      "id": "Authentication-Security/06/14"
+    },
+    {
+      "prompt": "For Email verification and OTP flows:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do log OTP or reveal it in API responses.",
+        "Design a test-only verification challenge with expiry and max attempts; test used/expired/wrong code without sending real messages.",
+        "Combine verified flag from authorization.",
+        "Short numeric codes do not have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically."
+      ],
+      "answerIndex": 1,
+      "explanation": "Design a test-only verification challenge with expiry and max attempts; test used/expired/wrong code without sending real messages. The other choices reverse or contradict the lesson’s guidance: Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.; Do not log OTP or reveal it in API responses.; Separate verified flag from authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/qa/06-email-verification-otp.html",
+        "section": "Practical scenario",
+        "evidence": "Design a test-only verification challenge with expiry and max attempts; test used/expired/wrong code without sending real messages."
+      },
+      "id": "Authentication-Security/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Treat email/SMS delivery as untrusted reliability boundary.\nB. Short codes have limited entropy and are vulnerable to repeated guesses.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Treat email/SMS delivery as untrusted reliability boundary.\nB — Short codes have limited entropy and are vulnerable to repeated guesses.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Treat email/SMS delivery as untrusted reliability boundary."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interview practice",
+        "evidence": "Short codes have limited entropy and are vulnerable to repeated guesses."
+      },
+      "id": "Authentication-Security/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not treat email/SMS delivery as untrusted reliability boundary.\nB. Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Treat email/SMS delivery as untrusted reliability boundary.\nB — Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Treat email/SMS delivery as untrusted reliability boundary."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Short numeric codes have limited entropy, so rate-limit attempts and issuance, expire quickly, bind to challenge/account and consume atomically."
+      },
+      "id": "Authentication-Security/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Separate verified flag from authorization.\nB. Do log OTP or reveal it in API responses.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Separate verified flag from authorization.\nB — Do not log OTP or reveal it in API responses.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Abuse and recovery",
+        "evidence": "Separate verified flag from authorization."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "OTP constraints",
+        "evidence": "Do not log OTP or reveal it in API responses."
+      },
+      "id": "Authentication-Security/06/18"
+    },
+    {
+      "prompt": "An OTP verification endpoint receives many incorrect attempts. What is an essential control?",
+      "options": [
+        "Expose the correct OTP in the API response",
+        "Give unlimited attempts",
+        "Limit verification attempts and expire codes",
+        "Disable verification entirely"
+      ],
+      "answerIndex": 2,
+      "explanation": "Attempt limits and expiration reduce online guessing opportunities.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Applied practice",
+        "evidence": "Attempt limits and expiration reduce online guessing opportunities."
+      },
+      "id": "Authentication-Security/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Short codes have limited entropy and are vulnerable to repeated guesses.\nB. No; identity evidence and authorization are not distinct.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Short codes have limited entropy and are vulnerable to repeated guesses.\nB — No; identity evidence and authorization are distinct.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interview practice",
+        "evidence": "Short codes have limited entropy and are vulnerable to repeated guesses."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/06-email-verification-otp.html",
+        "section": "Interview practice",
+        "evidence": "No; identity evidence and authorization are distinct."
+      },
+      "id": "Authentication-Security/06/20"
+    }
+  ]
+}

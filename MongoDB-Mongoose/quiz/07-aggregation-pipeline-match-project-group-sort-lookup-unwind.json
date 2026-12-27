@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/07",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 7,
+  "title": "Aggregation pipeline: match, project, group, sort, lookup, unwind",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/07-aggregation-pipeline.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/07-aggregation-pipeline.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n$match filters, $project selects/computes fields, $group aggregates by key, ____ orders.",
+      "options": [
+        "$sort",
+        "$skip",
+        "$lookup",
+        "$unwind"
+      ],
+      "answerIndex": 0,
+      "explanation": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders."
+      },
+      "id": "MongoDB-Mongoose/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReduces downstream work and may use ____.",
+      "options": [
+        "index",
+        "database",
+        "field",
+        "collection"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reduces downstream work and may use index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Interview practice",
+        "evidence": "Reduces downstream work and may use index."
+      },
+      "id": "MongoDB-Mongoose/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ filters, $project selects/computes fields, $group aggregates by key, $sort orders.",
+      "options": [
+        "$match",
+        "$limit",
+        "$lookup",
+        "$skip"
+      ],
+      "answerIndex": 0,
+      "explanation": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders."
+      },
+      "id": "MongoDB-Mongoose/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n$match filters, ____ selects/computes fields, $group aggregates by key, $sort orders.",
+      "options": [
+        "$lookup",
+        "$limit",
+        "$project",
+        "$skip"
+      ],
+      "answerIndex": 2,
+      "explanation": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders."
+      },
+      "id": "MongoDB-Mongoose/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStages ____ a document stream.",
+      "options": [
+        "animation",
+        "keyframes",
+        "transform",
+        "opacity"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stages transform a document stream.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "Stages transform a document stream."
+      },
+      "id": "MongoDB-Mongoose/07/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ does not modify data unless using explicit write stages.",
+      "options": [
+        "sorting",
+        "projection",
+        "filtering",
+        "Aggregation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Aggregation does not modify data unless using explicit write stages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Reporting",
+        "evidence": "Aggregation does not modify data unless using explicit write stages."
+      },
+      "id": "MongoDB-Mongoose/07/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSelective match early can reduce work/use ____.",
+      "options": [
+        "collection",
+        "field",
+        "database",
+        "index"
+      ],
+      "answerIndex": 3,
+      "explanation": "Selective match early can reduce work/use index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "Selective match early can reduce work/use index."
+      },
+      "id": "MongoDB-Mongoose/07/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Relationships and arrays”?",
+      "options": [
+        "Selective match early cannot reduce work/use index.",
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "$lookup joins-like related documents into an array; $unwind expands array items, with missing/empty behavior options."
+      ],
+      "answerIndex": 3,
+      "explanation": "$lookup joins-like related documents into an array; $unwind expands array items, with missing/empty behavior options. The other choices reverse or contradict the lesson’s guidance: Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.; Aggregation does not modify data unless using explicit write stages.; Selective match early can reduce work/use index..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Relationships and arrays",
+        "evidence": "$lookup joins-like related documents into an array; $unwind expands array items, with missing/empty behavior options."
+      },
+      "id": "MongoDB-Mongoose/07/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Report”?",
+      "options": [
+        "Unwind",
+        "Match",
+        "Group",
+        "Sort/project"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sort/project: Report. Process: Match → Unwind → Group → Sort/project.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Interactive diagram",
+        "evidence": "Sort/project | Report"
+      },
+      "id": "MongoDB-Mongoose/07/09"
+    },
+    {
+      "prompt": "For Aggregation pipeline: match, project, group, sort, lookup, unwind:\nWhich statement matches the lesson’s guidance in “Relationships and arrays”?",
+      "options": [
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+        "Beware row multiplication and costly lookups.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "Selective match early cannot reduce work/use index."
+      ],
+      "answerIndex": 1,
+      "explanation": "Beware row multiplication and costly lookups. The other choices reverse or contradict the lesson’s guidance: Aggregation does not modify data unless using explicit write stages.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.; Selective match early can reduce work/use index..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Relationships and arrays",
+        "evidence": "Beware row multiplication and costly lookups."
+      },
+      "id": "MongoDB-Mongoose/07/10"
+    },
+    {
+      "prompt": "For Aggregation pipeline: match, project, group, sort, lookup, unwind:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Selective match early cannot reduce work/use index.",
+        "Seed three synthetic orders, verify summed quantities manually, add lookup and projection.",
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+        "Aggregation does modify data unless using explicit write stages."
+      ],
+      "answerIndex": 1,
+      "explanation": "Seed three synthetic orders, verify summed quantities manually, add lookup and projection. The other choices reverse or contradict the lesson’s guidance: Selective match early can reduce work/use index.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.; Aggregation does not modify data unless using explicit write stages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/07-aggregation-pipeline.html",
+        "section": "Practical scenario",
+        "evidence": "Seed three synthetic orders, verify summed quantities manually, add lookup and projection."
+      },
+      "id": "MongoDB-Mongoose/07/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Expand”?",
+      "options": [
+        "Group",
+        "Match",
+        "Unwind",
+        "Sort/project"
+      ],
+      "answerIndex": 2,
+      "explanation": "Unwind: Expand. Process: Match → Unwind → Group → Sort/project.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Interactive diagram",
+        "evidence": "Unwind | Expand"
+      },
+      "id": "MongoDB-Mongoose/07/12"
+    },
+    {
+      "prompt": "For Aggregation pipeline: match, project, group, sort, lookup, unwind:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+        "Produces grouped documents using accumulator expressions.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "Selective match early cannot reduce work/use index."
+      ],
+      "answerIndex": 1,
+      "explanation": "Produces grouped documents using accumulator expressions. The other choices reverse or contradict the lesson’s guidance: Selective match early can reduce work/use index.; Aggregation does not modify data unless using explicit write stages.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Interview practice",
+        "evidence": "Produces grouped documents using accumulator expressions."
+      },
+      "id": "MongoDB-Mongoose/07/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Pipeline”?",
+      "options": [
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "Stages transform a document stream.",
+        "Selective match early cannot reduce work/use index."
+      ],
+      "answerIndex": 2,
+      "explanation": "Stages transform a document stream. The other choices reverse or contradict the lesson’s guidance: Selective match early can reduce work/use index.; Aggregation does not modify data unless using explicit write stages.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "Stages transform a document stream."
+      },
+      "id": "MongoDB-Mongoose/07/14"
+    },
+    {
+      "prompt": "For Aggregation pipeline: match, project, group, sort, lookup, unwind:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Selective match early cannot reduce work/use index.",
+        "Reduces downstream work and may use index.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates."
+      ],
+      "answerIndex": 1,
+      "explanation": "Reduces downstream work and may use index. The other choices reverse or contradict the lesson’s guidance: Selective match early can reduce work/use index.; Aggregation does not modify data unless using explicit write stages.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Interview practice",
+        "evidence": "Reduces downstream work and may use index."
+      },
+      "id": "MongoDB-Mongoose/07/15"
+    },
+    {
+      "prompt": "For Aggregation pipeline: match, project, group, sort, lookup, unwind:\nWhich statement matches the lesson’s guidance in “Pipeline”?",
+      "options": [
+        "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders.",
+        "Selective match early cannot reduce work/use index.",
+        "Aggregation does modify data unless using explicit write stages.",
+        "Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates."
+      ],
+      "answerIndex": 0,
+      "explanation": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders. The other choices reverse or contradict the lesson’s guidance: Selective match early can reduce work/use index.; Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.; Aggregation does not modify data unless using explicit write stages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "$match filters, $project selects/computes fields, $group aggregates by key, $sort orders."
+      },
+      "id": "MongoDB-Mongoose/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Selective match early cannot reduce work/use index.\nB. Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Selective match early can reduce work/use index.\nB — Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "Selective match early can reduce work/use index."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Reporting",
+        "evidence": "Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates."
+      },
+      "id": "MongoDB-Mongoose/07/17"
+    },
+    {
+      "prompt": "Which aggregation stage filters input documents by a condition?",
+      "options": [
+        "$match",
+        "$group",
+        "$unwind",
+        "$lookup"
+      ],
+      "answerIndex": 0,
+      "explanation": "$match filters documents, often early in the pipeline to reduce later work.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Applied practice",
+        "evidence": "$match filters documents, often early in the pipeline to reduce later work."
+      },
+      "id": "MongoDB-Mongoose/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Selective match early can reduce work/use index.\nB. Aggregation does modify data unless using explicit write stages.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Selective match early can reduce work/use index.\nB — Aggregation does not modify data unless using explicit write stages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Pipeline",
+        "evidence": "Selective match early can reduce work/use index."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Reporting",
+        "evidence": "Aggregation does not modify data unless using explicit write stages."
+      },
+      "id": "MongoDB-Mongoose/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.\nB. Aggregation does modify data unless using explicit write stages.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates.\nB — Aggregation does not modify data unless using explicit write stages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Reporting",
+        "evidence": "Use appropriate numeric types/units, owner-scope queries, validate filter inputs and test empty groups/duplicates."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/07-aggregation-pipeline.html",
+        "section": "Reporting",
+        "evidence": "Aggregation does not modify data unless using explicit write stages."
+      },
+      "id": "MongoDB-Mongoose/07/20"
+    }
+  ]
+}

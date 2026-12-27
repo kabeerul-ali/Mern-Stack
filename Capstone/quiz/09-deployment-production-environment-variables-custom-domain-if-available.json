@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/09",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 9,
+  "title": "Deployment, production environment variables, custom domain if available.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/09-capstone-deployment-production.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/09-capstone-deployment-production.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRecord actual URL/commit and limitations; rollback compatible artifact and plan ____ recovery.",
+      "options": [
+        "migration",
+        "release",
+        "backup",
+        "deployment"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Release verification",
+        "evidence": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery."
+      },
+      "id": "Capstone/09/01"
+    },
+    {
+      "prompt": "Why staging separate?",
+      "options": [
+        "Test backup behavior without real user impact.",
+        "Test rollback behavior without real user impact.",
+        "Readiness, user flows, auth, route reload and errors/metrics.",
+        "Test deployment behavior without real user impact."
+      ],
+      "answerIndex": 3,
+      "explanation": "Test deployment behavior without real user impact.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interview practice",
+        "evidence": "Test deployment behavior without real user impact."
+      },
+      "id": "Capstone/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRecord actual URL/commit and limitations; rollback compatible ____ and plan migration recovery.",
+      "options": [
+        "artifact",
+        "CI",
+        "step",
+        "CD"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Release verification",
+        "evidence": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery."
+      },
+      "id": "Capstone/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSet ____/restore plan and monitor health/error rates.",
+      "options": [
+        "deployment",
+        "backup",
+        "migration",
+        "release"
+      ],
+      "answerIndex": 1,
+      "explanation": "Set backup/restore plan and monitor health/error rates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Domain/operations",
+        "evidence": "Set backup/restore plan and monitor health/error rates."
+      },
+      "id": "Capstone/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRecord actual URL/commit and limitations; ____ compatible artifact and plan migration recovery.",
+      "options": [
+        "release",
+        "rollback",
+        "backup",
+        "deployment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Release verification",
+        "evidence": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery."
+      },
+      "id": "Capstone/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRecord actual ____/commit and limitations; rollback compatible artifact and plan migration recovery.",
+      "options": [
+        "history.replaceState",
+        "location",
+        "URLSearchParams",
+        "URL"
+      ],
+      "answerIndex": 3,
+      "explanation": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Release verification",
+        "evidence": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery."
+      },
+      "id": "Capstone/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ deployment behavior without real user impact.",
+      "options": [
+        "production",
+        "Test",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Test deployment behavior without real user impact.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interview practice",
+        "evidence": "Test deployment behavior without real user impact."
+      },
+      "id": "Capstone/09/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTest ____ behavior without real user impact.",
+      "options": [
+        "rollback",
+        "migration",
+        "release",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Test deployment behavior without real user impact.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interview practice",
+        "evidence": "Test deployment behavior without real user impact."
+      },
+      "id": "Capstone/09/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verify/monitor”?",
+      "options": [
+        "Staging",
+        "CI",
+        "Smoke",
+        "Prod"
+      ],
+      "answerIndex": 2,
+      "explanation": "Smoke: Verify/monitor. Process: CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "Smoke | Verify/monitor"
+      },
+      "id": "Capstone/09/09"
+    },
+    {
+      "prompt": "For Deployment, production environment variables, custom domain if available.:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Staging",
+        "CI",
+        "Smoke",
+        "Prod"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "CI | Staging | Prod | Smoke"
+      },
+      "id": "Capstone/09/10"
+    },
+    {
+      "prompt": "Which stage follows “CI” in the lesson diagram?",
+      "options": [
+        "CI",
+        "Staging",
+        "Smoke",
+        "Prod"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "CI | Staging | Prod | Smoke"
+      },
+      "id": "Capstone/09/11"
+    },
+    {
+      "prompt": "Which stage follows “Staging” in the lesson diagram?",
+      "options": [
+        "Smoke",
+        "CI",
+        "Prod",
+        "Staging"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "CI | Staging | Prod | Smoke"
+      },
+      "id": "Capstone/09/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Checks”?",
+      "options": [
+        "Prod",
+        "CI",
+        "Smoke",
+        "Staging"
+      ],
+      "answerIndex": 3,
+      "explanation": "Staging: Checks. Process: CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "Staging | Checks"
+      },
+      "id": "Capstone/09/13"
+    },
+    {
+      "prompt": "Which stage follows “Prod” in the lesson diagram?",
+      "options": [
+        "Prod",
+        "Staging",
+        "Smoke",
+        "CI"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "CI | Staging | Prod | Smoke"
+      },
+      "id": "Capstone/09/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "rollback",
+        "optimistic update",
+        "cache",
+        "refetch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record actual URL/commit and limitations; rollback compatible artifact and plan migration recovery. In the example the missing token is rollback.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Worked example",
+        "evidence": "Release runbook:\n1. npm ci + tests + build\n2. Staging deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/HTTPS\n6. Monitor and record version; rollback plan"
+      },
+      "code": "Release runbook:\n1. npm ci + tests + build\n2. Staging deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/HTTPS\n6. Monitor and record version; ____ plan",
+      "language": "text",
+      "id": "Capstone/09/15"
+    },
+    {
+      "prompt": "For Deployment, production environment variables, custom domain if available.:\nIn the lesson’s process, which stage corresponds to “Approved release”?",
+      "options": [
+        "Smoke",
+        "CI",
+        "Prod",
+        "Staging"
+      ],
+      "answerIndex": 2,
+      "explanation": "Prod: Approved release. Process: CI → Staging → Prod → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Interactive diagram",
+        "evidence": "Prod | Approved release"
+      },
+      "id": "Capstone/09/16"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "test",
+        "production",
+        "Staging",
+        "development"
+      ],
+      "answerIndex": 2,
+      "explanation": "CI test/build, staging smoke, approved deploy, verify live login, CRUD, permissions, images and reload. In the example the missing token is Staging.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Worked example",
+        "evidence": "Release runbook:\n1. npm ci + tests + build\n2. Staging deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/HTTPS\n6. Monitor and record version; rollback plan"
+      },
+      "code": "Release runbook:\n1. npm ci + tests + build\n2. ____ deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/HTTPS\n6. Monitor and record version; rollback plan",
+      "language": "text",
+      "id": "Capstone/09/17"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "HTTPS",
+        "WebSocket",
+        "FTP",
+        "TLS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate build/start commands, PORT, readiness and HTTPS. In the example the missing token is HTTPS.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Worked example",
+        "evidence": "Release runbook:\n1. npm ci + tests + build\n2. Staging deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/HTTPS\n6. Monitor and record version; rollback plan"
+      },
+      "code": "Release runbook:\n1. npm ci + tests + build\n2. Staging deploy + synthetic smoke\n3. Review secrets/DB network/roles/backup\n4. Approved prod deploy + readiness\n5. Verify frontend routes/API/auth/upload/____\n6. Monitor and record version; rollback plan",
+      "language": "text",
+      "id": "Capstone/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Set backup/restore plan and monitor health/error rates.\nB. Do not validate build/start commands, PORT, readiness and HTTPS.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Set backup/restore plan and monitor health/error rates.\nB — Validate build/start commands, PORT, readiness and HTTPS.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Domain/operations",
+        "evidence": "Set backup/restore plan and monitor health/error rates."
+      },
+      "secondarySource": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Environments",
+        "evidence": "Validate build/start commands, PORT, readiness and HTTPS."
+      },
+      "id": "Capstone/09/19"
+    },
+    {
+      "prompt": "Which deployment check should run after publishing the frontend and API?",
+      "options": [
+        "Disable CORS checks",
+        "Only inspect local code",
+        "Commit production credentials",
+        "Verify HTTPS, API calls, authentication and health from the deployed origins"
+      ],
+      "answerIndex": 3,
+      "explanation": "Smoke tests in the real environment reveal origin, configuration and connectivity issues.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/09-capstone-deployment-production.html",
+        "section": "Applied practice",
+        "evidence": "Smoke tests in the real environment reveal origin, configuration and connectivity issues."
+      },
+      "id": "Capstone/09/20"
+    }
+  ]
+}

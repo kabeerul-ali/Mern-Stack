@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/03",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 3,
+  "title": "Events, event object, bubbling, capturing, delegation, preventDefault",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/03-events-propagation-delegation.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/03-events-propagation-delegation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is target vs currentTarget?",
+      "options": [
+        "target is not the event target; currentTarget identifies the listener’s current node.",
+        "target is the event target; event.type identifies the listener’s current node.",
+        "target is the event target; currentTarget identifies the listener’s current node.",
+        "No. It cancels a cancelable default action, whereas propagation is controlled separately."
+      ],
+      "answerIndex": 2,
+      "explanation": "target is the event target; currentTarget identifies the listener’s current node.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Interview practice",
+        "evidence": "target is the event target; currentTarget identifies the listener’s current node."
+      },
+      "id": "Browser-JavaScript/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; ____ stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "options": [
+        "removeEventListener",
+        "dispatchEvent",
+        "addEventListener",
+        "stopPropagation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Delegation and default actions",
+        "evidence": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target."
+      },
+      "id": "Browser-JavaScript/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. ____ cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "options": [
+        "addEventListener",
+        "preventDefault",
+        "removeEventListener",
+        "dispatchEvent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Delegation and default actions",
+        "evidence": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target."
+      },
+      "id": "Browser-JavaScript/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAn event travels along a path: capture from outer ancestors toward target, target listeners, then ____ back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+      "options": [
+        "bubbling",
+        "target phase",
+        "delegation",
+        "capturing"
+      ],
+      "answerIndex": 0,
+      "explanation": "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing."
+      },
+      "id": "Browser-JavaScript/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ supports once, capture, passive and AbortSignal.",
+      "options": [
+        "addEventListener",
+        "preventDefault",
+        "stopPropagation",
+        "removeEventListener"
+      ],
+      "answerIndex": 0,
+      "explanation": "addEventListener supports once, capture, passive and AbortSignal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "addEventListener supports once, capture, passive and AbortSignal."
+      },
+      "id": "Browser-JavaScript/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSome ____ such as focus do not bubble in the same way as focusin.",
+      "options": [
+        "os",
+        "process",
+        "path",
+        "events"
+      ],
+      "answerIndex": 3,
+      "explanation": "Some events such as focus do not bubble in the same way as focusin.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "Some events such as focus do not bubble in the same way as focusin."
+      },
+      "id": "Browser-JavaScript/03/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Handle interaction”?",
+      "options": [
+        "Ancestor bubble",
+        "Target listener",
+        "Default action",
+        "Ancestor capture"
+      ],
+      "answerIndex": 1,
+      "explanation": "Target listener: Handle interaction. Process: Ancestor capture → Target listener → Ancestor bubble → Default action.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Interactive diagram",
+        "evidence": "Target listener | Handle interaction"
+      },
+      "id": "Browser-JavaScript/03/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Listener lifetime and keyboard interactions”?",
+      "options": [
+        "Avoid native buttons so keyboard, pointer and assistive tech activation work.",
+        "addEventListener supports once, capture, passive and AbortSignal.",
+        "Prefer adding handlers multiple times on re-render.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing."
+      ],
+      "answerIndex": 1,
+      "explanation": "addEventListener supports once, capture, passive and AbortSignal. The other choices reverse or contradict the lesson’s guidance: Avoid adding handlers multiple times on re-render.; Prefer native buttons so keyboard, pointer and assistive tech activation work.; An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "addEventListener supports once, capture, passive and AbortSignal."
+      },
+      "id": "Browser-JavaScript/03/08"
+    },
+    {
+      "prompt": "For Events, event object, bubbling, capturing, delegation, preventDefault:\nWhich statement matches the lesson’s guidance in “Listener lifetime and keyboard interactions”?",
+      "options": [
+        "Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+        "Prefer adding handlers multiple times on re-render.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+        "Remove listeners using the same function/capture or abort a listener group."
+      ],
+      "answerIndex": 3,
+      "explanation": "Remove listeners using the same function/capture or abort a listener group. The other choices reverse or contradict the lesson’s guidance: An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.; Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.; Avoid adding handlers multiple times on re-render..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Remove listeners using the same function/capture or abort a listener group."
+      },
+      "id": "Browser-JavaScript/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Event propagation and phases”?",
+      "options": [
+        "Some events such as focus do not bubble in the same way as focusin.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+        "Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+        "Avoid native buttons so keyboard, pointer and assistive tech activation work."
+      ],
+      "answerIndex": 0,
+      "explanation": "Some events such as focus do not bubble in the same way as focusin. The other choices reverse or contradict the lesson’s guidance: An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.; Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.; Prefer native buttons so keyboard, pointer and assistive tech activation work..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "Some events such as focus do not bubble in the same way as focusin."
+      },
+      "id": "Browser-JavaScript/03/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Events, propagation and delegation”?",
+      "options": [
+        "Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+        "Some events such as focus do bubble in the same way as focusin."
+      ],
+      "answerIndex": 1,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.; An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.; Some events such as focus do not bubble in the same way as focusin..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Events, propagation and delegation",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/03/11"
+    },
+    {
+      "prompt": "For Events, event object, bubbling, capturing, delegation, preventDefault:\nWhich statement matches the lesson’s guidance in “Listener lifetime and keyboard interactions”?\n(Review item 12)",
+      "options": [
+        "Prefer adding handlers multiple times on re-render.",
+        "Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+        "Prefer native buttons so keyboard, pointer and assistive tech activation work."
+      ],
+      "answerIndex": 3,
+      "explanation": "Prefer native buttons so keyboard, pointer and assistive tech activation work. The other choices reverse or contradict the lesson’s guidance: Avoid adding handlers multiple times on re-render.; Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.; An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Prefer native buttons so keyboard, pointer and assistive tech activation work."
+      },
+      "id": "Browser-JavaScript/03/12"
+    },
+    {
+      "prompt": "For Events, event object, bubbling, capturing, delegation, preventDefault:\nWhich statement matches the lesson’s guidance in “Listener lifetime and keyboard interactions”?\n(Review item 13)",
+      "options": [
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+        "Avoid native buttons so keyboard, pointer and assistive tech activation work.",
+        "Avoid adding handlers multiple times on re-render.",
+        "Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target."
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid adding handlers multiple times on re-render. The other choices reverse or contradict the lesson’s guidance: Prefer native buttons so keyboard, pointer and assistive tech activation work.; Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.; An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Avoid adding handlers multiple times on re-render."
+      },
+      "id": "Browser-JavaScript/03/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Outer → target”?",
+      "options": [
+        "Default action",
+        "Ancestor bubble",
+        "Ancestor capture",
+        "Target listener"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ancestor capture: Outer → target. Process: Ancestor capture → Target listener → Ancestor bubble → Default action.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Interactive diagram",
+        "evidence": "Ancestor capture | Outer → target"
+      },
+      "id": "Browser-JavaScript/03/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Delegation and default actions”?",
+      "options": [
+        "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+        "Avoid native buttons so keyboard, pointer and assistive tech activation work.",
+        "Some events such as focus do bubble in the same way as focusin.",
+        "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target. The other choices reverse or contradict the lesson’s guidance: An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.; Some events such as focus do not bubble in the same way as focusin.; Prefer native buttons so keyboard, pointer and assistive tech activation work..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Delegation and default actions",
+        "evidence": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target."
+      },
+      "id": "Browser-JavaScript/03/15"
+    },
+    {
+      "prompt": "A list receives clicks from dynamically inserted buttons. Which pattern handles them without attaching a listener to every button?",
+      "options": [
+        "Replacing textContent after every click",
+        "Event delegation on the list",
+        "Disabling event propagation globally",
+        "One global timer per button"
+      ],
+      "answerIndex": 1,
+      "explanation": "Delegation listens on an ancestor and uses the event target to identify the relevant descendant.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Applied practice",
+        "evidence": "Delegation listens on an ancestor and uses the event target to identify the relevant descendant."
+      },
+      "id": "Browser-JavaScript/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.\nB. Some events such as focus do bubble in the same way as focusin.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.\nB — Some events such as focus do not bubble in the same way as focusin.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "Some events such as focus do not bubble in the same way as focusin."
+      },
+      "id": "Browser-JavaScript/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid adding handlers multiple times on re-render.\nB. An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is not the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Avoid adding handlers multiple times on re-render.\nB — An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Avoid adding handlers multiple times on re-render."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "An event travels along a path: capture from outer ancestors toward target, target listeners, then bubbling back through ancestors if the event bubbles. event.target is the original/retargeted target; event.currentTarget is the node whose listener is executing."
+      },
+      "id": "Browser-JavaScript/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer native buttons so keyboard, pointer and assistive tech activation work.\nB. Avoid one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Prefer native buttons so keyboard, pointer and assistive tech activation work.\nB — Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Prefer native buttons so keyboard, pointer and assistive tech activation work."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Delegation and default actions",
+        "evidence": "Use one listener on a stable ancestor and event.target.closest(selector), then ensure the match is inside the container. preventDefault cancels a cancelable default action, not propagation; stopPropagation stops traversal, stopImmediatePropagation also prevents later listeners on the same target."
+      },
+      "id": "Browser-JavaScript/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Some events such as focus do bubble in the same way as focusin.\nB. Prefer adding handlers multiple times on re-render.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Some events such as focus do not bubble in the same way as focusin.\nB — Avoid adding handlers multiple times on re-render.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Event propagation and phases",
+        "evidence": "Some events such as focus do not bubble in the same way as focusin."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/03-events-propagation-delegation.html",
+        "section": "Listener lifetime and keyboard interactions",
+        "evidence": "Avoid adding handlers multiple times on re-render."
+      },
+      "id": "Browser-JavaScript/03/20"
+    }
+  ]
+}

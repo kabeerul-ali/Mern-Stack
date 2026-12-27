@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/23",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 23,
+  "title": "Clean code, immutability concepts, common pitfalls",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/22-clean-code.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/22-clean-code.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ unexplained magic values with named constants.",
+      "options": [
+        "split",
+        "trim",
+        "Replace",
+        "includes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Replace unexplained magic values with named constants.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Replace unexplained magic values with named constants."
+      },
+      "id": "JavaScript/23/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for ____ configuration constants.",
+      "options": [
+        "absolute",
+        "fixed",
+        "sticky",
+        "static"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants."
+      },
+      "id": "JavaScript/23/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ rule analysis versus formatting.",
+      "options": [
+        "Static",
+        "class",
+        "super",
+        "prototype"
+      ],
+      "answerIndex": 0,
+      "explanation": "Static rule analysis versus formatting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Static rule analysis versus formatting."
+      },
+      "id": "JavaScript/23/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDoes not ____ callback promises.",
+      "options": [
+        "catch",
+        "async",
+        "await",
+        "finally"
+      ],
+      "answerIndex": 2,
+      "explanation": "Does not await callback promises.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Does not await callback promises."
+      },
+      "id": "JavaScript/23/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nArrow block bodies need return; wrap returned object literals in parentheses. forEach does not await callbacks; use for...of or ____ with appropriate concurrency limits.",
+      "options": [
+        "Promise.reject",
+        "Promise.resolve",
+        "Promise.all",
+        "Promise.any"
+      ],
+      "answerIndex": 2,
+      "explanation": "Arrow block bodies need return; wrap returned object literals in parentheses. forEach does not await callbacks; use for...of or Promise.all with appropriate concurrency limits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Common pitfalls",
+        "evidence": "Arrow block bodies need return; wrap returned object literals in parentheses. forEach does not await callbacks; use for...of or Promise.all with appropriate concurrency limits."
+      },
+      "id": "JavaScript/23/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?",
+      "options": [
+        "Seal allows writes to existing writable properties.",
+        "Avoid meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.",
+        "Do implement speculative features.",
+        "Clean code is not readable, maintainable, testable and appropriately simple."
+      ],
+      "answerIndex": 0,
+      "explanation": "Seal allows writes to existing writable properties. The other choices reverse or contradict the lesson’s guidance: Clean code is readable, maintainable, testable and appropriately simple.; Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.; Do not implement speculative features..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Seal allows writes to existing writable properties."
+      },
+      "id": "JavaScript/23/06"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?",
+      "options": [
+        "Binary representation can exactly represent many decimals.",
+        "Distinct responsibilities in separate modules.",
+        "Clean code is not readable, maintainable, testable and appropriately simple.",
+        "Do implement speculative features."
+      ],
+      "answerIndex": 1,
+      "explanation": "Distinct responsibilities in separate modules. The other choices reverse or contradict the lesson’s guidance: Binary representation cannot exactly represent many decimals.; Clean code is readable, maintainable, testable and appropriately simple.; Do not implement speculative features..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Distinct responsibilities in separate modules."
+      },
+      "id": "JavaScript/23/07"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 8)",
+      "options": [
+        "Do implement speculative features.",
+        "Prevents adding/deleting own properties and writing own data properties.",
+        "Prefer duplication of business knowledge.",
+        "Do not validate boundary data rather than adding optional chaining everywhere."
+      ],
+      "answerIndex": 1,
+      "explanation": "Prevents adding/deleting own properties and writing own data properties. The other choices reverse or contradict the lesson’s guidance: Validate boundary data rather than adding optional chaining everywhere.; Do not implement speculative features.; Avoid duplication of business knowledge..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Prevents adding/deleting own properties and writing own data properties."
+      },
+      "id": "JavaScript/23/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Update UI / API”?",
+      "options": [
+        "Validate input",
+        "External effect",
+        "Test",
+        "Pure transformation"
+      ],
+      "answerIndex": 1,
+      "explanation": "External effect: Update UI / API. Process: Validate input → Pure transformation → External effect → Test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Interactive diagram",
+        "evidence": "External effect | Update UI / API"
+      },
+      "id": "JavaScript/23/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verify boundaries”?",
+      "options": [
+        "Test",
+        "Pure transformation",
+        "External effect",
+        "Validate input"
+      ],
+      "answerIndex": 0,
+      "explanation": "Test: Verify boundaries. Process: Validate input → Pure transformation → External effect → Test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Interactive diagram",
+        "evidence": "Test | Verify boundaries"
+      },
+      "id": "JavaScript/23/10"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 11)",
+      "options": [
+        "Prefer premature abstractions, but centralize genuine shared business rules and enforce consistent formatting and linting.",
+        "DRY: prefer duplicating business knowledge.",
+        "Avoid meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.",
+        "Avoid duplication of business knowledge."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid duplication of business knowledge. The other choices reverse or contradict the lesson’s guidance: DRY: avoid duplicating business knowledge.; Avoid premature abstractions, but centralize genuine shared business rules and enforce consistent formatting and linting.; Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Avoid duplication of business knowledge."
+      },
+      "id": "JavaScript/23/11"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 12)",
+      "options": [
+        "Readable, maintainable, testable and appropriately simple code.",
+        "Prefer duplication of business knowledge.",
+        "Clean code is not readable, maintainable, testable and appropriately simple.",
+        "Do implement speculative features."
+      ],
+      "answerIndex": 0,
+      "explanation": "Readable, maintainable, testable and appropriately simple code. The other choices reverse or contradict the lesson’s guidance: Clean code is readable, maintainable, testable and appropriately simple.; Avoid duplication of business knowledge.; Do not implement speculative features..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Readable, maintainable, testable and appropriately simple code."
+      },
+      "id": "JavaScript/23/12"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 13)",
+      "options": [
+        "Prefer duplication of business knowledge.",
+        "Do implement speculative features.",
+        "Early exit when a requirement fails.",
+        "Clean code is not readable, maintainable, testable and appropriately simple."
+      ],
+      "answerIndex": 2,
+      "explanation": "Early exit when a requirement fails. The other choices reverse or contradict the lesson’s guidance: Clean code is readable, maintainable, testable and appropriately simple.; Do not implement speculative features.; Avoid duplication of business knowledge..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Early exit when a requirement fails."
+      },
+      "id": "JavaScript/23/13"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 14)",
+      "options": [
+        "Prefer duplication of business knowledge.",
+        "Clean code is not readable, maintainable, testable and appropriately simple.",
+        "Binary representation can exactly represent many decimals.",
+        "Anticipate and handle invalid inputs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Anticipate and handle invalid inputs. The other choices reverse or contradict the lesson’s guidance: Binary representation cannot exactly represent many decimals.; Avoid duplication of business knowledge.; Clean code is readable, maintainable, testable and appropriately simple..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Anticipate and handle invalid inputs."
+      },
+      "id": "JavaScript/23/14"
+    },
+    {
+      "prompt": "For Clean code, immutability concepts, common pitfalls:\nWhich statement matches the lesson’s guidance in “Clean code, immutability concepts, common pitfalls”?\n(Review item 15)",
+      "options": [
+        "Same inputs produce same output without observable side effects.",
+        "Logging, network requests, external mutation and database writes are not side effects; isolate them where practical.",
+        "Prefer duplication of business knowledge.",
+        "Clean code is not readable, maintainable, testable and appropriately simple."
+      ],
+      "answerIndex": 0,
+      "explanation": "Same inputs produce same output without observable side effects. The other choices reverse or contradict the lesson’s guidance: Logging, network requests, external mutation and database writes are side effects; isolate them where practical.; Clean code is readable, maintainable, testable and appropriately simple.; Avoid duplication of business knowledge..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Same inputs produce same output without observable side effects."
+      },
+      "id": "JavaScript/23/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Floating-point decimals cannot be approximate; use scale-appropriate tolerance or integer minor units for money.\nB. Avoid duplication of business knowledge.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Floating-point decimals can be approximate; use scale-appropriate tolerance or integer minor units for money.\nB — Avoid duplication of business knowledge.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Common pitfalls",
+        "evidence": "Floating-point decimals can be approximate; use scale-appropriate tolerance or integer minor units for money."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Avoid duplication of business knowledge."
+      },
+      "id": "JavaScript/23/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Binary representation can exactly represent many decimals.\nB. Clean code is readable, maintainable, testable and appropriately simple.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Binary representation cannot exactly represent many decimals.\nB — Clean code is readable, maintainable, testable and appropriately simple.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Binary representation cannot exactly represent many decimals."
+      },
+      "secondarySource": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Clean code is readable, maintainable, testable and appropriately simple."
+      },
+      "id": "JavaScript/23/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Strict equality avoids coercion; empty arrays/objects and nonempty strings are not truthy.\nB. Do implement speculative features.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Strict equality avoids coercion; empty arrays/objects and nonempty strings are truthy.\nB — Do not implement speculative features.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Common pitfalls",
+        "evidence": "Strict equality avoids coercion; empty arrays/objects and nonempty strings are truthy."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Do not implement speculative features."
+      },
+      "id": "JavaScript/23/18"
+    },
+    {
+      "prompt": "Which expression adds a new item without mutating items?",
+      "options": [
+        "items[2] = 3",
+        "items.push(3)",
+        "items.splice(2, 0, 3)",
+        "[...items, 3]"
+      ],
+      "answerIndex": 3,
+      "explanation": "Array spread creates a new array; push, splice and index assignment mutate the existing array.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Applied practice",
+        "evidence": "Array spread creates a new array; push, splice and index assignment mutate the existing array."
+      },
+      "code": "const items = [1, 2];",
+      "language": "javascript",
+      "id": "JavaScript/23/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. OR falls back on falsy values, ?? only on null/undefined. typeof null is object; Array.isArray identifies arrays; Number.isNaN identifies NaN.\nB. Avoid meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — OR falls back on falsy values, ?? only on null/undefined. typeof null is object; Array.isArray identifies arrays; Number.isNaN identifies NaN.\nB — Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Common pitfalls",
+        "evidence": "OR falls back on falsy values, ?? only on null/undefined. typeof null is object; Array.isArray identifies arrays; Number.isNaN identifies NaN."
+      },
+      "secondarySource": {
+        "path": "JavaScript/22-clean-code.html",
+        "section": "Clean code, immutability concepts, common pitfalls",
+        "evidence": "Use meaningful camelCase names for variables/functions, PascalCase for classes/components, and uppercase names for fixed configuration constants."
+      },
+      "id": "JavaScript/23/20"
+    }
+  ]
+}

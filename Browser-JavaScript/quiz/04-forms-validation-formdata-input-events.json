@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/04",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 4,
+  "title": "Forms, validation, FormData, input events",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/04-forms-validation-formdata.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/04-forms-validation-formdata.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nListen on the form rather than a button click so Enter/____ submission works.",
+      "options": [
+        "screen reader",
+        "touch",
+        "focus",
+        "keyboard"
+      ],
+      "answerIndex": 3,
+      "explanation": "Listen on the form rather than a button click so Enter/keyboard submission works.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Form event sequence",
+        "evidence": "Listen on the form rather than a button click so Enter/keyboard submission works."
+      },
+      "id": "Browser-JavaScript/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClient validation improves UX; server must independently ____, authenticate and authorize.",
+      "options": [
+        "enum",
+        "validate",
+        "required",
+        "unique"
+      ],
+      "answerIndex": 1,
+      "explanation": "Client validation improves UX; server must independently validate, authenticate and authorize.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "Client validation improves UX; server must independently validate, authenticate and authorize."
+      },
+      "id": "Browser-JavaScript/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; values can be forged and require server validation/____.",
+      "options": [
+        "sanitization",
+        "authentication",
+        "schema validation",
+        "authorization"
+      ],
+      "answerIndex": 3,
+      "explanation": "No; values can be forged and require server validation/authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Interview practice",
+        "evidence": "No; values can be forged and require server validation/authorization."
+      },
+      "id": "Browser-JavaScript/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnew FormData(form) reads successful ____, including File objects for file input and repeated names.",
+      "options": [
+        "preload",
+        "poster",
+        "controls",
+        "sandbox"
+      ],
+      "answerIndex": 2,
+      "explanation": "new FormData(form) reads successful controls, including File objects for file input and repeated names.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "new FormData(form) reads successful controls, including File objects for file input and repeated names."
+      },
+      "id": "Browser-JavaScript/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\ninput fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native ____ unless bypassed.",
+      "options": [
+        "CORS",
+        "Helmet",
+        "request size limit",
+        "validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Form event sequence",
+        "evidence": "input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed."
+      },
+      "id": "Browser-JavaScript/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Async request handling”?",
+      "options": [
+        "Preserve data on failure and never log passwords.",
+        "Client validation improves UX; server must not independently validate, authenticate and authorize.",
+        "Avoid accessible error text and status updates.",
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      ],
+      "answerIndex": 0,
+      "explanation": "Preserve data on failure and never log passwords. The other choices reverse or contradict the lesson’s guidance: Use accessible error text and status updates.; On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.; Client validation improves UX; server must independently validate, authenticate and authorize..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "Preserve data on failure and never log passwords."
+      },
+      "id": "Browser-JavaScript/04/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Browser forms, validation and FormData”?",
+      "options": [
+        "No; values cannot be forged and require server validation/authorization.",
+        "Avoid accessible error text and status updates.",
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.; Use accessible error text and status updates.; No; values can be forged and require server validation/authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Browser forms, validation and FormData",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/04/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Serialize and validate”?",
+      "options": [
+        "Client validation improves UX; server must not independently validate, authenticate and authorize.",
+        "new FormData(form) reads successful controls, including File objects for file input and repeated names.",
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      ],
+      "answerIndex": 1,
+      "explanation": "new FormData(form) reads successful controls, including File objects for file input and repeated names. The other choices reverse or contradict the lesson’s guidance: input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.; Client validation improves UX; server must independently validate, authenticate and authorize.; On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "new FormData(form) reads successful controls, including File objects for file input and repeated names."
+      },
+      "id": "Browser-JavaScript/04/08"
+    },
+    {
+      "prompt": "For Forms, validation, FormData, input events:\nWhich statement matches the lesson’s guidance in “Async request handling”?",
+      "options": [
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "Preserve data on failure and always log passwords.",
+        "Use accessible error text and status updates.",
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use accessible error text and status updates. The other choices reverse or contradict the lesson’s guidance: On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.; Preserve data on failure and never log passwords.; input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "Use accessible error text and status updates."
+      },
+      "id": "Browser-JavaScript/04/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Form event sequence”?",
+      "options": [
+        "No; values cannot be forged and require server validation/authorization.",
+        "input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "Client validation improves UX; server must not independently validate, authenticate and authorize.",
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      ],
+      "answerIndex": 1,
+      "explanation": "input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed. The other choices reverse or contradict the lesson’s guidance: On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.; No; values can be forged and require server validation/authorization.; Client validation improves UX; server must independently validate, authenticate and authorize..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Form event sequence",
+        "evidence": "input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed."
+      },
+      "id": "Browser-JavaScript/04/10"
+    },
+    {
+      "prompt": "For Forms, validation, FormData, input events:\nWhich statement matches the lesson’s guidance in “Serialize and validate”?",
+      "options": [
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.",
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "No; values cannot be forged and require server validation/authorization.",
+        "Client validation improves UX; server must independently validate, authenticate and authorize."
+      ],
+      "answerIndex": 3,
+      "explanation": "Client validation improves UX; server must independently validate, authenticate and authorize. The other choices reverse or contradict the lesson’s guidance: No; values can be forged and require server validation/authorization.; input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.; On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "Client validation improves UX; server must independently validate, authenticate and authorize."
+      },
+      "id": "Browser-JavaScript/04/11"
+    },
+    {
+      "prompt": "For Forms, validation, FormData, input events:\nWhich statement matches the lesson’s guidance in “Serialize and validate”?\n(Review item 12)",
+      "options": [
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.",
+        "Client validation improves UX; server must not independently validate, authenticate and authorize.",
+        "Constraint APIs include checkValidity/reportValidity and setCustomValidity.",
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      ],
+      "answerIndex": 2,
+      "explanation": "Constraint APIs include checkValidity/reportValidity and setCustomValidity. The other choices reverse or contradict the lesson’s guidance: Client validation improves UX; server must independently validate, authenticate and authorize.; On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.; input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "Constraint APIs include checkValidity/reportValidity and setCustomValidity."
+      },
+      "id": "Browser-JavaScript/04/12"
+    },
+    {
+      "prompt": "For Forms, validation, FormData, input events:\nWhich statement matches the lesson’s guidance in “Form event sequence”?",
+      "options": [
+        "On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.",
+        "Preserve data on failure and always log passwords.",
+        "Listen on the form rather than a button click so Enter/keyboard submission works.",
+        "input fires during value changes; change typically fires when a value is not committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed."
+      ],
+      "answerIndex": 2,
+      "explanation": "Listen on the form rather than a button click so Enter/keyboard submission works. The other choices reverse or contradict the lesson’s guidance: input fires during value changes; change typically fires when a value is committed (behavior depends on control). submit runs on successful form submission, after native validation unless bypassed.; On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.; Preserve data on failure and never log passwords..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Form event sequence",
+        "evidence": "Listen on the form rather than a button click so Enter/keyboard submission works."
+      },
+      "id": "Browser-JavaScript/04/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Serialize FormData”?",
+      "options": [
+        "Result",
+        "Validation",
+        "Submit",
+        "Input event"
+      ],
+      "answerIndex": 2,
+      "explanation": "Submit: Serialize FormData. Process: Input event → Validation → Submit → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Interactive diagram",
+        "evidence": "Submit | Serialize FormData"
+      },
+      "id": "Browser-JavaScript/04/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Update values”?",
+      "options": [
+        "Input event",
+        "Result",
+        "Validation",
+        "Submit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Input event: Update values. Process: Input event → Validation → Submit → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Interactive diagram",
+        "evidence": "Input event | Update values"
+      },
+      "id": "Browser-JavaScript/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. On submit, prevent default only if you are not providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.\nB. Preserve data on failure and always log passwords.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.\nB — Preserve data on failure and never log passwords.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "Preserve data on failure and never log passwords."
+      },
+      "id": "Browser-JavaScript/04/16"
+    },
+    {
+      "prompt": "Which browser API gathers named successful fields from an HTML form?",
+      "options": [
+        "new FormData(form)",
+        "document.createElement(form)",
+        "new URL(form)",
+        "JSON.parse(form)"
+      ],
+      "answerIndex": 0,
+      "explanation": "FormData constructs form entries from a form; it supports multipart submission.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Applied practice",
+        "evidence": "FormData constructs form entries from a form; it supports multipart submission."
+      },
+      "id": "Browser-JavaScript/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Client validation improves UX; server must not independently validate, authenticate and authorize.\nB. No; values can be forged and require server validation/authorization.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Client validation improves UX; server must independently validate, authenticate and authorize.\nB — No; values can be forged and require server validation/authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Serialize and validate",
+        "evidence": "Client validation improves UX; server must independently validate, authenticate and authorize."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Interview practice",
+        "evidence": "No; values can be forged and require server validation/authorization."
+      },
+      "id": "Browser-JavaScript/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Preserve data on failure and always log passwords.\nB. Use accessible error text and status updates.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Preserve data on failure and never log passwords.\nB — Use accessible error text and status updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "Preserve data on failure and never log passwords."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "Use accessible error text and status updates."
+      },
+      "id": "Browser-JavaScript/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. No; values cannot be forged and require server validation/authorization.\nB. On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — No; values can be forged and require server validation/authorization.\nB — On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Interview practice",
+        "evidence": "No; values can be forged and require server validation/authorization."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/04-forms-validation-formdata.html",
+        "section": "Async request handling",
+        "evidence": "On submit, prevent default only if you are providing another submission flow, display loading, disable duplicate submissions when appropriate, check response status, render clear errors and restore controls in finally."
+      },
+      "id": "Browser-JavaScript/04/20"
+    }
+  ]
+}

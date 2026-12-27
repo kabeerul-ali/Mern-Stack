@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "React/24",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 24,
+  "title": "Production build and deployment",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/24-react-production-build-deploy.html"
+  ],
+  "qaPaths": [
+    "React/qa/24-react-production-build-deploy.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nPublic API base URL may be part of Vite build-time client configuration; ____ keys belong on backend.",
+      "options": [
+        "secret",
+        "build-time config",
+        "runtime config",
+        "environment variable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Public API base URL may be part of Vite build-time client configuration; secret keys belong on backend.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Configuration",
+        "evidence": "Public API base URL may be part of Vite build-time client configuration; secret keys belong on backend."
+      },
+      "id": "React/24/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ CORS and cookie policies deliberately.",
+      "options": [
+        "required",
+        "default",
+        "enum",
+        "Validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate CORS and cookie policies deliberately.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Configuration",
+        "evidence": "Validate CORS and cookie policies deliberately."
+      },
+      "id": "React/24/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ and prod use separate API origins and deployment variables.",
+      "options": [
+        "Staging",
+        "production",
+        "test",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Staging and prod use separate API origins and deployment variables.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Configuration",
+        "evidence": "Staging and prod use separate API origins and deployment variables."
+      },
+      "id": "React/24/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact client apps ____ the correct base path; deep routes need host rewrite/fallback except actual assets/API paths.",
+      "options": [
+        "export",
+        "require",
+        "import",
+        "default"
+      ],
+      "answerIndex": 1,
+      "explanation": "React client apps require the correct base path; deep routes need host rewrite/fallback except actual assets/API paths.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Build artifact",
+        "evidence": "React client apps require the correct base path; deep routes need host rewrite/fallback except actual assets/API paths."
+      },
+      "id": "React/24/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not mark ____ successful until live tests pass.",
+      "options": [
+        "release",
+        "migration",
+        "rollback",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not mark deployment successful until live tests pass.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Do not mark deployment successful until live tests pass."
+      },
+      "id": "React/24/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “dist artifact”?",
+      "options": [
+        "Source + lockfile",
+        "Build",
+        "Host",
+        "Smoke test"
+      ],
+      "answerIndex": 1,
+      "explanation": "Build: dist artifact. Process: Source + lockfile → Build → Host → Smoke test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Interactive diagram",
+        "evidence": "Build | dist artifact"
+      },
+      "id": "React/24/06"
+    },
+    {
+      "prompt": "For Production build and deployment:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not validate CORS and cookie policies deliberately.",
+        "Build-time values exposed to browser JavaScript, so not secrets.",
+        "The static host must not serve entry HTML for valid SPA paths that client routing handles.",
+        "Do not check logs and production build behavior, maintain rollback ability."
+      ],
+      "answerIndex": 1,
+      "explanation": "Build-time values exposed to browser JavaScript, so not secrets. The other choices reverse or contradict the lesson’s guidance: The static host must serve entry HTML for valid SPA paths that client routing handles.; Check logs and production build behavior, maintain rollback ability.; Validate CORS and cookie policies deliberately..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Interview practice",
+        "evidence": "Build-time values exposed to browser JavaScript, so not secrets."
+      },
+      "id": "React/24/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Release checks”?",
+      "options": [
+        "Do mark deployment successful until live tests pass.",
+        "Do not check logs and production build behavior, maintain rollback ability.",
+        "Deploy immutable build artifact to approved static hosting, verify HTTPS, route reload, assets, errors, keyboard flow and API integration.",
+        "The static host must not serve entry HTML for valid SPA paths that client routing handles."
+      ],
+      "answerIndex": 2,
+      "explanation": "Deploy immutable build artifact to approved static hosting, verify HTTPS, route reload, assets, errors, keyboard flow and API integration. The other choices reverse or contradict the lesson’s guidance: Check logs and production build behavior, maintain rollback ability.; Do not mark deployment successful until live tests pass.; The static host must serve entry HTML for valid SPA paths that client routing handles..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Deploy immutable build artifact to approved static hosting, verify HTTPS, route reload, assets, errors, keyboard flow and API integration."
+      },
+      "id": "React/24/08"
+    },
+    {
+      "prompt": "For Production build and deployment:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Record actual URL only after deploy.",
+        "Do mark deployment successful until live tests pass.",
+        "The static host must not serve entry HTML for valid SPA paths that client routing handles.",
+        "Do not validate CORS and cookie policies deliberately."
+      ],
+      "answerIndex": 0,
+      "explanation": "Record actual URL only after deploy. The other choices reverse or contradict the lesson’s guidance: Do not mark deployment successful until live tests pass.; Validate CORS and cookie policies deliberately.; The static host must serve entry HTML for valid SPA paths that client routing handles..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/24-react-production-build-deploy.html",
+        "section": "Practical scenario",
+        "evidence": "Record actual URL only after deploy."
+      },
+      "id": "React/24/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "npm install",
+        "npm ci",
+        "npx",
+        "npm run dev"
+      ],
+      "answerIndex": 1,
+      "explanation": "npm ci installs lockfile dependencies, npm run build outputs optimized static files. In the example the missing token is npm ci.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Worked example",
+        "evidence": "npm ci\nnpm run test\nnpm run build\nnpm run preview\n# Deploy the generated dist/ directory via the chosen hosting provider."
+      },
+      "code": "____\nnpm run test\nnpm run build\nnpm run preview\n# Deploy the generated dist/ directory via the chosen hosting provider.",
+      "language": "bash",
+      "id": "React/24/10"
+    },
+    {
+      "prompt": "For Production build and deployment:\nWhich statement matches the lesson’s guidance in “Practical scenario”?\n(Review item 11)",
+      "options": [
+        "Do not check logs and production build behavior, maintain rollback ability.",
+        "Verify home and nested route refresh, production API base, 404 behavior and browser network failures.",
+        "Do not validate CORS and cookie policies deliberately.",
+        "Do mark deployment successful until live tests pass."
+      ],
+      "answerIndex": 1,
+      "explanation": "Verify home and nested route refresh, production API base, 404 behavior and browser network failures. The other choices reverse or contradict the lesson’s guidance: Check logs and production build behavior, maintain rollback ability.; Do not mark deployment successful until live tests pass.; Validate CORS and cookie policies deliberately..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/24-react-production-build-deploy.html",
+        "section": "Practical scenario",
+        "evidence": "Verify home and nested route refresh, production API base, 404 behavior and browser network failures."
+      },
+      "id": "React/24/11"
+    },
+    {
+      "prompt": "For Production build and deployment:\nWhich statement matches the lesson’s guidance in “Release checks”?",
+      "options": [
+        "The static host must not serve entry HTML for valid SPA paths that client routing handles.",
+        "Do mark deployment successful until live tests pass.",
+        "Check logs and production build behavior, maintain rollback ability.",
+        "Do not validate CORS and cookie policies deliberately."
+      ],
+      "answerIndex": 2,
+      "explanation": "Check logs and production build behavior, maintain rollback ability. The other choices reverse or contradict the lesson’s guidance: Do not mark deployment successful until live tests pass.; Validate CORS and cookie policies deliberately.; The static host must serve entry HTML for valid SPA paths that client routing handles..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Check logs and production build behavior, maintain rollback ability."
+      },
+      "id": "React/24/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Routes/API”?",
+      "options": [
+        "Host",
+        "Source + lockfile",
+        "Smoke test",
+        "Build"
+      ],
+      "answerIndex": 2,
+      "explanation": "Smoke test: Routes/API. Process: Source + lockfile → Build → Host → Smoke test.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Interactive diagram",
+        "evidence": "Smoke test | Routes/API"
+      },
+      "id": "React/24/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Build artifact”?",
+      "options": [
+        "Do mark deployment successful until live tests pass.",
+        "The static host must not serve entry HTML for valid SPA paths that client routing handles.",
+        "Do not check logs and production build behavior, maintain rollback ability.",
+        "npm ci installs lockfile dependencies, npm run build outputs optimized static files."
+      ],
+      "answerIndex": 3,
+      "explanation": "npm ci installs lockfile dependencies, npm run build outputs optimized static files. The other choices reverse or contradict the lesson’s guidance: Check logs and production build behavior, maintain rollback ability.; The static host must serve entry HTML for valid SPA paths that client routing handles.; Do not mark deployment successful until live tests pass..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Build artifact",
+        "evidence": "npm ci installs lockfile dependencies, npm run build outputs optimized static files."
+      },
+      "id": "React/24/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "npx",
+        "npm install",
+        "npm run build",
+        "npm run dev"
+      ],
+      "answerIndex": 2,
+      "explanation": "npm ci installs lockfile dependencies, npm run build outputs optimized static files. In the example the missing token is npm run build.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Worked example",
+        "evidence": "npm ci\nnpm run test\nnpm run build\nnpm run preview\n# Deploy the generated dist/ directory via the chosen hosting provider."
+      },
+      "code": "npm ci\nnpm run test\n____\nnpm run preview\n# Deploy the generated dist/ directory via the chosen hosting provider.",
+      "language": "bash",
+      "id": "React/24/15"
+    },
+    {
+      "prompt": "A client-side route works in-app but returns 404 after refreshing on static hosting. What configuration is often needed?",
+      "options": [
+        "Disable all links",
+        "Change every route to a database query",
+        "Rewrite unknown app routes to index.html",
+        "Delete the browser history"
+      ],
+      "answerIndex": 2,
+      "explanation": "SPA fallback routes let the client router handle navigations after the host serves index.html.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Applied practice",
+        "evidence": "SPA fallback routes let the client router handle navigations after the host serves index.html."
+      },
+      "id": "React/24/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do mark deployment successful until live tests pass.\nB. Do not validate CORS and cookie policies deliberately.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not mark deployment successful until live tests pass.\nB — Validate CORS and cookie policies deliberately.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Do not mark deployment successful until live tests pass."
+      },
+      "secondarySource": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Configuration",
+        "evidence": "Validate CORS and cookie policies deliberately."
+      },
+      "id": "React/24/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Validate CORS and cookie policies deliberately.\nB. Check logs and production build behavior, maintain rollback ability.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Validate CORS and cookie policies deliberately.\nB — Check logs and production build behavior, maintain rollback ability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Configuration",
+        "evidence": "Validate CORS and cookie policies deliberately."
+      },
+      "secondarySource": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Check logs and production build behavior, maintain rollback ability."
+      },
+      "id": "React/24/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Check logs and production build behavior, maintain rollback ability.\nB. The static host must serve entry HTML for valid SPA paths that client routing handles.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Check logs and production build behavior, maintain rollback ability.\nB — The static host must serve entry HTML for valid SPA paths that client routing handles.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Check logs and production build behavior, maintain rollback ability."
+      },
+      "secondarySource": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Interview practice",
+        "evidence": "The static host must serve entry HTML for valid SPA paths that client routing handles."
+      },
+      "id": "React/24/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The static host must serve entry HTML for valid SPA paths that client routing handles.\nB. Do mark deployment successful until live tests pass.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The static host must serve entry HTML for valid SPA paths that client routing handles.\nB — Do not mark deployment successful until live tests pass.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Interview practice",
+        "evidence": "The static host must serve entry HTML for valid SPA paths that client routing handles."
+      },
+      "secondarySource": {
+        "path": "React/24-react-production-build-deploy.html",
+        "section": "Release checks",
+        "evidence": "Do not mark deployment successful until live tests pass."
+      },
+      "id": "React/24/20"
+    }
+  ]
+}

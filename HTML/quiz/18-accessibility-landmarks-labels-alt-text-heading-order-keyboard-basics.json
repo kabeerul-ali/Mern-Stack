@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/18",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 18,
+  "title": "Accessibility: landmarks, labels, alt text, heading order, keyboard basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/14-accessibility-html-best-practices.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/14-accessibility-html-best-practices.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUsers should be able to operate interactive content with a ____.",
+      "options": [
+        "screen reader",
+        "touch",
+        "keyboard",
+        "focus"
+      ],
+      "answerIndex": 2,
+      "explanation": "Users should be able to operate interactive content with a keyboard.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Keyboard Accessibility",
+        "evidence": "Users should be able to operate interactive content with a keyboard."
+      },
+      "id": "HTML/18/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDon't remove focus outlines without providing a ____ alternative.",
+      "options": [
+        "scroll",
+        "auto",
+        "visible",
+        "hidden"
+      ],
+      "answerIndex": 2,
+      "explanation": "Don't remove focus outlines without providing a visible alternative.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Keyboard Accessibility",
+        "evidence": "Don't remove focus outlines without providing a visible alternative."
+      },
+      "id": "HTML/18/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIncorrect ____ can make accessibility worse.",
+      "options": [
+        "heading",
+        "ARIA",
+        "semantic HTML",
+        "landmark"
+      ],
+      "answerIndex": 1,
+      "explanation": "Incorrect ARIA can make accessibility worse.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "ARIA Basics",
+        "evidence": "Incorrect ARIA can make accessibility worse."
+      },
+      "id": "HTML/18/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInformative images need meaningful ____; decorative images should generally use empty alt text.",
+      "options": [
+        "alternative text",
+        "ARIA",
+        "label",
+        "landmark"
+      ],
+      "answerIndex": 0,
+      "explanation": "Informative images need meaningful alternative text; decorative images should generally use empty alt text.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Accessible Images",
+        "evidence": "Informative images need meaningful alternative text; decorative images should generally use empty alt text."
+      },
+      "id": "HTML/18/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExplain the purpose of ____ text.",
+      "options": [
+        "lang",
+        "target",
+        "rel",
+        "alt"
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain the purpose of alt text.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/14-accessibility-html-best-practices.html",
+        "section": "Short Answers",
+        "evidence": "Explain the purpose of alt text."
+      },
+      "id": "HTML/18/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Interview Questions”?",
+      "options": [
+        "Users should not be able to operate interactive content with a keyboard.",
+        "What does not aria-hidden do?Removes an element from the accessibility tree; avoid applying it to focusable interactive content.",
+        "Why keyboard accessibility?Some users navigate without a mouse.",
+        "What is not web accessibility?Making web content usable by people with diverse abilities and assistive technologies."
+      ],
+      "answerIndex": 2,
+      "explanation": "Why keyboard accessibility?Some users navigate without a mouse. The other choices reverse or contradict the lesson’s guidance: What does aria-hidden do?Removes an element from the accessibility tree; avoid applying it to focusable interactive content.; What is web accessibility?Making web content usable by people with diverse abilities and assistive technologies.; Users should be able to operate interactive content with a keyboard..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Interview Questions",
+        "evidence": "Why keyboard accessibility?Some users navigate without a mouse."
+      },
+      "id": "HTML/18/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "target",
+        "lang",
+        "src",
+        "href"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use an anchor for navigation: <a href=\"/contact\">Contact</a> In the example the missing token is href.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Semantic HTML and Landmarks",
+        "evidence": "<header><h1>My Portfolio</h1></header>\n<nav aria-label=\"Main navigation\"><a href=\"/\">Home</a></nav>\n<main><h2>About me</h2><p>MERN developer.</p></main>\n<footer>Copyright 2026</footer>"
+      },
+      "code": "<header><h1>My Portfolio</h1></header>\n<nav aria-label=\"Main navigation\"><a ____=\"/\">Home</a></nav>\n<main><h2>About me</h2><p>MERN developer.</p></main>\n<footer>Copyright 2026</footer>",
+      "language": "html",
+      "id": "HTML/18/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Focus and activation”?",
+      "options": [
+        "Feedback",
+        "Keyboard",
+        "Semantic control",
+        "Accessible name"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keyboard: Focus and activation. Process: Semantic control → Accessible name → Keyboard → Feedback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Interactive diagram",
+        "evidence": "Keyboard | Focus and activation"
+      },
+      "id": "HTML/18/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Native role”?",
+      "options": [
+        "Feedback",
+        "Semantic control",
+        "Accessible name",
+        "Keyboard"
+      ],
+      "answerIndex": 1,
+      "explanation": "Semantic control: Native role. Process: Semantic control → Accessible name → Keyboard → Feedback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Interactive diagram",
+        "evidence": "Semantic control | Native role"
+      },
+      "id": "HTML/18/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Keyboard Accessibility”?",
+      "options": [
+        "Status messages that change without focus cannot use a suitable live region.",
+        "Avoid focus-visible styling; tabindex=\"0\" adds an element to sequential focus, tabindex=\"-1\" permits programmatic focus.",
+        "Tab moves focus, Shift+Tab moves backward, Enter activates links, and Space commonly activates buttons.",
+        "Users should not be able to operate interactive content with a keyboard."
+      ],
+      "answerIndex": 2,
+      "explanation": "Tab moves focus, Shift+Tab moves backward, Enter activates links, and Space commonly activates buttons. The other choices reverse or contradict the lesson’s guidance: Users should be able to operate interactive content with a keyboard.; Status messages that change without focus can use a suitable live region.; Use focus-visible styling; tabindex=\"0\" adds an element to sequential focus, tabindex=\"-1\" permits programmatic focus..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Keyboard Accessibility",
+        "evidence": "Tab moves focus, Shift+Tab moves backward, Enter activates links, and Space commonly activates buttons."
+      },
+      "id": "HTML/18/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Revision”?",
+      "options": [
+        "Alt text depends on image purpose.",
+        "What does not alt do?Provides a text alternative for an image.",
+        "Informative images need meaningful alternative text; decorative images should not generally use empty alt text.",
+        "Prefer generic values such as alt=\"image\" or filenames."
+      ],
+      "answerIndex": 0,
+      "explanation": "Alt text depends on image purpose. The other choices reverse or contradict the lesson’s guidance: What does alt do?Provides a text alternative for an image.; Avoid generic values such as alt=\"image\" or filenames.; Informative images need meaningful alternative text; decorative images should generally use empty alt text..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Revision",
+        "evidence": "Alt text depends on image purpose."
+      },
+      "id": "HTML/18/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "preload",
+        "muted",
+        "controls",
+        "autoplay"
+      ],
+      "answerIndex": 2,
+      "explanation": "Why label inputs?Labels identify form controls and give them accessible names. In the example the missing token is controls.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Language and Media",
+        "evidence": "<video controls>\n  <source src=\"/tutorial.mp4\" type=\"video/mp4\">\n  <track kind=\"captions\" src=\"/captions/tutorial-en.vtt\" srclang=\"en\" label=\"English\" default>\n</video>"
+      },
+      "code": "<video ____>\n  <source src=\"/tutorial.mp4\" type=\"video/mp4\">\n  <track kind=\"captions\" src=\"/captions/tutorial-en.vtt\" srclang=\"en\" label=\"English\" default>\n</video>",
+      "language": "html",
+      "id": "HTML/18/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Keyboard and focus sequence”?",
+      "options": [
+        "Natural tab order follows document order.",
+        "Avoid a button for an action: <button type=\"button\">Open menu</button>",
+        "Prefer positive tabindex, trapping focus or relying only on pointer events.",
+        "Avoid focus-visible styling; tabindex=\"0\" adds an element to sequential focus, tabindex=\"-1\" permits programmatic focus."
+      ],
+      "answerIndex": 0,
+      "explanation": "Natural tab order follows document order. The other choices reverse or contradict the lesson’s guidance: Avoid positive tabindex, trapping focus or relying only on pointer events.; Use focus-visible styling; tabindex=\"0\" adds an element to sequential focus, tabindex=\"-1\" permits programmatic focus.; Use a button for an action: <button type=\"button\">Open menu</button>.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Keyboard and focus sequence",
+        "evidence": "Natural tab order follows document order."
+      },
+      "id": "HTML/18/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Accessible name, role and state”?",
+      "options": [
+        "An accessible name tells a user what an element represents; labels, button text and alt often supply it.",
+        "What does not alt do?Provides a text alternative for an image.",
+        "Informative images need meaningful alternative text; decorative images should not generally use empty alt text.",
+        "Native role and state communicate behavior. aria-label cannot override an accessible name; aria-describedby adds help or error context."
+      ],
+      "answerIndex": 0,
+      "explanation": "An accessible name tells a user what an element represents; labels, button text and alt often supply it. The other choices reverse or contradict the lesson’s guidance: Native role and state communicate behavior. aria-label can override an accessible name; aria-describedby adds help or error context.; What does alt do?Provides a text alternative for an image.; Informative images need meaningful alternative text; decorative images should generally use empty alt text..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Accessible name, role and state",
+        "evidence": "An accessible name tells a user what an element represents; labels, button text and alt often supply it."
+      },
+      "id": "HTML/18/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “ARIA Basics”?",
+      "options": [
+        "Incorrect ARIA cannot make accessibility worse.",
+        "aria-hidden=\"true\": removes content from the accessibility tree.",
+        "Do hide focusable interactive content with aria-hidden.",
+        "What does not aria-hidden do?Removes an element from the accessibility tree; avoid applying it to focusable interactive content."
+      ],
+      "answerIndex": 1,
+      "explanation": "aria-hidden=\"true\": removes content from the accessibility tree. The other choices reverse or contradict the lesson’s guidance: What does aria-hidden do?Removes an element from the accessibility tree; avoid applying it to focusable interactive content.; Do not hide focusable interactive content with aria-hidden.; Incorrect ARIA can make accessibility worse..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "ARIA Basics",
+        "evidence": "aria-hidden=\"true\": removes content from the accessibility tree."
+      },
+      "id": "HTML/18/15"
+    },
+    {
+      "prompt": "A form input has no accessible name. What is the best native fix?",
+      "options": [
+        "Associate a label using for and matching id",
+        "Use only a placeholder",
+        "Use color to identify the field",
+        "Add an empty title"
+      ],
+      "answerIndex": 0,
+      "explanation": "An associated label provides a programmatic accessible name and a larger interaction target.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Applied practice",
+        "evidence": "An associated label provides a programmatic accessible name and a larger interaction target."
+      },
+      "id": "HTML/18/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Status messages that change without focus can use a suitable live region.\nB. Keyboard focus must remain visible.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Status messages that change without focus can use a suitable live region.\nB — Keyboard focus must remain visible.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Visual and dynamic accessibility",
+        "evidence": "Status messages that change without focus can use a suitable live region."
+      },
+      "secondarySource": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Revision",
+        "evidence": "Keyboard focus must remain visible."
+      },
+      "id": "HTML/18/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid generic values such as alt=\"image\" or filenames.\nB. Images have appropriate alt values.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid generic values such as alt=\"image\" or filenames.\nB — Images have appropriate alt values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Accessible Images",
+        "evidence": "Avoid generic values such as alt=\"image\" or filenames."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/14-accessibility-html-best-practices.html",
+        "section": "Practical Review Checklist",
+        "evidence": "Images have appropriate alt values."
+      },
+      "id": "HTML/18/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid sufficient contrast, distinguish errors without color alone, support zoom and reduced motion, and ensure touch targets are usable.\nB. What does alt do?Provides a text alternative for an image.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use sufficient contrast, distinguish errors without color alone, support zoom and reduced motion, and ensure touch targets are usable.\nB — What does alt do?Provides a text alternative for an image.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Visual and dynamic accessibility",
+        "evidence": "Use sufficient contrast, distinguish errors without color alone, support zoom and reduced motion, and ensure touch targets are usable."
+      },
+      "secondarySource": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Interview Questions",
+        "evidence": "What does alt do?Provides a text alternative for an image."
+      },
+      "id": "HTML/18/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not web accessibility?Making web content usable by people with diverse abilities and assistive technologies.\nB. Accessibility means designing and developing websites so people with different abilities—including users of screen readers, keyboards, and assistive technologies—can use them.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What is web accessibility?Making web content usable by people with diverse abilities and assistive technologies.\nB — Accessibility means designing and developing websites so people with different abilities—including users of screen readers, keyboards, and assistive technologies—can use them.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Interview Questions",
+        "evidence": "What is web accessibility?Making web content usable by people with diverse abilities and assistive technologies."
+      },
+      "secondarySource": {
+        "path": "HTML/14-accessibility-html-best-practices.html",
+        "section": "Web Accessibility",
+        "evidence": "Accessibility means designing and developing websites so people with different abilities—including users of screen readers, keyboards, and assistive technologies—can use them."
+      },
+      "id": "HTML/18/20"
+    }
+  ]
+}

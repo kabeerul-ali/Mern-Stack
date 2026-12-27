@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/03",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 3,
+  "title": "CommonJS vs ES Modules",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/03-commonjs-es-modules.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/03-commonjs-es-modules.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nCJS/ESM interop differs by Node version and package exports; do not assume every ____ can load every ESM.",
+      "options": [
+        "require",
+        "CommonJS",
+        "ES Modules",
+        "export"
+      ],
+      "answerIndex": 0,
+      "explanation": "CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM."
+      },
+      "id": "NodeJS/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe ____ value exposed to require consumers.",
+      "options": [
+        "CommonJS",
+        "export",
+        "ES Modules",
+        "import"
+      ],
+      "answerIndex": 0,
+      "explanation": "The CommonJS value exposed to require consumers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interview practice",
+        "evidence": "The CommonJS value exposed to require consumers."
+      },
+      "id": "NodeJS/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nModules are cached by resolved identity under typical ____.",
+      "options": [
+        "error",
+        "success",
+        "idle",
+        "loading"
+      ],
+      "answerIndex": 3,
+      "explanation": "Modules are cached by resolved identity under typical loading.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Maintainability",
+        "evidence": "Modules are cached by resolved identity under typical loading."
+      },
+      "id": "NodeJS/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nESM uses ____ import/export and module graph evaluation; imports are live bindings.",
+      "options": [
+        "static",
+        "class",
+        "prototype",
+        "super"
+      ],
+      "answerIndex": 0,
+      "explanation": "ESM uses static import/export and module graph evaluation; imports are live bindings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Module systems",
+        "evidence": "ESM uses static import/export and module graph evaluation; imports are live bindings."
+      },
+      "id": "NodeJS/03/04"
+    },
+    {
+      "prompt": "What is module.exports?",
+      "options": [
+        "File extension, package type and Node module resolution rules.",
+        "The ES Modules value exposed to require consumers.",
+        "The import value exposed to require consumers.",
+        "The CommonJS value exposed to require consumers."
+      ],
+      "answerIndex": 3,
+      "explanation": "The CommonJS value exposed to require consumers.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interview practice",
+        "evidence": "The CommonJS value exposed to require consumers."
+      },
+      "id": "NodeJS/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse explicit ____ paths/extensions in ESM for local modules where required.",
+      "options": [
+        "relative",
+        "absolute",
+        "sticky",
+        "static"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use explicit relative paths/extensions in ESM for local modules where required.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "Use explicit relative paths/extensions in ESM for local modules where required."
+      },
+      "id": "NodeJS/03/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Paths and interop”?",
+      "options": [
+        "Modules are not cached by resolved identity under typical loading.",
+        "Bare names resolve packages via package rules.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "Avoid explicit relative paths/extensions in ESM for local modules where required."
+      ],
+      "answerIndex": 1,
+      "explanation": "Bare names resolve packages via package rules. The other choices reverse or contradict the lesson’s guidance: CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; Use explicit relative paths/extensions in ESM for local modules where required.; Modules are cached by resolved identity under typical loading..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "Bare names resolve packages via package rules."
+      },
+      "id": "NodeJS/03/07"
+    },
+    {
+      "prompt": "For CommonJS vs ES Modules:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "ESM uses static import/export and module graph evaluation; imports are not live bindings.",
+        "File extension, package type and Node module resolution rules.",
+        "Avoid explicit relative paths/extensions in ESM for local modules where required."
+      ],
+      "answerIndex": 2,
+      "explanation": "File extension, package type and Node module resolution rules. The other choices reverse or contradict the lesson’s guidance: CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; ESM uses static import/export and module graph evaluation; imports are live bindings.; Use explicit relative paths/extensions in ESM for local modules where required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interview practice",
+        "evidence": "File extension, package type and Node module resolution rules."
+      },
+      "id": "NodeJS/03/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cached module”?",
+      "options": [
+        "Entry",
+        "Reuse",
+        "Evaluate",
+        "Resolve"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reuse: Cached module. Process: Entry → Resolve → Evaluate → Reuse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Reuse | Cached module"
+      },
+      "id": "NodeJS/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Module systems”?",
+      "options": [
+        "ESM uses static import/export and module graph evaluation; imports are live bindings.",
+        "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and prefer circular dependencies.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "Avoid explicit relative paths/extensions in ESM for local modules where required."
+      ],
+      "answerIndex": 0,
+      "explanation": "ESM uses static import/export and module graph evaluation; imports are live bindings. The other choices reverse or contradict the lesson’s guidance: CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; Use explicit relative paths/extensions in ESM for local modules where required.; Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Module systems",
+        "evidence": "ESM uses static import/export and module graph evaluation; imports are live bindings."
+      },
+      "id": "NodeJS/03/10"
+    },
+    {
+      "prompt": "For CommonJS vs ES Modules:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 11)",
+      "options": [
+        "Avoid explicit relative paths/extensions in ESM for local modules where required.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "The CommonJS value exposed to require consumers.",
+        "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and prefer circular dependencies."
+      ],
+      "answerIndex": 2,
+      "explanation": "The CommonJS value exposed to require consumers. The other choices reverse or contradict the lesson’s guidance: CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies.; Use explicit relative paths/extensions in ESM for local modules where required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interview practice",
+        "evidence": "The CommonJS value exposed to require consumers."
+      },
+      "id": "NodeJS/03/11"
+    },
+    {
+      "prompt": "For CommonJS vs ES Modules:\nWhich statement matches the lesson’s guidance in “Module systems”?",
+      "options": [
+        "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and prefer circular dependencies.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "Node recognizes .mjs and .cjs, and package.json type determines interpretation of relevant .js files.",
+        "ESM uses static import/export and module graph evaluation; imports are not live bindings."
+      ],
+      "answerIndex": 2,
+      "explanation": "Node recognizes .mjs and .cjs, and package.json type determines interpretation of relevant .js files. The other choices reverse or contradict the lesson’s guidance: CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; ESM uses static import/export and module graph evaluation; imports are live bindings.; Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Module systems",
+        "evidence": "Node recognizes .mjs and .cjs, and package.json type determines interpretation of relevant .js files."
+      },
+      "id": "NodeJS/03/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Maintainability”?",
+      "options": [
+        "ESM uses static import/export and module graph evaluation; imports are not live bindings.",
+        "Modules are not cached by resolved identity under typical loading.",
+        "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM."
+      ],
+      "answerIndex": 2,
+      "explanation": "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies. The other choices reverse or contradict the lesson’s guidance: Modules are cached by resolved identity under typical loading.; CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; ESM uses static import/export and module graph evaluation; imports are live bindings..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Maintainability",
+        "evidence": "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies."
+      },
+      "id": "NodeJS/03/13"
+    },
+    {
+      "prompt": "For CommonJS vs ES Modules:\nWhich statement matches the lesson’s guidance in “Module systems”?\n(Review item 14)",
+      "options": [
+        "ESM uses static import/export and module graph evaluation; imports are not live bindings.",
+        "CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.",
+        "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and prefer circular dependencies.",
+        "CommonJS loads via require and exports via module.exports, typically synchronously."
+      ],
+      "answerIndex": 3,
+      "explanation": "CommonJS loads via require and exports via module.exports, typically synchronously. The other choices reverse or contradict the lesson’s guidance: ESM uses static import/export and module graph evaluation; imports are live bindings.; CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.; Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Module systems",
+        "evidence": "CommonJS loads via require and exports via module.exports, typically synchronously."
+      },
+      "id": "NodeJS/03/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Import or require”?",
+      "options": [
+        "Reuse",
+        "Entry",
+        "Evaluate",
+        "Resolve"
+      ],
+      "answerIndex": 1,
+      "explanation": "Entry: Import or require. Process: Entry → Resolve → Evaluate → Reuse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Interactive diagram",
+        "evidence": "Entry | Import or require"
+      },
+      "id": "NodeJS/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Modules are not cached by resolved identity under typical loading.\nB. ESM uses static import/export and module graph evaluation; imports are live bindings.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Modules are cached by resolved identity under typical loading.\nB — ESM uses static import/export and module graph evaluation; imports are live bindings.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Maintainability",
+        "evidence": "Modules are cached by resolved identity under typical loading."
+      },
+      "secondarySource": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Module systems",
+        "evidence": "ESM uses static import/export and module graph evaluation; imports are live bindings."
+      },
+      "id": "NodeJS/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.\nB. Avoid explicit relative paths/extensions in ESM for local modules where required.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.\nB — Use explicit relative paths/extensions in ESM for local modules where required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM."
+      },
+      "secondarySource": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "Use explicit relative paths/extensions in ESM for local modules where required."
+      },
+      "id": "NodeJS/03/17"
+    },
+    {
+      "prompt": "Which expression exports a value in CommonJS?",
+      "options": [
+        "require.export(value)",
+        "export default value",
+        "import value from './file.js'",
+        "module.exports = value"
+      ],
+      "answerIndex": 3,
+      "explanation": "CommonJS assigns exported values to module.exports; ES modules use export syntax.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Applied practice",
+        "evidence": "CommonJS assigns exported values to module.exports; ES modules use export syntax."
+      },
+      "id": "NodeJS/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CJS/ESM interop differs by Node version and package exports; do assume every require can load every ESM.\nB. Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM.\nB — Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "CJS/ESM interop differs by Node version and package exports; do not assume every require can load every ESM."
+      },
+      "secondarySource": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Maintainability",
+        "evidence": "Choose one system for a new project, use named exports for clear APIs, keep side effects deliberate and avoid circular dependencies."
+      },
+      "id": "NodeJS/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid explicit relative paths/extensions in ESM for local modules where required.\nB. Modules are cached by resolved identity under typical loading.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use explicit relative paths/extensions in ESM for local modules where required.\nB — Modules are cached by resolved identity under typical loading.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Paths and interop",
+        "evidence": "Use explicit relative paths/extensions in ESM for local modules where required."
+      },
+      "secondarySource": {
+        "path": "NodeJS/03-commonjs-es-modules.html",
+        "section": "Maintainability",
+        "evidence": "Modules are cached by resolved identity under typical loading."
+      },
+      "id": "NodeJS/03/20"
+    }
+  ]
+}

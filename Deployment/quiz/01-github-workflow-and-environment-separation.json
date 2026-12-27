@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/01",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 1,
+  "title": "GitHub workflow and environment separation",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/01-github-deployment-environment-separation.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/01-github-deployment-environment-separation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nProtect ____ branch and use environment-specific approvals/secrets.",
+      "options": [
+        "backup",
+        "deployment",
+        "rollback",
+        "release"
+      ],
+      "answerIndex": 1,
+      "explanation": "Protect deployment branch and use environment-specific approvals/secrets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Protect deployment branch and use environment-specific approvals/secrets."
+      },
+      "id": "Deployment/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep rollback version and compatible ____ migration plan; branch merge is not equivalent to deployment.",
+      "options": [
+        "router",
+        "client",
+        "database",
+        "load balancer"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Release policy",
+        "evidence": "Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment."
+      },
+      "id": "Deployment/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTag/version immutable builds and record commit ____ association.",
+      "options": [
+        "artifact",
+        "CD",
+        "CI",
+        "workflow"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tag/version immutable builds and record commit artifact association.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Tag/version immutable builds and record commit artifact association."
+      },
+      "id": "Deployment/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVerify test credentials cannot access ____.",
+      "options": [
+        "production",
+        "staging",
+        "development",
+        "preview"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verify test credentials cannot access production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/qa/01-github-deployment-environment-separation.html",
+        "section": "Practical scenario",
+        "evidence": "Verify test credentials cannot access production."
+      },
+      "id": "Deployment/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFeature ____ -> PR -> checks -> approved merge.",
+      "options": [
+        "issue",
+        "rebase",
+        "tag",
+        "branch"
+      ],
+      "answerIndex": 3,
+      "explanation": "Feature branch -> PR -> checks -> approved merge.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Feature branch -> PR -> checks -> approved merge."
+      },
+      "id": "Deployment/01/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “GitHub workflow”?",
+      "options": [
+        "Do copy customer data into lower environment casually.",
+        "Combine databases, secrets, API origins and permissions.",
+        "Feature branch -> PR -> checks -> approved merge.",
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment."
+      ],
+      "answerIndex": 2,
+      "explanation": "Feature branch -> PR -> checks -> approved merge. The other choices reverse or contradict the lesson’s guidance: Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Separate databases, secrets, API origins and permissions.; Do not copy customer data into lower environment casually..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Feature branch -> PR -> checks -> approved merge."
+      },
+      "id": "Deployment/01/06"
+    },
+    {
+      "prompt": "For GitHub workflow and environment separation:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "Validate production-like behavior without risking real data/users.",
+        "Do copy customer data into lower environment casually.",
+        "Verify test credentials can access production."
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate production-like behavior without risking real data/users. The other choices reverse or contradict the lesson’s guidance: Do not copy customer data into lower environment casually.; Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Verify test credentials cannot access production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Interview practice",
+        "evidence": "Validate production-like behavior without risking real data/users."
+      },
+      "id": "Deployment/01/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Approved release”?",
+      "options": [
+        "Staging",
+        "CI",
+        "Commit",
+        "Production"
+      ],
+      "answerIndex": 3,
+      "explanation": "Production: Approved release. Process: Commit → CI → Staging → Production.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Interactive diagram",
+        "evidence": "Production | Approved release"
+      },
+      "id": "Deployment/01/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Environments”?",
+      "options": [
+        "Do copy customer data into lower environment casually.",
+        "Verify test credentials can access production.",
+        "Do not validate production-like behavior without risking real data/users.",
+        "Development supports local iteration; staging mirrors important production behavior with test data; production handles real users."
+      ],
+      "answerIndex": 3,
+      "explanation": "Development supports local iteration; staging mirrors important production behavior with test data; production handles real users. The other choices reverse or contradict the lesson’s guidance: Validate production-like behavior without risking real data/users.; Do not copy customer data into lower environment casually.; Verify test credentials cannot access production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Development supports local iteration; staging mirrors important production behavior with test data; production handles real users."
+      },
+      "id": "Deployment/01/09"
+    },
+    {
+      "prompt": "For GitHub workflow and environment separation:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 10)",
+      "options": [
+        "Do not validate production-like behavior without risking real data/users.",
+        "Verify test credentials can access production.",
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "No; verify deployment and smoke tests."
+      ],
+      "answerIndex": 3,
+      "explanation": "No; verify deployment and smoke tests. The other choices reverse or contradict the lesson’s guidance: Validate production-like behavior without risking real data/users.; Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Verify test credentials cannot access production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Interview practice",
+        "evidence": "No; verify deployment and smoke tests."
+      },
+      "id": "Deployment/01/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verify”?",
+      "options": [
+        "Staging",
+        "Production",
+        "Commit",
+        "CI"
+      ],
+      "answerIndex": 0,
+      "explanation": "Staging: Verify. Process: Commit → CI → Staging → Production.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Interactive diagram",
+        "evidence": "Staging | Verify"
+      },
+      "id": "Deployment/01/11"
+    },
+    {
+      "prompt": "For GitHub workflow and environment separation:\nWhich statement matches the lesson’s guidance in “GitHub workflow”?",
+      "options": [
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "Verify test credentials can access production.",
+        "Tag/version immutable builds and record commit artifact association.",
+        "Do not validate production-like behavior without risking real data/users."
+      ],
+      "answerIndex": 2,
+      "explanation": "Tag/version immutable builds and record commit artifact association. The other choices reverse or contradict the lesson’s guidance: Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Validate production-like behavior without risking real data/users.; Verify test credentials cannot access production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Tag/version immutable builds and record commit artifact association."
+      },
+      "id": "Deployment/01/12"
+    },
+    {
+      "prompt": "For GitHub workflow and environment separation:\nWhich statement matches the lesson’s guidance in “Environments”?",
+      "options": [
+        "Do not validate production-like behavior without risking real data/users.",
+        "Do not copy customer data into lower environment casually.",
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "Combine databases, secrets, API origins and permissions."
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not copy customer data into lower environment casually. The other choices reverse or contradict the lesson’s guidance: Separate databases, secrets, API origins and permissions.; Validate production-like behavior without risking real data/users.; Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Do not copy customer data into lower environment casually."
+      },
+      "id": "Deployment/01/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Release policy”?",
+      "options": [
+        "Do copy customer data into lower environment casually.",
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "Verify test credentials can access production.",
+        "Deploy only approved validated artifact, use authorized service credentials, smoke test and monitor."
+      ],
+      "answerIndex": 3,
+      "explanation": "Deploy only approved validated artifact, use authorized service credentials, smoke test and monitor. The other choices reverse or contradict the lesson’s guidance: Verify test credentials cannot access production.; Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Do not copy customer data into lower environment casually..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Release policy",
+        "evidence": "Deploy only approved validated artifact, use authorized service credentials, smoke test and monitor."
+      },
+      "id": "Deployment/01/14"
+    },
+    {
+      "prompt": "For GitHub workflow and environment separation:\nWhich statement matches the lesson’s guidance in “GitHub workflow”?\n(Review item 15)",
+      "options": [
+        "Combine databases, secrets, API origins and permissions.",
+        "Protect deployment branch and use environment-specific approvals/secrets.",
+        "Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.",
+        "Verify test credentials can access production."
+      ],
+      "answerIndex": 1,
+      "explanation": "Protect deployment branch and use environment-specific approvals/secrets. The other choices reverse or contradict the lesson’s guidance: Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.; Separate databases, secrets, API origins and permissions.; Verify test credentials cannot access production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "GitHub workflow",
+        "evidence": "Protect deployment branch and use environment-specific approvals/secrets."
+      },
+      "id": "Deployment/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep rollback version and compatible database migration plan; branch merge is equivalent to deployment.\nB. Validate production-like behavior without risking real data/users.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment.\nB — Validate production-like behavior without risking real data/users.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Release policy",
+        "evidence": "Keep rollback version and compatible database migration plan; branch merge is not equivalent to deployment."
+      },
+      "secondarySource": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Interview practice",
+        "evidence": "Validate production-like behavior without risking real data/users."
+      },
+      "id": "Deployment/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do copy customer data into lower environment casually.\nB. Separate databases, secrets, API origins and permissions.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not copy customer data into lower environment casually.\nB — Separate databases, secrets, API origins and permissions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Do not copy customer data into lower environment casually."
+      },
+      "secondarySource": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Separate databases, secrets, API origins and permissions."
+      },
+      "id": "Deployment/01/17"
+    },
+    {
+      "prompt": "Why keep staging separate from production?",
+      "options": [
+        "Test changes without unintentionally affecting live users or data",
+        "Share every secret publicly",
+        "Require each visitor to install Git",
+        "Avoid testing completely"
+      ],
+      "answerIndex": 0,
+      "explanation": "Environment isolation supports safe verification and reduces accidental production changes.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Applied practice",
+        "evidence": "Environment isolation supports safe verification and reduces accidental production changes."
+      },
+      "id": "Deployment/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do copy customer data into lower environment casually.\nB. Verify test credentials can access production.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Do not copy customer data into lower environment casually.\nB — Verify test credentials cannot access production.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Do not copy customer data into lower environment casually."
+      },
+      "secondarySource": {
+        "path": "Deployment/qa/01-github-deployment-environment-separation.html",
+        "section": "Practical scenario",
+        "evidence": "Verify test credentials cannot access production."
+      },
+      "id": "Deployment/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Separate databases, secrets, API origins and permissions.\nB. Verify test credentials can access production.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Separate databases, secrets, API origins and permissions.\nB — Verify test credentials cannot access production.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/01-github-deployment-environment-separation.html",
+        "section": "Environments",
+        "evidence": "Separate databases, secrets, API origins and permissions."
+      },
+      "secondarySource": {
+        "path": "Deployment/qa/01-github-deployment-environment-separation.html",
+        "section": "Practical scenario",
+        "evidence": "Verify test credentials cannot access production."
+      },
+      "id": "Deployment/01/20"
+    }
+  ]
+}

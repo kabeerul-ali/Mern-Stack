@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/03",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 3,
+  "title": "Colors, units, variables/custom properties, typography, web fonts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/03-colors-units-variables-typography.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/03-colors-units-variables-typography.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nIs px always bad for ____ CSS?No.",
+      "options": [
+        "desktop-first",
+        "responsive",
+        "mobile-first",
+        "fixed-width"
+      ],
+      "answerIndex": 1,
+      "explanation": "Is px always bad for responsive CSS?No.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Is px always bad for responsive CSS?No."
+      },
+      "id": "CSS/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhy use a font fallback stack?If the preferred font is unavailable or fails to load, the ____ can use a suitable fallback.",
+      "options": [
+        "proxy",
+        "database",
+        "browser",
+        "DNS resolver"
+      ],
+      "answerIndex": 2,
+      "explanation": "Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback."
+      },
+      "id": "CSS/03/02"
+    },
+    {
+      "prompt": "What is opacity versus alpha?",
+      "options": [
+        "Opacity affects the element and descendants as a group; a color alpha affects that color.",
+        "overflow affects the element and descendants as a group; a color alpha affects that color.",
+        "It inherits as a multiplier, allowing each descendant to scale with its own font size.",
+        "z-index affects the element and descendants as a group; a color alpha affects that color."
+      ],
+      "answerIndex": 0,
+      "explanation": "Opacity affects the element and descendants as a group; a color alpha affects that color.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/03-colors-units-variables-typography.html",
+        "section": "Interview practice",
+        "evidence": "Opacity affects the element and descendants as a group; a color alpha affects that color."
+      },
+      "id": "CSS/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEm is ____ to the element's computed font size for font-size; for many other properties it uses the element's font size.",
+      "options": [
+        "absolute",
+        "relative",
+        "fixed",
+        "static"
+      ],
+      "answerIndex": 1,
+      "explanation": "Em is relative to the element's computed font size for font-size; for many other properties it uses the element's font size.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Em is relative to the element's computed font size for font-size; for many other properties it uses the element's font size."
+      },
+      "id": "CSS/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the difference between em and rem?Rem is relative to the root ____'s font size.",
+      "options": [
+        "hook",
+        "prop",
+        "element",
+        "component"
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the difference between em and rem?Rem is relative to the root element's font size.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is the difference between em and rem?Rem is relative to the root element's font size."
+      },
+      "id": "CSS/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is alpha in RGBA?The opacity ____ of the color, commonly from transparent to fully opaque.",
+      "options": [
+        "state",
+        "component",
+        "element",
+        "hook"
+      ],
+      "answerIndex": 1,
+      "explanation": "What is alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque."
+      },
+      "id": "CSS/03/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?",
+      "options": [
+        "rem is not relative to root font size, em often to the element font size (font-size itself uses the parent), and percentages resolve against a property-specific reference. vw/vh are viewport units; dvh tracks changing visible viewport height, while svh/lvh represent smaller/larger viewport bounds.",
+        "What is not the difference between em and rem?Rem is relative to the root element's font size.",
+        "What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations.",
+        "vh is not based on viewport height; dvh tracks the dynamic viewport."
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations. The other choices reverse or contradict the lesson’s guidance: rem is relative to root font size, em often to the element font size (font-size itself uses the parent), and percentages resolve against a property-specific reference. vw/vh are viewport units; dvh tracks changing visible viewport height, while svh/lvh represent smaller/larger viewport bounds.; What is the difference between em and rem?Rem is relative to the root element's font size.; vh is based on viewport height; dvh tracks the dynamic viewport..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations."
+      },
+      "id": "CSS/03/07"
+    },
+    {
+      "prompt": "For Colors, units, variables/custom properties, typography, web fonts:\nWhich statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?",
+      "options": [
+        "What is not HSL?Hue, saturation and lightness—a color representation often convenient for generating variants.",
+        "How do you declare and use a custom property?Declare --brand: purple; and use color: var(--brand);.",
+        "Custom properties use the --name syntax and are not read with var().",
+        "What is not alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque."
+      ],
+      "answerIndex": 1,
+      "explanation": "How do you declare and use a custom property?Declare --brand: purple; and use color: var(--brand);. The other choices reverse or contradict the lesson’s guidance: What is alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque.; What is HSL?Hue, saturation and lightness—a color representation often convenient for generating variants.; Custom properties use the --name syntax and are read with var()..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "How do you declare and use a custom property?Declare --brand: purple; and use color: var(--brand);."
+      },
+      "id": "CSS/03/08"
+    },
+    {
+      "prompt": "For Colors, units, variables/custom properties, typography, web fonts:\nWhich statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?\n(Review item 9)",
+      "options": [
+        "Colors cannot use hex, rgb(), hsl() and modern color functions.",
+        "Avoid HEX plus one RGB/HSL color format.",
+        "What is not alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque.",
+        "What is HSL?Hue, saturation and lightness—a color representation often convenient for generating variants."
+      ],
+      "answerIndex": 3,
+      "explanation": "What is HSL?Hue, saturation and lightness—a color representation often convenient for generating variants. The other choices reverse or contradict the lesson’s guidance: What is alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque.; Use HEX plus one RGB/HSL color format.; Colors can use hex, rgb(), hsl() and modern color functions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is HSL?Hue, saturation and lightness—a color representation often convenient for generating variants."
+      },
+      "id": "CSS/03/09"
+    },
+    {
+      "prompt": "For Colors, units, variables/custom properties, typography, web fonts:\nWhich statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?\n(Review item 10)",
+      "options": [
+        "Avoid HEX plus one RGB/HSL color format.",
+        "Colors cannot use hex, rgb(), hsl() and modern color functions.",
+        "What is not alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque.",
+        "Name four CSS color formats.Named colors, HEX, RGB/RGBA and HSL/HSLA."
+      ],
+      "answerIndex": 3,
+      "explanation": "Name four CSS color formats.Named colors, HEX, RGB/RGBA and HSL/HSLA. The other choices reverse or contradict the lesson’s guidance: Colors can use hex, rgb(), hsl() and modern color functions.; Use HEX plus one RGB/HSL color format.; What is alpha in RGBA?The opacity component of the color, commonly from transparent to fully opaque..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Name four CSS color formats.Named colors, HEX, RGB/RGBA and HSL/HSLA."
+      },
+      "id": "CSS/03/10"
+    },
+    {
+      "prompt": "For Colors, units, variables/custom properties, typography, web fonts:\nWhich statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?\n(Review item 11)",
+      "options": [
+        "What does clamp() do?It bounds a preferred/fluid value between a minimum and maximum.",
+        "Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser cannot use a suitable fallback.",
+        "What is not the difference between em and rem?Rem is relative to the root element's font size.",
+        "What is not the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations."
+      ],
+      "answerIndex": 0,
+      "explanation": "What does clamp() do?It bounds a preferred/fluid value between a minimum and maximum. The other choices reverse or contradict the lesson’s guidance: Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback.; What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations.; What is the difference between em and rem?Rem is relative to the root element's font size..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What does clamp() do?It bounds a preferred/fluid value between a minimum and maximum."
+      },
+      "id": "CSS/03/11"
+    },
+    {
+      "prompt": "For Colors, units, variables/custom properties, typography, web fonts:\nWhich statement matches the lesson’s guidance in “Colors, units, variables/custom properties, typography, web fonts”?\n(Review item 12)",
+      "options": [
+        "Custom properties commonly live on :root and inherit.",
+        "What is not the difference between em and rem?Rem is relative to the root element's font size.",
+        "Custom properties inherit and cannot be changed at runtime/cascade scope.",
+        "Em is not relative to the element's computed font size for font-size; for many other properties it uses the element's font size."
+      ],
+      "answerIndex": 0,
+      "explanation": "Custom properties commonly live on :root and inherit. The other choices reverse or contradict the lesson’s guidance: Custom properties inherit and can be changed at runtime/cascade scope.; Em is relative to the element's computed font size for font-size; for many other properties it uses the element's font size.; What is the difference between em and rem?Rem is relative to the root element's font size..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Custom properties commonly live on :root and inherit."
+      },
+      "id": "CSS/03/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Readable scale”?",
+      "options": [
+        "Typography",
+        "Tokens",
+        "Units",
+        "Viewport / root"
+      ],
+      "answerIndex": 0,
+      "explanation": "Typography: Readable scale. Process: Viewport / root → Units → Tokens → Typography.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/03-colors-units-variables-typography.html",
+        "section": "Interactive diagram",
+        "evidence": "Typography | Readable scale"
+      },
+      "id": "CSS/03/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "linear-gradient",
+        "radial-gradient",
+        "box-shadow",
+        "background"
+      ],
+      "answerIndex": 3,
+      "explanation": "Define at least four custom properties in :root for primary, background, text and spacing. In the example the missing token is background.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/03-colors-units-variables-typography.html",
+        "section": "CSS custom properties (variables)",
+        "evidence": ":root {\n  --color-primary: #6c5ce7;\n  --color-surface: #171923;\n  --space-md: 1rem;\n  --radius-card: 12px;\n}\n\n.button {\n  background: var(--color-primary);\n  padding: var(--space-md);\n  border-radius: var(--radius-card);\n}"
+      },
+      "code": ":root {\n  --color-primary: #6c5ce7;\n  --color-surface: #171923;\n  --space-md: 1rem;\n  --radius-card: 12px;\n}\n\n.button {\n  ____: var(--color-primary);\n  padding: var(--space-md);\n  border-radius: var(--radius-card);\n}",
+      "language": "css",
+      "id": "CSS/03/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cascade custom properties”?",
+      "options": [
+        "Typography",
+        "Tokens",
+        "Units",
+        "Viewport / root"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tokens: Cascade custom properties. Process: Viewport / root → Units → Tokens → Typography.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/03-colors-units-variables-typography.html",
+        "section": "Interactive diagram",
+        "evidence": "Tokens | Cascade custom properties"
+      },
+      "id": "CSS/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback.\nB. Em is not relative to the element's computed font size for font-size; for many other properties it uses the element's font size.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback.\nB — Em is relative to the element's computed font size for font-size; for many other properties it uses the element's font size.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Why use a font fallback stack?If the preferred font is unavailable or fails to load, the browser can use a suitable fallback."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Em is relative to the element's computed font size for font-size; for many other properties it uses the element's font size."
+      },
+      "id": "CSS/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does not clamp() do?It bounds a preferred/fluid value between a minimum and maximum.\nB. What is the difference between em and rem?Rem is relative to the root element's font size.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — What does clamp() do?It bounds a preferred/fluid value between a minimum and maximum.\nB — What is the difference between em and rem?Rem is relative to the root element's font size.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What does clamp() do?It bounds a preferred/fluid value between a minimum and maximum."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is the difference between em and rem?Rem is relative to the root element's font size."
+      },
+      "id": "CSS/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does unitless line-height: 1.5 mean?The line box height is 1.5 times the element's computed font size.\nB. Pixels are not useful for fine details; choose units according to the design requirement and context.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What does unitless line-height: 1.5 mean?The line box height is 1.5 times the element's computed font size.\nB — Pixels are useful for fine details; choose units according to the design requirement and context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What does unitless line-height: 1.5 mean?The line box height is 1.5 times the element's computed font size."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Pixels are useful for fine details; choose units according to the design requirement and context."
+      },
+      "id": "CSS/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Pixels are not useful for fine details; choose units according to the design requirement and context.\nB. What is not the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Pixels are useful for fine details; choose units according to the design requirement and context.\nB — What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "Pixels are useful for fine details; choose units according to the design requirement and context."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/03-colors-units-variables-typography.html",
+        "section": "Colors, units, variables/custom properties, typography, web fonts",
+        "evidence": "What is the difference between vh and dvh?Both are viewport-height units; dvh follows the dynamic viewport as browser UI changes, while vh traditionally maps to the large/default viewport behavior in modern implementations."
+      },
+      "id": "CSS/03/19"
+    },
+    {
+      "prompt": "Which unit scales relative to the root element's font size?",
+      "options": [
+        "vw",
+        "px",
+        "em",
+        "rem"
+      ],
+      "answerIndex": 3,
+      "explanation": "rem uses the root font size; em depends on the applicable local font size.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/03-colors-units-variables-typography.html",
+        "section": "Applied practice",
+        "evidence": "rem uses the root font size; em depends on the applicable local font size."
+      },
+      "id": "CSS/03/20"
+    }
+  ]
+}

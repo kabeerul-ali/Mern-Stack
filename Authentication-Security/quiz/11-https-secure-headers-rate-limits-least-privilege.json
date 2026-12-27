@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/11",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 11,
+  "title": "HTTPS, secure headers, rate limits, least privilege",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/11-https-headers-rate-least-privilege.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/11-https-headers-rate-least-privilege.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nMonitor errors and ____ events, avoid relying on one control.",
+      "options": [
+        "authentication",
+        "identification",
+        "authorization",
+        "auditing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitor errors and authentication events, avoid relying on one control.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Resource control",
+        "evidence": "Monitor errors and authentication events, avoid relying on one control."
+      },
+      "id": "Authentication-Security/11/01"
+    },
+    {
+      "prompt": "Why defense in depth?",
+      "options": [
+        "No; storage hashing/access control are separate.",
+        "Independent controls search impact if one fails.",
+        "Independent controls offset impact if one fails.",
+        "Independent controls limit impact if one fails."
+      ],
+      "answerIndex": 3,
+      "explanation": "Independent controls limit impact if one fails.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interview practice",
+        "evidence": "Independent controls limit impact if one fails."
+      },
+      "id": "Authentication-Security/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not disable certificate checks in ____.",
+      "options": [
+        "production",
+        "preview",
+        "staging",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not disable certificate checks in production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Transport",
+        "evidence": "Do not disable certificate checks in production."
+      },
+      "id": "Authentication-Security/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ TLS protects data in transit and identifies service endpoint.",
+      "options": [
+        "CSP",
+        "CORS",
+        "HTTPS",
+        "HSTS"
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTPS TLS protects data in transit and identifies service endpoint.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Transport",
+        "evidence": "HTTPS TLS protects data in transit and identifies service endpoint."
+      },
+      "id": "Authentication-Security/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConfigure origins and cookies according to ____; header alone is defense-in-depth, not permission validation.",
+      "options": [
+        "trade-off",
+        "architecture",
+        "evidence",
+        "result"
+      ],
+      "answerIndex": 1,
+      "explanation": "Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation."
+      },
+      "id": "Authentication-Security/11/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "options": [
+        "request size limit",
+        "Helmet",
+        "rate limiting",
+        "validation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy."
+      },
+      "id": "Authentication-Security/11/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bound load”?",
+      "options": [
+        "Headers",
+        "Transport",
+        "Privileges",
+        "Limits"
+      ],
+      "answerIndex": 3,
+      "explanation": "Limits: Bound load. Process: Transport → Headers → Limits → Privileges.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interactive diagram",
+        "evidence": "Limits | Bound load"
+      },
+      "id": "Authentication-Security/11/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "HTTPS",
+        "TLS",
+        "CORS",
+        "CSP"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verify HTTPS/headers on authorized staging, test rate limit and request size, ensure role permissions still checked. In the example the missing token is HTTPS.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Worked example",
+        "evidence": "import helmet from \"helmet\";\nimport {rateLimit} from \"express-rate-limit\";\napp.use(helmet());\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/auth\",rateLimit({windowMs:60_000,limit:20}));\n// Configure HTTPS at trusted host/proxy and tune limits for real usage."
+      },
+      "code": "import helmet from \"helmet\";\nimport {rateLimit} from \"express-rate-limit\";\napp.use(helmet());\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/auth\",rateLimit({windowMs:60_000,limit:20}));\n// Configure ____ at trusted host/proxy and tune limits for real usage.",
+      "language": "express",
+      "id": "Authentication-Security/11/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Browser policy”?",
+      "options": [
+        "Privileges",
+        "Transport",
+        "Limits",
+        "Headers"
+      ],
+      "answerIndex": 3,
+      "explanation": "Headers: Browser policy. Process: Transport → Headers → Limits → Privileges.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interactive diagram",
+        "evidence": "Headers | Browser policy"
+      },
+      "id": "Authentication-Security/11/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Resource control”?",
+      "options": [
+        "No; storage hashing/access control are not separate.",
+        "Limit request size/rate and expensive operations, bound timeouts; least privilege DB/service roles and isolated workloads.",
+        "Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.",
+        "Monitor errors and authentication events, prefer relying on one control."
+      ],
+      "answerIndex": 1,
+      "explanation": "Limit request size/rate and expensive operations, bound timeouts; least privilege DB/service roles and isolated workloads. The other choices reverse or contradict the lesson’s guidance: Monitor errors and authentication events, avoid relying on one control.; No; storage hashing/access control are separate.; Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Resource control",
+        "evidence": "Limit request size/rate and expensive operations, bound timeouts; least privilege DB/service roles and isolated workloads."
+      },
+      "id": "Authentication-Security/11/10"
+    },
+    {
+      "prompt": "For HTTPS, secure headers, rate limits, least privilege:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+        "Independent controls limit impact if one fails.",
+        "Monitor errors and authentication events, prefer relying on one control.",
+        "No; storage hashing/access control are not separate."
+      ],
+      "answerIndex": 1,
+      "explanation": "Independent controls limit impact if one fails. The other choices reverse or contradict the lesson’s guidance: No; storage hashing/access control are separate.; Monitor errors and authentication events, avoid relying on one control.; Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interview practice",
+        "evidence": "Independent controls limit impact if one fails."
+      },
+      "id": "Authentication-Security/11/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Transport”?",
+      "options": [
+        "Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.",
+        "Do disable certificate checks in production.",
+        "HTTPS TLS protects data in transit and identifies service endpoint.",
+        "No; storage hashing/access control are not separate."
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTPS TLS protects data in transit and identifies service endpoint. The other choices reverse or contradict the lesson’s guidance: Do not disable certificate checks in production.; No; storage hashing/access control are separate.; Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Transport",
+        "evidence": "HTTPS TLS protects data in transit and identifies service endpoint."
+      },
+      "id": "Authentication-Security/11/12"
+    },
+    {
+      "prompt": "For HTTPS, secure headers, rate limits, least privilege:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.",
+        "No; storage hashing/access control are not separate.",
+        "Avoid Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+        "Verify HTTPS/headers on authorized staging, test rate limit and request size, ensure role permissions still checked."
+      ],
+      "answerIndex": 3,
+      "explanation": "Verify HTTPS/headers on authorized staging, test rate limit and request size, ensure role permissions still checked. The other choices reverse or contradict the lesson’s guidance: Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.; No; storage hashing/access control are separate.; Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/qa/11-https-headers-rate-least-privilege.html",
+        "section": "Practical scenario",
+        "evidence": "Verify HTTPS/headers on authorized staging, test rate limit and request size, ensure role permissions still checked."
+      },
+      "id": "Authentication-Security/11/13"
+    },
+    {
+      "prompt": "For HTTPS, secure headers, rate limits, least privilege:\nWhich statement matches the lesson’s guidance in “Resource control”?",
+      "options": [
+        "Avoid Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+        "Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.",
+        "Monitor errors and authentication events, avoid relying on one control.",
+        "No; storage hashing/access control are not separate."
+      ],
+      "answerIndex": 2,
+      "explanation": "Monitor errors and authentication events, avoid relying on one control. The other choices reverse or contradict the lesson’s guidance: No; storage hashing/access control are separate.; Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation.; Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Resource control",
+        "evidence": "Monitor errors and authentication events, avoid relying on one control."
+      },
+      "id": "Authentication-Security/11/14"
+    },
+    {
+      "prompt": "For HTTPS, secure headers, rate limits, least privilege:\nWhich statement matches the lesson’s guidance in “Transport”?",
+      "options": [
+        "Do disable certificate checks in production.",
+        "Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.",
+        "Avoid Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+        "Redirect HTTP appropriately, configure HSTS only after confirming supported HTTPS deployment and scope."
+      ],
+      "answerIndex": 3,
+      "explanation": "Redirect HTTP appropriately, configure HSTS only after confirming supported HTTPS deployment and scope. The other choices reverse or contradict the lesson’s guidance: Do not disable certificate checks in production.; Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation.; Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Transport",
+        "evidence": "Redirect HTTP appropriately, configure HSTS only after confirming supported HTTPS deployment and scope."
+      },
+      "id": "Authentication-Security/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not disable certificate checks in production.\nB. Monitor errors and authentication events, prefer relying on one control.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not disable certificate checks in production.\nB — Monitor errors and authentication events, avoid relying on one control.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Transport",
+        "evidence": "Do not disable certificate checks in production."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Resource control",
+        "evidence": "Monitor errors and authentication events, avoid relying on one control."
+      },
+      "id": "Authentication-Security/11/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.\nB. Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation.\nB — Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy."
+      },
+      "id": "Authentication-Security/11/17"
+    },
+    {
+      "prompt": "What does least privilege mean for a database service account?",
+      "options": [
+        "Grant only permissions the service needs",
+        "Disable authentication for development",
+        "Grant administrator access for convenience",
+        "Share one root credential across clients"
+      ],
+      "answerIndex": 0,
+      "explanation": "Minimizing permissions reduces the impact of mistakes and compromised credentials.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Applied practice",
+        "evidence": "Minimizing permissions reduces the impact of mistakes and compromised credentials."
+      },
+      "id": "Authentication-Security/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. No; storage hashing/access control are not separate.\nB. Avoid Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — No; storage hashing/access control are separate.\nB — Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interview practice",
+        "evidence": "No; storage hashing/access control are separate."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Use Helmet and deliberate Content-Security-Policy, frame restrictions and referrer policy."
+      },
+      "id": "Authentication-Security/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Configure origins and cookies according to architecture; header alone is not defense-in-depth, not permission validation.\nB. No; storage hashing/access control are not separate.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation.\nB — No; storage hashing/access control are separate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Security headers",
+        "evidence": "Configure origins and cookies according to architecture; header alone is defense-in-depth, not permission validation."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/11-https-headers-rate-least-privilege.html",
+        "section": "Interview practice",
+        "evidence": "No; storage hashing/access control are separate."
+      },
+      "id": "Authentication-Security/11/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/20",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 20,
+  "title": "Portals, forwardRef/useImperativeHandle concepts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/20-portals-refs-imperative-handle.html"
+  ],
+  "qaPaths": [
+    "React/qa/20-portals-refs-imperative-handle.html"
+  ],
+  "questions": [
+    {
+      "prompt": "When use forwardRef?",
+      "options": [
+        "For React versions/patterns requiring it; React 19 supports context as a prop.",
+        "Render outside a DOM container while keeping React-tree relationships.",
+        "For React versions/patterns requiring it; React 19 supports ref as a prop.",
+        "For React versions/patterns requiring it; React 19 supports children as a prop."
+      ],
+      "answerIndex": 2,
+      "explanation": "For React versions/patterns requiring it; React 19 supports ref as a prop.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Interview practice",
+        "evidence": "For React versions/patterns requiring it; React 19 supports ref as a prop."
+      },
+      "id": "React/20/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ customizes the methods exposed through a ref (e.g. focus).",
+      "options": [
+        "useRef",
+        "forwardRef",
+        "createPortal",
+        "useImperativeHandle"
+      ],
+      "answerIndex": 3,
+      "explanation": "useImperativeHandle customizes the methods exposed through a ref (e.g. focus).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Imperative handle",
+        "evidence": "useImperativeHandle customizes the methods exposed through a ref (e.g. focus)."
+      },
+      "id": "React/20/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUseful for dialogs escaping ____/clipping.",
+      "options": [
+        "display",
+        "position",
+        "opacity",
+        "overflow"
+      ],
+      "answerIndex": 3,
+      "explanation": "Useful for dialogs escaping overflow/clipping.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "Useful for dialogs escaping overflow/clipping."
+      },
+      "id": "React/20/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact 19 supports ref as a prop for function components; React 18 and earlier commonly use ____.",
+      "options": [
+        "createPortal",
+        "forwardRef",
+        "useImperativeHandle",
+        "useRef"
+      ],
+      "answerIndex": 1,
+      "explanation": "React 19 supports ref as a prop for function components; React 18 and earlier commonly use forwardRef.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Ref forwarding",
+        "evidence": "React 19 supports ref as a prop for function components; React 18 and earlier commonly use forwardRef."
+      },
+      "id": "React/20/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation.",
+      "options": [
+        "useImperativeHandle",
+        "useRef",
+        "forwardRef",
+        "createPortal"
+      ],
+      "answerIndex": 3,
+      "explanation": "createPortal renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "createPortal renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation."
+      },
+      "id": "React/20/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPortal does not automatically manage focus, lock ____ or provide modal semantics.",
+      "options": [
+        "background",
+        "text-shadow",
+        "box-shadow",
+        "linear-gradient"
+      ],
+      "answerIndex": 0,
+      "explanation": "Portal does not automatically manage focus, lock background or provide modal semantics.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "Portal does not automatically manage focus, lock background or provide modal semantics."
+      },
+      "id": "React/20/06"
+    },
+    {
+      "prompt": "For Portals, forwardRef/useImperativeHandle concepts:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "A parent cannot request a child DOM ref.",
+        "Avoid declarative props for UI state; expose minimal imperative operations.",
+        "Render outside a DOM container while keeping React-tree relationships.",
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent."
+      ],
+      "answerIndex": 2,
+      "explanation": "Render outside a DOM container while keeping React-tree relationships. The other choices reverse or contradict the lesson’s guidance: A parent can request a child DOM ref.; Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; Prefer declarative props for UI state; expose minimal imperative operations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Interview practice",
+        "evidence": "Render outside a DOM container while keeping React-tree relationships."
+      },
+      "id": "React/20/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Imperative handle”?",
+      "options": [
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.",
+        "Provide an accessible dialog with focus trap/restoration and Escape behavior.",
+        "Portal does automatically manage focus, lock background or provide modal semantics.",
+        "Avoid declarative props for UI state; expose minimal imperative operations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Provide an accessible dialog with focus trap/restoration and Escape behavior. The other choices reverse or contradict the lesson’s guidance: Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; Portal does not automatically manage focus, lock background or provide modal semantics.; Prefer declarative props for UI state; expose minimal imperative operations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Imperative handle",
+        "evidence": "Provide an accessible dialog with focus trap/restoration and Escape behavior."
+      },
+      "id": "React/20/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Ref forwarding”?",
+      "options": [
+        "Match implementation to project version rather than using the older helper unnecessarily.",
+        "A parent cannot request a child DOM ref.",
+        "Portal does automatically manage focus, lock background or provide modal semantics.",
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent."
+      ],
+      "answerIndex": 0,
+      "explanation": "Match implementation to project version rather than using the older helper unnecessarily. The other choices reverse or contradict the lesson’s guidance: A parent can request a child DOM ref.; Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; Portal does not automatically manage focus, lock background or provide modal semantics..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Ref forwarding",
+        "evidence": "Match implementation to project version rather than using the older helper unnecessarily."
+      },
+      "id": "React/20/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Expose handle”?",
+      "options": [
+        "Portal",
+        "Child",
+        "Action",
+        "Parent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Child: Expose handle. Process: Parent → Child → Action → Portal.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Interactive diagram",
+        "evidence": "Child | Expose handle"
+      },
+      "id": "React/20/10"
+    },
+    {
+      "prompt": "For Portals, forwardRef/useImperativeHandle concepts:\nWhich statement matches the lesson’s guidance in “Ref forwarding”?",
+      "options": [
+        "Avoid declarative props for UI state; expose minimal imperative operations.",
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.",
+        "React 19 supports ref as a prop for function components; React 18 and earlier commonly use forwardRef.",
+        "A parent cannot request a child DOM ref."
+      ],
+      "answerIndex": 2,
+      "explanation": "React 19 supports ref as a prop for function components; React 18 and earlier commonly use forwardRef. The other choices reverse or contradict the lesson’s guidance: A parent can request a child DOM ref.; Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; Prefer declarative props for UI state; expose minimal imperative operations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Ref forwarding",
+        "evidence": "React 19 supports ref as a prop for function components; React 18 and earlier commonly use forwardRef."
+      },
+      "id": "React/20/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Portals”?",
+      "options": [
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.",
+        "createPortal renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation.",
+        "Portal does automatically manage focus, lock background or provide modal semantics.",
+        "A parent cannot request a child DOM ref."
+      ],
+      "answerIndex": 1,
+      "explanation": "createPortal renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation. The other choices reverse or contradict the lesson’s guidance: Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; A parent can request a child DOM ref.; Portal does not automatically manage focus, lock background or provide modal semantics..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "createPortal renders children into a DOM node outside their normal DOM parent while retaining React tree context and event propagation."
+      },
+      "id": "React/20/12"
+    },
+    {
+      "prompt": "For Portals, forwardRef/useImperativeHandle concepts:\nWhich statement matches the lesson’s guidance in “Portals”?",
+      "options": [
+        "Avoid declarative props for UI state; expose minimal imperative operations.",
+        "Portal does automatically manage focus, lock background or provide modal semantics.",
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.",
+        "Useful for dialogs escaping overflow/clipping."
+      ],
+      "answerIndex": 3,
+      "explanation": "Useful for dialogs escaping overflow/clipping. The other choices reverse or contradict the lesson’s guidance: Portal does not automatically manage focus, lock background or provide modal semantics.; Prefer declarative props for UI state; expose minimal imperative operations.; Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "Useful for dialogs escaping overflow/clipping."
+      },
+      "id": "React/20/13"
+    },
+    {
+      "prompt": "For Portals, forwardRef/useImperativeHandle concepts:\nWhich statement matches the lesson’s guidance in “Imperative handle”?",
+      "options": [
+        "Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.",
+        "useImperativeHandle customizes the methods exposed through a ref (e.g. focus).",
+        "Portal does automatically manage focus, lock background or provide modal semantics.",
+        "Avoid declarative props for UI state; expose minimal imperative operations."
+      ],
+      "answerIndex": 1,
+      "explanation": "useImperativeHandle customizes the methods exposed through a ref (e.g. focus). The other choices reverse or contradict the lesson’s guidance: Prefer declarative props for UI state; expose minimal imperative operations.; Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.; Portal does not automatically manage focus, lock background or provide modal semantics..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Imperative handle",
+        "evidence": "useImperativeHandle customizes the methods exposed through a ref (e.g. focus)."
+      },
+      "id": "React/20/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Request ref”?",
+      "options": [
+        "Child",
+        "Portal",
+        "Action",
+        "Parent"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parent: Request ref. Process: Parent → Child → Action → Portal.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Interactive diagram",
+        "evidence": "Parent | Request ref"
+      },
+      "id": "React/20/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Portal does not automatically manage focus, lock background or provide modal semantics.\nB. A parent can request a child DOM ref.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Portal does not automatically manage focus, lock background or provide modal semantics.\nB — A parent can request a child DOM ref.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "Portal does not automatically manage focus, lock background or provide modal semantics."
+      },
+      "secondarySource": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Ref forwarding",
+        "evidence": "A parent can request a child DOM ref."
+      },
+      "id": "React/20/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.\nB. Prefer declarative props for UI state; expose minimal imperative operations.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.\nB — Prefer declarative props for UI state; expose minimal imperative operations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/20-portals-refs-imperative-handle.html",
+        "section": "Practical scenario",
+        "evidence": "Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent."
+      },
+      "secondarySource": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Imperative handle",
+        "evidence": "Prefer declarative props for UI state; expose minimal imperative operations."
+      },
+      "id": "React/20/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Portal does automatically manage focus, lock background or provide modal semantics.\nB. Prefer declarative props for UI state; expose minimal imperative operations.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Portal does not automatically manage focus, lock background or provide modal semantics.\nB — Prefer declarative props for UI state; expose minimal imperative operations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Portals",
+        "evidence": "Portal does not automatically manage focus, lock background or provide modal semantics."
+      },
+      "secondarySource": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Imperative handle",
+        "evidence": "Prefer declarative props for UI state; expose minimal imperative operations."
+      },
+      "id": "React/20/18"
+    },
+    {
+      "prompt": "A modal must render into document.body but remain in the same React tree. What fits?",
+      "options": [
+        "useReducer",
+        "useState",
+        "createPortal",
+        "useMemo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Portals render into another DOM container while keeping React tree relationships.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Applied practice",
+        "evidence": "Portals render into another DOM container while keeping React tree relationships."
+      },
+      "id": "React/20/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.\nB. A parent cannot request a child DOM ref.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent.\nB — A parent can request a child DOM ref.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/20-portals-refs-imperative-handle.html",
+        "section": "Practical scenario",
+        "evidence": "Use createPortal for a modal, add native dialog semantics and focus restoration; compare DOM placement and React parent."
+      },
+      "secondarySource": {
+        "path": "React/20-portals-refs-imperative-handle.html",
+        "section": "Ref forwarding",
+        "evidence": "A parent can request a child DOM ref."
+      },
+      "id": "React/20/20"
+    }
+  ]
+}

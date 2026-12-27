@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Web-Foundations/06",
+  "subject": "Web-Foundations",
+  "phase": 0,
+  "topicNumber": 6,
+  "title": "Git: init, status, add, commit, log, diff, branch, merge, pull, push",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Web-Foundations/06-git-local-remote-workflow.html"
+  ],
+  "qaPaths": [
+    "Web-Foundations/qa/06-git-local-remote-workflow.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Difference between fetch and pull?",
+      "options": [
+        "Fetch retrieves refs/objects; pull fetches and integrates into the current rebase.",
+        "Fetch retrieves refs/objects; pull fetches and integrates into the current tag.",
+        "Fetch retrieves refs/objects; pull fetches and integrates into the current branch.",
+        "Selecting the exact content for the next commit."
+      ],
+      "answerIndex": 2,
+      "explanation": "Fetch retrieves refs/objects; pull fetches and integrates into the current branch.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Interview practice",
+        "evidence": "Fetch retrieves refs/objects; pull fetches and integrates into the current branch."
+      },
+      "id": "Web-Foundations/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWorking tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. ____ explains differences, git diff shows unstaged changes, git diff --staged shows staged changes.",
+      "options": [
+        "git add",
+        "git switch",
+        "git status",
+        "git log"
+      ],
+      "answerIndex": 2,
+      "explanation": "Working tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Git objects and state",
+        "evidence": "Working tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes."
+      },
+      "id": "Web-Foundations/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA conflict means Git cannot automatically combine changes; resolve the file, stage and finish the ____.",
+      "options": [
+        "branch",
+        "merge",
+        "issue",
+        "pull request"
+      ],
+      "answerIndex": 1,
+      "explanation": "A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge."
+      },
+      "id": "Web-Foundations/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWorking tree contains current files; ____ selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes.",
+      "options": [
+        "local branch",
+        "commit history",
+        "staging area",
+        "remote branch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Working tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Git objects and state",
+        "evidence": "Working tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes."
+      },
+      "id": "Web-Foundations/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\norigin is a conventional remote name, not magic. ____ updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+      "options": [
+        "fetch",
+        "XMLHttpRequest",
+        "EventSource",
+        "WebSocket"
+      ],
+      "answerIndex": 0,
+      "explanation": "origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Remote collaboration",
+        "evidence": "origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits."
+      },
+      "id": "Web-Foundations/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ is a movable commit pointer.",
+      "options": [
+        "branch",
+        "tag",
+        "merge",
+        "issue"
+      ],
+      "answerIndex": 0,
+      "explanation": "A branch is a movable commit pointer.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A branch is a movable commit pointer."
+      },
+      "id": "Web-Foundations/06/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "continue",
+        "if",
+        "switch",
+        "else"
+      ],
+      "answerIndex": 2,
+      "explanation": "Create/switch a branch, commit focused changes, then merge changes into a target branch. In the example the missing token is switch.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Worked example",
+        "evidence": "git init\ngit status\ngit add README.md\ngit diff --staged\ngit commit -m \"Add project notes\"\ngit switch -c feature/notes\ngit log --oneline --graph --all\n# After creating a remote: git remote add origin <repository-url>\n# git push -u origin feature/notes"
+      },
+      "code": "git init\ngit status\ngit add README.md\ngit diff --staged\ngit commit -m \"Add project notes\"\ngit ____ -c feature/notes\ngit log --oneline --graph --all\n# After creating a remote: git remote add origin <repository-url>\n# git push -u origin feature/notes",
+      "language": "bash",
+      "id": "Web-Foundations/06/07"
+    },
+    {
+      "prompt": "For Git: init, status, add, commit, log, diff, branch, merge, pull, push:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "A branch is not a movable commit pointer.",
+        "A conflict means Git can automatically combine changes; resolve the file, stage and finish the merge.",
+        "Merge into your default branch, verify log, then explain fetch vs pull.",
+        "origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits."
+      ],
+      "answerIndex": 2,
+      "explanation": "Merge into your default branch, verify log, then explain fetch vs pull. The other choices reverse or contradict the lesson’s guidance: origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.; A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.; A branch is a movable commit pointer..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/qa/06-git-local-remote-workflow.html",
+        "section": "Practical scenario",
+        "evidence": "Merge into your default branch, verify log, then explain fetch vs pull."
+      },
+      "id": "Web-Foundations/06/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "git diff",
+        "git pull",
+        "git fetch",
+        "git merge"
+      ],
+      "answerIndex": 0,
+      "explanation": "Working tree contains current files; staging area selects the next snapshot; HEAD identifies the checked-out commit or branch. git status explains differences, git diff shows unstaged changes, git diff --staged shows staged changes. In the example the missing token is git diff.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Worked example",
+        "evidence": "git init\ngit status\ngit add README.md\ngit diff --staged\ngit commit -m \"Add project notes\"\ngit switch -c feature/notes\ngit log --oneline --graph --all\n# After creating a remote: git remote add origin <repository-url>\n# git push -u origin feature/notes"
+      },
+      "code": "git init\ngit status\ngit add README.md\n____ --staged\ngit commit -m \"Add project notes\"\ngit switch -c feature/notes\ngit log --oneline --graph --all\n# After creating a remote: git remote add origin <repository-url>\n# git push -u origin feature/notes",
+      "language": "bash",
+      "id": "Web-Foundations/06/09"
+    },
+    {
+      "prompt": "For Git: init, status, add, commit, log, diff, branch, merge, pull, push:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prefer a reviewed pull request and prefer force-pushing shared branches.",
+        "A branch is not a movable commit pointer.",
+        "origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+        "Selecting the exact content for the next commit."
+      ],
+      "answerIndex": 3,
+      "explanation": "Selecting the exact content for the next commit. The other choices reverse or contradict the lesson’s guidance: A branch is a movable commit pointer.; origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.; Prefer a reviewed pull request and avoid force-pushing shared branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Interview practice",
+        "evidence": "Selecting the exact content for the next commit."
+      },
+      "id": "Web-Foundations/06/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Snapshot”?",
+      "options": [
+        "Commit",
+        "Index",
+        "Working tree",
+        "Remote"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commit: Snapshot. Process: Working tree → Index → Commit → Remote.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Interactive diagram",
+        "evidence": "Commit | Snapshot"
+      },
+      "id": "Web-Foundations/06/11"
+    },
+    {
+      "prompt": "For Git: init, status, add, commit, log, diff, branch, merge, pull, push:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "A branch is not a movable commit pointer.",
+        "Fetch retrieves refs/objects; pull fetches and integrates into the current branch.",
+        "origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+        "Prefer a reviewed pull request and prefer force-pushing shared branches."
+      ],
+      "answerIndex": 1,
+      "explanation": "Fetch retrieves refs/objects; pull fetches and integrates into the current branch. The other choices reverse or contradict the lesson’s guidance: origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.; Prefer a reviewed pull request and avoid force-pushing shared branches.; A branch is a movable commit pointer..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Interview practice",
+        "evidence": "Fetch retrieves refs/objects; pull fetches and integrates into the current branch."
+      },
+      "id": "Web-Foundations/06/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Branches and merging”?",
+      "options": [
+        "origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+        "A conflict means Git can automatically combine changes; resolve the file, stage and finish the merge.",
+        "A branch is not a movable commit pointer.",
+        "Create/switch a branch, commit focused changes, then merge changes into a target branch."
+      ],
+      "answerIndex": 3,
+      "explanation": "Create/switch a branch, commit focused changes, then merge changes into a target branch. The other choices reverse or contradict the lesson’s guidance: A branch is a movable commit pointer.; A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.; origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "Create/switch a branch, commit focused changes, then merge changes into a target branch."
+      },
+      "id": "Web-Foundations/06/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Push and review”?",
+      "options": [
+        "Commit",
+        "Remote",
+        "Index",
+        "Working tree"
+      ],
+      "answerIndex": 1,
+      "explanation": "Remote: Push and review. Process: Working tree → Index → Commit → Remote.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Interactive diagram",
+        "evidence": "Remote | Push and review"
+      },
+      "id": "Web-Foundations/06/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Git objects and state”?",
+      "options": [
+        "Prefer a reviewed pull request and prefer force-pushing shared branches.",
+        "A conflict means Git can automatically combine changes; resolve the file, stage and finish the merge.",
+        "origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.",
+        "Git records snapshots called commits."
+      ],
+      "answerIndex": 3,
+      "explanation": "Git records snapshots called commits. The other choices reverse or contradict the lesson’s guidance: origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.; A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.; Prefer a reviewed pull request and avoid force-pushing shared branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Git objects and state",
+        "evidence": "Git records snapshots called commits."
+      },
+      "id": "Web-Foundations/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A conflict means Git can automatically combine changes; resolve the file, stage and finish the merge.\nB. Prefer a reviewed pull request and prefer force-pushing shared branches.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.\nB — Prefer a reviewed pull request and avoid force-pushing shared branches.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Remote collaboration",
+        "evidence": "Prefer a reviewed pull request and avoid force-pushing shared branches."
+      },
+      "id": "Web-Foundations/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. origin is not a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.\nB. A branch is not a movable commit pointer.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.\nB — A branch is a movable commit pointer.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Remote collaboration",
+        "evidence": "origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A branch is a movable commit pointer."
+      },
+      "id": "Web-Foundations/06/17"
+    },
+    {
+      "prompt": "You edited a file and want it in the next Git commit. Which step stages the change?",
+      "options": [
+        "git pull",
+        "git add filename",
+        "git log",
+        "git diff"
+      ],
+      "answerIndex": 1,
+      "explanation": "Git add puts the chosen changes in the index so the next commit includes them.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Applied practice",
+        "evidence": "Git add puts the chosen changes in the index so the next commit includes them."
+      },
+      "id": "Web-Foundations/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A branch is a movable commit pointer.\nB. Prefer a reviewed pull request and avoid force-pushing shared branches.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A branch is a movable commit pointer.\nB — Prefer a reviewed pull request and avoid force-pushing shared branches.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A branch is a movable commit pointer."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Remote collaboration",
+        "evidence": "Prefer a reviewed pull request and avoid force-pushing shared branches."
+      },
+      "id": "Web-Foundations/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.\nB. A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits.\nB — A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Remote collaboration",
+        "evidence": "origin is a conventional remote name, not magic. fetch updates remote-tracking refs; pull integrates fetched changes; push publishes local commits."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/06-git-local-remote-workflow.html",
+        "section": "Branches and merging",
+        "evidence": "A conflict means Git cannot automatically combine changes; resolve the file, stage and finish the merge."
+      },
+      "id": "Web-Foundations/06/20"
+    }
+  ]
+}

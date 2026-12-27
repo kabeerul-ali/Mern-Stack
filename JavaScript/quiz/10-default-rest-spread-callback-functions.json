@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/10",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 10,
+  "title": "Default, rest, spread, callback functions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/09-functions.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/09-functions.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nOutput of a ____ of 10 with null and undefined? null and 10 respectively.",
+      "options": [
+        "return value",
+        "default parameter",
+        "argument",
+        "spread syntax"
+      ],
+      "answerIndex": 1,
+      "explanation": "Output of a default parameter of 10 with null and undefined? null and 10 respectively.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "Extended interview Q&A",
+        "evidence": "Output of a default parameter of 10 with null and undefined? null and 10 respectively."
+      },
+      "id": "JavaScript/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRest collects remaining arguments into an array and must be last in the ____ list.",
+      "options": [
+        "default parameter",
+        "return value",
+        "parameter",
+        "argument"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rest collects remaining arguments into an array and must be last in the parameter list.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Default and rest parameters",
+        "evidence": "Rest collects remaining arguments into an array and must be last in the parameter list."
+      },
+      "id": "JavaScript/10/02"
+    },
+    {
+      "prompt": "What is a rest parameter?",
+      "options": [
+        "The ...name parameter syntax that gathers remaining arguments into an array. It must be the final parameter.",
+        "They provide optional context. A value-only callback ignores extra arguments; an index-aware callback uses them.",
+        "A parameter is a named placeholder in the definition; an argument is the actual value supplied during invocation.",
+        "No. Rest gathers values into an array/parameter; spread expands an iterable or object into individual values/properties in supported contexts."
+      ],
+      "answerIndex": 0,
+      "explanation": "The ...name parameter syntax that gathers remaining arguments into an array. It must be the final parameter.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a rest parameter?",
+        "evidence": "The ...name parameter syntax that gathers remaining arguments into an array. It must be the final parameter."
+      },
+      "id": "JavaScript/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSpread expands iterables in ____ literals and calls, and copies own enumerable properties in object literals.",
+      "options": [
+        "array",
+        "primitive",
+        "function",
+        "reference"
+      ],
+      "answerIndex": 0,
+      "explanation": "Spread expands iterables in array literals and calls, and copies own enumerable properties in object literals.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Spread expands iterables in array literals and calls, and copies own enumerable properties in object literals."
+      },
+      "id": "JavaScript/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefault expressions evaluate for ____ (not null); rest collects remaining arguments into an array and must be last.",
+      "options": [
+        "object",
+        "undefined",
+        "string",
+        "symbol"
+      ],
+      "answerIndex": 1,
+      "explanation": "Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Arguments, defaults, rest and spread",
+        "evidence": "Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last."
+      },
+      "id": "JavaScript/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCopy nested objects separately or use ____ for supported data.",
+      "options": [
+        "Object.keys",
+        "structuredClone",
+        "Object.entries",
+        "Object.assign"
+      ],
+      "answerIndex": 1,
+      "explanation": "Copy nested objects separately or use structuredClone for supported data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Copy nested objects separately or use structuredClone for supported data."
+      },
+      "id": "JavaScript/10/06"
+    },
+    {
+      "prompt": "Why pass index and array to a callback?",
+      "options": [
+        "They provide optional context. A value-only callback ignores extra arguments; an index-aware callback uses them.",
+        "A compact function expression. It captures this lexically and has no own arguments; it cannot be called with new.",
+        "A function that accepts one or more functions as arguments and/or returns a function.",
+        "The ...name parameter syntax that gathers remaining arguments into an array. It must be the final parameter."
+      ],
+      "answerIndex": 0,
+      "explanation": "They provide optional context. A value-only callback ignores extra arguments; an index-aware callback uses them.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Interview practice",
+        "evidence": "They provide optional context. A value-only callback ignores extra arguments; an index-aware callback uses them."
+      },
+      "id": "JavaScript/10/07"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhat is a default parameter?",
+      "options": [
+        "A parameter is a named placeholder in the definition; an argument is the actual value supplied during invocation.",
+        "A parameter initializer used when the corresponding argument is omitted or is undefined.",
+        "A declaration defines a function directly and is hoisted with its body. An expression creates a function value assigned or otherwise used in an expression; its availability follows the surrounding binding's initialization rules.",
+        "No. It logs to the console; its return value is undefined."
+      ],
+      "answerIndex": 1,
+      "explanation": "A parameter initializer used when the corresponding argument is omitted or is undefined.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a default parameter?",
+        "evidence": "A parameter initializer used when the corresponding argument is omitted or is undefined."
+      },
+      "id": "JavaScript/10/08"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?",
+      "options": [
+        "Pass fn rather than fn() when a function reference is not required.",
+        "Node error-first callbacks conventionally receive (error, result).",
+        "Deeply nested dependent callbacks cannot cause callback hell; promises help flatten it.",
+        "Rest parameters collect remaining arguments into a real array, must be last, and can have a default."
+      ],
+      "answerIndex": 1,
+      "explanation": "Node error-first callbacks conventionally receive (error, result). The other choices reverse or contradict the lesson’s guidance: Deeply nested dependent callbacks can cause callback hell; promises help flatten it.; Pass fn rather than fn() when a function reference is required.; Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Node error-first callbacks conventionally receive (error, result)."
+      },
+      "id": "JavaScript/10/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bind parameters”?",
+      "options": [
+        "Call",
+        "Return",
+        "Context",
+        "Callback / body"
+      ],
+      "answerIndex": 2,
+      "explanation": "Context: Bind parameters. Process: Call → Context → Callback / body → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Interactive diagram",
+        "evidence": "Context | Bind parameters"
+      },
+      "id": "JavaScript/10/10"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nIn the lesson’s process, which stage corresponds to “Caller receives result”?",
+      "options": [
+        "Call",
+        "Context",
+        "Callback / body",
+        "Return"
+      ],
+      "answerIndex": 3,
+      "explanation": "Return: Caller receives result. Process: Call → Context → Callback / body → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Interactive diagram",
+        "evidence": "Return | Caller receives result"
+      },
+      "id": "JavaScript/10/11"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?\n(Review item 12)",
+      "options": [
+        "Deeply nested dependent callbacks cannot cause callback hell; promises help flatten it.",
+        "Pass fn rather than fn() when a function reference is not required.",
+        "Examples: [...a,...b], Math.max(...numbers), ({...user, age:26}).",
+        "Spread is not shallow: nested references remain shared."
+      ],
+      "answerIndex": 2,
+      "explanation": "Examples: [...a,...b], Math.max(...numbers), ({...user, age:26}). The other choices reverse or contradict the lesson’s guidance: Spread is shallow: nested references remain shared.; Deeply nested dependent callbacks can cause callback hell; promises help flatten it.; Pass fn rather than fn() when a function reference is required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Examples: [...a,...b], Math.max(...numbers), ({...user, age:26})."
+      },
+      "id": "JavaScript/10/12"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?\n(Review item 13)",
+      "options": [
+        "Rest is not a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.",
+        "Rest parameters collect remaining arguments into a real array, must be last, and can have a default.",
+        "Unlike the arguments object, rest works in arrow functions.",
+        "Arrow functions do not have concise syntax and lexical this."
+      ],
+      "answerIndex": 2,
+      "explanation": "Unlike the arguments object, rest works in arrow functions. The other choices reverse or contradict the lesson’s guidance: Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default.; Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.; Arrow functions have concise syntax and lexical this..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Unlike the arguments object, rest works in arrow functions."
+      },
+      "id": "JavaScript/10/13"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?\n(Review item 14)",
+      "options": [
+        "Spread is not shallow: nested references remain shared.",
+        "Pass fn rather than fn() when a function reference is not required.",
+        "Closures are not useful for encapsulation, callbacks, and state; they are covered deeply in a later lesson.",
+        "Deeply nested dependent callbacks can cause callback hell; promises help flatten it."
+      ],
+      "answerIndex": 3,
+      "explanation": "Deeply nested dependent callbacks can cause callback hell; promises help flatten it. The other choices reverse or contradict the lesson’s guidance: Spread is shallow: nested references remain shared.; Closures are useful for encapsulation, callbacks, and state; they are covered deeply in a later lesson.; Pass fn rather than fn() when a function reference is required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Deeply nested dependent callbacks can cause callback hell; promises help flatten it."
+      },
+      "id": "JavaScript/10/14"
+    },
+    {
+      "prompt": "For Default, rest, spread, callback functions:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?\n(Review item 15)",
+      "options": [
+        "Pass fn rather than fn() when a function reference is not required.",
+        "Spread is not shallow: nested references remain shared.",
+        "A function is a reusable block of code designed to perform a task. It cannot accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.",
+        "Higher-order functions accept or return functions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Higher-order functions accept or return functions. The other choices reverse or contradict the lesson’s guidance: A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.; Spread is shallow: nested references remain shared.; Pass fn rather than fn() when a function reference is required..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Higher-order functions accept or return functions."
+      },
+      "id": "JavaScript/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Spread passes iterable elements as arguments or expands object properties in an object literal, which is not shallow.\nB. Rest parameters collect remaining arguments into a real array, must be last, and can have a default.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Spread passes iterable elements as arguments or expands object properties in an object literal, which is shallow.\nB — Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Arguments, defaults, rest and spread",
+        "evidence": "Spread passes iterable elements as arguments or expands object properties in an object literal, which is shallow."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default."
+      },
+      "id": "JavaScript/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Callbacks are common in event handlers, array methods, and asynchronous APIs.\nB. Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Callbacks are common in event handlers, array methods, and asynchronous APIs.\nB — Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Callback functions",
+        "evidence": "Callbacks are common in event handlers, array methods, and asynchronous APIs."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Arguments, defaults, rest and spread",
+        "evidence": "Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last."
+      },
+      "id": "JavaScript/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Spread is shallow: nested references remain shared.\nB. Pass fn rather than fn() when a function reference is not required.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Spread is shallow: nested references remain shared.\nB — Pass fn rather than fn() when a function reference is required.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Spread is shallow: nested references remain shared."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Pass fn rather than fn() when a function reference is required."
+      },
+      "id": "JavaScript/10/18"
+    },
+    {
+      "prompt": "What does sum(2, 3, 4) return?",
+      "options": [
+        "9",
+        "NaN",
+        "3",
+        "4"
+      ],
+      "answerIndex": 3,
+      "explanation": "The rest parameter gathers 3 and 4 into an array. Its length is 2, so the result is 2 + 2.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Applied practice",
+        "evidence": "The rest parameter gathers 3 and 4 into an array. Its length is 2, so the result is 2 + 2."
+      },
+      "code": "function sum(first, ...rest) {\n return first + rest.length;\n}",
+      "language": "javascript",
+      "id": "JavaScript/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A callback is not a function passed to another function to be invoked later or during its work.\nB. Deeply nested dependent callbacks cannot cause callback hell; promises help flatten it.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A callback is a function passed to another function to be invoked later or during its work.\nB — Deeply nested dependent callbacks can cause callback hell; promises help flatten it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Callback functions",
+        "evidence": "A callback is a function passed to another function to be invoked later or during its work."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Deeply nested dependent callbacks can cause callback hell; promises help flatten it."
+      },
+      "id": "JavaScript/10/20"
+    }
+  ]
+}

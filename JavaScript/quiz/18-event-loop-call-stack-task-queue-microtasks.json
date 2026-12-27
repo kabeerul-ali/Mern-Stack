@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/18",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 18,
+  "title": "Event loop, call stack, task queue, microtasks",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/17-event-loop-tasks-microtasks.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/17-event-loop-tasks-microtasks.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ structure tracking active JS function calls.",
+      "options": [
+        "random access",
+        "key lookup",
+        "FIFO",
+        "LIFO"
+      ],
+      "answerIndex": 3,
+      "explanation": "A LIFO structure tracking active JS function calls.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "A LIFO structure tracking active JS function calls."
+      },
+      "id": "JavaScript/18/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHost can perform ____ I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "options": [
+        "async",
+        "then",
+        "finally",
+        "catch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially."
+      },
+      "id": "JavaScript/18/02"
+    },
+    {
+      "prompt": "Why is event-loop knowledge useful in MERN?",
+      "options": [
+        "Promise reactions are microtasks drained at the checkpoint before the next timer task.",
+        "Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+        "Predicts async callback order, helps debug UI responsiveness, API handling, Promise chains, timers and server-side async behavior.",
+        "A deferred callback such as a Promise reaction, run at a microtask checkpoint."
+      ],
+      "answerIndex": 2,
+      "explanation": "Predicts async callback order, helps debug UI responsiveness, API handling, Promise chains, timers and server-side async behavior.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Predicts async callback order, helps debug UI responsiveness, API handling, Promise chains, timers and server-side async behavior."
+      },
+      "id": "JavaScript/18/03"
+    },
+    {
+      "prompt": "Which typically runs first after synchronous code: Promise.then or setTimeout(...,0)?",
+      "options": [
+        "No; callback becomes eligible for a later task after the delay threshold and scheduling.",
+        "A deferred callback such as a Promise reaction, run at a microtask checkpoint.",
+        "Promise reactions are microtasks drained at the checkpoint before the next timer task.",
+        "Promise reaction at the microtask checkpoint, before the next eligible timer task."
+      ],
+      "answerIndex": 3,
+      "explanation": "Promise reaction at the microtask checkpoint, before the next eligible timer task.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Promise reaction at the microtask checkpoint, before the next eligible timer task."
+      },
+      "id": "JavaScript/18/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; callback becomes eligible for a later ____ after the delay threshold and scheduling.",
+      "options": [
+        "result",
+        "action",
+        "situation",
+        "task"
+      ],
+      "answerIndex": 3,
+      "explanation": "No; callback becomes eligible for a later task after the delay threshold and scheduling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "No; callback becomes eligible for a later task after the delay threshold and scheduling."
+      },
+      "id": "JavaScript/18/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHost scheduling mechanism coordinating task execution and microtask checkpoints when the JS ____ is no longer executing the current task.",
+      "options": [
+        "set",
+        "array",
+        "hash map",
+        "stack"
+      ],
+      "answerIndex": 3,
+      "explanation": "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task."
+      },
+      "id": "JavaScript/18/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ queue: B is appended while A runs, behind C.",
+      "options": [
+        "LIFO",
+        "key lookup",
+        "FIFO",
+        "random access"
+      ],
+      "answerIndex": 2,
+      "explanation": "FIFO queue: B is appended while A runs, behind C.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "FIFO queue: B is appended while A runs, behind C."
+      },
+      "id": "JavaScript/18/07"
+    },
+    {
+      "prompt": "What is microtask starvation?",
+      "options": [
+        "Continually replenished microtasks delay other tasks and potentially rendering.",
+        "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task.",
+        "Yes; a continuously replenished microtask queue can starve tasks and rendering.",
+        "Promise reactions are microtasks drained at the checkpoint before the next timer task."
+      ],
+      "answerIndex": 0,
+      "explanation": "Continually replenished microtasks delay other tasks and potentially rendering.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Continually replenished microtasks delay other tasks and potentially rendering."
+      },
+      "id": "JavaScript/18/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "JSON",
+        "JavaScript",
+        "JSX",
+        "SVG"
+      ],
+      "answerIndex": 1,
+      "explanation": "JavaScript code on a given execution thread runs one piece at a time. In the example the missing token is JavaScript.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Practice",
+        "evidence": "JavaScript/projects/event-loop-visualizer/\n├── index.html\n├── css/style.css\n└── js/script.js"
+      },
+      "code": "____/projects/event-loop-visualizer/\n├── index.html\n├── css/style.css\n└── js/script.js",
+      "language": "text",
+      "id": "JavaScript/18/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Event loop, call stack, task queue, microtasks”?",
+      "options": [
+        "A deferred callback such as a Promise reaction, run at a microtask checkpoint.",
+        "Repeatedly enqueueing microtasks cannot starve tasks and rendering because the microtask checkpoint keeps draining.",
+        "No; rendering is not host-scheduled and may be skipped/deferred.",
+        "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is not no longer executing the current task."
+      ],
+      "answerIndex": 0,
+      "explanation": "A deferred callback such as a Promise reaction, run at a microtask checkpoint. The other choices reverse or contradict the lesson’s guidance: Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task.; No; rendering is host-scheduled and may be skipped/deferred.; Repeatedly enqueueing microtasks can starve tasks and rendering because the microtask checkpoint keeps draining..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "A deferred callback such as a Promise reaction, run at a microtask checkpoint."
+      },
+      "id": "JavaScript/18/10"
+    },
+    {
+      "prompt": "For Event loop, call stack, task queue, microtasks:\nWhich statement matches the lesson’s guidance in “Event loop, call stack, task queue, microtasks”?",
+      "options": [
+        "Host cannot perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+        "Promise reactions (then/catch/finally), queueMicrotask(), and browser MutationObserver callbacks are not handled at microtask checkpoints.",
+        "Promise reactions are not microtasks drained at the checkpoint before the next timer task.",
+        "Promise reactions, queueMicrotask, and browser MutationObserver callbacks."
+      ],
+      "answerIndex": 3,
+      "explanation": "Promise reactions, queueMicrotask, and browser MutationObserver callbacks. The other choices reverse or contradict the lesson’s guidance: Promise reactions (then/catch/finally), queueMicrotask(), and browser MutationObserver callbacks are handled at microtask checkpoints.; Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.; Promise reactions are microtasks drained at the checkpoint before the next timer task..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Promise reactions, queueMicrotask, and browser MutationObserver callbacks."
+      },
+      "id": "JavaScript/18/11"
+    },
+    {
+      "prompt": "For Event loop, call stack, task queue, microtasks:\nWhich statement matches the lesson’s guidance in “Event loop, call stack, task queue, microtasks”?\n(Review item 12)",
+      "options": [
+        "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is not no longer executing the current task.",
+        "Host cannot perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+        "No; rendering is host-scheduled and may be skipped/deferred.",
+        "FIFO queue: B is not appended while A runs, behind C."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; rendering is host-scheduled and may be skipped/deferred. The other choices reverse or contradict the lesson’s guidance: FIFO queue: B is appended while A runs, behind C.; Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.; Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "No; rendering is host-scheduled and may be skipped/deferred."
+      },
+      "id": "JavaScript/18/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Timer callback”?",
+      "options": [
+        "Task queue",
+        "Call stack",
+        "Rendering opportunity",
+        "Microtask queue"
+      ],
+      "answerIndex": 0,
+      "explanation": "Task queue: Timer callback. Process: Call stack → Microtask queue → Rendering opportunity → Task queue.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Interactive diagram",
+        "evidence": "Task queue | Timer callback"
+      },
+      "id": "JavaScript/18/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Synchronous start/end”?",
+      "options": [
+        "Task queue",
+        "Call stack",
+        "Microtask queue",
+        "Rendering opportunity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Call stack: Synchronous start/end. Process: Call stack → Microtask queue → Rendering opportunity → Task queue.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Interactive diagram",
+        "evidence": "Call stack | Synchronous start/end"
+      },
+      "id": "JavaScript/18/14"
+    },
+    {
+      "prompt": "For Event loop, call stack, task queue, microtasks:\nWhich statement matches the lesson’s guidance in “Event loop, call stack, task queue, microtasks”?\n(Review item 15)",
+      "options": [
+        "Host cannot perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+        "A scheduled unit of host work such as timer or event callback execution.",
+        "JS callbacks on a particular main thread run sequentially, but the host cannot perform I/O, timers, network work, and other operations concurrently.",
+        "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is not no longer executing the current task."
+      ],
+      "answerIndex": 1,
+      "explanation": "A scheduled unit of host work such as timer or event callback execution. The other choices reverse or contradict the lesson’s guidance: Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task.; Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.; JS callbacks on a particular main thread run sequentially, but the host can perform I/O, timers, network work, and other operations concurrently..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "A scheduled unit of host work such as timer or event callback execution."
+      },
+      "id": "JavaScript/18/15"
+    },
+    {
+      "prompt": "What is the output order?",
+      "options": [
+        "A, C, D, B",
+        "A, D, C, B",
+        "A, D, B, C",
+        "A, B, C, D"
+      ],
+      "answerIndex": 1,
+      "explanation": "Synchronous code finishes first, then promise microtasks run, then the timer task.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Applied practice",
+        "evidence": "Synchronous code finishes first, then promise microtasks run, then the timer task."
+      },
+      "code": "console.log('A');\nsetTimeout(() => console.log('B'), 0);\nPromise.resolve().then(() => console.log('C'));\nconsole.log('D');",
+      "language": "javascript",
+      "id": "JavaScript/18/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is not no longer executing the current task.\nB. FIFO queue: B is appended while A runs, behind C.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task.\nB — FIFO queue: B is appended while A runs, behind C.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Host scheduling mechanism coordinating task execution and microtask checkpoints when the JS stack is no longer executing the current task."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "FIFO queue: B is appended while A runs, behind C."
+      },
+      "id": "JavaScript/18/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Code that executes in the current sequence and must finish before subsequent statements proceed.\nB. After a task finishes and the stack is not clear, the browser drains microtasks before normally considering rendering and another task.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Code that executes in the current sequence and must finish before subsequent statements proceed.\nB — After a task finishes and the stack is clear, the browser drains microtasks before normally considering rendering and another task.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Code that executes in the current sequence and must finish before subsequent statements proceed."
+      },
+      "secondarySource": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Task and microtask checkpoints",
+        "evidence": "After a task finishes and the stack is clear, the browser drains microtasks before normally considering rendering and another task."
+      },
+      "id": "JavaScript/18/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Code that executes in the current sequence and must finish before subsequent statements proceed.\nB. Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Code that executes in the current sequence and must finish before subsequent statements proceed.\nB — Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Code that executes in the current sequence and must finish before subsequent statements proceed."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially."
+      },
+      "id": "JavaScript/18/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Promise reactions are microtasks drained at the checkpoint before the next timer task.\nB. Host cannot perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Promise reactions are microtasks drained at the checkpoint before the next timer task.\nB — Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/17-event-loop-tasks-microtasks.html",
+        "section": "Interview practice",
+        "evidence": "Promise reactions are microtasks drained at the checkpoint before the next timer task."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/17-event-loop-tasks-microtasks.html",
+        "section": "Event loop, call stack, task queue, microtasks",
+        "evidence": "Host can perform async I/O/timers concurrently; callbacks on one JS thread still execute sequentially."
+      },
+      "id": "JavaScript/18/20"
+    }
+  ]
+}

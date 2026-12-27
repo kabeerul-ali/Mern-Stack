@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/04",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 4,
+  "title": "Form validation on frontend and backend",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/04-fullstack-validation.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/04-fullstack-validation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nClient validation gives immediate feedback; server validation enforces contract because ____ can be altered.",
+      "options": [
+        "V8",
+        "npm",
+        "libuv",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered."
+      },
+      "id": "MERN-Integration/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse consistent ____ expectations and normalize values only when intended.",
+      "options": [
+        "collection",
+        "schema",
+        "query",
+        "model"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use consistent schema expectations and normalize values only when intended.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Use consistent schema expectations and normalize values only when intended."
+      },
+      "id": "MERN-Integration/04/02"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Field errors”?",
+      "options": [
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.",
+        "Avoid consistent schema expectations and normalize values only when intended.",
+        "Always echo passwords or internal error detail.",
+        "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby."
+      ],
+      "answerIndex": 3,
+      "explanation": "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby. The other choices reverse or contradict the lesson’s guidance: Never echo passwords or internal error detail.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.; Use consistent schema expectations and normalize values only when intended..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby."
+      },
+      "id": "MERN-Integration/04/03"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nIn the lesson’s process, which stage corresponds to “Constraints”?",
+      "options": [
+        "API",
+        "DB",
+        "Domain",
+        "Draft"
+      ],
+      "answerIndex": 1,
+      "explanation": "DB: Constraints. Process: Draft → API → Domain → DB.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Interactive diagram",
+        "evidence": "DB | Constraints"
+      },
+      "id": "MERN-Integration/04/04"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Domain validation”?",
+      "options": [
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.",
+        "Avoid consistent schema expectations and normalize values only when intended.",
+        "Derive authoritative values from database, not form.",
+        "Always echo passwords or internal error detail."
+      ],
+      "answerIndex": 2,
+      "explanation": "Derive authoritative values from database, not form. The other choices reverse or contradict the lesson’s guidance: Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.; Use consistent schema expectations and normalize values only when intended.; Never echo passwords or internal error detail..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Domain validation",
+        "evidence": "Derive authoritative values from database, not form."
+      },
+      "id": "MERN-Integration/04/05"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Field errors”?",
+      "options": [
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Always echo passwords or internal error detail.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.",
+        "Map server errors separately from network failure."
+      ],
+      "answerIndex": 3,
+      "explanation": "Map server errors separately from network failure. The other choices reverse or contradict the lesson’s guidance: Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Never echo passwords or internal error detail.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Map server errors separately from network failure."
+      },
+      "id": "MERN-Integration/04/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Server schema”?",
+      "options": [
+        "API",
+        "DB",
+        "Domain",
+        "Draft"
+      ],
+      "answerIndex": 0,
+      "explanation": "API: Server schema. Process: Draft → API → Domain → DB.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Interactive diagram",
+        "evidence": "API | Server schema"
+      },
+      "id": "MERN-Integration/04/07"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.",
+        "Verify DB unchanged for invalid requests.",
+        "Always echo passwords or internal error detail."
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify DB unchanged for invalid requests. The other choices reverse or contradict the lesson’s guidance: Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.; Never echo passwords or internal error detail..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/qa/04-fullstack-validation.html",
+        "section": "Practical scenario",
+        "evidence": "Verify DB unchanged for invalid requests."
+      },
+      "id": "MERN-Integration/04/08"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Field errors”?\n(Review item 9)",
+      "options": [
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Never echo passwords or internal error detail.",
+        "Avoid consistent schema expectations and normalize values only when intended.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role."
+      ],
+      "answerIndex": 1,
+      "explanation": "Never echo passwords or internal error detail. The other choices reverse or contradict the lesson’s guidance: Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Use consistent schema expectations and normalize values only when intended.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Never echo passwords or internal error detail."
+      },
+      "id": "MERN-Integration/04/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Two boundaries”?",
+      "options": [
+        "Client validation gives immediate feedback; server validation enforces contract because browser can be altered.",
+        "Avoid consistent schema expectations and normalize values only when intended.",
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role."
+      ],
+      "answerIndex": 0,
+      "explanation": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered. The other choices reverse or contradict the lesson’s guidance: Use consistent schema expectations and normalize values only when intended.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.; Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered."
+      },
+      "id": "MERN-Integration/04/10"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Domain validation”?",
+      "options": [
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.",
+        "Client validation gives immediate feedback; server validation enforces contract because browser cannot be altered.",
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Always echo passwords or internal error detail."
+      ],
+      "answerIndex": 0,
+      "explanation": "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role. The other choices reverse or contradict the lesson’s guidance: Client validation gives immediate feedback; server validation enforces contract because browser can be altered.; Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Never echo passwords or internal error detail..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Domain validation",
+        "evidence": "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role."
+      },
+      "id": "MERN-Integration/04/11"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Two boundaries”?",
+      "options": [
+        "Use consistent schema expectations and normalize values only when intended.",
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.",
+        "Client validation gives immediate feedback; server validation enforces contract because browser cannot be altered."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use consistent schema expectations and normalize values only when intended. The other choices reverse or contradict the lesson’s guidance: Client validation gives immediate feedback; server validation enforces contract because browser can be altered.; Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Use consistent schema expectations and normalize values only when intended."
+      },
+      "id": "MERN-Integration/04/12"
+    },
+    {
+      "prompt": "For Form validation on frontend and backend:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid consistent schema expectations and normalize values only when intended.",
+        "Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+        "Protect integrity even across concurrent/multiple writers.",
+        "Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role."
+      ],
+      "answerIndex": 2,
+      "explanation": "Protect integrity even across concurrent/multiple writers. The other choices reverse or contradict the lesson’s guidance: Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.; Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.; Use consistent schema expectations and normalize values only when intended..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Interview practice",
+        "evidence": "Protect integrity even across concurrent/multiple writers."
+      },
+      "id": "MERN-Integration/04/13"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.\nB. Never echo passwords or internal error detail.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.\nB — Never echo passwords or internal error detail.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Domain validation",
+        "evidence": "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Never echo passwords or internal error detail."
+      },
+      "id": "MERN-Integration/04/14"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.\nB. Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.\nB — Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Domain validation",
+        "evidence": "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby."
+      },
+      "id": "MERN-Integration/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Client validation gives immediate feedback; server validation enforces contract because browser cannot be altered.\nB. Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Client validation gives immediate feedback; server validation enforces contract because browser can be altered.\nB — Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby."
+      },
+      "id": "MERN-Integration/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Server checks actor/ownership, uniqueness, stock, price and concurrency; user cannot change submitted price or role.\nB. Client validation gives immediate feedback; server validation enforces contract because browser can be altered.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role.\nB — Client validation gives immediate feedback; server validation enforces contract because browser can be altered.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Domain validation",
+        "evidence": "Server checks actor/ownership, uniqueness, stock, price and concurrency; user can change submitted price or role."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Client validation gives immediate feedback; server validation enforces contract because browser can be altered."
+      },
+      "id": "MERN-Integration/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never echo passwords or internal error detail.\nB. Avoid consistent schema expectations and normalize values only when intended.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never echo passwords or internal error detail.\nB — Use consistent schema expectations and normalize values only when intended.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Never echo passwords or internal error detail."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Two boundaries",
+        "evidence": "Use consistent schema expectations and normalize values only when intended."
+      },
+      "id": "MERN-Integration/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.\nB. Always echo passwords or internal error detail.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby.\nB — Never echo passwords or internal error detail.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Return stable field messages/codes on bad input, preserve draft and show near labels with aria-describedby."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Field errors",
+        "evidence": "Never echo passwords or internal error detail."
+      },
+      "id": "MERN-Integration/04/19"
+    },
+    {
+      "prompt": "Why validate forms again in Express when React already validates them?",
+      "options": [
+        "React always sends only valid data",
+        "Browser validation grants server permissions",
+        "Backend validation is only for CSS",
+        "Clients can bypass or modify frontend code"
+      ],
+      "answerIndex": 3,
+      "explanation": "Server-side validation is essential because requests are untrusted regardless of client behavior.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/04-fullstack-validation.html",
+        "section": "Applied practice",
+        "evidence": "Server-side validation is essential because requests are untrusted regardless of client behavior."
+      },
+      "id": "MERN-Integration/04/20"
+    }
+  ]
+}

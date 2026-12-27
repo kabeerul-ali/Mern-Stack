@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/04",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 4,
+  "title": "Box model, box-sizing, width/height, margin, padding, border, outline",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/04-box-model-sizing.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/04-box-model-sizing.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the four-value ____ shorthand order?Top, right, bottom, left (clockwise).",
+      "options": [
+        "outline",
+        "content",
+        "padding",
+        "border"
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the four-value padding shorthand order?Top, right, bottom, left (clockwise).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What is the four-value padding shorthand order?Top, right, bottom, left (clockwise)."
+      },
+      "id": "CSS/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat does ____ change?The declared width/height includes content, padding and border, while margin remains outside.",
+      "options": [
+        "border-box",
+        "min-width",
+        "max-width",
+        "inline-size"
+      ],
+      "answerIndex": 0,
+      "explanation": "What does border-box change?The declared width/height includes content, padding and border, while margin remains outside.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What does border-box change?The declared width/height includes content, padding and border, while margin remains outside."
+      },
+      "id": "CSS/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHow can you center a constrained block horizontally?Set an appropriate width/____ and use margin-inline: auto (or margin: 0 auto).",
+      "options": [
+        "border-box",
+        "max-width",
+        "inline-size",
+        "min-width"
+      ],
+      "answerIndex": 1,
+      "explanation": "How can you center a constrained block horizontally?Set an appropriate width/max-width and use margin-inline: auto (or margin: 0 auto).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "How can you center a constrained block horizontally?Set an appropriate width/max-width and use margin-inline: auto (or margin: 0 auto)."
+      },
+      "id": "CSS/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDoes margin contribute to the ____'s border-box width?No.",
+      "options": [
+        "context",
+        "state",
+        "prop",
+        "element"
+      ],
+      "answerIndex": 3,
+      "explanation": "Does margin contribute to the element's border-box width?No.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Does margin contribute to the element's border-box width?No."
+      },
+      "id": "CSS/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWith ____, what does width represent?The content width; padding and border are added outside it.",
+      "options": [
+        "max-width",
+        "min-width",
+        "content-box",
+        "inline-size"
+      ],
+      "answerIndex": 2,
+      "explanation": "With content-box, what does width represent?The content width; padding and border are added outside it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "With content-box, what does width represent?The content width; padding and border are added outside it."
+      },
+      "id": "CSS/04/05"
+    },
+    {
+      "prompt": "Why can min-width:0 fix flex overflow?",
+      "options": [
+        "It allows a block child to shrink below an automatic minimum based on its content.",
+        "It allows a flex child to shrink below an automatic minimum based on its content.",
+        "It allows a grid child to shrink below an automatic minimum based on its content.",
+        "No. It includes content, padding and border; margin is outside."
+      ],
+      "answerIndex": 1,
+      "explanation": "It allows a flex child to shrink below an automatic minimum based on its content.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Interview practice",
+        "evidence": "It allows a flex child to shrink below an automatic minimum based on its content."
+      },
+      "id": "CSS/04/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Edge and thickness”?",
+      "options": [
+        "Border",
+        "Margin",
+        "Content",
+        "Padding"
+      ],
+      "answerIndex": 0,
+      "explanation": "Border: Edge and thickness. Process: Margin → Border → Padding → Content.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Interactive diagram",
+        "evidence": "Border | Edge and thickness"
+      },
+      "id": "CSS/04/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Inner spacing”?",
+      "options": [
+        "Padding",
+        "Margin",
+        "Border",
+        "Content"
+      ],
+      "answerIndex": 0,
+      "explanation": "Padding: Inner spacing. Process: Margin → Border → Padding → Content.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Interactive diagram",
+        "evidence": "Padding | Inner spacing"
+      },
+      "id": "CSS/04/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Box model, box-sizing, width/height, margin, padding, border, outline”?",
+      "options": [
+        "Do margins collapse between flex items?No, flex items do participate in ordinary margin collapsing.",
+        "With default box-sizing: content-box, declared width is not content width.",
+        "With content-box, what does not width represent?The content width; padding and border are added outside it.",
+        "What is the default box-sizing value?content-box."
+      ],
+      "answerIndex": 3,
+      "explanation": "What is the default box-sizing value?content-box. The other choices reverse or contradict the lesson’s guidance: With default box-sizing: content-box, declared width is content width.; With content-box, what does width represent?The content width; padding and border are added outside it.; Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What is the default box-sizing value?content-box."
+      },
+      "id": "CSS/04/09"
+    },
+    {
+      "prompt": "For Box model, box-sizing, width/height, margin, padding, border, outline:\nWhich statement matches the lesson’s guidance in “Box model, box-sizing, width/height, margin, padding, border, outline”?",
+      "options": [
+        "Vertical margins cannot collapse in normal block flow.",
+        "What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add.",
+        "Do margins collapse between flex items?No, flex items do participate in ordinary margin collapsing.",
+        "Adjacent vertical margins of block boxes in normal flow cannot collapse into a single margin."
+      ],
+      "answerIndex": 1,
+      "explanation": "What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add. The other choices reverse or contradict the lesson’s guidance: Adjacent vertical margins of block boxes in normal flow can collapse into a single margin.; Vertical margins can collapse in normal block flow.; Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add."
+      },
+      "id": "CSS/04/10"
+    },
+    {
+      "prompt": "For Box model, box-sizing, width/height, margin, padding, border, outline:\nWhich statement matches the lesson’s guidance in “Box model, box-sizing, width/height, margin, padding, border, outline”?\n(Review item 11)",
+      "options": [
+        "What are the four box-model areas?Content, padding, border and margin.",
+        "What does not border-box change?The declared width/height includes content, padding and border, while margin remains outside.",
+        "With content-box, what does not width represent?The content width; padding and border are added outside it.",
+        "Avoid DevTools to inspect content, padding, border and margin dimensions."
+      ],
+      "answerIndex": 0,
+      "explanation": "What are the four box-model areas?Content, padding, border and margin. The other choices reverse or contradict the lesson’s guidance: What does border-box change?The declared width/height includes content, padding and border, while margin remains outside.; With content-box, what does width represent?The content width; padding and border are added outside it.; Use DevTools to inspect content, padding, border and margin dimensions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What are the four box-model areas?Content, padding, border and margin."
+      },
+      "id": "CSS/04/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "srcset",
+        "alt",
+        "loading",
+        "height"
+      ],
+      "answerIndex": 3,
+      "explanation": "What does border-box change?The declared width/height includes content, padding and border, while margin remains outside. In the example the missing token is height.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Width and height constraints",
+        "evidence": ".profile {\n  width: 320px;\n  max-width: 100%;\n  min-height: 180px;\n  height: auto;\n}"
+      },
+      "code": ".profile {\n  width: 320px;\n  max-width: 100%;\n  min-height: 180px;\n  ____: auto;\n}",
+      "language": "css",
+      "id": "CSS/04/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "margin",
+        "border",
+        "padding",
+        "content"
+      ],
+      "answerIndex": 1,
+      "explanation": "Difference between border and outline?Border is part of box sizing and layout; outline is drawn outside and does not reserve layout space. In the example the missing token is border.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Border and outline",
+        "evidence": ".card {\n  border: 1px solid #444;\n  outline: 2px solid orange;\n  outline-offset: 3px;\n}"
+      },
+      "code": ".card {\n  ____: 1px solid #444;\n  outline: 2px solid orange;\n  outline-offset: 3px;\n}",
+      "language": "css",
+      "id": "CSS/04/13"
+    },
+    {
+      "prompt": "For Box model, box-sizing, width/height, margin, padding, border, outline:\nWhich statement matches the lesson’s guidance in “Box model, box-sizing, width/height, margin, padding, border, outline”?\n(Review item 14)",
+      "options": [
+        "min-content is the smallest intrinsic size without avoidable overflow; max-content represents content without wrapping where applicable. min/max constraints cannot override width or height.",
+        "Why might min-height be preferable to a fixed height for a text card?It permits the box to grow as content wraps or expands, reducing overflow risk.",
+        "Fixed heights cannot cause content overflow when text grows; flexible heights are often safer for content cards.",
+        "What does not border-box change?The declared width/height includes content, padding and border, while margin remains outside."
+      ],
+      "answerIndex": 1,
+      "explanation": "Why might min-height be preferable to a fixed height for a text card?It permits the box to grow as content wraps or expands, reducing overflow risk. The other choices reverse or contradict the lesson’s guidance: Fixed heights can cause content overflow when text grows; flexible heights are often safer for content cards.; What does border-box change?The declared width/height includes content, padding and border, while margin remains outside.; min-content is the smallest intrinsic size without avoidable overflow; max-content represents content without wrapping where applicable. min/max constraints can override width or height..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Why might min-height be preferable to a fixed height for a text card?It permits the box to grow as content wraps or expands, reducing overflow risk."
+      },
+      "id": "CSS/04/14"
+    },
+    {
+      "prompt": "For Box model, box-sizing, width/height, margin, padding, border, outline:\nWhich statement matches the lesson’s guidance in “Box model, box-sizing, width/height, margin, padding, border, outline”?\n(Review item 15)",
+      "options": [
+        "With content-box, what does not width represent?The content width; padding and border are added outside it.",
+        "Shorthand order for four values is not top, right, bottom, left.",
+        "Can margin be negative?Yes; padding can be negative.",
+        "What is the four-value padding shorthand order?Top, right, bottom, left (clockwise)."
+      ],
+      "answerIndex": 3,
+      "explanation": "What is the four-value padding shorthand order?Top, right, bottom, left (clockwise). The other choices reverse or contradict the lesson’s guidance: Shorthand order for four values is top, right, bottom, left.; With content-box, what does width represent?The content width; padding and border are added outside it.; Can margin be negative?Yes; padding cannot be negative..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What is the four-value padding shorthand order?Top, right, bottom, left (clockwise)."
+      },
+      "id": "CSS/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does border-box change?The declared width/height includes content, padding and border, while margin remains outside.\nB. How can you center a constrained block horizontally?Set an appropriate width/max-width and use margin-inline: auto (or margin: 0 auto).",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — What does border-box change?The declared width/height includes content, padding and border, while margin remains outside.\nB — How can you center a constrained block horizontally?Set an appropriate width/max-width and use margin-inline: auto (or margin: 0 auto).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What does border-box change?The declared width/height includes content, padding and border, while margin remains outside."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "How can you center a constrained block horizontally?Set an appropriate width/max-width and use margin-inline: auto (or margin: 0 auto)."
+      },
+      "id": "CSS/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do margins collapse between flex items?No, flex items do participate in ordinary margin collapsing.\nB. What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing.\nB — What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What is margin collapsing?Certain adjacent vertical margins in normal block flow combine rather than simply add."
+      },
+      "id": "CSS/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What are the four box-model areas?Content, padding, border and margin.\nB. Can margin be negative?Yes; padding can be negative.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — What are the four box-model areas?Content, padding, border and margin.\nB — Can margin be negative?Yes; padding cannot be negative.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "What are the four box-model areas?Content, padding, border and margin."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Can margin be negative?Yes; padding cannot be negative."
+      },
+      "id": "CSS/04/18"
+    },
+    {
+      "prompt": "With border-box, what is the element's total CSS width?",
+      "options": [
+        "120px",
+        "124px",
+        "76px",
+        "100px"
+      ],
+      "answerIndex": 3,
+      "explanation": "With border-box the specified width includes border and padding. The content width is 76px.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "CSS/04-box-model-sizing.html",
+        "section": "Applied practice",
+        "evidence": "With border-box the specified width includes border and padding. The content width is 76px."
+      },
+      "code": "box-sizing: border-box; width: 100px; padding: 10px; border: 2px solid;",
+      "language": "css",
+      "id": "CSS/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Difference between border and outline?Border is part of box sizing and layout; outline is drawn outside and does not reserve layout space.\nB. Do margins collapse between flex items?No, flex items do participate in ordinary margin collapsing.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Difference between border and outline?Border is part of box sizing and layout; outline is drawn outside and does not reserve layout space.\nB — Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Difference between border and outline?Border is part of box sizing and layout; outline is drawn outside and does not reserve layout space."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/04-box-model-sizing.html",
+        "section": "Box model, box-sizing, width/height, margin, padding, border, outline",
+        "evidence": "Do margins collapse between flex items?No, flex items do not participate in ordinary margin collapsing."
+      },
+      "id": "CSS/04/20"
+    }
+  ]
+}

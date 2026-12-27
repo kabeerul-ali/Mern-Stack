@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "React/11",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 11,
+  "title": "useRef, DOM refs, mutable values",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/11-useref-dom-mutable-values.html"
+  ],
+  "qaPaths": [
+    "React/qa/11-useref-dom-mutable-values.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nPassing ref to a host ____ lets React set current to that node after commit and null on removal.",
+      "options": [
+        "component",
+        "hook",
+        "state",
+        "element"
+      ],
+      "answerIndex": 3,
+      "explanation": "Passing ref to a host element lets React set current to that node after commit and null on removal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "DOM refs",
+        "evidence": "Passing ref to a host element lets React set current to that node after commit and null on removal."
+      },
+      "id": "React/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid reading/writing arbitrary refs during render except predictable ____ patterns.",
+      "options": [
+        "temporal dead zone",
+        "declaration",
+        "initialization",
+        "hoisting"
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid reading/writing arbitrary refs during render except predictable initialization patterns.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "Avoid reading/writing arbitrary refs during render except predictable initialization patterns."
+      },
+      "id": "React/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ returns a stable object with current across renders.",
+      "options": [
+        "useRef",
+        "useCallback",
+        "useEffect",
+        "useContext"
+      ],
+      "answerIndex": 0,
+      "explanation": "useRef returns a stable object with current across renders.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "useRef returns a stable object with current across renders."
+      },
+      "id": "React/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRefs do not solve stale closures automatically; decide whether an ____ should resubscribe or read latest value.",
+      "options": [
+        "effect",
+        "initial state",
+        "action",
+        "dispatch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Lifetime",
+        "evidence": "Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value."
+      },
+      "id": "React/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse for focus, scroll or measuring when necessary, not to bypass ____ state.",
+      "options": [
+        "reactive",
+        "declarative",
+        "imperative",
+        "procedural"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use for focus, scroll or measuring when necessary, not to bypass declarative state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "DOM refs",
+        "evidence": "Use for focus, scroll or measuring when necessary, not to bypass declarative state."
+      },
+      "id": "React/11/05"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "undefined",
+        "boolean",
+        "null",
+        "bigint"
+      ],
+      "answerIndex": 2,
+      "explanation": "Passing ref to a host element lets React set current to that node after commit and null on removal. In the example the missing token is null.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Worked example",
+        "evidence": "import {useRef} from \"react\";\nexport default function App(){const input=useRef(null);return <><input ref={input} aria-label=\"Search\"/><button onClick={()=>input.current?.focus()}>Focus search</button></>}"
+      },
+      "code": "import {useRef} from \"react\";\nexport default function App(){const input=useRef(____);return <><input ref={input} aria-label=\"Search\"/><button onClick={()=>input.current?.focus()}>Focus search</button></>}",
+      "language": "jsx",
+      "id": "React/11/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “DOM refs”?",
+      "options": [
+        "Avoid for focus, scroll or measuring when necessary, not to bypass declarative state.",
+        "Passing ref to a host element lets React set current to that node after commit and null on removal.",
+        "Store a timer id in a ref and stop it from a button; say why displayed count should not use state.",
+        "After the corresponding node is not committed; it may be null before/after mount."
+      ],
+      "answerIndex": 1,
+      "explanation": "Passing ref to a host element lets React set current to that node after commit and null on removal. The other choices reverse or contradict the lesson’s guidance: After the corresponding node is committed; it may be null before/after mount.; Use for focus, scroll or measuring when necessary, not to bypass declarative state.; Store a timer id in a ref and stop it from a button; say why displayed count should use state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "DOM refs",
+        "evidence": "Passing ref to a host element lets React set current to that node after commit and null on removal."
+      },
+      "id": "React/11/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Stable ref object”?",
+      "options": [
+        "Action",
+        "Cleanup",
+        "Render",
+        "Commit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Render: Stable ref object. Process: Render → Commit → Action → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Stable ref object"
+      },
+      "id": "React/11/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "state",
+        "children",
+        "props",
+        "ref"
+      ],
+      "answerIndex": 3,
+      "explanation": "Passing ref to a host element lets React set current to that node after commit and null on removal. In the example the missing token is ref.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Worked example",
+        "evidence": "import {useRef} from \"react\";\nexport default function App(){const input=useRef(null);return <><input ref={input} aria-label=\"Search\"/><button onClick={()=>input.current?.focus()}>Focus search</button></>}"
+      },
+      "code": "import {useRef} from \"react\";\nexport default function App(){const input=useRef(null);return <><input ____={input} aria-label=\"Search\"/><button onClick={()=>input.current?.focus()}>Focus search</button></>}",
+      "language": "jsx",
+      "id": "React/11/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Lifetime”?",
+      "options": [
+        "Refs do solve stale closures automatically; decide whether an effect should resubscribe or read latest value.",
+        "Store a timer id in a ref and stop it from a button; say why displayed count should not use state.",
+        "Clean timers/subscriptions when component unmounts.",
+        "Do not store handles such as timeout IDs or previous external data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Clean timers/subscriptions when component unmounts. The other choices reverse or contradict the lesson’s guidance: Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.; Store handles such as timeout IDs or previous external data.; Store a timer id in a ref and stop it from a button; say why displayed count should use state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Lifetime",
+        "evidence": "Clean timers/subscriptions when component unmounts."
+      },
+      "id": "React/11/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Persistent mutable cell”?",
+      "options": [
+        "Avoid for focus, scroll or measuring when necessary, not to bypass declarative state.",
+        "useRef returns a stable object with current across renders.",
+        "Prefer reading/writing arbitrary refs during render except predictable initialization patterns.",
+        "Changing current does schedule render; use state for information reflected in UI."
+      ],
+      "answerIndex": 1,
+      "explanation": "useRef returns a stable object with current across renders. The other choices reverse or contradict the lesson’s guidance: Changing current does not schedule render; use state for information reflected in UI.; Avoid reading/writing arbitrary refs during render except predictable initialization patterns.; Use for focus, scroll or measuring when necessary, not to bypass declarative state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "useRef returns a stable object with current across renders."
+      },
+      "id": "React/11/11"
+    },
+    {
+      "prompt": "For useRef, DOM refs, mutable values:\nWhich statement matches the lesson’s guidance in “Persistent mutable cell”?",
+      "options": [
+        "Avoid for focus, scroll or measuring when necessary, not to bypass declarative state.",
+        "Prefer reading/writing arbitrary refs during render except predictable initialization patterns.",
+        "Store a timer id in a ref and stop it from a button; say why displayed count should not use state.",
+        "Changing current does not schedule render; use state for information reflected in UI."
+      ],
+      "answerIndex": 3,
+      "explanation": "Changing current does not schedule render; use state for information reflected in UI. The other choices reverse or contradict the lesson’s guidance: Avoid reading/writing arbitrary refs during render except predictable initialization patterns.; Use for focus, scroll or measuring when necessary, not to bypass declarative state.; Store a timer id in a ref and stop it from a button; say why displayed count should use state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "Changing current does not schedule render; use state for information reflected in UI."
+      },
+      "id": "React/11/12"
+    },
+    {
+      "prompt": "For useRef, DOM refs, mutable values:\nWhich statement matches the lesson’s guidance in “Lifetime”?",
+      "options": [
+        "Store a timer id in a ref and stop it from a button; say why displayed count should not use state.",
+        "Changing current does schedule render; use state for information reflected in UI.",
+        "Store handles such as timeout IDs or previous external data.",
+        "Refs do solve stale closures automatically; decide whether an effect should resubscribe or read latest value."
+      ],
+      "answerIndex": 2,
+      "explanation": "Store handles such as timeout IDs or previous external data. The other choices reverse or contradict the lesson’s guidance: Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.; Store a timer id in a ref and stop it from a button; say why displayed count should use state.; Changing current does not schedule render; use state for information reflected in UI..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Lifetime",
+        "evidence": "Store handles such as timeout IDs or previous external data."
+      },
+      "id": "React/11/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Assign DOM node”?",
+      "options": [
+        "Action",
+        "Cleanup",
+        "Render",
+        "Commit"
+      ],
+      "answerIndex": 3,
+      "explanation": "Commit: Assign DOM node. Process: Render → Commit → Action → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Interactive diagram",
+        "evidence": "Commit | Assign DOM node"
+      },
+      "id": "React/11/14"
+    },
+    {
+      "prompt": "For useRef, DOM refs, mutable values:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "After the corresponding node is committed; it may be null before/after mount.",
+        "Do not store handles such as timeout IDs or previous external data.",
+        "Refs do solve stale closures automatically; decide whether an effect should resubscribe or read latest value.",
+        "Store a timer id in a ref and stop it from a button; say why displayed count should not use state."
+      ],
+      "answerIndex": 0,
+      "explanation": "After the corresponding node is committed; it may be null before/after mount. The other choices reverse or contradict the lesson’s guidance: Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.; Store a timer id in a ref and stop it from a button; say why displayed count should use state.; Store handles such as timeout IDs or previous external data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Interview practice",
+        "evidence": "After the corresponding node is committed; it may be null before/after mount."
+      },
+      "id": "React/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Store a timer id in a ref and stop it from a button; say why displayed count should not use state.\nB. Use for focus, scroll or measuring when necessary, not to bypass declarative state.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Store a timer id in a ref and stop it from a button; say why displayed count should use state.\nB — Use for focus, scroll or measuring when necessary, not to bypass declarative state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/11-useref-dom-mutable-values.html",
+        "section": "Practical scenario",
+        "evidence": "Store a timer id in a ref and stop it from a button; say why displayed count should use state."
+      },
+      "secondarySource": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "DOM refs",
+        "evidence": "Use for focus, scroll or measuring when necessary, not to bypass declarative state."
+      },
+      "id": "React/11/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.\nB. Store handles such as timeout IDs or previous external data.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value.\nB — Store handles such as timeout IDs or previous external data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Lifetime",
+        "evidence": "Refs do not solve stale closures automatically; decide whether an effect should resubscribe or read latest value."
+      },
+      "secondarySource": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Lifetime",
+        "evidence": "Store handles such as timeout IDs or previous external data."
+      },
+      "id": "React/11/17"
+    },
+    {
+      "prompt": "You need a timer ID to persist across renders without causing one when it changes. Which hook fits?",
+      "options": [
+        "useRef",
+        "useContext",
+        "useState",
+        "useEffect alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ref.current is mutable and persists for the component lifetime without scheduling a render when changed.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Applied practice",
+        "evidence": "Ref.current is mutable and persists for the component lifetime without scheduling a render when changed."
+      },
+      "id": "React/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer reading/writing arbitrary refs during render except predictable initialization patterns.\nB. Changing current does schedule render; use state for information reflected in UI.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid reading/writing arbitrary refs during render except predictable initialization patterns.\nB — Changing current does not schedule render; use state for information reflected in UI.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "Avoid reading/writing arbitrary refs during render except predictable initialization patterns."
+      },
+      "secondarySource": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "Changing current does not schedule render; use state for information reflected in UI."
+      },
+      "id": "React/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Store a timer id in a ref and stop it from a button; say why displayed count should use state.\nB. Avoid reading/writing arbitrary refs during render except predictable initialization patterns.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Store a timer id in a ref and stop it from a button; say why displayed count should use state.\nB — Avoid reading/writing arbitrary refs during render except predictable initialization patterns.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/11-useref-dom-mutable-values.html",
+        "section": "Practical scenario",
+        "evidence": "Store a timer id in a ref and stop it from a button; say why displayed count should use state."
+      },
+      "secondarySource": {
+        "path": "React/11-useref-dom-mutable-values.html",
+        "section": "Persistent mutable cell",
+        "evidence": "Avoid reading/writing arbitrary refs during render except predictable initialization patterns."
+      },
+      "id": "React/11/20"
+    }
+  ]
+}

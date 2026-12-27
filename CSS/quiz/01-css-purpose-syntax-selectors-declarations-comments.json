@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/01",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 1,
+  "title": "CSS purpose, syntax, selectors, declarations, comments",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/01-introduction-selectors.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/01-introduction-selectors.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____: h1 matches every h1 element.",
+      "options": [
+        "value",
+        "property",
+        "rule",
+        "Selector"
+      ],
+      "answerIndex": 3,
+      "explanation": "Selector: h1 matches every h1 element.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "Selector: h1 matches every h1 element."
+      },
+      "id": "CSS/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA CSS rule contains a selector and a ____ block.",
+      "options": [
+        "arrow function",
+        "callback function",
+        "method",
+        "declaration"
+      ],
+      "answerIndex": 3,
+      "explanation": "A CSS rule contains a selector and a declaration block.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "A CSS rule contains a selector and a declaration block."
+      },
+      "id": "CSS/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMultiple declarations can share the same ____.",
+      "options": [
+        "rule",
+        "selector",
+        "stylesheet",
+        "declaration"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multiple declarations can share the same rule.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "Multiple declarations can share the same rule."
+      },
+      "id": "CSS/01/03"
+    },
+    {
+      "prompt": "Why can a matching selector have no visible effect?",
+      "options": [
+        "The selector may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+        "It controls presentation and layout; it does not ordinarily change the DOM structure.",
+        "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+        "The declaration may lose the cascade, be invalid, or set a property whose effect is visible in that context."
+      ],
+      "answerIndex": 2,
+      "explanation": "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/01-introduction-selectors.html",
+        "section": "Interview practice",
+        "evidence": "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context."
+      },
+      "id": "CSS/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe ____ determines the target elements; the declarations determine the styling to apply.",
+      "options": [
+        "value",
+        "rule",
+        "selector",
+        "property"
+      ],
+      "answerIndex": 2,
+      "explanation": "The selector determines the target elements; the declarations determine the styling to apply.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "The selector determines the target elements; the declarations determine the styling to apply."
+      },
+      "id": "CSS/01/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSS does not use ____'s // single-line comment syntax.",
+      "options": [
+        "JSX",
+        "JSON",
+        "HTML",
+        "JavaScript"
+      ],
+      "answerIndex": 3,
+      "explanation": "CSS does not use JavaScript's // single-line comment syntax.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS comments",
+        "evidence": "CSS does not use JavaScript's // single-line comment syntax."
+      },
+      "id": "CSS/01/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CSS rule syntax”?",
+      "options": [
+        "Multiple declarations cannot share the same rule.",
+        "What does not the universal selector match?All elements (*), subject to normal selector/cascade behavior.",
+        "Only the matching heading changes; the paragraph keeps its normal style.",
+        "Browser defaults are not user-agent styles; a style rule changes only properties it sets."
+      ],
+      "answerIndex": 2,
+      "explanation": "Only the matching heading changes; the paragraph keeps its normal style. The other choices reverse or contradict the lesson’s guidance: Browser defaults are user-agent styles; a style rule changes only properties it sets.; Multiple declarations can share the same rule.; What does the universal selector match?All elements (*), subject to normal selector/cascade behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "Only the matching heading changes; the paragraph keeps its normal style."
+      },
+      "id": "CSS/01/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "link",
+        "head",
+        "meta",
+        "title"
+      ],
+      "answerIndex": 0,
+      "explanation": "Store rules in a separate style.css file and link it from HTML. In the example the missing token is link.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "External CSS (recommended)",
+        "evidence": "<link rel=\"stylesheet\" href=\"style.css\">"
+      },
+      "code": "<____ rel=\"stylesheet\" href=\"style.css\">",
+      "language": "text",
+      "id": "CSS/01/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "module",
+        "blocking",
+        "async",
+        "stylesheet"
+      ],
+      "answerIndex": 3,
+      "explanation": "CSS (Cascading Style Sheets) is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects. In the example the missing token is stylesheet.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "External CSS (recommended)",
+        "evidence": "<link rel=\"stylesheet\" href=\"style.css\">"
+      },
+      "code": "<link rel=\"____\" href=\"style.css\">",
+      "language": "text",
+      "id": "CSS/01/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CSS comments”?",
+      "options": [
+        "Invalid declarations are not usually ignored while the rest of the rule remains usable.",
+        "Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.",
+        "Multiple declarations cannot share the same rule.",
+        "CSS does use JavaScript's // single-line comment syntax."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging. The other choices reverse or contradict the lesson’s guidance: Invalid declarations are usually ignored while the rest of the rule remains usable.; CSS does not use JavaScript's // single-line comment syntax.; Multiple declarations can share the same rule..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS comments",
+        "evidence": "Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging."
+      },
+      "id": "CSS/01/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Core selectors”?",
+      "options": [
+        "A selector is not a pattern that describes which HTML elements a CSS rule applies to.",
+        "Green nodes match the selected CSS pattern; connecting lines show parent-child relationships.",
+        "ID — An ID should not uniquely identify one element in a document. — #header { color: white; }",
+        "Avoid element, class and ID selectors for simple targets, and combinators for relationships between elements."
+      ],
+      "answerIndex": 1,
+      "explanation": "Green nodes match the selected CSS pattern; connecting lines show parent-child relationships. The other choices reverse or contradict the lesson’s guidance: A selector is a pattern that describes which HTML elements a CSS rule applies to.; Use element, class and ID selectors for simple targets, and combinators for relationships between elements.; ID — An ID should uniquely identify one element in a document. — #header { color: white; }.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "Core selectors",
+        "evidence": "Green nodes match the selected CSS pattern; connecting lines show parent-child relationships."
+      },
+      "id": "CSS/01/11"
+    },
+    {
+      "prompt": "For CSS purpose, syntax, selectors, declarations, comments:\nWhich statement matches the lesson’s guidance in “CSS comments”?",
+      "options": [
+        "Avoid them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.",
+        "Browsers ignore comments while interpreting the stylesheet.",
+        "CSS does use JavaScript's // single-line comment syntax.",
+        "External stylesheet is not attached using:"
+      ],
+      "answerIndex": 1,
+      "explanation": "Browsers ignore comments while interpreting the stylesheet. The other choices reverse or contradict the lesson’s guidance: Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.; CSS does not use JavaScript's // single-line comment syntax.; External stylesheet is attached using:.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS comments",
+        "evidence": "Browsers ignore comments while interpreting the stylesheet."
+      },
+      "id": "CSS/01/12"
+    },
+    {
+      "prompt": "For CSS purpose, syntax, selectors, declarations, comments:\nWhich statement matches the lesson’s guidance in “CSS comments”?\n(Review item 13)",
+      "options": [
+        "CSS uses /* ... */ to write comments.",
+        "Avoid them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.",
+        "CSS does use JavaScript's // single-line comment syntax.",
+        "Do not store rules in a separate style.css file and link it from HTML."
+      ],
+      "answerIndex": 0,
+      "explanation": "CSS uses /* ... */ to write comments. The other choices reverse or contradict the lesson’s guidance: CSS does not use JavaScript's // single-line comment syntax.; Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.; Store rules in a separate style.css file and link it from HTML..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS comments",
+        "evidence": "CSS uses /* ... */ to write comments."
+      },
+      "id": "CSS/01/13"
+    },
+    {
+      "prompt": "For CSS purpose, syntax, selectors, declarations, comments:\nWhich statement matches the lesson’s guidance in “CSS rule syntax”?",
+      "options": [
+        "Multiple declarations cannot share the same rule.",
+        "Each declaration contains a property, a colon, a value and usually a semicolon.",
+        "When all higher-priority factors are not equal, the later declaration wins.",
+        "The declaration may lose the cascade, be invalid, or set a property whose effect is visible in that context."
+      ],
+      "answerIndex": 1,
+      "explanation": "Each declaration contains a property, a colon, a value and usually a semicolon. The other choices reverse or contradict the lesson’s guidance: The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.; Multiple declarations can share the same rule.; When all higher-priority factors are equal, the later declaration wins..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "Each declaration contains a property, a colon, a value and usually a semicolon."
+      },
+      "id": "CSS/01/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “What is CSS?”?",
+      "options": [
+        "Do not store rules in a separate style.css file and link it from HTML.",
+        "CSS (Cascading Style Sheets) is not a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects.",
+        "CSS adds color, spacing and layout while HTML retains its structure.",
+        "A selector is not a pattern that describes which HTML elements a CSS rule applies to."
+      ],
+      "answerIndex": 2,
+      "explanation": "CSS adds color, spacing and layout while HTML retains its structure. The other choices reverse or contradict the lesson’s guidance: CSS (Cascading Style Sheets) is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects.; Store rules in a separate style.css file and link it from HTML.; A selector is a pattern that describes which HTML elements a CSS rule applies to..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "What is CSS?",
+        "evidence": "CSS adds color, spacing and layout while HTML retains its structure."
+      },
+      "id": "CSS/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not store rules in a separate style.css file and link it from HTML.\nB. Multiple declarations cannot share the same rule.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Store rules in a separate style.css file and link it from HTML.\nB — Multiple declarations can share the same rule.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "External CSS (recommended)",
+        "evidence": "Store rules in a separate style.css file and link it from HTML."
+      },
+      "secondarySource": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS rule syntax",
+        "evidence": "Multiple declarations can share the same rule."
+      },
+      "id": "CSS/01/16"
+    },
+    {
+      "prompt": "Which selector targets every element with class card?",
+      "options": [
+        ":card",
+        "#card",
+        "card",
+        ".card"
+      ],
+      "answerIndex": 3,
+      "explanation": "The dot prefix selects by class; # selects an ID and a bare name selects an element type.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "Applied practice",
+        "evidence": "The dot prefix selects by class; # selects an ID and a bare name selects an element type."
+      },
+      "id": "CSS/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CSS (Cascading Style Sheets) is not a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects.\nB. What is not CSS?Cascading Style Sheets; it describes the presentation of HTML.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — CSS (Cascading Style Sheets) is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects.\nB — What is CSS?Cascading Style Sheets; it describes the presentation of HTML.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "What is CSS?",
+        "evidence": "CSS (Cascading Style Sheets) is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/01-introduction-selectors.html",
+        "section": "Questions and answers",
+        "evidence": "What is CSS?Cascading Style Sheets; it describes the presentation of HTML."
+      },
+      "id": "CSS/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The exported HTML links to style.css; the image is not embedded so the example works offline.\nB. A selector is not a pattern that describes which HTML elements a CSS rule applies to.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The exported HTML links to style.css; the image is embedded so the example works offline.\nB — A selector is a pattern that describes which HTML elements a CSS rule applies to.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "Practice: developer profile card",
+        "evidence": "The exported HTML links to style.css; the image is embedded so the example works offline."
+      },
+      "secondarySource": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "Core selectors",
+        "evidence": "A selector is a pattern that describes which HTML elements a CSS rule applies to."
+      },
+      "id": "CSS/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not a grouping selector?A comma-separated selector list that shares declarations, such as h1, h2, p.\nB. CSS does not use JavaScript's // single-line comment syntax.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — What is a grouping selector?A comma-separated selector list that shares declarations, such as h1, h2, p.\nB — CSS does not use JavaScript's // single-line comment syntax.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/01-introduction-selectors.html",
+        "section": "Questions and answers",
+        "evidence": "What is a grouping selector?A comma-separated selector list that shares declarations, such as h1, h2, p."
+      },
+      "secondarySource": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "CSS comments",
+        "evidence": "CSS does not use JavaScript's // single-line comment syntax."
+      },
+      "id": "CSS/01/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/06",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 6,
+  "title": "JSON, serialization, status codes, headers",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/06-json-status-headers.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/06-json-status-headers.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ status codes communicate the outcome category.",
+      "options": [
+        "crypto",
+        "fs",
+        "HTTP",
+        "events"
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTP status codes communicate the outcome category.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Headers",
+        "evidence": "HTTP status codes communicate the outcome category."
+      },
+      "id": "Developer-Workflow/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nJSON supports objects, arrays, string, number, boolean and null; functions, undefined and ____ are not directly represented.",
+      "options": [
+        "symbol",
+        "function",
+        "BigInt",
+        "object"
+      ],
+      "answerIndex": 2,
+      "explanation": "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented."
+      },
+      "id": "Developer-Workflow/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid ____, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "options": [
+        "authorization",
+        "authentication",
+        "auditing",
+        "identification"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Status decisions",
+        "evidence": "Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure."
+      },
+      "id": "Developer-Workflow/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nContent-Type describes the sent representation; Accept tells the server preferred formats; ____ carries credentials when designed for it; Cache-Control expresses caching rules.",
+      "options": [
+        "Authorization",
+        "identification",
+        "authentication",
+        "auditing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Content-Type describes the sent representation; Accept tells the server preferred formats; Authorization carries credentials when designed for it; Cache-Control expresses caching rules.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Headers",
+        "evidence": "Content-Type describes the sent representation; Accept tells the server preferred formats; Authorization carries credentials when designed for it; Cache-Control expresses caching rules."
+      },
+      "id": "Developer-Workflow/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nParse defensively and ____ the resulting data shape.",
+      "options": [
+        "unique",
+        "default",
+        "enum",
+        "validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parse defensively and validate the resulting data shape.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "Parse defensively and validate the resulting data shape."
+      },
+      "id": "Developer-Workflow/06/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Check response”?",
+      "options": [
+        "Parse",
+        "Payload",
+        "Status",
+        "Request"
+      ],
+      "answerIndex": 2,
+      "explanation": "Status: Check response. Process: Payload → Request → Status → Parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interactive diagram",
+        "evidence": "Status | Check response"
+      },
+      "id": "Developer-Workflow/06/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Headers”?",
+      "options": [
+        "Explain why a client should call response.json() unconditionally on 204.",
+        "HTTP status codes communicate the outcome category.",
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented."
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTP status codes communicate the outcome category. The other choices reverse or contradict the lesson’s guidance: JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.; Explain why a client should not call response.json() unconditionally on 204.; Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Headers",
+        "evidence": "HTTP status codes communicate the outcome category."
+      },
+      "id": "Developer-Workflow/06/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “JSON data contract”?",
+      "options": [
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented.",
+        "Valid syntax does guarantee the required application structure.",
+        "Parse defensively and validate the resulting data shape.",
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure."
+      ],
+      "answerIndex": 2,
+      "explanation": "Parse defensively and validate the resulting data shape. The other choices reverse or contradict the lesson’s guidance: JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.; Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.; Valid syntax does not guarantee the required application structure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "Parse defensively and validate the resulting data shape."
+      },
+      "id": "Developer-Workflow/06/08"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “JSON data contract”?",
+      "options": [
+        "Dates require an agreed format.",
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented.",
+        "Explain why a client should call response.json() unconditionally on 204.",
+        "Valid syntax does guarantee the required application structure."
+      ],
+      "answerIndex": 0,
+      "explanation": "Dates require an agreed format. The other choices reverse or contradict the lesson’s guidance: JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.; Explain why a client should not call response.json() unconditionally on 204.; Valid syntax does not guarantee the required application structure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "Dates require an agreed format."
+      },
+      "id": "Developer-Workflow/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate shape”?",
+      "options": [
+        "Status",
+        "Payload",
+        "Request",
+        "Parse"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parse: Validate shape. Process: Payload → Request → Status → Parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interactive diagram",
+        "evidence": "Parse | Validate shape"
+      },
+      "id": "Developer-Workflow/06/10"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “Headers”?",
+      "options": [
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented.",
+        "Valid syntax does guarantee the required application structure.",
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+        "Content-Type describes the sent representation; Accept tells the server preferred formats; Authorization carries credentials when designed for it; Cache-Control expresses caching rules."
+      ],
+      "answerIndex": 3,
+      "explanation": "Content-Type describes the sent representation; Accept tells the server preferred formats; Authorization carries credentials when designed for it; Cache-Control expresses caching rules. The other choices reverse or contradict the lesson’s guidance: Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.; JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.; Valid syntax does not guarantee the required application structure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Headers",
+        "evidence": "Content-Type describes the sent representation; Accept tells the server preferred formats; Authorization carries credentials when designed for it; Cache-Control expresses caching rules."
+      },
+      "id": "Developer-Workflow/06/11"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "The media type of the actual request/response body.",
+        "Explain why a client should call response.json() unconditionally on 204.",
+        "Valid syntax does guarantee the required application structure.",
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented."
+      ],
+      "answerIndex": 0,
+      "explanation": "The media type of the actual request/response body. The other choices reverse or contradict the lesson’s guidance: Valid syntax does not guarantee the required application structure.; Explain why a client should not call response.json() unconditionally on 204.; JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interview practice",
+        "evidence": "The media type of the actual request/response body."
+      },
+      "id": "Developer-Workflow/06/12"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+        "Valid syntax does not guarantee the required application structure.",
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented.",
+        "Explain why a client should call response.json() unconditionally on 204."
+      ],
+      "answerIndex": 1,
+      "explanation": "Valid syntax does not guarantee the required application structure. The other choices reverse or contradict the lesson’s guidance: Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.; Explain why a client should not call response.json() unconditionally on 204.; JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interview practice",
+        "evidence": "Valid syntax does not guarantee the required application structure."
+      },
+      "id": "Developer-Workflow/06/13"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Valid syntax does guarantee the required application structure.",
+        "Explain why a client should not call response.json() unconditionally on 204.",
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+        "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented."
+      ],
+      "answerIndex": 1,
+      "explanation": "Explain why a client should not call response.json() unconditionally on 204. The other choices reverse or contradict the lesson’s guidance: JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.; Valid syntax does not guarantee the required application structure.; Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/qa/06-json-status-headers.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why a client should not call response.json() unconditionally on 204."
+      },
+      "id": "Developer-Workflow/06/14"
+    },
+    {
+      "prompt": "For JSON, serialization, status codes, headers:\nWhich statement matches the lesson’s guidance in “Practical scenario”?\n(Review item 15)",
+      "options": [
+        "Explain why a client should call response.json() unconditionally on 204.",
+        "Valid syntax does guarantee the required application structure.",
+        "Parse valid and invalid JSON.",
+        "Avoid 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure."
+      ],
+      "answerIndex": 2,
+      "explanation": "Parse valid and invalid JSON. The other choices reverse or contradict the lesson’s guidance: Explain why a client should not call response.json() unconditionally on 204.; Valid syntax does not guarantee the required application structure.; Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/qa/06-json-status-headers.html",
+        "section": "Practical scenario",
+        "evidence": "Parse valid and invalid JSON."
+      },
+      "id": "Developer-Workflow/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.\nB. Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.\nB — Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Status decisions",
+        "evidence": "Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure."
+      },
+      "id": "Developer-Workflow/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Valid syntax does guarantee the required application structure.\nB. Explain why a client should not call response.json() unconditionally on 204.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Valid syntax does not guarantee the required application structure.\nB — Explain why a client should not call response.json() unconditionally on 204.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interview practice",
+        "evidence": "Valid syntax does not guarantee the required application structure."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/qa/06-json-status-headers.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why a client should not call response.json() unconditionally on 204."
+      },
+      "id": "Developer-Workflow/06/17"
+    },
+    {
+      "prompt": "Which response status indicates that a new resource has been created?",
+      "options": [
+        "201",
+        "500",
+        "200",
+        "404"
+      ],
+      "answerIndex": 0,
+      "explanation": "201 Created communicates successful creation of a resource.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Applied practice",
+        "evidence": "201 Created communicates successful creation of a resource."
+      },
+      "id": "Developer-Workflow/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain why a client should call response.json() unconditionally on 204.\nB. Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Explain why a client should not call response.json() unconditionally on 204.\nB — Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/qa/06-json-status-headers.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why a client should not call response.json() unconditionally on 204."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Status decisions",
+        "evidence": "Use 200/201/204 for success as appropriate; 400 malformed, 401 missing/invalid authentication, 403 forbidden, 404 absent, 409 conflict, 422 semantic validation where chosen, 429 rate limit, 500 unexpected server failure."
+      },
+      "id": "Developer-Workflow/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are directly represented.\nB. Valid syntax does guarantee the required application structure.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented.\nB — Valid syntax does not guarantee the required application structure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "JSON data contract",
+        "evidence": "JSON supports objects, arrays, string, number, boolean and null; functions, undefined and BigInt are not directly represented."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/06-json-status-headers.html",
+        "section": "Interview practice",
+        "evidence": "Valid syntax does not guarantee the required application structure."
+      },
+      "id": "Developer-Workflow/06/20"
+    }
+  ]
+}

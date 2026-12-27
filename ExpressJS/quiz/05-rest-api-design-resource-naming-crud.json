@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/05",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 5,
+  "title": "REST API design, resource naming, CRUD",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/05-rest-resource-crud-design.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/05-rest-resource-crud-design.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nGET reads, POST creates, ____ updates selected fields, DELETE removes.",
+      "options": [
+        "major",
+        "prerelease",
+        "PATCH",
+        "minor"
+      ],
+      "answerIndex": 2,
+      "explanation": "GET reads, POST creates, PATCH updates selected fields, DELETE removes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Resource modeling",
+        "evidence": "GET reads, POST creates, PATCH updates selected fields, DELETE removes."
+      },
+      "id": "ExpressJS/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ methods express actions while paths identify resources.",
+      "options": [
+        "os",
+        "HTTP",
+        "fs",
+        "crypto"
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTP methods express actions while paths identify resources.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Interview practice",
+        "evidence": "HTTP methods express actions while paths identify resources."
+      },
+      "id": "ExpressJS/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCRUD is not just database operations: enforce ____, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.",
+      "options": [
+        "ownership check",
+        "resource-level access",
+        "authentication",
+        "role-based access"
+      ],
+      "answerIndex": 2,
+      "explanation": "CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Ownership",
+        "evidence": "CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination."
+      },
+      "id": "ExpressJS/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ when full replacement semantics are defined.",
+      "options": [
+        "PATCH",
+        "HEAD",
+        "PUT",
+        "GET"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use PUT when full replacement semantics are defined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Resource modeling",
+        "evidence": "Use PUT when full replacement semantics are defined."
+      },
+      "id": "ExpressJS/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExplain why persistence and ownership are required for ____.",
+      "options": [
+        "test",
+        "production",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Explain why persistence and ownership are required for production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/05-rest-resource-crud-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why persistence and ownership are required for production."
+      },
+      "id": "ExpressJS/05/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Resource modeling”?",
+      "options": [
+        "GET reads, POST creates, PATCH updates selected fields, DELETE removes.",
+        "Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+        "Avoid PUT when full replacement semantics are defined.",
+        "CRUD is just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination."
+      ],
+      "answerIndex": 0,
+      "explanation": "GET reads, POST creates, PATCH updates selected fields, DELETE removes. The other choices reverse or contradict the lesson’s guidance: Use PUT when full replacement semantics are defined.; Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.; CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Resource modeling",
+        "evidence": "GET reads, POST creates, PATCH updates selected fields, DELETE removes."
+      },
+      "id": "ExpressJS/05/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "location",
+        "URLSearchParams",
+        "history.replaceState",
+        "history.pushState"
+      ],
+      "answerIndex": 0,
+      "explanation": "Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete. In the example the missing token is location.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Worked example",
+        "evidence": "const notes=new Map();\napp.post(\"/notes\",(req,res)=>{const title=req.body?.title;if(typeof title!==\"string\"||!title.trim()||title.length>120)return res.status(400).json({error:\"Invalid title\"});const id=crypto.randomUUID();const note={id,title:title.trim()};notes.set(id,note);res.location(\"/notes/\"+id).status(201).json(note)});\napp.get(\"/notes/:id\",(req,res)=>{const n=notes.get(req.params.id);return n?res.json(n):res.status(404).json({error:\"Not found\"})});\n// Learning-only in-memory storage; import randomUUID or use global crypto in supported Node."
+      },
+      "code": "const notes=new Map();\napp.post(\"/notes\",(req,res)=>{const title=req.body?.title;if(typeof title!==\"string\"||!title.trim()||title.length>120)return res.status(400).json({error:\"Invalid title\"});const id=crypto.randomUUID();const note={id,title:title.trim()};notes.set(id,note);res.____(\"/notes/\"+id).status(201).json(note)});\napp.get(\"/notes/:id\",(req,res)=>{const n=notes.get(req.params.id);return n?res.json(n):res.status(404).json({error:\"Not found\"})});\n// Learning-only in-memory storage; import randomUUID or use global crypto in supported Node.",
+      "language": "express",
+      "id": "ExpressJS/05/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "404",
+        "401",
+        "429",
+        "403"
+      ],
+      "answerIndex": 0,
+      "explanation": "Return 404 for unavailable resources. In the example the missing token is 404.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Worked example",
+        "evidence": "const notes=new Map();\napp.post(\"/notes\",(req,res)=>{const title=req.body?.title;if(typeof title!==\"string\"||!title.trim()||title.length>120)return res.status(400).json({error:\"Invalid title\"});const id=crypto.randomUUID();const note={id,title:title.trim()};notes.set(id,note);res.location(\"/notes/\"+id).status(201).json(note)});\napp.get(\"/notes/:id\",(req,res)=>{const n=notes.get(req.params.id);return n?res.json(n):res.status(404).json({error:\"Not found\"})});\n// Learning-only in-memory storage; import randomUUID or use global crypto in supported Node."
+      },
+      "code": "const notes=new Map();\napp.post(\"/notes\",(req,res)=>{const title=req.body?.title;if(typeof title!==\"string\"||!title.trim()||title.length>120)return res.status(400).json({error:\"Invalid title\"});const id=crypto.randomUUID();const note={id,title:title.trim()};notes.set(id,note);res.location(\"/notes/\"+id).status(201).json(note)});\napp.get(\"/notes/:id\",(req,res)=>{const n=notes.get(req.params.id);return n?res.json(n):res.status(____).json({error:\"Not found\"})});\n// Learning-only in-memory storage; import randomUUID or use global crypto in supported Node.",
+      "language": "express",
+      "id": "ExpressJS/05/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “CRUD intent”?",
+      "options": [
+        "Service",
+        "Resource",
+        "Status",
+        "Method"
+      ],
+      "answerIndex": 3,
+      "explanation": "Method: CRUD intent. Process: Resource → Method → Service → Status.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | CRUD intent"
+      },
+      "id": "ExpressJS/05/09"
+    },
+    {
+      "prompt": "For REST API design, resource naming, CRUD:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+        "Do not return 404 for unavailable resources.",
+        "Explain why persistence and ownership are not required for production.",
+        "HTTP methods express actions while paths identify resources."
+      ],
+      "answerIndex": 3,
+      "explanation": "HTTP methods express actions while paths identify resources. The other choices reverse or contradict the lesson’s guidance: Return 404 for unavailable resources.; Explain why persistence and ownership are required for production.; Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Interview practice",
+        "evidence": "HTTP methods express actions while paths identify resources."
+      },
+      "id": "ExpressJS/05/10"
+    },
+    {
+      "prompt": "For REST API design, resource naming, CRUD:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Implement PATCH and DELETE using the same local Map, with allowlisted fields and 404 tests.",
+        "Avoid PUT when full replacement semantics are defined.",
+        "Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+        "Explain why persistence and ownership are not required for production."
+      ],
+      "answerIndex": 0,
+      "explanation": "Implement PATCH and DELETE using the same local Map, with allowlisted fields and 404 tests. The other choices reverse or contradict the lesson’s guidance: Explain why persistence and ownership are required for production.; Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.; Use PUT when full replacement semantics are defined..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/05-rest-resource-crud-design.html",
+        "section": "Practical scenario",
+        "evidence": "Implement PATCH and DELETE using the same local Map, with allowlisted fields and 404 tests."
+      },
+      "id": "ExpressJS/05/11"
+    },
+    {
+      "prompt": "For REST API design, resource naming, CRUD:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+        "Avoid PUT when full replacement semantics are defined.",
+        "Explain why persistence and ownership are not required for production.",
+        "Successful response with no body."
+      ],
+      "answerIndex": 3,
+      "explanation": "Successful response with no body. The other choices reverse or contradict the lesson’s guidance: Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.; Explain why persistence and ownership are required for production.; Use PUT when full replacement semantics are defined..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Interview practice",
+        "evidence": "Successful response with no body."
+      },
+      "id": "ExpressJS/05/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Stable id”?",
+      "options": [
+        "Resource",
+        "Status",
+        "Service",
+        "Method"
+      ],
+      "answerIndex": 0,
+      "explanation": "Resource: Stable id. Process: Resource → Method → Service → Status.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Resource | Stable id"
+      },
+      "id": "ExpressJS/05/13"
+    },
+    {
+      "prompt": "For REST API design, resource naming, CRUD:\nWhich statement matches the lesson’s guidance in “Resource modeling”?",
+      "options": [
+        "Explain why persistence and ownership are not required for production.",
+        "Do not return 404 for unavailable resources.",
+        "Avoid PUT when full replacement semantics are defined.",
+        "Name resources with nouns and stable IDs; collections /notes, item /notes/:id."
+      ],
+      "answerIndex": 3,
+      "explanation": "Name resources with nouns and stable IDs; collections /notes, item /notes/:id. The other choices reverse or contradict the lesson’s guidance: Use PUT when full replacement semantics are defined.; Return 404 for unavailable resources.; Explain why persistence and ownership are required for production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Resource modeling",
+        "evidence": "Name resources with nouns and stable IDs; collections /notes, item /notes/:id."
+      },
+      "id": "ExpressJS/05/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Contracts”?",
+      "options": [
+        "Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+        "Document body, id, filter and error formats.",
+        "Do not return 404 for unavailable resources.",
+        "Explain why persistence and ownership are not required for production."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document body, id, filter and error formats. The other choices reverse or contradict the lesson’s guidance: Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.; Return 404 for unavailable resources.; Explain why persistence and ownership are required for production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Contracts",
+        "evidence": "Document body, id, filter and error formats."
+      },
+      "id": "ExpressJS/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use PUT when full replacement semantics are defined.\nB. CRUD is just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use PUT when full replacement semantics are defined.\nB — CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Resource modeling",
+        "evidence": "Use PUT when full replacement semantics are defined."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Ownership",
+        "evidence": "CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination."
+      },
+      "id": "ExpressJS/05/16"
+    },
+    {
+      "prompt": "Which route is the conventional REST resource collection for listing notes?",
+      "options": [
+        "DELETE /notes",
+        "POST /getAllNotes",
+        "GET /deleteNotes",
+        "GET /notes"
+      ],
+      "answerIndex": 3,
+      "explanation": "A GET request to the collection resource retrieves notes.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Applied practice",
+        "evidence": "A GET request to the collection resource retrieves notes."
+      },
+      "id": "ExpressJS/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not return 404 for unavailable resources.\nB. Explain why persistence and ownership are required for production.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Return 404 for unavailable resources.\nB — Explain why persistence and ownership are required for production.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Contracts",
+        "evidence": "Return 404 for unavailable resources."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/qa/05-rest-resource-crud-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why persistence and ownership are required for production."
+      },
+      "id": "ExpressJS/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.\nB. Do not return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination.\nB — Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Ownership",
+        "evidence": "CRUD is not just database operations: enforce authentication, ownership and rules, derive actor identity server-side, prevent uncontrolled mass updates, use indexes and safe pagination."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Contracts",
+        "evidence": "Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete."
+      },
+      "id": "ExpressJS/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.\nB. Return 404 for unavailable resources.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete.\nB — Return 404 for unavailable resources.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Contracts",
+        "evidence": "Return 201 and Location for successful creation where suitable, 200 representation or 204 no body for update/delete."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/05-rest-resource-crud-design.html",
+        "section": "Contracts",
+        "evidence": "Return 404 for unavailable resources."
+      },
+      "id": "ExpressJS/05/20"
+    }
+  ]
+}

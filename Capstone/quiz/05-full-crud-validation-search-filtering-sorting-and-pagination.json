@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/05",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 5,
+  "title": "Full CRUD, validation, search, filtering, sorting and pagination.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/05-capstone-crud-validation-search-page.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/05-capstone-crud-validation-search-page.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAllowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before ____.",
+      "options": [
+        "pagination",
+        "filtering",
+        "debouncing",
+        "throttling"
+      ],
+      "answerIndex": 0,
+      "explanation": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination."
+      },
+      "id": "Capstone/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nGET /products?search=&sort=&____=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions.",
+      "options": [
+        "limit",
+        "cursor",
+        "offset",
+        "page"
+      ],
+      "answerIndex": 1,
+      "explanation": "GET /products?search=&sort=&cursor=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Endpoints",
+        "evidence": "GET /products?search=&sort=&cursor=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions."
+      },
+      "id": "Capstone/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAllowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant ____ before pagination.",
+      "options": [
+        "rowspan",
+        "colspan",
+        "headers",
+        "scope"
+      ],
+      "answerIndex": 3,
+      "explanation": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination."
+      },
+      "id": "Capstone/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNormalize user text, avoid mass ____, enforce ownership.",
+      "options": [
+        "temporal dead zone",
+        "declaration",
+        "initialization",
+        "assignment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Normalize user text, avoid mass assignment, enforce ownership.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Business rules",
+        "evidence": "Normalize user text, avoid mass assignment, enforce ownership."
+      },
+      "id": "Capstone/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPrevent client-modified price/stock from changing authoritative ____.",
+      "options": [
+        "flex-shrink",
+        "order",
+        "flex-grow",
+        "flex-basis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prevent client-modified price/stock from changing authoritative order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interview practice",
+        "evidence": "Prevent client-modified price/stock from changing authoritative order."
+      },
+      "id": "Capstone/05/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine ____ and response codes per endpoint.",
+      "options": [
+        "request size limit",
+        "Helmet",
+        "CORS",
+        "validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Define validation and response codes per endpoint.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Endpoints",
+        "evidence": "Define validation and response codes per endpoint."
+      },
+      "id": "Capstone/05/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVerify stock/price from DB, idempotency for order creation if implemented, conflict handling and ____ for dependent writes.",
+      "options": [
+        "session",
+        "transaction",
+        "commit",
+        "rollback"
+      ],
+      "answerIndex": 1,
+      "explanation": "Verify stock/price from DB, idempotency for order creation if implemented, conflict handling and transaction for dependent writes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Business rules",
+        "evidence": "Verify stock/price from DB, idempotency for order creation if implemented, conflict handling and transaction for dependent writes."
+      },
+      "id": "Capstone/05/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate/scope”?",
+      "options": [
+        "Request",
+        "Response",
+        "Query",
+        "Mutation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Request: Validate/scope. Process: Request → Query → Mutation → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Validate/scope"
+      },
+      "id": "Capstone/05/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Endpoints”?",
+      "options": [
+        "Normalize user text, prefer mass assignment, enforce ownership.",
+        "Protect performance and prefer unbounded responses.",
+        "GET /products?search=&sort=&cursor=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions.",
+        "Use projection to prefer exposing secrets or internal fields."
+      ],
+      "answerIndex": 2,
+      "explanation": "GET /products?search=&sort=&cursor=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions. The other choices reverse or contradict the lesson’s guidance: Protect performance and avoid unbounded responses.; Normalize user text, avoid mass assignment, enforce ownership.; Use projection to avoid exposing secrets or internal fields..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Endpoints",
+        "evidence": "GET /products?search=&sort=&cursor=; POST/PATCH/DELETE products only permitted staff; GET /orders own/scoped; POST /orders server calculates totals and reserves stock; PATCH status allowed transitions."
+      },
+      "id": "Capstone/05/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Business rules”?",
+      "options": [
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Normalize user text, prefer mass assignment, enforce ownership.",
+        "Protect performance and prefer unbounded responses.",
+        "Verify stock/price from DB, idempotency for order creation if implemented, conflict handling and transaction for dependent writes."
+      ],
+      "answerIndex": 3,
+      "explanation": "Verify stock/price from DB, idempotency for order creation if implemented, conflict handling and transaction for dependent writes. The other choices reverse or contradict the lesson’s guidance: Normalize user text, avoid mass assignment, enforce ownership.; Protect performance and avoid unbounded responses.; Use projection to avoid exposing secrets or internal fields..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Business rules",
+        "evidence": "Verify stock/price from DB, idempotency for order creation if implemented, conflict handling and transaction for dependent writes."
+      },
+      "id": "Capstone/05/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Items/status”?",
+      "options": [
+        "Response",
+        "Query",
+        "Mutation",
+        "Request"
+      ],
+      "answerIndex": 0,
+      "explanation": "Response: Items/status. Process: Request → Query → Mutation → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interactive diagram",
+        "evidence": "Response | Items/status"
+      },
+      "id": "Capstone/05/11"
+    },
+    {
+      "prompt": "For Full CRUD, validation, search, filtering, sorting and pagination.:\nWhich statement matches the lesson’s guidance in “Endpoints”?",
+      "options": [
+        "Define validation and response codes per endpoint.",
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Protect performance and prefer unbounded responses.",
+        "Normalize user text, prefer mass assignment, enforce ownership."
+      ],
+      "answerIndex": 0,
+      "explanation": "Define validation and response codes per endpoint. The other choices reverse or contradict the lesson’s guidance: Normalize user text, avoid mass assignment, enforce ownership.; Protect performance and avoid unbounded responses.; Use projection to avoid exposing secrets or internal fields..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Endpoints",
+        "evidence": "Define validation and response codes per endpoint."
+      },
+      "id": "Capstone/05/12"
+    },
+    {
+      "prompt": "For Full CRUD, validation, search, filtering, sorting and pagination.:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Protect performance and prefer unbounded responses.",
+        "Prevent client-modified price/stock from changing authoritative order.",
+        "Normalize user text, prefer mass assignment, enforce ownership."
+      ],
+      "answerIndex": 2,
+      "explanation": "Prevent client-modified price/stock from changing authoritative order. The other choices reverse or contradict the lesson’s guidance: Protect performance and avoid unbounded responses.; Use projection to avoid exposing secrets or internal fields.; Normalize user text, avoid mass assignment, enforce ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interview practice",
+        "evidence": "Prevent client-modified price/stock from changing authoritative order."
+      },
+      "id": "Capstone/05/13"
+    },
+    {
+      "prompt": "For Full CRUD, validation, search, filtering, sorting and pagination.:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Protect performance and prefer unbounded responses.",
+        "Normalize user text, prefer mass assignment, enforce ownership.",
+        "Implement complete CRUD and order transitions with local fixtures; test invalid payload, duplicate/conflict, empty/list and authorization."
+      ],
+      "answerIndex": 3,
+      "explanation": "Implement complete CRUD and order transitions with local fixtures; test invalid payload, duplicate/conflict, empty/list and authorization. The other choices reverse or contradict the lesson’s guidance: Normalize user text, avoid mass assignment, enforce ownership.; Protect performance and avoid unbounded responses.; Use projection to avoid exposing secrets or internal fields..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/qa/05-capstone-crud-validation-search-page.html",
+        "section": "Practical scenario",
+        "evidence": "Implement complete CRUD and order transitions with local fixtures; test invalid payload, duplicate/conflict, empty/list and authorization."
+      },
+      "id": "Capstone/05/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Queries”?",
+      "options": [
+        "Protect performance and prefer unbounded responses.",
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Return items and next cursor.",
+        "Normalize user text, prefer mass assignment, enforce ownership."
+      ],
+      "answerIndex": 2,
+      "explanation": "Return items and next cursor. The other choices reverse or contradict the lesson’s guidance: Use projection to avoid exposing secrets or internal fields.; Protect performance and avoid unbounded responses.; Normalize user text, avoid mass assignment, enforce ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Return items and next cursor."
+      },
+      "id": "Capstone/05/15"
+    },
+    {
+      "prompt": "For Full CRUD, validation, search, filtering, sorting and pagination.:\nWhich statement matches the lesson’s guidance in “Queries”?",
+      "options": [
+        "Use projection to prefer exposing secrets or internal fields.",
+        "Normalize user text, prefer mass assignment, enforce ownership.",
+        "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination.",
+        "Protect performance and prefer unbounded responses."
+      ],
+      "answerIndex": 2,
+      "explanation": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination. The other choices reverse or contradict the lesson’s guidance: Use projection to avoid exposing secrets or internal fields.; Normalize user text, avoid mass assignment, enforce ownership.; Protect performance and avoid unbounded responses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Allowlist search/sort/filter, bound limit, use deterministic cursor with tie-breaker, enforce tenant scope before pagination."
+      },
+      "id": "Capstone/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Protect performance and avoid unbounded responses.\nB. Use projection to prefer exposing secrets or internal fields.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Protect performance and avoid unbounded responses.\nB — Use projection to avoid exposing secrets or internal fields.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interview practice",
+        "evidence": "Protect performance and avoid unbounded responses."
+      },
+      "secondarySource": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Use projection to avoid exposing secrets or internal fields."
+      },
+      "id": "Capstone/05/17"
+    },
+    {
+      "prompt": "Why paginate a potentially large product list?",
+      "options": [
+        "Avoid returning any records",
+        "Bound response size and improve usability",
+        "Avoid all validation",
+        "Remove the need for a database"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pagination limits transferred and processed results while allowing navigation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Applied practice",
+        "evidence": "Pagination limits transferred and processed results while allowing navigation."
+      },
+      "id": "Capstone/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Protect performance and prefer unbounded responses.\nB. Normalize user text, avoid mass assignment, enforce ownership.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Protect performance and avoid unbounded responses.\nB — Normalize user text, avoid mass assignment, enforce ownership.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Interview practice",
+        "evidence": "Protect performance and avoid unbounded responses."
+      },
+      "secondarySource": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Business rules",
+        "evidence": "Normalize user text, avoid mass assignment, enforce ownership."
+      },
+      "id": "Capstone/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Normalize user text, avoid mass assignment, enforce ownership.\nB. Use projection to avoid exposing secrets or internal fields.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Normalize user text, avoid mass assignment, enforce ownership.\nB — Use projection to avoid exposing secrets or internal fields.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Business rules",
+        "evidence": "Normalize user text, avoid mass assignment, enforce ownership."
+      },
+      "secondarySource": {
+        "path": "Capstone/05-capstone-crud-validation-search-page.html",
+        "section": "Queries",
+        "evidence": "Use projection to avoid exposing secrets or internal fields."
+      },
+      "id": "Capstone/05/20"
+    }
+  ]
+}

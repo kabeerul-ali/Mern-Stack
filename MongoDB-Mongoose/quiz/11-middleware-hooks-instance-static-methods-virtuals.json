@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/11",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 11,
+  "title": "Middleware/hooks, instance/static methods, virtuals",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/11-mongoose-hooks-methods-virtuals.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nSave hooks do not automatically cover ____ updates.",
+      "options": [
+        "document",
+        "query",
+        "model",
+        "schema"
+      ],
+      "answerIndex": 1,
+      "explanation": "Save hooks do not automatically cover query updates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Middleware",
+        "evidence": "Save hooks do not automatically cover query updates."
+      },
+      "id": "MongoDB-Mongoose/11/01"
+    },
+    {
+      "prompt": "Why should a save hook avoid being assumed to run for every possible update operation?",
+      "options": [
+        "Hooks run exclusively in React",
+        "Every update is a save() call",
+        "Different operations have different middleware types and triggers",
+        "MongoDB executes all JavaScript hooks directly"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mongoose distinguishes document, query and other middleware; check which operation triggers the hook.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "Mongoose distinguishes document, query and other middleware; check which operation triggers the hook."
+      },
+      "id": "MongoDB-Mongoose/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSave hooks do not automatically ____ query updates.",
+      "options": [
+        "cover",
+        "none",
+        "contain",
+        "scale-down"
+      ],
+      "answerIndex": 0,
+      "explanation": "Save hooks do not automatically cover query updates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Middleware",
+        "evidence": "Save hooks do not automatically cover query updates."
+      },
+      "id": "MongoDB-Mongoose/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ commonly runs before later save transformations.",
+      "options": [
+        "Helmet",
+        "Validation",
+        "rate limiting",
+        "CORS"
+      ],
+      "answerIndex": 1,
+      "explanation": "Validation commonly runs before later save transformations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Safety",
+        "evidence": "Validation commonly runs before later save transformations."
+      },
+      "id": "MongoDB-Mongoose/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHooks run before/after applicable operations; context differs for document/query/model/aggregate ____.",
+      "options": [
+        "middleware",
+        "repository",
+        "controller",
+        "service"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hooks run before/after applicable operations; context differs for document/query/model/aggregate middleware.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Middleware",
+        "evidence": "Hooks run before/after applicable operations; context differs for document/query/model/aggregate middleware."
+      },
+      "id": "MongoDB-Mongoose/11/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVirtuals compute properties without storing by default; configure ____ output explicitly.",
+      "options": [
+        "Date",
+        "Number",
+        "JSON",
+        "BSON"
+      ],
+      "answerIndex": 2,
+      "explanation": "Virtuals compute properties without storing by default; configure JSON output explicitly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Methods/virtuals",
+        "evidence": "Virtuals compute properties without storing by default; configure JSON output explicitly."
+      },
+      "id": "MongoDB-Mongoose/11/06"
+    },
+    {
+      "prompt": "Which kind of middleware runs before a matching operation?",
+      "options": [
+        "post hook",
+        "pre hook",
+        "static method",
+        "virtual property"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pre middleware runs before the corresponding operation.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "Pre middleware runs before the corresponding operation."
+      },
+      "id": "MongoDB-Mongoose/11/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not hide critical security/business checks solely in a ____ that other write paths may bypass.",
+      "options": [
+        "context",
+        "element",
+        "hook",
+        "prop"
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not hide critical security/business checks solely in a hook that other write paths may bypass.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Safety",
+        "evidence": "Do not hide critical security/business checks solely in a hook that other write paths may bypass."
+      },
+      "id": "MongoDB-Mongoose/11/08"
+    },
+    {
+      "prompt": "Which stage follows “Operation” in the lesson diagram?",
+      "options": [
+        "Serialize",
+        "Document",
+        "Schema",
+        "Operation"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Operation | Document | Serialize"
+      },
+      "id": "MongoDB-Mongoose/11/09"
+    },
+    {
+      "prompt": "Which stage follows “Document” in the lesson diagram?",
+      "options": [
+        "Schema",
+        "Operation",
+        "Document",
+        "Serialize"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Operation | Document | Serialize"
+      },
+      "id": "MongoDB-Mongoose/11/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trigger hooks”?",
+      "options": [
+        "Document",
+        "Serialize",
+        "Schema",
+        "Operation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Operation: Trigger hooks. Process: Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Operation | Trigger hooks"
+      },
+      "id": "MongoDB-Mongoose/11/11"
+    },
+    {
+      "prompt": "For Middleware/hooks, instance/static methods, virtuals:\nWhich stage follows “Schema” in the lesson diagram?",
+      "options": [
+        "Document",
+        "Schema",
+        "Serialize",
+        "Operation"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Operation | Document | Serialize"
+      },
+      "id": "MongoDB-Mongoose/11/12"
+    },
+    {
+      "prompt": "A fullName value is derived from firstName and lastName and should not be persisted separately. What fits?",
+      "options": [
+        "Virtual getter",
+        "Collection drop",
+        "Connection string",
+        "Unique index"
+      ],
+      "answerIndex": 0,
+      "explanation": "A virtual getter computes a property without storing a separate database field.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "A virtual getter computes a property without storing a separate database field."
+      },
+      "id": "MongoDB-Mongoose/11/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Methods”?",
+      "options": [
+        "Serialize",
+        "Schema",
+        "Operation",
+        "Document"
+      ],
+      "answerIndex": 3,
+      "explanation": "Document: Methods. Process: Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Document | Methods"
+      },
+      "id": "MongoDB-Mongoose/11/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Virtual output”?",
+      "options": [
+        "Operation",
+        "Document",
+        "Schema",
+        "Serialize"
+      ],
+      "answerIndex": 3,
+      "explanation": "Serialize: Virtual output. Process: Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Serialize | Virtual output"
+      },
+      "id": "MongoDB-Mongoose/11/15"
+    },
+    {
+      "prompt": "Which method is intended to operate on a specific Mongoose document?",
+      "options": [
+        "Connection event",
+        "Database index",
+        "Instance method",
+        "Static model method only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Instance methods have access to the document on which they are called.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "Instance methods have access to the document on which they are called."
+      },
+      "id": "MongoDB-Mongoose/11/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Register”?",
+      "options": [
+        "Schema",
+        "Serialize",
+        "Document",
+        "Operation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Schema: Register. Process: Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Register"
+      },
+      "id": "MongoDB-Mongoose/11/17"
+    },
+    {
+      "prompt": "For Middleware/hooks, instance/static methods, virtuals:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Operation",
+        "Schema",
+        "Serialize",
+        "Document"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Schema → Operation → Document → Serialize.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Operation | Document | Serialize"
+      },
+      "id": "MongoDB-Mongoose/11/18"
+    },
+    {
+      "prompt": "Which method is called on a model rather than one document?",
+      "options": [
+        "Static method",
+        "Instance virtual",
+        "Document getter",
+        "Instance method"
+      ],
+      "answerIndex": 0,
+      "explanation": "Static methods belong to the model and can represent model-level operations.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "Static methods belong to the model and can represent model-level operations."
+      },
+      "id": "MongoDB-Mongoose/11/19"
+    },
+    {
+      "prompt": "Which Mongoose feature exposes a computed property without necessarily storing it in MongoDB?",
+      "options": [
+        "Unique index",
+        "TTL index",
+        "Virtual",
+        "Connection pool"
+      ],
+      "answerIndex": 2,
+      "explanation": "Virtuals derive properties from document data and are not automatically persisted.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/11-mongoose-hooks-methods-virtuals.html",
+        "section": "Applied practice",
+        "evidence": "Virtuals derive properties from document data and are not automatically persisted."
+      },
+      "id": "MongoDB-Mongoose/11/20"
+    }
+  ]
+}

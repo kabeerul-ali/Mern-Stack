@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/16",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 16,
+  "title": "Script loading: defer, async, module; link rel stylesheet",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/02-document-structure.html",
+    "HTML/13-metadata-title-seo-scripts.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/02-document-structure.html",
+    "HTML/qa/13-metadata-title-seo-scripts.html"
+  ],
+  "questions": [
+    {
+      "prompt": "For Script loading: defer, async, module; link rel stylesheet:\nWhat is <!DOCTYPE html>?",
+      "options": [
+        "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element.",
+        "The <html> element is the root element containing the document's head and body.",
+        "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+        "It triggers standards mode and avoids legacy quirks in layout."
+      ],
+      "answerIndex": 0,
+      "explanation": "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/02-document-structure.html",
+        "section": "What is <!DOCTYPE html>?",
+        "evidence": "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element."
+      },
+      "id": "HTML/16/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNormal — Parsing is paused while fetched — Immediately when ready at that parser ____",
+      "options": [
+        "display",
+        "position",
+        "visibility",
+        "opacity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Normal — Parsing is paused while fetched — Immediately when ready at that parser position",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Normal — Parsing is paused while fetched — Immediately when ready at that parser position"
+      },
+      "id": "HTML/16/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDownloads ____ HTML parsing continues.",
+      "options": [
+        "for",
+        "for...in",
+        "while",
+        "do-while"
+      ],
+      "answerIndex": 2,
+      "explanation": "Downloads while HTML parsing continues.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Downloads while HTML parsing continues."
+      },
+      "id": "HTML/16/03"
+    },
+    {
+      "prompt": "Why set lang?",
+      "options": [
+        "A well-formed document helps browsers interpret the page consistently, gives assistive technologies meaningful structure, and makes code easier to maintain.",
+        "It gives the document language to screen readers, language tools and browsers.",
+        "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+        "It declares the primary language of the document, helping assistive technologies and other tools interpret the content appropriately."
+      ],
+      "answerIndex": 1,
+      "explanation": "It gives the document language to screen readers, language tools and browsers.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Interview practice",
+        "evidence": "It gives the document language to screen readers, language tools and browsers."
+      },
+      "id": "HTML/16/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUseful for independent scripts that do not depend on DOM ____ or each other.",
+      "options": [
+        "flex-basis",
+        "order",
+        "gap",
+        "flex-grow"
+      ],
+      "answerIndex": 1,
+      "explanation": "Useful for independent scripts that do not depend on DOM order or each other.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Useful for independent scripts that do not depend on DOM order or each other."
+      },
+      "id": "HTML/16/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nModule scripts defer by default and load their ____ graph.",
+      "options": [
+        "optionalDependency",
+        "devDependency",
+        "peerDependency",
+        "dependency"
+      ],
+      "answerIndex": 3,
+      "explanation": "Module scripts defer by default and load their dependency graph.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Parsing and script ordering",
+        "evidence": "Module scripts defer by default and load their dependency graph."
+      },
+      "id": "HTML/16/06"
+    },
+    {
+      "prompt": "What does <html lang=\"en\"> mean?",
+      "options": [
+        "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+        "It declares the primary language of the document, helping assistive technologies and other tools interpret the content appropriately.",
+        "It declares the root document element and identifies English as the primary language.",
+        "The <html> element is the root element containing the document's head and body."
+      ],
+      "answerIndex": 2,
+      "explanation": "It declares the root document element and identifies English as the primary language.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/02-document-structure.html",
+        "section": "What does <html lang=\"en\"> mean?",
+        "evidence": "It declares the root document element and identifies English as the primary language."
+      },
+      "id": "HTML/16/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMultiple ____ scripts do not guarantee execution order.",
+      "options": [
+        "async",
+        "defer",
+        "module",
+        "stylesheet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multiple async scripts do not guarantee execution order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Multiple async scripts do not guarantee execution order."
+      },
+      "id": "HTML/16/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "module",
+        "async",
+        "stylesheet",
+        "defer"
+      ],
+      "answerIndex": 3,
+      "explanation": "A deferred external classic script executes after parsing and before DOMContentLoaded; modules defer by default. In the example the missing token is defer.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "<script src=\"/js/app.js\" defer></script>"
+      },
+      "code": "<script src=\"/js/app.js\" ____></script>",
+      "language": "html",
+      "id": "HTML/16/09"
+    },
+    {
+      "prompt": "For Script loading: defer, async, module; link rel stylesheet:\nIn the lesson’s process, which stage corresponds to “Choose standards mode”?",
+      "options": [
+        "head",
+        "body",
+        "Document",
+        "DOCTYPE"
+      ],
+      "answerIndex": 3,
+      "explanation": "DOCTYPE: Choose standards mode. Process: DOCTYPE → head → body → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "DOCTYPE | Choose standards mode"
+      },
+      "id": "HTML/16/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Parsing and script ordering”?",
+      "options": [
+        "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order.",
+        "Multiple async scripts do guarantee execution order.",
+        "What is not the difference between async and defer?Both download scripts without blocking HTML parsing during download.",
+        "async runs as soon as ready; order is guaranteed."
+      ],
+      "answerIndex": 0,
+      "explanation": "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order. The other choices reverse or contradict the lesson’s guidance: What is the difference between async and defer?Both download scripts without blocking HTML parsing during download.; Multiple async scripts do not guarantee execution order.; async runs as soon as ready; order is not guaranteed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Parsing and script ordering",
+        "evidence": "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order."
+      },
+      "id": "HTML/16/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Loading JavaScript: normal, defer and async”?",
+      "options": [
+        "Useful for independent scripts that do depend on DOM order or each other.",
+        "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do preserve document execution order; defer external classic scripts execute after parsing in document order.",
+        "defer — In parallel with parsing — After parsing, in document order",
+        "Executes after HTML parsing is not complete."
+      ],
+      "answerIndex": 2,
+      "explanation": "defer — In parallel with parsing — After parsing, in document order The other choices reverse or contradict the lesson’s guidance: Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order.; Executes after HTML parsing is complete.; Useful for independent scripts that do not depend on DOM order or each other..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "defer — In parallel with parsing — After parsing, in document order"
+      },
+      "id": "HTML/16/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Content nodes”?",
+      "options": [
+        "head",
+        "body",
+        "Document",
+        "DOCTYPE"
+      ],
+      "answerIndex": 1,
+      "explanation": "body: Content nodes. Process: DOCTYPE → head → body → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "body | Content nodes"
+      },
+      "id": "HTML/16/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "module",
+        "defer",
+        "stylesheet",
+        "async"
+      ],
+      "answerIndex": 0,
+      "explanation": "Module scripts defer by default and load their dependency graph. In the example the missing token is module.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "JavaScript Module Scripts",
+        "evidence": "<script type=\"module\" src=\"/js/main.js\"></script>"
+      },
+      "code": "<script type=\"____\" src=\"/js/main.js\"></script>",
+      "language": "html",
+      "id": "HTML/16/14"
+    },
+    {
+      "prompt": "For Script loading: defer, async, module; link rel stylesheet:\nWhich statement matches the lesson’s guidance in “Loading JavaScript: normal, defer and async”?",
+      "options": [
+        "When the browser reaches it while parsing HTML, it generally pauses parsing to fetch and execute the script.",
+        "Executes after HTML parsing is not complete.",
+        "Normal — Parsing is not paused while fetched — Immediately when ready at that parser position",
+        "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do preserve document execution order; defer external classic scripts execute after parsing in document order."
+      ],
+      "answerIndex": 0,
+      "explanation": "When the browser reaches it while parsing HTML, it generally pauses parsing to fetch and execute the script. The other choices reverse or contradict the lesson’s guidance: Executes after HTML parsing is complete.; Normal — Parsing is paused while fetched — Immediately when ready at that parser position; Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "When the browser reaches it while parsing HTML, it generally pauses parsing to fetch and execute the script."
+      },
+      "id": "HTML/16/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Executes after HTML parsing is complete.\nB. Executes as soon as it is not ready, potentially pausing parsing.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Executes after HTML parsing is complete.\nB — Executes as soon as it is ready, potentially pausing parsing.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Executes after HTML parsing is complete."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Executes as soon as it is ready, potentially pausing parsing."
+      },
+      "id": "HTML/16/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is the difference between async and defer?Both download scripts without blocking HTML parsing during download.\nB. Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What is the difference between async and defer?Both download scripts without blocking HTML parsing during download.\nB — Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Interview Questions and Answers",
+        "evidence": "What is the difference between async and defer?Both download scripts without blocking HTML parsing during download."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Parsing and script ordering",
+        "evidence": "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order."
+      },
+      "id": "HTML/16/17"
+    },
+    {
+      "prompt": "Which classic external script runs after parsing while preserving its order among other deferred scripts?",
+      "options": [
+        "<script src=\"app.js\"></script>",
+        "<script src=\"app.js\" async></script>",
+        "<link rel=\"stylesheet\" href=\"app.js\">",
+        "<script src=\"app.js\" defer></script>"
+      ],
+      "answerIndex": 3,
+      "explanation": "defer downloads in parallel and executes after parsing, in document order among deferred classic scripts.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Applied practice",
+        "evidence": "defer downloads in parallel and executes after parsing, in document order among deferred classic scripts."
+      },
+      "id": "HTML/16/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep script loading intentional and always rely on timing guesses.\nB. Executes after HTML parsing is complete.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep script loading intentional and never rely on timing guesses.\nB — Executes after HTML parsing is complete.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Resource loading",
+        "evidence": "Keep script loading intentional and never rely on timing guesses."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Executes after HTML parsing is complete."
+      },
+      "id": "HTML/16/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use import and export to organize code.\nB. Useful for independent scripts that do not depend on DOM order or each other.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use import and export to organize code.\nB — Useful for independent scripts that do not depend on DOM order or each other.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "JavaScript Module Scripts",
+        "evidence": "Use import and export to organize code."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Loading JavaScript: normal, defer and async",
+        "evidence": "Useful for independent scripts that do not depend on DOM order or each other."
+      },
+      "id": "HTML/16/20"
+    }
+  ]
+}

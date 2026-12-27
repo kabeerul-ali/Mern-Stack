@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/12",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 12,
+  "title": "XSS basics and safe DOM updates",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/12-xss-safe-dom-updates.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/12-xss-safe-dom-updates.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nCross-site scripting occurs when untrusted data is interpreted as executable ____/active markup in a page.",
+      "options": [
+        "link",
+        "doctype",
+        "script",
+        "title"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page."
+      },
+      "id": "Browser-JavaScript/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUser input, ____ parameters and API content are untrusted even if they appear familiar.",
+      "options": [
+        "URL",
+        "history.replaceState",
+        "location",
+        "URLSearchParams"
+      ],
+      "answerIndex": 0,
+      "explanation": "User input, URL parameters and API content are untrusted even if they appear familiar.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "User input, URL parameters and API content are untrusted even if they appear familiar."
+      },
+      "id": "Browser-JavaScript/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid ____, document.write, eval and string-based handlers with untrusted values.",
+      "options": [
+        "value",
+        "innerText",
+        "textContent",
+        "innerHTML"
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid innerHTML, document.write, eval and string-based handlers with untrusted values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Avoid innerHTML, document.write, eval and string-based handlers with untrusted values."
+      },
+      "id": "Browser-JavaScript/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ for plain text, createElement and safe fixed attributes for DOM construction.",
+      "options": [
+        "textContent",
+        "value",
+        "innerText",
+        "innerHTML"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Use textContent for plain text, createElement and safe fixed attributes for DOM construction."
+      },
+      "id": "Browser-JavaScript/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nURLs need protocol validation, and robust HTML ____ is necessary only when intentionally allowing rich HTML.",
+      "options": [
+        "authentication",
+        "sanitization",
+        "schema validation",
+        "authorization"
+      ],
+      "answerIndex": 1,
+      "explanation": "URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML."
+      },
+      "id": "Browser-JavaScript/12/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Defense in depth”?",
+      "options": [
+        "URLs need protocol validation, and robust HTML sanitization is not necessary only when intentionally allowing rich HTML.",
+        "CSP limits script/resource sources but is a substitute for correct output encoding.",
+        "Server validation, secure cookies and least privilege reduce impact; test with benign text that includes angle brackets and confirm it remains text.",
+        "Type benign angle brackets; confirm they render literally and do become elements."
+      ],
+      "answerIndex": 2,
+      "explanation": "Server validation, secure cookies and least privilege reduce impact; test with benign text that includes angle brackets and confirm it remains text. The other choices reverse or contradict the lesson’s guidance: Type benign angle brackets; confirm they render literally and do not become elements.; CSP limits script/resource sources but is not a substitute for correct output encoding.; URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Defense in depth",
+        "evidence": "Server validation, secure cookies and least privilege reduce impact; test with benign text that includes angle brackets and confirm it remains text."
+      },
+      "id": "Browser-JavaScript/12/06"
+    },
+    {
+      "prompt": "For XSS basics and safe DOM updates:\nWhich statement matches the lesson’s guidance in “Defense in depth”?",
+      "options": [
+        "CSP limits script/resource sources but is a substitute for correct output encoding.",
+        "Avoid textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+        "URLs need protocol validation, and robust HTML sanitization is not necessary only when intentionally allowing rich HTML.",
+        "React escapes ordinary interpolated text but unsafe HTML sinks remain dangerous."
+      ],
+      "answerIndex": 3,
+      "explanation": "React escapes ordinary interpolated text but unsafe HTML sinks remain dangerous. The other choices reverse or contradict the lesson’s guidance: CSP limits script/resource sources but is not a substitute for correct output encoding.; Use textContent for plain text, createElement and safe fixed attributes for DOM construction.; URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Defense in depth",
+        "evidence": "React escapes ordinary interpolated text but unsafe HTML sinks remain dangerous."
+      },
+      "id": "Browser-JavaScript/12/07"
+    },
+    {
+      "prompt": "For XSS basics and safe DOM updates:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Type benign angle brackets; confirm they render literally and do not become elements.",
+        "Cross-site scripting occurs when untrusted data is not interpreted as executable script/active markup in a page.",
+        "Prefer innerHTML, document.write, eval and string-based handlers with untrusted values.",
+        "User input, URL parameters and API content are not untrusted even if they appear familiar."
+      ],
+      "answerIndex": 0,
+      "explanation": "Type benign angle brackets; confirm they render literally and do not become elements. The other choices reverse or contradict the lesson’s guidance: User input, URL parameters and API content are untrusted even if they appear familiar.; Avoid innerHTML, document.write, eval and string-based handlers with untrusted values.; Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/12-xss-safe-dom-updates.html",
+        "section": "Practical scenario",
+        "evidence": "Type benign angle brackets; confirm they render literally and do not become elements."
+      },
+      "id": "Browser-JavaScript/12/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Safer output handling”?",
+      "options": [
+        "Avoid textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+        "URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML.",
+        "Prefer innerHTML, document.write, eval and string-based handlers with untrusted values.",
+        "Avoid mature libraries configured for the context."
+      ],
+      "answerIndex": 1,
+      "explanation": "URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML. The other choices reverse or contradict the lesson’s guidance: Use textContent for plain text, createElement and safe fixed attributes for DOM construction.; Avoid innerHTML, document.write, eval and string-based handlers with untrusted values.; Use mature libraries configured for the context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML."
+      },
+      "id": "Browser-JavaScript/12/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “XSS and trust boundaries”?",
+      "options": [
+        "User input, URL parameters and API content are not untrusted even if they appear familiar.",
+        "Cross-site scripting occurs when untrusted data is not interpreted as executable script/active markup in a page.",
+        "Type benign angle brackets; confirm they render literally and do become elements.",
+        "Stored, reflected and DOM-based cases differ in where data originates and when it is inserted."
+      ],
+      "answerIndex": 3,
+      "explanation": "Stored, reflected and DOM-based cases differ in where data originates and when it is inserted. The other choices reverse or contradict the lesson’s guidance: Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page.; User input, URL parameters and API content are untrusted even if they appear familiar.; Type benign angle brackets; confirm they render literally and do not become elements..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "Stored, reflected and DOM-based cases differ in where data originates and when it is inserted."
+      },
+      "id": "Browser-JavaScript/12/10"
+    },
+    {
+      "prompt": "For XSS basics and safe DOM updates:\nWhich statement matches the lesson’s guidance in “Safer output handling”?",
+      "options": [
+        "Avoid textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+        "Use mature libraries configured for the context.",
+        "URLs need protocol validation, and robust HTML sanitization is not necessary only when intentionally allowing rich HTML.",
+        "Prefer innerHTML, document.write, eval and string-based handlers with untrusted values."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use mature libraries configured for the context. The other choices reverse or contradict the lesson’s guidance: Use textContent for plain text, createElement and safe fixed attributes for DOM construction.; URLs need protocol validation, and robust HTML sanitization is necessary only when intentionally allowing rich HTML.; Avoid innerHTML, document.write, eval and string-based handlers with untrusted values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Use mature libraries configured for the context."
+      },
+      "id": "Browser-JavaScript/12/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Treat as text”?",
+      "options": [
+        "Untrusted data",
+        "Safe sink",
+        "Browser",
+        "Defense"
+      ],
+      "answerIndex": 2,
+      "explanation": "Browser: Treat as text. Process: Untrusted data → Safe sink → Browser → Defense.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Interactive diagram",
+        "evidence": "Browser | Treat as text"
+      },
+      "id": "Browser-JavaScript/12/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “User or API input”?",
+      "options": [
+        "Browser",
+        "Safe sink",
+        "Untrusted data",
+        "Defense"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untrusted data: User or API input. Process: Untrusted data → Safe sink → Browser → Defense.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Interactive diagram",
+        "evidence": "Untrusted data | User or API input"
+      },
+      "id": "Browser-JavaScript/12/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “XSS basics and safe DOM updates”?",
+      "options": [
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "CSP limits script/resource sources but is a substitute for correct output encoding.",
+        "Type benign angle brackets; confirm they render literally and do become elements.",
+        "User input, URL parameters and API content are not untrusted even if they appear familiar."
+      ],
+      "answerIndex": 0,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: CSP limits script/resource sources but is not a substitute for correct output encoding.; User input, URL parameters and API content are untrusted even if they appear familiar.; Type benign angle brackets; confirm they render literally and do not become elements..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS basics and safe DOM updates",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/12/14"
+    },
+    {
+      "prompt": "For XSS basics and safe DOM updates:\nWhich statement matches the lesson’s guidance in “Defense in depth”?\n(Review item 15)",
+      "options": [
+        "Cross-site scripting occurs when untrusted data is not interpreted as executable script/active markup in a page.",
+        "Avoid mature libraries configured for the context.",
+        "User input, URL parameters and API content are not untrusted even if they appear familiar.",
+        "CSP limits script/resource sources but is not a substitute for correct output encoding."
+      ],
+      "answerIndex": 3,
+      "explanation": "CSP limits script/resource sources but is not a substitute for correct output encoding. The other choices reverse or contradict the lesson’s guidance: Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page.; User input, URL parameters and API content are untrusted even if they appear familiar.; Use mature libraries configured for the context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Defense in depth",
+        "evidence": "CSP limits script/resource sources but is not a substitute for correct output encoding."
+      },
+      "id": "Browser-JavaScript/12/15"
+    },
+    {
+      "prompt": "Which assignment displays untrusted user input as plain text rather than parsing it as markup?",
+      "options": [
+        "element.innerHTML = userInput",
+        "document.write(userInput)",
+        "element.textContent = userInput",
+        "element.insertAdjacentHTML('beforeend', userInput)"
+      ],
+      "answerIndex": 2,
+      "explanation": "textContent writes literal text nodes, avoiding HTML interpretation of the string.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Applied practice",
+        "evidence": "textContent writes literal text nodes, avoiding HTML interpretation of the string."
+      },
+      "id": "Browser-JavaScript/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CSP limits script/resource sources but is not a substitute for correct output encoding.\nB. Stored, reflected and DOM-based cases differ in where data originates and when it is inserted.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — CSP limits script/resource sources but is not a substitute for correct output encoding.\nB — Stored, reflected and DOM-based cases differ in where data originates and when it is inserted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Defense in depth",
+        "evidence": "CSP limits script/resource sources but is not a substitute for correct output encoding."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "Stored, reflected and DOM-based cases differ in where data originates and when it is inserted."
+      },
+      "id": "Browser-JavaScript/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Type benign angle brackets; confirm they render literally and do become elements.\nB. Use textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Type benign angle brackets; confirm they render literally and do not become elements.\nB — Use textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/qa/12-xss-safe-dom-updates.html",
+        "section": "Practical scenario",
+        "evidence": "Type benign angle brackets; confirm they render literally and do not become elements."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Use textContent for plain text, createElement and safe fixed attributes for DOM construction."
+      },
+      "id": "Browser-JavaScript/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. User input, URL parameters and API content are untrusted even if they appear familiar.\nB. Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — User input, URL parameters and API content are untrusted even if they appear familiar.\nB — Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "User input, URL parameters and API content are untrusted even if they appear familiar."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "XSS and trust boundaries",
+        "evidence": "Cross-site scripting occurs when untrusted data is interpreted as executable script/active markup in a page."
+      },
+      "id": "Browser-JavaScript/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid innerHTML, document.write, eval and string-based handlers with untrusted values.\nB. Use textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid innerHTML, document.write, eval and string-based handlers with untrusted values.\nB — Use textContent for plain text, createElement and safe fixed attributes for DOM construction.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Avoid innerHTML, document.write, eval and string-based handlers with untrusted values."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/12-xss-safe-dom-updates.html",
+        "section": "Safer output handling",
+        "evidence": "Use textContent for plain text, createElement and safe fixed attributes for DOM construction."
+      },
+      "id": "Browser-JavaScript/12/20"
+    }
+  ]
+}

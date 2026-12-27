@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/03",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 3,
+  "title": "Deploy Node/Express backend",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/03-deploy-node-express-backend.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/03-deploy-node-express-backend.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nListen on provider-supplied ____ and appropriate bind address.",
+      "options": [
+        "path",
+        "hostname",
+        "scheme",
+        "PORT"
+      ],
+      "answerIndex": 3,
+      "explanation": "Listen on provider-supplied PORT and appropriate bind address.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Listen on provider-supplied PORT and appropriate bind address."
+      },
+      "id": "Deployment/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConnect to DB before readiness; do not expose internal ____.",
+      "options": [
+        "array",
+        "stack",
+        "linked list",
+        "set"
+      ],
+      "answerIndex": 1,
+      "explanation": "Connect to DB before readiness; do not expose internal stack.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Configuration",
+        "evidence": "Connect to DB before readiness; do not expose internal stack."
+      },
+      "id": "Deployment/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBackend requires Node process hosting rather than serving only ____ files.",
+      "options": [
+        "static",
+        "relative",
+        "fixed",
+        "absolute"
+      ],
+      "answerIndex": 0,
+      "explanation": "Backend requires Node process hosting rather than serving only static files.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Backend requires Node process hosting rather than serving only static files."
+      },
+      "id": "Deployment/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse correct project root/runtime/start command from ____ and supported Node release.",
+      "options": [
+        "node_modules",
+        ".npmrc",
+        "package.json",
+        "package-lock.json"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use correct project root/runtime/start command from package.json and supported Node release.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Use correct project root/runtime/start command from package.json and supported Node release."
+      },
+      "id": "Deployment/03/04"
+    },
+    {
+      "prompt": "Why provider PORT?",
+      "options": [
+        "Hosting routes traffic to configured assigned port.",
+        "Many hosts have ephemeral or replica-local storage.",
+        "Hosting routes traffic to configured assigned URL.",
+        "Hosting routes traffic to configured assigned host name."
+      ],
+      "answerIndex": 0,
+      "explanation": "Hosting routes traffic to configured assigned port.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interview practice",
+        "evidence": "Hosting routes traffic to configured assigned port."
+      },
+      "id": "Deployment/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse correct project root/runtime/____ from package.json and supported Node release.",
+      "options": [
+        "start command",
+        "build command",
+        "publish directory",
+        "health check"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use correct project root/runtime/start command from package.json and supported Node release.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Use correct project root/runtime/start command from package.json and supported Node release."
+      },
+      "id": "Deployment/03/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Runtime”?",
+      "options": [
+        "Avoid correct project root/runtime/start command from package.json and supported Node release.",
+        "Do include tokens in public logs.",
+        "Listen on provider-supplied PORT and appropriate bind address.",
+        "Connect to DB before readiness; do expose internal stack."
+      ],
+      "answerIndex": 2,
+      "explanation": "Listen on provider-supplied PORT and appropriate bind address. The other choices reverse or contradict the lesson’s guidance: Use correct project root/runtime/start command from package.json and supported Node release.; Do not include tokens in public logs.; Connect to DB before readiness; do not expose internal stack..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Listen on provider-supplied PORT and appropriate bind address."
+      },
+      "id": "Deployment/03/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Listen/ready”?",
+      "options": [
+        "Build",
+        "Process",
+        "Config",
+        "Monitor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Process: Listen/ready. Process: Build → Config → Process → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interactive diagram",
+        "evidence": "Process | Listen/ready"
+      },
+      "id": "Deployment/03/08"
+    },
+    {
+      "prompt": "For Deploy Node/Express backend:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+        "Avoid correct project root/runtime/start command from package.json and supported Node release.",
+        "Do include tokens in public logs.",
+        "Deploy test backend using host approved configuration, call health and authenticated test endpoints."
+      ],
+      "answerIndex": 3,
+      "explanation": "Deploy test backend using host approved configuration, call health and authenticated test endpoints. The other choices reverse or contradict the lesson’s guidance: Do not include tokens in public logs.; Check start/build logs, health status, TLS endpoint, database connectivity and API routes.; Use correct project root/runtime/start command from package.json and supported Node release..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/qa/03-deploy-node-express-backend.html",
+        "section": "Practical scenario",
+        "evidence": "Deploy test backend using host approved configuration, call health and authenticated test endpoints."
+      },
+      "id": "Deployment/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Configuration”?",
+      "options": [
+        "Avoid correct project root/runtime/start command from package.json and supported Node release.",
+        "Connect to DB before readiness; do not expose internal stack.",
+        "Many hosts do not have ephemeral or replica-local storage.",
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes."
+      ],
+      "answerIndex": 1,
+      "explanation": "Connect to DB before readiness; do not expose internal stack. The other choices reverse or contradict the lesson’s guidance: Use correct project root/runtime/start command from package.json and supported Node release.; Check start/build logs, health status, TLS endpoint, database connectivity and API routes.; Many hosts have ephemeral or replica-local storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Configuration",
+        "evidence": "Connect to DB before readiness; do not expose internal stack."
+      },
+      "id": "Deployment/03/10"
+    },
+    {
+      "prompt": "For Deploy Node/Express backend:\nWhich statement matches the lesson’s guidance in “Operations”?",
+      "options": [
+        "Persist files in managed storage when required.",
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+        "Many hosts do not have ephemeral or replica-local storage.",
+        "Connect to DB before readiness; do expose internal stack."
+      ],
+      "answerIndex": 0,
+      "explanation": "Persist files in managed storage when required. The other choices reverse or contradict the lesson’s guidance: Check start/build logs, health status, TLS endpoint, database connectivity and API routes.; Many hosts have ephemeral or replica-local storage.; Connect to DB before readiness; do not expose internal stack..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Operations",
+        "evidence": "Persist files in managed storage when required."
+      },
+      "id": "Deployment/03/11"
+    },
+    {
+      "prompt": "For Deploy Node/Express backend:\nWhich statement matches the lesson’s guidance in “Runtime”?",
+      "options": [
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+        "Avoid correct project root/runtime/start command from package.json and supported Node release.",
+        "Backend requires Node process hosting rather than serving only static files.",
+        "Many hosts do not have ephemeral or replica-local storage."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backend requires Node process hosting rather than serving only static files. The other choices reverse or contradict the lesson’s guidance: Use correct project root/runtime/start command from package.json and supported Node release.; Many hosts have ephemeral or replica-local storage.; Check start/build logs, health status, TLS endpoint, database connectivity and API routes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Backend requires Node process hosting rather than serving only static files."
+      },
+      "id": "Deployment/03/12"
+    },
+    {
+      "prompt": "For Deploy Node/Express backend:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+        "Hosting routes traffic to configured assigned port.",
+        "Do include tokens in public logs.",
+        "Many hosts do not have ephemeral or replica-local storage."
+      ],
+      "answerIndex": 1,
+      "explanation": "Hosting routes traffic to configured assigned port. The other choices reverse or contradict the lesson’s guidance: Many hosts have ephemeral or replica-local storage.; Check start/build logs, health status, TLS endpoint, database connectivity and API routes.; Do not include tokens in public logs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interview practice",
+        "evidence": "Hosting routes traffic to configured assigned port."
+      },
+      "id": "Deployment/03/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Install”?",
+      "options": [
+        "Process",
+        "Monitor",
+        "Config",
+        "Build"
+      ],
+      "answerIndex": 3,
+      "explanation": "Build: Install. Process: Build → Config → Process → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interactive diagram",
+        "evidence": "Build | Install"
+      },
+      "id": "Deployment/03/14"
+    },
+    {
+      "prompt": "For Deploy Node/Express backend:\nWhich statement matches the lesson’s guidance in “Configuration”?",
+      "options": [
+        "Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+        "Do include tokens in public logs.",
+        "Inject secrets such as DB URI/session key via host, validate startup, configure allowed frontend origin, proxy trust and health endpoint.",
+        "Connect to DB before readiness; do expose internal stack."
+      ],
+      "answerIndex": 2,
+      "explanation": "Inject secrets such as DB URI/session key via host, validate startup, configure allowed frontend origin, proxy trust and health endpoint. The other choices reverse or contradict the lesson’s guidance: Check start/build logs, health status, TLS endpoint, database connectivity and API routes.; Connect to DB before readiness; do not expose internal stack.; Do not include tokens in public logs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Configuration",
+        "evidence": "Inject secrets such as DB URI/session key via host, validate startup, configure allowed frontend origin, proxy trust and health endpoint."
+      },
+      "id": "Deployment/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid correct project root/runtime/start command from package.json and supported Node release.\nB. Do include tokens in public logs.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use correct project root/runtime/start command from package.json and supported Node release.\nB — Do not include tokens in public logs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Runtime",
+        "evidence": "Use correct project root/runtime/start command from package.json and supported Node release."
+      },
+      "secondarySource": {
+        "path": "Deployment/qa/03-deploy-node-express-backend.html",
+        "section": "Practical scenario",
+        "evidence": "Do not include tokens in public logs."
+      },
+      "id": "Deployment/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Many hosts do not have ephemeral or replica-local storage.\nB. Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Many hosts have ephemeral or replica-local storage.\nB — Check start/build logs, health status, TLS endpoint, database connectivity and API routes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interview practice",
+        "evidence": "Many hosts have ephemeral or replica-local storage."
+      },
+      "secondarySource": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Operations",
+        "evidence": "Check start/build logs, health status, TLS endpoint, database connectivity and API routes."
+      },
+      "id": "Deployment/03/17"
+    },
+    {
+      "prompt": "What should a cloud Express process use for its listening port?",
+      "options": [
+        "The host-provided PORT setting with an appropriate fallback",
+        "The browser viewport width",
+        "A database collection name",
+        "Always a hard-coded private laptop IP"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hosts commonly assign a port through configuration, so the backend must bind correctly.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Applied practice",
+        "evidence": "Hosts commonly assign a port through configuration, so the backend must bind correctly."
+      },
+      "id": "Deployment/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Connect to DB before readiness; do not expose internal stack.\nB. Many hosts do not have ephemeral or replica-local storage.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Connect to DB before readiness; do not expose internal stack.\nB — Many hosts have ephemeral or replica-local storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Configuration",
+        "evidence": "Connect to DB before readiness; do not expose internal stack."
+      },
+      "secondarySource": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Interview practice",
+        "evidence": "Many hosts have ephemeral or replica-local storage."
+      },
+      "id": "Deployment/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not check start/build logs, health status, TLS endpoint, database connectivity and API routes.\nB. Do not include tokens in public logs.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Check start/build logs, health status, TLS endpoint, database connectivity and API routes.\nB — Do not include tokens in public logs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/03-deploy-node-express-backend.html",
+        "section": "Operations",
+        "evidence": "Check start/build logs, health status, TLS endpoint, database connectivity and API routes."
+      },
+      "secondarySource": {
+        "path": "Deployment/qa/03-deploy-node-express-backend.html",
+        "section": "Practical scenario",
+        "evidence": "Do not include tokens in public logs."
+      },
+      "id": "Deployment/03/20"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/11",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 11,
+  "title": "Arrays: creation, indexing, mutation, iteration, map, filter, reduce, find, some, every, sort",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/10-arrays-array-methods.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/10-arrays-array-methods.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nTypical data flow: filter the records, map them into the needed shape, then ____ if an aggregate is needed.",
+      "options": [
+        "reduce",
+        "forEach",
+        "find",
+        "every"
+      ],
+      "answerIndex": 0,
+      "explanation": "Typical data flow: filter the records, map them into the needed shape, then reduce if an aggregate is needed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Chaining methods",
+        "evidence": "Typical data flow: filter the records, map them into the needed shape, then reduce if an aggregate is needed."
+      },
+      "id": "JavaScript/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSparse arrays contain holes, not always explicit ____ values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow.",
+      "options": [
+        "Infinity",
+        "undefined",
+        "false",
+        "null"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sparse arrays contain holes, not always explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Array model and mutation",
+        "evidence": "Sparse arrays contain holes, not always explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow."
+      },
+      "id": "JavaScript/11/02"
+    },
+    {
+      "prompt": "What is the difference between some and every?",
+      "options": [
+        "The first matching element, or undefined if no element matches.",
+        "It returns a new array containing elements whose callback result is truthy.",
+        "An ordered, zero-indexed collection. Arrays are objects, dynamic, and mutable. Use Array.isArray(value) to check whether a value is an array.",
+        "some() checks whether at least one element passes; every() checks whether all elements pass."
+      ],
+      "answerIndex": 3,
+      "explanation": "some() checks whether at least one element passes; every() checks whether all elements pass.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "What is the difference between some and every?",
+        "evidence": "some() checks whether at least one element passes; every() checks whether all elements pass."
+      },
+      "id": "JavaScript/11/03"
+    },
+    {
+      "prompt": "Difference between find and findIndex?",
+      "options": [
+        "Length is the number of array slots; the last index of a non-empty dense array is length - 1.",
+        "map() returns a new array of callback results. forEach() returns undefined and is generally used for side effects.",
+        "slice() returns a shallow selected copy without changing the source. splice() mutates the source by removing, inserting, or replacing items and returns removed items.",
+        "find() returns the element; findIndex() returns its index or -1."
+      ],
+      "answerIndex": 3,
+      "explanation": "find() returns the element; findIndex() returns its index or -1.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "Difference between find and findIndex?",
+        "evidence": "find() returns the element; findIndex() returns its index or -1."
+      },
+      "id": "JavaScript/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nmap transforms one value per visited ____, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates.",
+      "options": [
+        "hook",
+        "context",
+        "element",
+        "component"
+      ],
+      "answerIndex": 2,
+      "explanation": "map transforms one value per visited element, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Choosing the correct method",
+        "evidence": "map transforms one value per visited element, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates."
+      },
+      "id": "JavaScript/11/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse map/filter/spread rather than mutating and reusing the same ____.",
+      "options": [
+        "hash map",
+        "array",
+        "stack",
+        "linked list"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use map/filter/spread rather than mutating and reusing the same array.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "Why should React state arrays be updated immutably?",
+        "evidence": "Use map/filter/spread rather than mutating and reusing the same array."
+      },
+      "id": "JavaScript/11/06"
+    },
+    {
+      "prompt": "What is the time complexity of map and filter?",
+      "options": [
+        "A new array reference makes state changes predictable and supports React's reference-based update behavior. Use map/filter/spread rather than mutating and reusing the same array.",
+        "map() returns a new array of callback results. forEach() returns undefined and is generally used for side effects.",
+        "It returns a new array containing elements whose callback result is truthy.",
+        "Typically O(n), because each element is visited once. Callback work adds to the cost."
+      ],
+      "answerIndex": 3,
+      "explanation": "Typically O(n), because each element is visited once. Callback work adds to the cost.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "What is the time complexity of map and filter?",
+        "evidence": "Typically O(n), because each element is visited once. Callback work adds to the cost."
+      },
+      "id": "JavaScript/11/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBecause methods such as filter() and map() ____ arrays, they can be chained:",
+      "options": [
+        "throw",
+        "next(error)",
+        "next",
+        "return"
+      ],
+      "answerIndex": 3,
+      "explanation": "Because methods such as filter() and map() return arrays, they can be chained:",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Chaining methods",
+        "evidence": "Because methods such as filter() and map() return arrays, they can be chained:"
+      },
+      "id": "JavaScript/11/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Why should React state arrays be updated immutably?”?",
+      "options": [
+        "Avoid map/filter/spread rather than mutating and reusing the same array.",
+        "A new array reference makes state changes predictable and supports React's reference-based update behavior. Use map/filter/spread rather than mutating and reusing the same array.",
+        "Prefer mutating a state array and passing the same reference back:",
+        "In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; prefer mutating shared nested objects."
+      ],
+      "answerIndex": 1,
+      "explanation": "A new array reference makes state changes predictable and supports React's reference-based update behavior. Use map/filter/spread rather than mutating and reusing the same array. The other choices reverse or contradict the lesson’s guidance: Use map/filter/spread rather than mutating and reusing the same array.; In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects.; Avoid mutating a state array and passing the same reference back:.",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "Why should React state arrays be updated immutably?",
+        "evidence": "A new array reference makes state changes predictable and supports React's reference-based update behavior. Use map/filter/spread rather than mutating and reusing the same array."
+      },
+      "id": "JavaScript/11/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "unshift",
+        "shift",
+        "splice",
+        "push"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sparse arrays contain holes, not always explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow. In the example the missing token is push.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Immutable array updates (especially React)",
+        "evidence": "// Avoid:\nitems.push(newItem);\nsetItems(items);\n\n// Add:"
+      },
+      "code": "// Avoid:\nitems.____(newItem);\nsetItems(items);\n\n// Add:",
+      "language": "js",
+      "id": "JavaScript/11/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Sorting and React updates”?",
+      "options": [
+        "In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects.",
+        "Nested objects are not still shared references.",
+        "Avoid map/filter/spread rather than mutating and reusing the same array.",
+        "Prefer mutating a state array and passing the same reference back:"
+      ],
+      "answerIndex": 0,
+      "explanation": "In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects. The other choices reverse or contradict the lesson’s guidance: Use map/filter/spread rather than mutating and reusing the same array.; Avoid mutating a state array and passing the same reference back:; Nested objects are still shared references..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Sorting and React updates",
+        "evidence": "In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects."
+      },
+      "id": "JavaScript/11/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Map / filter / reduce”?",
+      "options": [
+        "Callback",
+        "Input array",
+        "State update",
+        "Accumulator or result"
+      ],
+      "answerIndex": 0,
+      "explanation": "Callback: Map / filter / reduce. Process: Input array → Callback → Accumulator or result → State update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Interactive diagram",
+        "evidence": "Callback | Map / filter / reduce"
+      },
+      "id": "JavaScript/11/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Choosing the correct method”?",
+      "options": [
+        "map transforms one value per visited element, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates.",
+        "Typical data flow: filter the records, map them into the needed shape, then reduce if an aggregate is not needed.",
+        "Include an explicit initial value in reduce if empty input is possible. forEach ignores returned values and can directly break like a loop.",
+        "Avoid map/filter/spread rather than mutating and reusing the same array."
+      ],
+      "answerIndex": 0,
+      "explanation": "map transforms one value per visited element, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates. The other choices reverse or contradict the lesson’s guidance: Include an explicit initial value in reduce if empty input is possible. forEach ignores returned values and cannot directly break like a loop.; Typical data flow: filter the records, map them into the needed shape, then reduce if an aggregate is needed.; Use map/filter/spread rather than mutating and reusing the same array..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Choosing the correct method",
+        "evidence": "map transforms one value per visited element, filter selects a subset, find returns the first matching value, some/every short-circuit, and reduce accumulates."
+      },
+      "id": "JavaScript/11/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “New array/value”?",
+      "options": [
+        "Input array",
+        "State update",
+        "Accumulator or result",
+        "Callback"
+      ],
+      "answerIndex": 2,
+      "explanation": "Accumulator or result: New array/value. Process: Input array → Callback → Accumulator or result → State update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Interactive diagram",
+        "evidence": "Accumulator or result | New array/value"
+      },
+      "id": "JavaScript/11/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "htmlFor",
+        "children",
+        "key",
+        "style"
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not use array index as a key when list items can be reordered, inserted, or removed. In the example the missing token is key.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Iteration: forEach vs map",
+        "evidence": "{products.map(product => (\n  <ProductCard key={product._id} product={product} />\n))}"
+      },
+      "code": "{products.map(product => (\n  <ProductCard ____={product._id} product={product} />\n))}",
+      "language": "jsx",
+      "id": "JavaScript/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Arrays are not objects with special indexed properties and length.\nB. In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; prefer mutating shared nested objects.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Arrays are objects with special indexed properties and length.\nB — In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Array model and mutation",
+        "evidence": "Arrays are objects with special indexed properties and length."
+      },
+      "secondarySource": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Sorting and React updates",
+        "evidence": "In React produce new arrays/changed objects with map/filter/spread so identity changes reflect state updates; avoid mutating shared nested objects."
+      },
+      "id": "JavaScript/11/16"
+    },
+    {
+      "prompt": "What is the resulting array?",
+      "options": [
+        "[2, 4]",
+        "[10, 20, 30, 40]",
+        "[20, 40]",
+        "[10, 30]"
+      ],
+      "answerIndex": 2,
+      "explanation": "filter keeps even elements; map transforms each retained value, producing 20 and 40.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Applied practice",
+        "evidence": "filter keeps even elements; map transforms each retained value, producing 20 and 40."
+      },
+      "code": "[1,2,3,4].filter(n => n % 2 === 0).map(n => n * 10)",
+      "language": "javascript",
+      "id": "JavaScript/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use it for side effects, not to build a transformed array.\nB. Because methods such as filter() and map() return arrays, they cannot be chained:",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use it for side effects, not to build a transformed array.\nB — Because methods such as filter() and map() return arrays, they can be chained:",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Iteration: forEach vs map",
+        "evidence": "Use it for side effects, not to build a transformed array."
+      },
+      "secondarySource": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Chaining methods",
+        "evidence": "Because methods such as filter() and map() return arrays, they can be chained:"
+      },
+      "id": "JavaScript/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do use array index as a key when list items can be reordered, inserted, or removed.\nB. Use map/filter/spread rather than mutating and reusing the same array.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not use array index as a key when list items can be reordered, inserted, or removed.\nB — Use map/filter/spread rather than mutating and reusing the same array.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Iteration: forEach vs map",
+        "evidence": "Do not use array index as a key when list items can be reordered, inserted, or removed."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/10-arrays-array-methods.html",
+        "section": "Why should React state arrays be updated immutably?",
+        "evidence": "Use map/filter/spread rather than mutating and reusing the same array."
+      },
+      "id": "JavaScript/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The accumulator cannot be a number, object, array, Map, or another value.\nB. Sparse arrays contain holes, not never explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — The accumulator can be a number, object, array, Map, or another value.\nB — Sparse arrays contain holes, not always explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "reduce",
+        "evidence": "The accumulator can be a number, object, array, Map, or another value."
+      },
+      "secondarySource": {
+        "path": "JavaScript/10-arrays-array-methods.html",
+        "section": "Array model and mutation",
+        "evidence": "Sparse arrays contain holes, not always explicit undefined values. push/pop/splice/sort/reverse mutate; slice/map/filter/concat return another array but copying is shallow."
+      },
+      "id": "JavaScript/11/20"
+    }
+  ]
+}

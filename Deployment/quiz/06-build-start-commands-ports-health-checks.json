@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/06",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 6,
+  "title": "Build/start commands, ports, health checks",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/06-build-start-ports-health-checks.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/06-build-start-ports-health-checks.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nBuild prepares ____; start runs the runtime service.",
+      "options": [
+        "workflow",
+        "job",
+        "CI",
+        "artifact"
+      ],
+      "answerIndex": 3,
+      "explanation": "Build prepares artifact; start runs the runtime service.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interview practice",
+        "evidence": "Build prepares artifact; start runs the runtime service."
+      },
+      "id": "Deployment/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVerify command on production-like ____ environment.",
+      "options": [
+        "uncontrolled",
+        "global",
+        "local",
+        "controlled"
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify command on production-like local environment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Shutdown and startup",
+        "evidence": "Verify command on production-like local environment."
+      },
+      "id": "Deployment/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEnsure dev dependencies needed during build are available; runtime only needs required ____ packages.",
+      "options": [
+        "rollback",
+        "migration",
+        "backup",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages."
+      },
+      "id": "Deployment/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "options": [
+        "HTTP",
+        "DNS",
+        "TLS",
+        "WebSocket"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status."
+      },
+      "id": "Deployment/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ may supply PORT; parse valid port and bind appropriate interface.",
+      "options": [
+        "context",
+        "reducer",
+        "prop drilling",
+        "Provider"
+      ],
+      "answerIndex": 3,
+      "explanation": "Provider may supply PORT; parse valid port and bind appropriate interface.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Provider may supply PORT; parse valid port and bind appropriate interface."
+      },
+      "id": "Deployment/06/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Build vs start”?",
+      "options": [
+        "Prefer routing requests before required dependencies are available.",
+        "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Avoid lockfile installs and correct workdir."
+      ],
+      "answerIndex": 1,
+      "explanation": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages. The other choices reverse or contradict the lesson’s guidance: Avoid routing requests before required dependencies are available.; Use lockfile installs and correct workdir.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages."
+      },
+      "id": "Deployment/06/06"
+    },
+    {
+      "prompt": "For Build/start commands, ports, health checks:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Build prepares artifact; start runs the runtime service.",
+        "Prefer routing requests before required dependencies are available."
+      ],
+      "answerIndex": 2,
+      "explanation": "Build prepares artifact; start runs the runtime service. The other choices reverse or contradict the lesson’s guidance: Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.; Avoid routing requests before required dependencies are available.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interview practice",
+        "evidence": "Build prepares artifact; start runs the runtime service."
+      },
+      "id": "Deployment/06/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Port binding”?",
+      "options": [
+        "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Prefer routing requests before required dependencies are available.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Avoid lockfile installs and correct workdir."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status. The other choices reverse or contradict the lesson’s guidance: Use lockfile installs and correct workdir.; Avoid routing requests before required dependencies are available.; Ensure dev dependencies needed during build are available; runtime only needs required deployment packages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status."
+      },
+      "id": "Deployment/06/08"
+    },
+    {
+      "prompt": "For Build/start commands, ports, health checks:\nWhich statement matches the lesson’s guidance in “Build vs start”?",
+      "options": [
+        "Prefer routing requests before required dependencies are available.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Use lockfile installs and correct workdir.",
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use lockfile installs and correct workdir. The other choices reverse or contradict the lesson’s guidance: Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.; Avoid routing requests before required dependencies are available..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Use lockfile installs and correct workdir."
+      },
+      "id": "Deployment/06/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Shutdown and startup”?",
+      "options": [
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Prefer routing requests before required dependencies are available.",
+        "Fail fast for missing config, close server/database on shutdown signals with bounded drain."
+      ],
+      "answerIndex": 3,
+      "explanation": "Fail fast for missing config, close server/database on shutdown signals with bounded drain. The other choices reverse or contradict the lesson’s guidance: Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.; Avoid routing requests before required dependencies are available.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Shutdown and startup",
+        "evidence": "Fail fast for missing config, close server/database on shutdown signals with bounded drain."
+      },
+      "id": "Deployment/06/10"
+    },
+    {
+      "prompt": "For Build/start commands, ports, health checks:\nWhich statement matches the lesson’s guidance in “Shutdown and startup”?",
+      "options": [
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Verify command on production-like local environment.",
+        "Prefer routing requests before required dependencies are available."
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify command on production-like local environment. The other choices reverse or contradict the lesson’s guidance: Avoid routing requests before required dependencies are available.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.; Ensure dev dependencies needed during build are available; runtime only needs required deployment packages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Shutdown and startup",
+        "evidence": "Verify command on production-like local environment."
+      },
+      "id": "Deployment/06/11"
+    },
+    {
+      "prompt": "For Build/start commands, ports, health checks:\nWhich statement matches the lesson’s guidance in “Port binding”?",
+      "options": [
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Provider may supply PORT; parse valid port and bind appropriate interface.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+        "Avoid lockfile installs and correct workdir."
+      ],
+      "answerIndex": 1,
+      "explanation": "Provider may supply PORT; parse valid port and bind appropriate interface. The other choices reverse or contradict the lesson’s guidance: Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.; Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.; Use lockfile installs and correct workdir..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Provider may supply PORT; parse valid port and bind appropriate interface."
+      },
+      "id": "Deployment/06/12"
+    },
+    {
+      "prompt": "For Build/start commands, ports, health checks:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "Avoid routing requests before required dependencies are available.",
+        "Avoid lockfile installs and correct workdir.",
+        "Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+        "Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid routing requests before required dependencies are available. The other choices reverse or contradict the lesson’s guidance: Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.; Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.; Use lockfile installs and correct workdir..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interview practice",
+        "evidence": "Avoid routing requests before required dependencies are available."
+      },
+      "id": "Deployment/06/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Artifact”?",
+      "options": [
+        "Install",
+        "Build",
+        "Start",
+        "Health"
+      ],
+      "answerIndex": 1,
+      "explanation": "Build: Artifact. Process: Install → Build → Start → Health.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interactive diagram",
+        "evidence": "Build | Artifact"
+      },
+      "id": "Deployment/06/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Port/config”?",
+      "options": [
+        "Start",
+        "Build",
+        "Health",
+        "Install"
+      ],
+      "answerIndex": 0,
+      "explanation": "Start: Port/config. Process: Install → Build → Start → Health.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interactive diagram",
+        "evidence": "Start | Port/config"
+      },
+      "id": "Deployment/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.\nB. Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.\nB — Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages."
+      },
+      "secondarySource": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status."
+      },
+      "id": "Deployment/06/16"
+    },
+    {
+      "prompt": "Which endpoint helps a hosting platform check whether the backend is responding?",
+      "options": [
+        "The Git remote URL",
+        "A health check route",
+        "A CSS file only",
+        "A private database password"
+      ],
+      "answerIndex": 1,
+      "explanation": "Health routes provide a lightweight signal of service readiness or liveness as designed.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Applied practice",
+        "evidence": "Health routes provide a lightweight signal of service readiness or liveness as designed."
+      },
+      "id": "Deployment/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use lockfile installs and correct workdir.\nB. Avoid HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use lockfile installs and correct workdir.\nB — Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Use lockfile installs and correct workdir."
+      },
+      "secondarySource": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Port binding",
+        "evidence": "Use HTTP health endpoint with inexpensive checks, readiness for dependencies and correct expected status."
+      },
+      "id": "Deployment/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer routing requests before required dependencies are available.\nB. Use lockfile installs and correct workdir.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid routing requests before required dependencies are available.\nB — Use lockfile installs and correct workdir.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interview practice",
+        "evidence": "Avoid routing requests before required dependencies are available."
+      },
+      "secondarySource": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Use lockfile installs and correct workdir."
+      },
+      "id": "Deployment/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer routing requests before required dependencies are available.\nB. Do not ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid routing requests before required dependencies are available.\nB — Ensure dev dependencies needed during build are available; runtime only needs required deployment packages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Interview practice",
+        "evidence": "Avoid routing requests before required dependencies are available."
+      },
+      "secondarySource": {
+        "path": "Deployment/06-build-start-ports-health-checks.html",
+        "section": "Build vs start",
+        "evidence": "Ensure dev dependencies needed during build are available; runtime only needs required deployment packages."
+      },
+      "id": "Deployment/06/20"
+    }
+  ]
+}

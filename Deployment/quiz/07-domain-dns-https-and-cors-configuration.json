@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/07",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 7,
+  "title": "Domain, DNS, HTTPS and CORS configuration",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/07-domain-dns-https-cors.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/07-domain-dns-https-cors.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDomain registrar controls nameserver ____; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions.",
+      "options": [
+        "bubbling",
+        "delegation",
+        "target phase",
+        "capturing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Domain registrar controls nameserver delegation; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Domain registrar controls nameserver delegation; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions."
+      },
+      "id": "Deployment/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRecords ____ according to TTL; changes can take time.",
+      "options": [
+        "invalidation",
+        "refetch",
+        "optimistic update",
+        "cache"
+      ],
+      "answerIndex": 3,
+      "explanation": "Records cache according to TTL; changes can take time.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Records cache according to TTL; changes can take time."
+      },
+      "id": "Deployment/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ needs careful domain/subdomain rollout.",
+      "options": [
+        "TLS",
+        "CORS",
+        "HSTS",
+        "CSP"
+      ],
+      "answerIndex": 2,
+      "explanation": "HSTS needs careful domain/subdomain rollout.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "HTTPS",
+        "evidence": "HSTS needs careful domain/subdomain rollout."
+      },
+      "id": "Deployment/07/03"
+    },
+    {
+      "prompt": "DNS vs hosting?",
+      "options": [
+        "Origin includes scheme/host/port and allowlist must match.",
+        "TCP resolves names; hosting serves application resources.",
+        "HTTPS resolves names; hosting serves application resources.",
+        "DNS resolves names; hosting serves application resources."
+      ],
+      "answerIndex": 3,
+      "explanation": "DNS resolves names; hosting serves application resources.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Interview practice",
+        "evidence": "DNS resolves names; hosting serves application resources."
+      },
+      "id": "Deployment/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not disable ____ verification.",
+      "options": [
+        "TLS",
+        "DNS",
+        "HTTP",
+        "FTP"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not disable TLS verification.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "HTTPS",
+        "evidence": "Do not disable TLS verification."
+      },
+      "id": "Deployment/07/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHost/certificate must cover intended domain and TLS chain; confirm redirects and ____ host, no mixed content.",
+      "options": [
+        "viewport",
+        "charset",
+        "canonical",
+        "title"
+      ],
+      "answerIndex": 2,
+      "explanation": "Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "HTTPS",
+        "evidence": "Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content."
+      },
+      "id": "Deployment/07/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Cookie",
+        "refresh token",
+        "session",
+        "JWT"
+      ],
+      "answerIndex": 0,
+      "explanation": "Origin changes require correct public API URL and exact CORS allowlist, cookie domain/site policy and credentials where needed. In the example the missing token is Cookie.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Worked example",
+        "evidence": "app.example.test -> static frontend host (provider-specific DNS record)\napi.example.test -> backend host\nHTTPS for both\nCORS backend allow https://app.example.test when needed\nCookie/CSRF policy aligned to architecture"
+      },
+      "code": "app.example.test -> static frontend host (provider-specific DNS record)\napi.example.test -> backend host\nHTTPS for both\nCORS backend allow https://app.example.test when needed\n____/CSRF policy aligned to architecture",
+      "language": "text",
+      "id": "Deployment/07/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for",
+        "for...in",
+        "for...of",
+        "while"
+      ],
+      "answerIndex": 0,
+      "explanation": "Document intended DNS records for test domain using provider instructions; check DNS resolution, certificate and frontend API call after authorization. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Worked example",
+        "evidence": "app.example.test -> static frontend host (provider-specific DNS record)\napi.example.test -> backend host\nHTTPS for both\nCORS backend allow https://app.example.test when needed\nCookie/CSRF policy aligned to architecture"
+      },
+      "code": "app.example.test -> static frontend host (provider-specific DNS record)\napi.example.test -> backend host\nHTTPS ____ both\nCORS backend allow https://app.example.test when needed\nCookie/CSRF policy aligned to architecture",
+      "language": "text",
+      "id": "Deployment/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Frontend/API”?",
+      "options": [
+        "Verify exact requested record, prefer guessing.",
+        "Host/certificate must not cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+        "Verify redirects, SPA deep links, API health and authorization.",
+        "Origin includes scheme/host/port and allowlist must not match."
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify redirects, SPA deep links, API health and authorization. The other choices reverse or contradict the lesson’s guidance: Verify exact requested record, avoid guessing.; Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.; Origin includes scheme/host/port and allowlist must match..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Frontend/API",
+        "evidence": "Verify redirects, SPA deep links, API health and authorization."
+      },
+      "id": "Deployment/07/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Approved origin”?",
+      "options": [
+        "CORS",
+        "Host",
+        "TLS",
+        "Domain"
+      ],
+      "answerIndex": 0,
+      "explanation": "CORS: Approved origin. Process: Domain → Host → TLS → CORS.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Interactive diagram",
+        "evidence": "CORS | Approved origin"
+      },
+      "id": "Deployment/07/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Secure endpoint”?",
+      "options": [
+        "CORS",
+        "Domain",
+        "Host",
+        "TLS"
+      ],
+      "answerIndex": 3,
+      "explanation": "TLS: Secure endpoint. Process: Domain → Host → TLS → CORS.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Interactive diagram",
+        "evidence": "TLS | Secure endpoint"
+      },
+      "id": "Deployment/07/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “DNS setup”?",
+      "options": [
+        "Records cache according to TTL; changes cannot take time.",
+        "Domain registrar controls nameserver delegation; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions.",
+        "Host/certificate must not cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+        "Verify exact requested record, prefer guessing."
+      ],
+      "answerIndex": 1,
+      "explanation": "Domain registrar controls nameserver delegation; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions. The other choices reverse or contradict the lesson’s guidance: Records cache according to TTL; changes can take time.; Verify exact requested record, avoid guessing.; Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Domain registrar controls nameserver delegation; DNS provider publishes records such as A/AAAA/CNAME according to hosting instructions."
+      },
+      "id": "Deployment/07/12"
+    },
+    {
+      "prompt": "For Domain, DNS, HTTPS and CORS configuration:\nWhich statement matches the lesson’s guidance in “Frontend/API”?",
+      "options": [
+        "Host/certificate must not cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+        "Origin changes require correct public API URL and exact CORS allowlist, cookie domain/site policy and credentials where needed.",
+        "Records cache according to TTL; changes cannot take time.",
+        "Origin includes scheme/host/port and allowlist must not match."
+      ],
+      "answerIndex": 1,
+      "explanation": "Origin changes require correct public API URL and exact CORS allowlist, cookie domain/site policy and credentials where needed. The other choices reverse or contradict the lesson’s guidance: Origin includes scheme/host/port and allowlist must match.; Records cache according to TTL; changes can take time.; Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Frontend/API",
+        "evidence": "Origin changes require correct public API URL and exact CORS allowlist, cookie domain/site policy and credentials where needed."
+      },
+      "id": "Deployment/07/13"
+    },
+    {
+      "prompt": "For Domain, DNS, HTTPS and CORS configuration:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Records cache according to TTL; changes cannot take time.",
+        "Origin includes scheme/host/port and allowlist must not match.",
+        "Host/certificate must not cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+        "Document intended DNS records for test domain using provider instructions; check DNS resolution, certificate and frontend API call after authorization."
+      ],
+      "answerIndex": 3,
+      "explanation": "Document intended DNS records for test domain using provider instructions; check DNS resolution, certificate and frontend API call after authorization. The other choices reverse or contradict the lesson’s guidance: Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.; Records cache according to TTL; changes can take time.; Origin includes scheme/host/port and allowlist must match..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/qa/07-domain-dns-https-cors.html",
+        "section": "Practical scenario",
+        "evidence": "Document intended DNS records for test domain using provider instructions; check DNS resolution, certificate and frontend API call after authorization."
+      },
+      "id": "Deployment/07/14"
+    },
+    {
+      "prompt": "For Domain, DNS, HTTPS and CORS configuration:\nWhich statement matches the lesson’s guidance in “DNS setup”?",
+      "options": [
+        "Origin includes scheme/host/port and allowlist must not match.",
+        "Do disable TLS verification.",
+        "Verify exact requested record, avoid guessing.",
+        "Records cache according to TTL; changes cannot take time."
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify exact requested record, avoid guessing. The other choices reverse or contradict the lesson’s guidance: Records cache according to TTL; changes can take time.; Origin includes scheme/host/port and allowlist must match.; Do not disable TLS verification..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Verify exact requested record, avoid guessing."
+      },
+      "id": "Deployment/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Verify exact requested record, avoid guessing.\nB. Records cache according to TTL; changes can take time.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Verify exact requested record, avoid guessing.\nB — Records cache according to TTL; changes can take time.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Verify exact requested record, avoid guessing."
+      },
+      "secondarySource": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Records cache according to TTL; changes can take time."
+      },
+      "id": "Deployment/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.\nB. Origin includes scheme/host/port and allowlist must match.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.\nB — Origin includes scheme/host/port and allowlist must match.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "HTTPS",
+        "evidence": "Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content."
+      },
+      "secondarySource": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Interview practice",
+        "evidence": "Origin includes scheme/host/port and allowlist must match."
+      },
+      "id": "Deployment/07/17"
+    },
+    {
+      "prompt": "A custom domain must point to a hosted frontend. Which system manages the domain's address records?",
+      "options": [
+        "React Context",
+        "npm scripts only",
+        "DNS",
+        "Mongoose"
+      ],
+      "answerIndex": 2,
+      "explanation": "DNS records map a domain name to the configured hosting destination.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Applied practice",
+        "evidence": "DNS records map a domain name to the configured hosting destination."
+      },
+      "id": "Deployment/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Records cache according to TTL; changes can take time.\nB. Origin includes scheme/host/port and allowlist must not match.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Records cache according to TTL; changes can take time.\nB — Origin includes scheme/host/port and allowlist must match.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Records cache according to TTL; changes can take time."
+      },
+      "secondarySource": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "Interview practice",
+        "evidence": "Origin includes scheme/host/port and allowlist must match."
+      },
+      "id": "Deployment/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Verify exact requested record, prefer guessing.\nB. Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Verify exact requested record, avoid guessing.\nB — Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "DNS setup",
+        "evidence": "Verify exact requested record, avoid guessing."
+      },
+      "secondarySource": {
+        "path": "Deployment/07-domain-dns-https-cors.html",
+        "section": "HTTPS",
+        "evidence": "Host/certificate must cover intended domain and TLS chain; confirm redirects and canonical host, no mixed content."
+      },
+      "id": "Deployment/07/20"
+    }
+  ]
+}

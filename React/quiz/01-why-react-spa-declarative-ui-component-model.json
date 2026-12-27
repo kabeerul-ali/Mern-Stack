@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/01",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 1,
+  "title": "Why React, SPA, declarative UI, component model",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/01-react-spa-declarative-components.html"
+  ],
+  "qaPaths": [
+    "React/qa/01-react-spa-declarative-components.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA component returns an element ____.",
+      "options": [
+        "canonical",
+        "viewport",
+        "description",
+        "favicon"
+      ],
+      "answerIndex": 2,
+      "explanation": "A component returns an element description.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "A component returns an element description."
+      },
+      "id": "React/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA single-page app can update views without downloading a new full ____ document for each client route.",
+      "options": [
+        "HTML",
+        "Markdown",
+        "JavaScript",
+        "CSS"
+      ],
+      "answerIndex": 0,
+      "explanation": "A single-page app can update views without downloading a new full HTML document for each client route.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "SPA and navigation",
+        "evidence": "A single-page app can update views without downloading a new full HTML document for each client route."
+      },
+      "id": "React/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ UI makes state transitions predictable but introduces a build/runtime model.",
+      "options": [
+        "Declarative",
+        "procedural",
+        "reactive",
+        "imperative"
+      ],
+      "answerIndex": 0,
+      "explanation": "Declarative UI makes state transitions predictable but introduces a build/runtime model.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Composition and tradeoffs",
+        "evidence": "Declarative UI makes state transitions predictable but introduces a build/runtime model."
+      },
+      "id": "React/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact is a UI library that lets you describe the interface as functions of ____ and state.",
+      "options": [
+        "children",
+        "props",
+        "context",
+        "ref"
+      ],
+      "answerIndex": 1,
+      "explanation": "React is a UI library that lets you describe the interface as functions of props and state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "React is a UI library that lets you describe the interface as functions of props and state."
+      },
+      "id": "React/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact calculates the ____ tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.",
+      "options": [
+        "next(error)",
+        "throw",
+        "return",
+        "next"
+      ],
+      "answerIndex": 3,
+      "explanation": "React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render."
+      },
+      "id": "React/01/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Compare identity”?",
+      "options": [
+        "State/props",
+        "Reconcile",
+        "Commit",
+        "Render"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reconcile: Compare identity. Process: State/props → Render → Reconcile → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Interactive diagram",
+        "evidence": "Reconcile | Compare identity"
+      },
+      "id": "React/01/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “DOM updates”?",
+      "options": [
+        "Render",
+        "Reconcile",
+        "Commit",
+        "State/props"
+      ],
+      "answerIndex": 2,
+      "explanation": "Commit: DOM updates. Process: State/props → Render → Reconcile → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Interactive diagram",
+        "evidence": "Commit | DOM updates"
+      },
+      "id": "React/01/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Composition and tradeoffs”?",
+      "options": [
+        "Declarative UI makes state transitions predictable but introduces a build/runtime model.",
+        "React is not a UI library that lets you describe the interface as functions of props and state.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "Avoid React when interactive complexity justifies it, not for every static page."
+      ],
+      "answerIndex": 0,
+      "explanation": "Declarative UI makes state transitions predictable but introduces a build/runtime model. The other choices reverse or contradict the lesson’s guidance: Prefer React when interactive complexity justifies it, not for every static page.; React is a UI library that lets you describe the interface as functions of props and state.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Composition and tradeoffs",
+        "evidence": "Declarative UI makes state transitions predictable but introduces a build/runtime model."
+      },
+      "id": "React/01/08"
+    },
+    {
+      "prompt": "For Why React, SPA, declarative UI, component model:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "A single-page app cannot update views without downloading a new full HTML document for each client route.",
+        "React is not a UI library that lets you describe the interface as functions of props and state.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "Explain what changes when a new lesson is added."
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain what changes when a new lesson is added. The other choices reverse or contradict the lesson’s guidance: A single-page app can update views without downloading a new full HTML document for each client route.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.; React is a UI library that lets you describe the interface as functions of props and state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/01-react-spa-declarative-components.html",
+        "section": "Practical scenario",
+        "evidence": "Explain what changes when a new lesson is added."
+      },
+      "id": "React/01/09"
+    },
+    {
+      "prompt": "For Why React, SPA, declarative UI, component model:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid React when interactive complexity justifies it, not for every static page.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "SPA does mean all data lives client-side; APIs, SSR and server rendering can coexist.",
+        "The phase where React applies necessary changes to host UI after rendering."
+      ],
+      "answerIndex": 3,
+      "explanation": "The phase where React applies necessary changes to host UI after rendering. The other choices reverse or contradict the lesson’s guidance: React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.; SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist.; Prefer React when interactive complexity justifies it, not for every static page..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Interview practice",
+        "evidence": "The phase where React applies necessary changes to host UI after rendering."
+      },
+      "id": "React/01/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “React mental model”?",
+      "options": [
+        "React is not a UI library that lets you describe the interface as functions of props and state.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "A component returns an element description.",
+        "Avoid React when interactive complexity justifies it, not for every static page."
+      ],
+      "answerIndex": 2,
+      "explanation": "A component returns an element description. The other choices reverse or contradict the lesson’s guidance: React is a UI library that lets you describe the interface as functions of props and state.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.; Prefer React when interactive complexity justifies it, not for every static page..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "A component returns an element description."
+      },
+      "id": "React/01/11"
+    },
+    {
+      "prompt": "For Why React, SPA, declarative UI, component model:\nWhich statement matches the lesson’s guidance in “Composition and tradeoffs”?",
+      "options": [
+        "SPA does mean all data lives client-side; APIs, SSR and server rendering can coexist.",
+        "Break UI into components around stable responsibilities.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "Avoid React when interactive complexity justifies it, not for every static page."
+      ],
+      "answerIndex": 1,
+      "explanation": "Break UI into components around stable responsibilities. The other choices reverse or contradict the lesson’s guidance: Prefer React when interactive complexity justifies it, not for every static page.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.; SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Composition and tradeoffs",
+        "evidence": "Break UI into components around stable responsibilities."
+      },
+      "id": "React/01/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “SPA and navigation”?",
+      "options": [
+        "A single-page app cannot update views without downloading a new full HTML document for each client route.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist.",
+        "Explain what changes when a new lesson is not added."
+      ],
+      "answerIndex": 2,
+      "explanation": "SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist. The other choices reverse or contradict the lesson’s guidance: A single-page app can update views without downloading a new full HTML document for each client route.; Explain what changes when a new lesson is added.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "SPA and navigation",
+        "evidence": "SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist."
+      },
+      "id": "React/01/13"
+    },
+    {
+      "prompt": "For Why React, SPA, declarative UI, component model:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "React is not a UI library that lets you describe the interface as functions of props and state.",
+        "Declarative describes desired UI for state; imperative explicitly commands individual operations.",
+        "A single-page app cannot update views without downloading a new full HTML document for each client route.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render."
+      ],
+      "answerIndex": 1,
+      "explanation": "Declarative describes desired UI for state; imperative explicitly commands individual operations. The other choices reverse or contradict the lesson’s guidance: React is a UI library that lets you describe the interface as functions of props and state.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.; A single-page app can update views without downloading a new full HTML document for each client route..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Interview practice",
+        "evidence": "Declarative describes desired UI for state; imperative explicitly commands individual operations."
+      },
+      "id": "React/01/14"
+    },
+    {
+      "prompt": "For Why React, SPA, declarative UI, component model:\nWhich statement matches the lesson’s guidance in “SPA and navigation”?",
+      "options": [
+        "A single-page app cannot update views without downloading a new full HTML document for each client route.",
+        "React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.",
+        "A router coordinates the URL, view and history.",
+        "SPA does mean all data lives client-side; APIs, SSR and server rendering can coexist."
+      ],
+      "answerIndex": 2,
+      "explanation": "A router coordinates the URL, view and history. The other choices reverse or contradict the lesson’s guidance: A single-page app can update views without downloading a new full HTML document for each client route.; SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist.; React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "SPA and navigation",
+        "evidence": "A router coordinates the URL, view and history."
+      },
+      "id": "React/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A single-page app cannot update views without downloading a new full HTML document for each client route.\nB. Avoid React when interactive complexity justifies it, not for every static page.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A single-page app can update views without downloading a new full HTML document for each client route.\nB — Prefer React when interactive complexity justifies it, not for every static page.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "SPA and navigation",
+        "evidence": "A single-page app can update views without downloading a new full HTML document for each client route."
+      },
+      "secondarySource": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Composition and tradeoffs",
+        "evidence": "Prefer React when interactive complexity justifies it, not for every static page."
+      },
+      "id": "React/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain what changes when a new lesson is added.\nB. Avoid React when interactive complexity justifies it, not for every static page.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Explain what changes when a new lesson is added.\nB — Prefer React when interactive complexity justifies it, not for every static page.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/01-react-spa-declarative-components.html",
+        "section": "Practical scenario",
+        "evidence": "Explain what changes when a new lesson is added."
+      },
+      "secondarySource": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Composition and tradeoffs",
+        "evidence": "Prefer React when interactive complexity justifies it, not for every static page."
+      },
+      "id": "React/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. SPA does mean all data lives client-side; APIs, SSR and server rendering can coexist.\nB. React is not a UI library that lets you describe the interface as functions of props and state.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist.\nB — React is a UI library that lets you describe the interface as functions of props and state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "SPA and navigation",
+        "evidence": "SPA does not mean all data lives client-side; APIs, SSR and server rendering can coexist."
+      },
+      "secondarySource": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "React is a UI library that lets you describe the interface as functions of props and state."
+      },
+      "id": "React/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. React calculates the next tree during render and applies needed DOM changes during commit; code should manipulate DOM unnecessarily during render.\nB. React is a UI library that lets you describe the interface as functions of props and state.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render.\nB — React is a UI library that lets you describe the interface as functions of props and state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "React calculates the next tree during render and applies needed DOM changes during commit; code should not manipulate DOM unnecessarily during render."
+      },
+      "secondarySource": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "React mental model",
+        "evidence": "React is a UI library that lets you describe the interface as functions of props and state."
+      },
+      "id": "React/01/19"
+    },
+    {
+      "prompt": "What happens when state changes in declarative React UI?",
+      "options": [
+        "The browser reloads the entire page automatically",
+        "You must manually rewrite every DOM node",
+        "The database updates automatically",
+        "React computes the UI from the updated state"
+      ],
+      "answerIndex": 3,
+      "explanation": "React derives the next UI from component state and reconciles the necessary DOM changes.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/01-react-spa-declarative-components.html",
+        "section": "Applied practice",
+        "evidence": "React derives the next UI from component state and reconciles the necessary DOM changes."
+      },
+      "id": "React/01/20"
+    }
+  ]
+}

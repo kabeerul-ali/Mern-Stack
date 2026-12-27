@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/22",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 22,
+  "title": "Debugging, breakpoints, console, reading stack traces",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/21-debugging.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/21-debugging.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nconsole.log(a); let a=10; => ____.",
+      "options": [
+        "Error",
+        "SyntaxError",
+        "ReferenceError",
+        "TypeError"
+      ],
+      "answerIndex": 2,
+      "explanation": "console.log(a); let a=10; => ReferenceError.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Output questions",
+        "evidence": "console.log(a); let a=10; => ReferenceError."
+      },
+      "id": "JavaScript/22/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEvaluates an ____ during debugging.",
+      "options": [
+        "callback function",
+        "expression",
+        "method",
+        "declaration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Evaluates an expression during debugging.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Evaluates an expression during debugging."
+      },
+      "id": "JavaScript/22/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ until the current function returns.",
+      "options": [
+        "case",
+        "Continue",
+        "return",
+        "else"
+      ],
+      "answerIndex": 1,
+      "explanation": "Continue until the current function returns.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Continue until the current function returns."
+      },
+      "id": "JavaScript/22/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ or event that pauses execution.",
+      "options": [
+        "location",
+        "URL",
+        "URLSearchParams",
+        "history.replaceState"
+      ],
+      "answerIndex": 0,
+      "explanation": "A location or event that pauses execution.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "A location or event that pauses execution."
+      },
+      "id": "JavaScript/22/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe latter pauses before user ____ execution.",
+      "options": [
+        "body",
+        "script",
+        "link",
+        "doctype"
+      ],
+      "answerIndex": 1,
+      "explanation": "The latter pauses before user script execution.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "The latter pauses before user script execution."
+      },
+      "id": "JavaScript/22/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?",
+      "options": [
+        "Pauses when its condition is not true.",
+        "Express validate input, forward errors with next(error), use centralized error middleware and prefer exposing internal stacks.",
+        "Risk of exposing private data and credentials.",
+        "Requests a pause when debugging is not available."
+      ],
+      "answerIndex": 2,
+      "explanation": "Risk of exposing private data and credentials. The other choices reverse or contradict the lesson’s guidance: Requests a pause when debugging is available.; Pauses when its condition is true.; Express validate input, forward errors with next(error), use centralized error middleware and avoid exposing internal stacks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Risk of exposing private data and credentials."
+      },
+      "id": "JavaScript/22/06"
+    },
+    {
+      "prompt": "For Debugging, breakpoints, console, reading stack traces:\nWhich statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?",
+      "options": [
+        "Pauses when its condition is not true.",
+        "Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table cannot summarize records, console.assert signals failed assumptions, and debugger statements pause when supported.",
+        "Requests a pause when debugging is not available.",
+        "Logs without pausing or editing source."
+      ],
+      "answerIndex": 3,
+      "explanation": "Logs without pausing or editing source. The other choices reverse or contradict the lesson’s guidance: Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table can summarize records, console.assert signals failed assumptions, and debugger statements pause when supported.; Requests a pause when debugging is available.; Pauses when its condition is true..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Logs without pausing or editing source."
+      },
+      "id": "JavaScript/22/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Minimal cause”?",
+      "options": [
+        "Isolate",
+        "Reproduce",
+        "Verify",
+        "Observe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Isolate: Minimal cause. Process: Reproduce → Observe → Isolate → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Interactive diagram",
+        "evidence": "Isolate | Minimal cause"
+      },
+      "id": "JavaScript/22/08"
+    },
+    {
+      "prompt": "For Debugging, breakpoints, console, reading stack traces:\nWhich statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?\n(Review item 9)",
+      "options": [
+        "Inspector, VS Code, logging and profiling.",
+        "Avoid structured logging with appropriate levels and redaction.",
+        "Requests a pause when debugging is not available.",
+        "Pauses when its condition is not true."
+      ],
+      "answerIndex": 0,
+      "explanation": "Inspector, VS Code, logging and profiling. The other choices reverse or contradict the lesson’s guidance: Pauses when its condition is true.; Requests a pause when debugging is available.; Use structured logging with appropriate levels and redaction..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Inspector, VS Code, logging and profiling."
+      },
+      "id": "JavaScript/22/09"
+    },
+    {
+      "prompt": "For Debugging, breakpoints, console, reading stack traces:\nWhich statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?\n(Review item 10)",
+      "options": [
+        "Pauses when its condition is not true.",
+        "Map generated code to original source.",
+        "Requests a pause when debugging is not available.",
+        "Always expose inspector to untrusted networks."
+      ],
+      "answerIndex": 1,
+      "explanation": "Map generated code to original source. The other choices reverse or contradict the lesson’s guidance: Pauses when its condition is true.; Requests a pause when debugging is available.; Never expose inspector to untrusted networks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Map generated code to original source."
+      },
+      "id": "JavaScript/22/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Small input”?",
+      "options": [
+        "Observe",
+        "Isolate",
+        "Verify",
+        "Reproduce"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reproduce: Small input. Process: Reproduce → Observe → Isolate → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Interactive diagram",
+        "evidence": "Reproduce | Small input"
+      },
+      "id": "JavaScript/22/11"
+    },
+    {
+      "prompt": "For Debugging, breakpoints, console, reading stack traces:\nWhich statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?\n(Review item 12)",
+      "options": [
+        "Requests a pause when debugging is not available.",
+        "Pauses when its condition is not true.",
+        "Invalid grammar versus invalid binding access.",
+        "Syntax errors prevent parsing; ReferenceError indicates a failed identifier lookup or TDZ; TypeError often means an operation is not applied to an unsuitable value."
+      ],
+      "answerIndex": 2,
+      "explanation": "Invalid grammar versus invalid binding access. The other choices reverse or contradict the lesson’s guidance: Requests a pause when debugging is available.; Pauses when its condition is true.; Syntax errors prevent parsing; ReferenceError indicates a failed identifier lookup or TDZ; TypeError often means an operation is applied to an unsuitable value..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Invalid grammar versus invalid binding access."
+      },
+      "id": "JavaScript/22/12"
+    },
+    {
+      "prompt": "For Debugging, breakpoints, console, reading stack traces:\nWhich statement matches the lesson’s guidance in “Debugging, breakpoints, console, reading stack traces”?\n(Review item 13)",
+      "options": [
+        "Pauses when its condition is not true.",
+        "Measure time? console.time/timeEnd or performance APIs.",
+        "Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table cannot summarize records, console.assert signals failed assumptions, and debugger statements pause when supported.",
+        "Requests a pause when debugging is not available."
+      ],
+      "answerIndex": 1,
+      "explanation": "Measure time? console.time/timeEnd or performance APIs. The other choices reverse or contradict the lesson’s guidance: Pauses when its condition is true.; Requests a pause when debugging is available.; Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table can summarize records, console.assert signals failed assumptions, and debugger statements pause when supported..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Measure time? console.time/timeEnd or performance APIs."
+      },
+      "id": "JavaScript/22/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "HTTPS",
+        "FTP",
+        "HTTP",
+        "WebSocket"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fetch does not reject solely for HTTP error statuses. In the example the missing token is HTTP.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Async and network",
+        "evidence": "async function fetchData(url){\n console.time(\"API\");\n try{\n  const response=await fetch(url);\n  if(!response.ok)throw new Error(\"HTTP \"+response.status);\n  return await response.json();\n }catch(error){console.error(error);throw error;}\n finally{console.timeEnd(\"API\");}\n}"
+      },
+      "code": "async function fetchData(url){\n console.time(\"API\");\n try{\n  const response=await fetch(url);\n  if(!response.ok)throw new Error(\"____ \"+response.status);\n  return await response.json();\n }catch(error){console.error(error);throw error;}\n finally{console.timeEnd(\"API\");}\n}",
+      "language": "js",
+      "id": "JavaScript/22/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "em",
+        "blockquote",
+        "time",
+        "pre"
+      ],
+      "answerIndex": 2,
+      "explanation": "Measure time? console.time/timeEnd or performance APIs. In the example the missing token is time.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Async and network",
+        "evidence": "async function fetchData(url){\n console.time(\"API\");\n try{\n  const response=await fetch(url);\n  if(!response.ok)throw new Error(\"HTTP \"+response.status);\n  return await response.json();\n }catch(error){console.error(error);throw error;}\n finally{console.timeEnd(\"API\");}\n}"
+      },
+      "code": "async function fetchData(url){\n console.____(\"API\");\n try{\n  const response=await fetch(url);\n  if(!response.ok)throw new Error(\"HTTP \"+response.status);\n  return await response.json();\n }catch(error){console.error(error);throw error;}\n finally{console.timeEnd(\"API\");}\n}",
+      "language": "js",
+      "id": "JavaScript/22/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Pauses when its condition is true.\nB. Requests a pause when debugging is not available.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Pauses when its condition is true.\nB — Requests a pause when debugging is available.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Pauses when its condition is true."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Requests a pause when debugging is available."
+      },
+      "id": "JavaScript/22/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Check ObjectId, missing documents, validation, duplicate keys and connections.\nB. Requests a pause when debugging is not available.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Check ObjectId, missing documents, validation, duplicate keys and connections.\nB — Requests a pause when debugging is available.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "MERN",
+        "evidence": "Check ObjectId, missing documents, validation, duplicate keys and connections."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Requests a pause when debugging is available."
+      },
+      "id": "JavaScript/22/17"
+    },
+    {
+      "prompt": "Where should you place a breakpoint to inspect the value of total before return?",
+      "options": [
+        "Before calc is invoked only",
+        "On an unrelated timer callback",
+        "After the page has closed",
+        "On the return statement"
+      ],
+      "answerIndex": 3,
+      "explanation": "A breakpoint on return pauses after the assignment and before execution leaves the function, so total is available in scope.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Applied practice",
+        "evidence": "A breakpoint on return pauses after the assignment and before execution leaves the function, so total is available in scope."
+      },
+      "code": "function calc(a, b) {\n const total = a + b;\n return total;\n}",
+      "language": "javascript",
+      "id": "JavaScript/22/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Regression tests should fail before the fix and pass after it.\nB. Never expose inspector to untrusted networks.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Regression tests should fail before the fix and pass after it.\nB — Never expose inspector to untrusted networks.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Async and network diagnostics",
+        "evidence": "Regression tests should fail before the fix and pass after it."
+      },
+      "secondarySource": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Async and network",
+        "evidence": "Never expose inspector to untrusted networks."
+      },
+      "id": "JavaScript/22/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Pauses when its condition is not true.\nB. Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table can summarize records, console.assert signals failed assumptions, and debugger statements pause when supported.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Pauses when its condition is true.\nB — Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table can summarize records, console.assert signals failed assumptions, and debugger statements pause when supported.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/21-debugging.html",
+        "section": "Debugging, breakpoints, console, reading stack traces",
+        "evidence": "Pauses when its condition is true."
+      },
+      "secondarySource": {
+        "path": "JavaScript/21-debugging.html",
+        "section": "Debugger workflow",
+        "evidence": "Use breakpoints, conditional breakpoints, step into/over/out, scope and watches to inspect execution without adding excessive logs. console.table can summarize records, console.assert signals failed assumptions, and debugger statements pause when supported."
+      },
+      "id": "JavaScript/22/20"
+    }
+  ]
+}

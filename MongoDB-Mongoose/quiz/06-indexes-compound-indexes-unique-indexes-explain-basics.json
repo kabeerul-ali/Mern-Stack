@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/06",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 6,
+  "title": "Indexes, compound indexes, unique indexes, explain basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/06-indexes-compound-unique-explain.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/06-indexes-compound-unique-explain.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUnique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary ____.",
+      "options": [
+        "validation",
+        "Helmet",
+        "CORS",
+        "request size limit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Compound/unique",
+        "evidence": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation."
+      },
+      "id": "MongoDB-Mongoose/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUnique ____ enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "options": [
+        "collection",
+        "index",
+        "database",
+        "field"
+      ],
+      "answerIndex": 1,
+      "explanation": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Compound/unique",
+        "evidence": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation."
+      },
+      "id": "MongoDB-Mongoose/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse explain(\"executionStats\") on representative ____ dataset; inspect plan, keys/documents examined and returned.",
+      "options": [
+        "production",
+        "test",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Explain and measure",
+        "evidence": "Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned."
+      },
+      "id": "MongoDB-Mongoose/06/03"
+    },
+    {
+      "prompt": "Which index supports text search with MongoDB's text query facilities?",
+      "options": [
+        "TTL index",
+        "A projection",
+        "Unique index only",
+        "Text index"
+      ],
+      "answerIndex": 3,
+      "explanation": "A text index indexes supported text fields for text queries.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "A text index indexes supported text fields for text queries."
+      },
+      "id": "MongoDB-Mongoose/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUnique index enforces indexed uniqueness subject to options/____ semantics; Mongoose unique is not ordinary validation.",
+      "options": [
+        "NaN",
+        "null",
+        "undefined",
+        "Infinity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Compound/unique",
+        "evidence": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation."
+      },
+      "id": "MongoDB-Mongoose/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIndexes ____ scans for suitable queries by maintaining ordered/searchable keys.",
+      "options": [
+        "map",
+        "reduce",
+        "every",
+        "filter"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indexes reduce scans for suitable queries by maintaining ordered/searchable keys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Index purpose",
+        "evidence": "Indexes reduce scans for suitable queries by maintaining ordered/searchable keys."
+      },
+      "id": "MongoDB-Mongoose/06/06"
+    },
+    {
+      "prompt": "Which index definition can support filtering by seller and sorting by createdAt in suitable query patterns?",
+      "options": [
+        "A compound index on seller and createdAt",
+        "No index but a larger HTML page",
+        "A text index on an unrelated description",
+        "A TTL index on an unrelated date"
+      ],
+      "answerIndex": 0,
+      "explanation": "Compound index order matters and can support filters and sorting according to access patterns.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "Compound index order matters and can support filters and sorting according to access patterns."
+      },
+      "id": "MongoDB-Mongoose/06/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse explain(\"executionStats\") on representative test ____; inspect plan, keys/documents examined and returned.",
+      "options": [
+        "removeAttribute",
+        "classList",
+        "dataset",
+        "getAttribute"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Explain and measure",
+        "evidence": "Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned."
+      },
+      "id": "MongoDB-Mongoose/06/08"
+    },
+    {
+      "prompt": "Why should compound index field order be chosen thoughtfully?",
+      "options": [
+        "Field order never matters",
+        "It changes the JSON field names",
+        "It forces all results to be unique",
+        "The index prefix and query sort/filter pattern affect usable access paths"
+      ],
+      "answerIndex": 3,
+      "explanation": "Compound index order determines which prefixes and sorts can be supported.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "Compound index order determines which prefixes and sorts can be supported."
+      },
+      "id": "MongoDB-Mongoose/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Choose plan”?",
+      "options": [
+        "Filter/sort",
+        "Index scan",
+        "Planner",
+        "Measure"
+      ],
+      "answerIndex": 2,
+      "explanation": "Planner: Choose plan. Process: Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Planner | Choose plan"
+      },
+      "id": "MongoDB-Mongoose/06/10"
+    },
+    {
+      "prompt": "What MongoDB feature helps assess whether a query scans many documents or uses an index?",
+      "options": [
+        "insertOne()",
+        "populate()",
+        "dropDatabase()",
+        "explain()"
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain plans reveal execution details such as scans and index usage.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "Explain plans reveal execution details such as scans and index usage."
+      },
+      "id": "MongoDB-Mongoose/06/11"
+    },
+    {
+      "prompt": "For Indexes, compound indexes, unique indexes, explain basics:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Index scan",
+        "Planner",
+        "Measure",
+        "Filter/sort"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Filter/sort | Planner | Index scan | Measure"
+      },
+      "id": "MongoDB-Mongoose/06/12"
+    },
+    {
+      "prompt": "Which stage follows “Planner” in the lesson diagram?",
+      "options": [
+        "Index scan",
+        "Measure",
+        "Filter/sort",
+        "Planner"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Filter/sort | Planner | Index scan | Measure"
+      },
+      "id": "MongoDB-Mongoose/06/13"
+    },
+    {
+      "prompt": "What is a trade-off of adding many indexes?",
+      "options": [
+        "They eliminate replication",
+        "All writes always become faster",
+        "Additional disk space and write maintenance",
+        "They remove all need for filtering"
+      ],
+      "answerIndex": 2,
+      "explanation": "Indexes can speed reads but must be maintained during writes.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "Indexes can speed reads but must be maintained during writes."
+      },
+      "id": "MongoDB-Mongoose/06/14"
+    },
+    {
+      "prompt": "Which stage follows “Filter/sort” in the lesson diagram?",
+      "options": [
+        "Measure",
+        "Index scan",
+        "Filter/sort",
+        "Planner"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Filter/sort | Planner | Index scan | Measure"
+      },
+      "id": "MongoDB-Mongoose/06/15"
+    },
+    {
+      "prompt": "Which stage follows “Index scan” in the lesson diagram?",
+      "options": [
+        "Filter/sort",
+        "Index scan",
+        "Measure",
+        "Planner"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Filter/sort | Planner | Index scan | Measure"
+      },
+      "id": "MongoDB-Mongoose/06/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Examined docs”?",
+      "options": [
+        "Index scan",
+        "Filter/sort",
+        "Measure",
+        "Planner"
+      ],
+      "answerIndex": 2,
+      "explanation": "Measure: Examined docs. Process: Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Measure | Examined docs"
+      },
+      "id": "MongoDB-Mongoose/06/17"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Locate candidates”?",
+      "options": [
+        "Index scan",
+        "Filter/sort",
+        "Measure",
+        "Planner"
+      ],
+      "answerIndex": 0,
+      "explanation": "Index scan: Locate candidates. Process: Filter/sort → Planner → Index scan → Measure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Interactive diagram",
+        "evidence": "Index scan | Locate candidates"
+      },
+      "id": "MongoDB-Mongoose/06/18"
+    },
+    {
+      "prompt": "Which index type enforces that a field value cannot be duplicated across indexed documents?",
+      "options": [
+        "Unique index",
+        "TTL index only",
+        "A projection",
+        "Text index only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A unique index enforces uniqueness subject to its configuration.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Applied practice",
+        "evidence": "A unique index enforces uniqueness subject to its configuration."
+      },
+      "id": "MongoDB-Mongoose/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned.\nB. Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned.\nB — Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Explain and measure",
+        "evidence": "Use explain(\"executionStats\") on representative test dataset; inspect plan, keys/documents examined and returned."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/06-indexes-compound-unique-explain.html",
+        "section": "Compound/unique",
+        "evidence": "Unique index enforces indexed uniqueness subject to options/null semantics; Mongoose unique is not ordinary validation."
+      },
+      "id": "MongoDB-Mongoose/06/20"
+    }
+  ]
+}

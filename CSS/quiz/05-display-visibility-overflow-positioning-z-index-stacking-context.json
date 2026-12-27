@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/05",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 5,
+  "title": "Display, visibility, overflow, positioning, z-index, stacking context",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/05-display-overflow-positioning.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/05-display-overflow-positioning.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nz-index compares painting ____ within a stacking context; a child cannot escape a lower parent context merely with a huge z-index.",
+      "options": [
+        "flex-grow",
+        "flex-shrink",
+        "gap",
+        "order"
+      ],
+      "answerIndex": 3,
+      "explanation": "z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Stacking contexts and overflow",
+        "evidence": "z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index."
+      },
+      "id": "CSS/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA large ____ cannot escape its ancestor stacking context.",
+      "options": [
+        "position",
+        "z-index",
+        "visibility",
+        "overflow"
+      ],
+      "answerIndex": 1,
+      "explanation": "A large z-index cannot escape its ancestor stacking context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "z-index and stacking",
+        "evidence": "A large z-index cannot escape its ancestor stacking context."
+      },
+      "id": "CSS/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBlock elements generally start new lines, inline boxes flow within text, inline-block participates inline while accepting dimensions, and display:none removes layout participation. ____:hidden keeps the box but hides it; opacity:0 can still leave hit testing and focus behavior.",
+      "options": [
+        "z-index",
+        "overflow",
+        "visibility",
+        "position"
+      ],
+      "answerIndex": 2,
+      "explanation": "Block elements generally start new lines, inline boxes flow within text, inline-block participates inline while accepting dimensions, and display:none removes layout participation. visibility:hidden keeps the box but hides it; opacity:0 can still leave hit testing and focus behavior.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Formatting and generated boxes",
+        "evidence": "Block elements generally start new lines, inline boxes flow within text, inline-block participates inline while accepting dimensions, and display:none removes layout participation. visibility:hidden keeps the box but hides it; opacity:0 can still leave hit testing and focus behavior."
+      },
+      "id": "CSS/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe ____ may be constrained inside a stacking context; descendant z-index values are compared within that context, not globally.",
+      "options": [
+        "hook",
+        "element",
+        "component",
+        "state"
+      ],
+      "answerIndex": 1,
+      "explanation": "The element may be constrained inside a stacking context; descendant z-index values are compared within that context, not globally.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/05-display-overflow-positioning.html",
+        "section": "Why can z-index fail?",
+        "evidence": "The element may be constrained inside a stacking context; descendant z-index values are compared within that context, not globally."
+      },
+      "id": "CSS/05/04"
+    },
+    {
+      "prompt": "What does display control?",
+      "options": [
+        "display:none removes the element from layout. visibility:hidden preserves its layout space while hiding it.",
+        "No; the element can remain in layout and may remain interactive.",
+        "Block starts a new line and accepts dimensions; inline participates in text flow and does not behave like a normal dimensioned box; inline-block flows inline while accepting width and height.",
+        "It defines how an element participates in layout and how its box is generated."
+      ],
+      "answerIndex": 3,
+      "explanation": "It defines how an element participates in layout and how its box is generated.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/05-display-overflow-positioning.html",
+        "section": "What does display control?",
+        "evidence": "It defines how an element participates in layout and how its box is generated."
+      },
+      "id": "CSS/05/05"
+    },
+    {
+      "prompt": "display:none vs visibility:hidden?",
+      "options": [
+        "No. The element remains in layout and may remain interactive and focusable.",
+        "display:none removes the element from layout. visibility:hidden preserves its layout space while hiding it.",
+        "It defines how an element participates in layout and how its box is generated.",
+        "No; the element can remain in layout and may remain interactive."
+      ],
+      "answerIndex": 1,
+      "explanation": "display:none removes the element from layout. visibility:hidden preserves its layout space while hiding it.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/05-display-overflow-positioning.html",
+        "section": "display:none vs visibility:hidden?",
+        "evidence": "display:none removes the element from layout. visibility:hidden preserves its layout space while hiding it."
+      },
+      "id": "CSS/05/06"
+    },
+    {
+      "prompt": "Why does z-index:99999 sometimes lose?",
+      "options": [
+        "The element may be constrained inside a stacking context; descendant z-index values are compared within that context, not globally.",
+        "It defines how an element participates in layout and how its box is generated.",
+        "The element can be trapped inside a parent stacking context that paints below another context.",
+        "No; the element can remain in layout and may remain interactive."
+      ],
+      "answerIndex": 2,
+      "explanation": "The element can be trapped inside a parent stacking context that paints below another context.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Interview practice",
+        "evidence": "The element can be trapped inside a parent stacking context that paints below another context."
+      },
+      "id": "CSS/05/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPositioned elements with z-index, transforms, opacity and other properties can create contexts. ____:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs.",
+      "options": [
+        "overflow",
+        "visibility",
+        "display",
+        "position"
+      ],
+      "answerIndex": 0,
+      "explanation": "Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Stacking contexts and overflow",
+        "evidence": "Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs."
+      },
+      "id": "CSS/05/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "visible",
+        "scroll",
+        "clip",
+        "auto"
+      ],
+      "answerIndex": 3,
+      "explanation": "Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs. In the example the missing token is auto.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Example",
+        "evidence": "}\n.panel {\n  max-height: 240px;\n  overflow: auto;\n}"
+      },
+      "code": "}\n.panel {\n  max-height: 240px;\n  overflow: ____;\n}",
+      "language": "css",
+      "id": "CSS/05/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Clip or scroll”?",
+      "options": [
+        "Normal flow",
+        "Containing block",
+        "Stacking context",
+        "Overflow"
+      ],
+      "answerIndex": 3,
+      "explanation": "Overflow: Clip or scroll. Process: Normal flow → Containing block → Stacking context → Overflow.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Interactive diagram",
+        "evidence": "Overflow | Clip or scroll"
+      },
+      "id": "CSS/05/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "title",
+        "hidden",
+        "data-*",
+        "id"
+      ],
+      "answerIndex": 1,
+      "explanation": "Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs. In the example the missing token is hidden.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Example",
+        "evidence": ".card {\n  position: relative;\n  overflow: hidden;\n}\n.card__badge {\n  position: absolute;"
+      },
+      "code": ".card {\n  position: relative;\n  overflow: ____;\n}\n.card__badge {\n  position: absolute;",
+      "language": "css",
+      "id": "CSS/05/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Reference position”?",
+      "options": [
+        "Stacking context",
+        "Normal flow",
+        "Overflow",
+        "Containing block"
+      ],
+      "answerIndex": 3,
+      "explanation": "Containing block: Reference position. Process: Normal flow → Containing block → Stacking context → Overflow.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Interactive diagram",
+        "evidence": "Containing block | Reference position"
+      },
+      "id": "CSS/05/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “z-index and stacking”?",
+      "options": [
+        "Stacking contexts can be created by properties such as positioned elements with non-auto z-index, opacity below 1, transforms, and several other effects.",
+        "A large z-index can escape its ancestor stacking context.",
+        "fixed: removed from flow and usually positioned relative to viewport; transforms/filters on ancestors cannot change its containing block.",
+        "Positioned elements with z-index, transforms, opacity and other properties cannot create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs."
+      ],
+      "answerIndex": 0,
+      "explanation": "Stacking contexts can be created by properties such as positioned elements with non-auto z-index, opacity below 1, transforms, and several other effects. The other choices reverse or contradict the lesson’s guidance: Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs.; A large z-index cannot escape its ancestor stacking context.; fixed: removed from flow and usually positioned relative to viewport; transforms/filters on ancestors can change its containing block..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "z-index and stacking",
+        "evidence": "Stacking contexts can be created by properties such as positioned elements with non-auto z-index, opacity below 1, transforms, and several other effects."
+      },
+      "id": "CSS/05/13"
+    },
+    {
+      "prompt": "For Display, visibility, overflow, positioning, z-index, stacking context:\nWhich statement matches the lesson’s guidance in “z-index and stacking”?",
+      "options": [
+        "z-index compares painting order within a stacking context; a child can escape a lower parent context merely with a huge z-index.",
+        "Stacking contexts cannot be created by properties such as positioned elements with non-auto z-index, opacity below 1, transforms, and several other effects.",
+        "z-index controls stack order within stacking contexts.",
+        "A large z-index can escape its ancestor stacking context."
+      ],
+      "answerIndex": 2,
+      "explanation": "z-index controls stack order within stacking contexts. The other choices reverse or contradict the lesson’s guidance: Stacking contexts can be created by properties such as positioned elements with non-auto z-index, opacity below 1, transforms, and several other effects.; z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index.; A large z-index cannot escape its ancestor stacking context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "z-index and stacking",
+        "evidence": "z-index controls stack order within stacking contexts."
+      },
+      "id": "CSS/05/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Practice”?",
+      "options": [
+        "opacity: 0 makes it transparent but it cannot still receive pointer/keyboard interaction unless managed.",
+        "Block elements generally start new lines, inline boxes flow within text, inline-block participates inline while accepting dimensions, and display:none removes layout participation. visibility:hidden keeps the box but hides it; opacity:0 cannot still leave hit testing and focus behavior.",
+        "A demo comparing display: none, visibility: hidden, and opacity: 0.",
+        "Positioned elements with z-index, transforms, opacity and other properties cannot create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs."
+      ],
+      "answerIndex": 2,
+      "explanation": "A demo comparing display: none, visibility: hidden, and opacity: 0. The other choices reverse or contradict the lesson’s guidance: Block elements generally start new lines, inline boxes flow within text, inline-block participates inline while accepting dimensions, and display:none removes layout participation. visibility:hidden keeps the box but hides it; opacity:0 can still leave hit testing and focus behavior.; Positioned elements with z-index, transforms, opacity and other properties can create contexts. overflow:auto creates scroll when needed; hidden clips and may establish a scroll container; clip differs.; opacity: 0 makes it transparent but it can still receive pointer/keyboard interaction unless managed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Practice",
+        "evidence": "A demo comparing display: none, visibility: hidden, and opacity: 0."
+      },
+      "id": "CSS/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Relative remains in normal flow and offsets from its original position. Absolute is not removed from normal flow and positioned against its nearest qualifying containing block.\nB. relative: remains in normal flow; offsets visually shift it and it can establish a containing block for positioned descendants.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Relative remains in normal flow and offsets from its original position. Absolute is removed from normal flow and positioned against its nearest qualifying containing block.\nB — relative: remains in normal flow; offsets visually shift it and it can establish a containing block for positioned descendants.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/05-display-overflow-positioning.html",
+        "section": "relative vs absolute?",
+        "evidence": "Relative remains in normal flow and offsets from its original position. Absolute is removed from normal flow and positioned against its nearest qualifying containing block."
+      },
+      "secondarySource": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Positioning",
+        "evidence": "relative: remains in normal flow; offsets visually shift it and it can establish a containing block for positioned descendants."
+      },
+      "id": "CSS/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. auto provides scrolling when content overflows; hidden clips overflow and does not expose ordinary user scrolling controls.\nB. Be careful: overflow can affect sticky positioning and clipping.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — auto provides scrolling when content overflows; hidden clips overflow and does not expose ordinary user scrolling controls.\nB — Be careful: overflow can affect sticky positioning and clipping.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/05-display-overflow-positioning.html",
+        "section": "overflow:auto vs overflow:hidden?",
+        "evidence": "auto provides scrolling when content overflows; hidden clips overflow and does not expose ordinary user scrolling controls."
+      },
+      "secondarySource": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Overflow",
+        "evidence": "Be careful: overflow can affect sticky positioning and clipping."
+      },
+      "id": "CSS/05/17"
+    },
+    {
+      "prompt": "A child must remain at the top of its scrolling container while that container scrolls. Which positioning mode is designed for this?",
+      "options": [
+        "static",
+        "relative",
+        "sticky",
+        "absolute"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sticky positioning behaves relatively until its inset threshold is reached within its scrolling constraints.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Applied practice",
+        "evidence": "Sticky positioning behaves relatively until its inset threshold is reached within its scrolling constraints."
+      },
+      "id": "CSS/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. sticky: participates in flow, then sticks within its scroll container when threshold is reached; requires an inset such as top: 0.\nB. z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — sticky: participates in flow, then sticks within its scroll container when threshold is reached; requires an inset such as top: 0.\nB — z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Positioning",
+        "evidence": "sticky: participates in flow, then sticks within its scroll container when threshold is reached; requires an inset such as top: 0."
+      },
+      "secondarySource": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Stacking contexts and overflow",
+        "evidence": "z-index compares painting order within a stacking context; a child cannot escape a lower parent context merely with a huge z-index."
+      },
+      "id": "CSS/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A large z-index cannot escape its ancestor stacking context.\nB. visible: content cannot spill outside (default).",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A large z-index cannot escape its ancestor stacking context.\nB — visible: content can spill outside (default).",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "z-index and stacking",
+        "evidence": "A large z-index cannot escape its ancestor stacking context."
+      },
+      "secondarySource": {
+        "path": "CSS/05-display-overflow-positioning.html",
+        "section": "Overflow",
+        "evidence": "visible: content can spill outside (default)."
+      },
+      "id": "CSS/05/20"
+    }
+  ]
+}

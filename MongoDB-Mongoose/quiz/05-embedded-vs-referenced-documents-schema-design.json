@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/05",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 5,
+  "title": "Embedded vs referenced documents; schema design",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/05-embedded-referenced-schema-design.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nReferences allow independent access but ____ additional reads/lookup.",
+      "options": [
+        "CommonJS",
+        "export",
+        "require",
+        "module.exports"
+      ],
+      "answerIndex": 2,
+      "explanation": "References allow independent access but require additional reads/lookup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "References allow independent access but require additional reads/lookup."
+      },
+      "id": "MongoDB-Mongoose/05/01"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "MongoDB documents do not have size limits.",
+        "Explain why historical prices should silently change.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and can grow.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership."
+      ],
+      "answerIndex": 2,
+      "explanation": "Embedding avoids joins, enables atomic document updates but duplicates data and can grow. The other choices reverse or contradict the lesson’s guidance: MongoDB documents have size limits.; Store historical facts as snapshots when needed, enforce indexes/ownership.; Explain why historical prices should not silently change..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "Embedding avoids joins, enables atomic document updates but duplicates data and can grow."
+      },
+      "id": "MongoDB-Mongoose/05/02"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Consistency”?",
+      "options": [
+        "MongoDB documents do not have size limits.",
+        "Explain why historical prices should silently change.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "Store historical facts as snapshots when needed, enforce indexes/ownership."
+      ],
+      "answerIndex": 3,
+      "explanation": "Store historical facts as snapshots when needed, enforce indexes/ownership. The other choices reverse or contradict the lesson’s guidance: Explain why historical prices should not silently change.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; MongoDB documents have size limits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Consistency",
+        "evidence": "Store historical facts as snapshots when needed, enforce indexes/ownership."
+      },
+      "id": "MongoDB-Mongoose/05/03"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Read/write”?",
+      "options": [
+        "Embed",
+        "Access pattern",
+        "Review",
+        "Reference"
+      ],
+      "answerIndex": 1,
+      "explanation": "Access pattern: Read/write. Process: Access pattern → Embed → Reference → Review.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Access pattern | Read/write"
+      },
+      "id": "MongoDB-Mongoose/05/04"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Access pattern”?",
+      "options": [
+        "Embed bounded data read/updated together, e.g. order line snapshot.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "MongoDB documents do not have size limits.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow."
+      ],
+      "answerIndex": 0,
+      "explanation": "Embed bounded data read/updated together, e.g. order line snapshot. The other choices reverse or contradict the lesson’s guidance: Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; Store historical facts as snapshots when needed, enforce indexes/ownership.; MongoDB documents have size limits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Access pattern",
+        "evidence": "Embed bounded data read/updated together, e.g. order line snapshot."
+      },
+      "id": "MongoDB-Mongoose/05/05"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "Map product, cart, order and user access patterns.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "Explain why historical prices should silently change."
+      ],
+      "answerIndex": 1,
+      "explanation": "Map product, cart, order and user access patterns. The other choices reverse or contradict the lesson’s guidance: Explain why historical prices should not silently change.; Store historical facts as snapshots when needed, enforce indexes/ownership.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html",
+        "section": "Practical scenario",
+        "evidence": "Map product, cart, order and user access patterns."
+      },
+      "id": "MongoDB-Mongoose/05/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Related data”?",
+      "options": [
+        "Embed",
+        "Review",
+        "Reference",
+        "Access pattern"
+      ],
+      "answerIndex": 0,
+      "explanation": "Embed: Related data. Process: Access pattern → Embed → Reference → Review.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Interactive diagram",
+        "evidence": "Embed | Related data"
+      },
+      "id": "MongoDB-Mongoose/05/07"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Independent growth, access or shared entities.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "MongoDB documents do not have size limits.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow."
+      ],
+      "answerIndex": 0,
+      "explanation": "Independent growth, access or shared entities. The other choices reverse or contradict the lesson’s guidance: Store historical facts as snapshots when needed, enforce indexes/ownership.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; MongoDB documents have size limits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Interview practice",
+        "evidence": "Independent growth, access or shared entities."
+      },
+      "id": "MongoDB-Mongoose/05/08"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Access pattern”?",
+      "options": [
+        "Reference shared independently updated entities or unbounded children, e.g. user/orders.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "MongoDB documents do not have size limits.",
+        "Explain why historical prices should silently change."
+      ],
+      "answerIndex": 0,
+      "explanation": "Reference shared independently updated entities or unbounded children, e.g. user/orders. The other choices reverse or contradict the lesson’s guidance: Explain why historical prices should not silently change.; MongoDB documents have size limits.; Store historical facts as snapshots when needed, enforce indexes/ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Access pattern",
+        "evidence": "Reference shared independently updated entities or unbounded children, e.g. user/orders."
+      },
+      "id": "MongoDB-Mongoose/05/09"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Access pattern”?\n(Review item 10)",
+      "options": [
+        "Explain why historical prices should silently change.",
+        "MongoDB documents do not have size limits.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "Model around queries, writes and lifecycle."
+      ],
+      "answerIndex": 3,
+      "explanation": "Model around queries, writes and lifecycle. The other choices reverse or contradict the lesson’s guidance: MongoDB documents have size limits.; Explain why historical prices should not silently change.; Store historical facts as snapshots when needed, enforce indexes/ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Access pattern",
+        "evidence": "Model around queries, writes and lifecycle."
+      },
+      "id": "MongoDB-Mongoose/05/10"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Consistency”?",
+      "options": [
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "MongoDB documents do not have size limits.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "Document how duplicated values synchronize; transactions when cross-document invariants demand them."
+      ],
+      "answerIndex": 3,
+      "explanation": "Document how duplicated values synchronize; transactions when cross-document invariants demand them. The other choices reverse or contradict the lesson’s guidance: Store historical facts as snapshots when needed, enforce indexes/ownership.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; MongoDB documents have size limits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Consistency",
+        "evidence": "Document how duplicated values synchronize; transactions when cross-document invariants demand them."
+      },
+      "id": "MongoDB-Mongoose/05/11"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?\n(Review item 12)",
+      "options": [
+        "Explain why historical prices should silently change.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "MongoDB documents have size limits."
+      ],
+      "answerIndex": 3,
+      "explanation": "MongoDB documents have size limits. The other choices reverse or contradict the lesson’s guidance: Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; Store historical facts as snapshots when needed, enforce indexes/ownership.; Explain why historical prices should not silently change..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "MongoDB documents have size limits."
+      },
+      "id": "MongoDB-Mongoose/05/12"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Practical scenario”?\n(Review item 13)",
+      "options": [
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "Explain why historical prices should not silently change.",
+        "MongoDB documents do not have size limits.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership."
+      ],
+      "answerIndex": 1,
+      "explanation": "Explain why historical prices should not silently change. The other choices reverse or contradict the lesson’s guidance: Store historical facts as snapshots when needed, enforce indexes/ownership.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; MongoDB documents have size limits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why historical prices should not silently change."
+      },
+      "id": "MongoDB-Mongoose/05/13"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?\n(Review item 14)",
+      "options": [
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership.",
+        "References allow independent access but require additional reads/lookup.",
+        "MongoDB documents do not have size limits."
+      ],
+      "answerIndex": 2,
+      "explanation": "References allow independent access but require additional reads/lookup. The other choices reverse or contradict the lesson’s guidance: MongoDB documents have size limits.; Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; Store historical facts as snapshots when needed, enforce indexes/ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "References allow independent access but require additional reads/lookup."
+      },
+      "id": "MongoDB-Mongoose/05/14"
+    },
+    {
+      "prompt": "For Embedded vs referenced documents; schema design:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+        "Bounded data with shared access/lifecycle.",
+        "Explain why historical prices should silently change.",
+        "Do not store historical facts as snapshots when needed, enforce indexes/ownership."
+      ],
+      "answerIndex": 1,
+      "explanation": "Bounded data with shared access/lifecycle. The other choices reverse or contradict the lesson’s guidance: Embedding avoids joins, enables atomic document updates but duplicates data and can grow.; Explain why historical prices should not silently change.; Store historical facts as snapshots when needed, enforce indexes/ownership..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Interview practice",
+        "evidence": "Bounded data with shared access/lifecycle."
+      },
+      "id": "MongoDB-Mongoose/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain why historical prices should silently change.\nB. Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Explain why historical prices should not silently change.\nB — Embedding avoids joins, enables atomic document updates but duplicates data and can grow.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why historical prices should not silently change."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "Embedding avoids joins, enables atomic document updates but duplicates data and can grow."
+      },
+      "id": "MongoDB-Mongoose/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain why historical prices should silently change.\nB. MongoDB documents have size limits.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Explain why historical prices should not silently change.\nB — MongoDB documents have size limits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why historical prices should not silently change."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "MongoDB documents have size limits."
+      },
+      "id": "MongoDB-Mongoose/05/17"
+    },
+    {
+      "prompt": "A comment history may grow without bound. What is one reason to reference it rather than embed it all in one document?",
+      "options": [
+        "References automatically enforce all permissions",
+        "References eliminate every query cost",
+        "Avoid unbounded growth and document size constraints",
+        "Embedding is never permitted"
+      ],
+      "answerIndex": 2,
+      "explanation": "Separate documents can grow and be queried independently; schema choice depends on access patterns.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Applied practice",
+        "evidence": "Separate documents can grow and be queried independently; schema choice depends on access patterns."
+      },
+      "id": "MongoDB-Mongoose/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Embedding avoids joins, enables atomic document updates but duplicates data and cannot grow.\nB. MongoDB documents do not have size limits.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Embedding avoids joins, enables atomic document updates but duplicates data and can grow.\nB — MongoDB documents have size limits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "Embedding avoids joins, enables atomic document updates but duplicates data and can grow."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Tradeoffs",
+        "evidence": "MongoDB documents have size limits."
+      },
+      "id": "MongoDB-Mongoose/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain why historical prices should not silently change.\nB. Store historical facts as snapshots when needed, enforce indexes/ownership.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Explain why historical prices should not silently change.\nB — Store historical facts as snapshots when needed, enforce indexes/ownership.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/05-embedded-referenced-schema-design.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why historical prices should not silently change."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/05-embedded-referenced-schema-design.html",
+        "section": "Consistency",
+        "evidence": "Store historical facts as snapshots when needed, enforce indexes/ownership."
+      },
+      "id": "MongoDB-Mongoose/05/20"
+    }
+  ]
+}

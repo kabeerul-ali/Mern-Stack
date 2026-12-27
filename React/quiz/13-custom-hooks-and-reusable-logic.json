@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/13",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 13,
+  "title": "Custom hooks and reusable logic",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/13-custom-hooks-reusable-logic.html"
+  ],
+  "qaPaths": [
+    "React/qa/13-custom-hooks-reusable-logic.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExtract a useCounter hook with increment/____; render two instances and verify independent state.",
+      "options": [
+        "radio",
+        "number",
+        "submit",
+        "reset"
+      ],
+      "answerIndex": 3,
+      "explanation": "Extract a useCounter hook with increment/reset; render two instances and verify independent state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/qa/13-custom-hooks-reusable-logic.html",
+        "section": "Practical scenario",
+        "evidence": "Extract a useCounter hook with increment/reset; render two instances and verify independent state."
+      },
+      "id": "React/13/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ logic can compose other hooks.",
+      "options": [
+        "component",
+        "context",
+        "state",
+        "Hook"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hook logic can compose other hooks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Testing and dependencies",
+        "evidence": "Hook logic can compose other hooks."
+      },
+      "id": "React/13/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA custom ____ is a function named useSomething that calls hooks to share stateful logic.",
+      "options": [
+        "element",
+        "hook",
+        "context",
+        "component"
+      ],
+      "answerIndex": 1,
+      "explanation": "A custom hook is a function named useSomething that calls hooks to share stateful logic.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "A custom hook is a function named useSomething that calls hooks to share stateful logic."
+      },
+      "id": "React/13/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExpose a small interface based on intent, e.g. useOnlineStatus returns a ____ or useDebouncedValue returns a value.",
+      "options": [
+        "string",
+        "bigint",
+        "boolean",
+        "function"
+      ],
+      "answerIndex": 2,
+      "explanation": "Expose a small interface based on intent, e.g. useOnlineStatus returns a boolean or useDebouncedValue returns a value.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Expose a small interface based on intent, e.g. useOnlineStatus returns a boolean or useDebouncedValue returns a value."
+      },
+      "id": "React/13/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep subscription setup/cleanup inside ____; avoid hiding arbitrary unrelated behavior.",
+      "options": [
+        "state",
+        "context",
+        "prop",
+        "hook"
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior."
+      },
+      "id": "React/13/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Custom hook contract”?",
+      "options": [
+        "Call hooks at component/custom-hook top level in consistent order, not inside conditions or loops.",
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior.",
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic.",
+        "Each caller normally does not have its own state unless using a shared store/context."
+      ],
+      "answerIndex": 0,
+      "explanation": "Call hooks at component/custom-hook top level in consistent order, not inside conditions or loops. The other choices reverse or contradict the lesson’s guidance: A custom hook is a function named useSomething that calls hooks to share stateful logic.; Each caller normally has its own state unless using a shared store/context.; Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "Call hooks at component/custom-hook top level in consistent order, not inside conditions or loops."
+      },
+      "id": "React/13/06"
+    },
+    {
+      "prompt": "For Custom hooks and reusable logic:\nWhich statement matches the lesson’s guidance in “Custom hook contract”?",
+      "options": [
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic.",
+        "Hook logic cannot compose other hooks.",
+        "Each caller normally has its own state unless using a shared store/context.",
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior."
+      ],
+      "answerIndex": 2,
+      "explanation": "Each caller normally has its own state unless using a shared store/context. The other choices reverse or contradict the lesson’s guidance: A custom hook is a function named useSomething that calls hooks to share stateful logic.; Hook logic can compose other hooks.; Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "Each caller normally has its own state unless using a shared store/context."
+      },
+      "id": "React/13/07"
+    },
+    {
+      "prompt": "For Custom hooks and reusable logic:\nWhich statement matches the lesson’s guidance in “Custom hook contract”?\n(Review item 8)",
+      "options": [
+        "A custom hook is a function named useSomething that calls hooks to share stateful logic.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior.",
+        "Hook logic cannot compose other hooks."
+      ],
+      "answerIndex": 0,
+      "explanation": "A custom hook is a function named useSomething that calls hooks to share stateful logic. The other choices reverse or contradict the lesson’s guidance: Hook logic can compose other hooks.; Each caller normally has its own state unless using a shared store/context.; Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "A custom hook is a function named useSomething that calls hooks to share stateful logic."
+      },
+      "id": "React/13/08"
+    },
+    {
+      "prompt": "For Custom hooks and reusable logic:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Extract a useCounter hook with increment/reset; render two instances and verify independent state.",
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior."
+      ],
+      "answerIndex": 0,
+      "explanation": "Extract a useCounter hook with increment/reset; render two instances and verify independent state. The other choices reverse or contradict the lesson’s guidance: Each caller normally has its own state unless using a shared store/context.; A custom hook is a function named useSomething that calls hooks to share stateful logic.; Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/13-custom-hooks-reusable-logic.html",
+        "section": "Practical scenario",
+        "evidence": "Extract a useCounter hook with increment/reset; render two instances and verify independent state."
+      },
+      "id": "React/13/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Testing and dependencies”?",
+      "options": [
+        "Inject dependencies when helpful, validate input and isolate pure logic.",
+        "Hook logic cannot compose other hooks.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic."
+      ],
+      "answerIndex": 0,
+      "explanation": "Inject dependencies when helpful, validate input and isolate pure logic. The other choices reverse or contradict the lesson’s guidance: Hook logic can compose other hooks.; A custom hook is a function named useSomething that calls hooks to share stateful logic.; Each caller normally has its own state unless using a shared store/context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Testing and dependencies",
+        "evidence": "Inject dependencies when helpful, validate input and isolate pure logic."
+      },
+      "id": "React/13/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Design reusable behavior”?",
+      "options": [
+        "Hook logic cannot compose other hooks.",
+        "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior. The other choices reverse or contradict the lesson’s guidance: Hook logic can compose other hooks.; A custom hook is a function named useSomething that calls hooks to share stateful logic.; Each caller normally has its own state unless using a shared store/context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior."
+      },
+      "id": "React/13/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Small API”?",
+      "options": [
+        "Reuse",
+        "Component",
+        "Return",
+        "Hook"
+      ],
+      "answerIndex": 2,
+      "explanation": "Return: Small API. Process: Component → Hook → Return → Reuse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Interactive diagram",
+        "evidence": "Return | Small API"
+      },
+      "id": "React/13/12"
+    },
+    {
+      "prompt": "For Custom hooks and reusable logic:\nWhich statement matches the lesson’s guidance in “Design reusable behavior”?",
+      "options": [
+        "Expose a small interface based on intent, e.g. useOnlineStatus returns a boolean or useDebouncedValue returns a value.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "Hook logic cannot compose other hooks.",
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior."
+      ],
+      "answerIndex": 0,
+      "explanation": "Expose a small interface based on intent, e.g. useOnlineStatus returns a boolean or useDebouncedValue returns a value. The other choices reverse or contradict the lesson’s guidance: Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.; Each caller normally has its own state unless using a shared store/context.; Hook logic can compose other hooks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Expose a small interface based on intent, e.g. useOnlineStatus returns a boolean or useDebouncedValue returns a value."
+      },
+      "id": "React/13/13"
+    },
+    {
+      "prompt": "For Custom hooks and reusable logic:\nWhich statement matches the lesson’s guidance in “Testing and dependencies”?",
+      "options": [
+        "Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior.",
+        "A custom hook is not a function named useSomething that calls hooks to share stateful logic.",
+        "Each caller normally does not have its own state unless using a shared store/context.",
+        "Hook logic can compose other hooks."
+      ],
+      "answerIndex": 3,
+      "explanation": "Hook logic can compose other hooks. The other choices reverse or contradict the lesson’s guidance: A custom hook is a function named useSomething that calls hooks to share stateful logic.; Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.; Each caller normally has its own state unless using a shared store/context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Testing and dependencies",
+        "evidence": "Hook logic can compose other hooks."
+      },
+      "id": "React/13/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Call hook”?",
+      "options": [
+        "Hook",
+        "Return",
+        "Component",
+        "Reuse"
+      ],
+      "answerIndex": 2,
+      "explanation": "Component: Call hook. Process: Component → Hook → Return → Reuse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Interactive diagram",
+        "evidence": "Component | Call hook"
+      },
+      "id": "React/13/15"
+    },
+    {
+      "prompt": "Two components need the same subscription behavior but their state should be separate. What approach fits?",
+      "options": [
+        "One mutable global object",
+        "A single global DOM node",
+        "Copy the logic into both components forever",
+        "A shared custom hook"
+      ],
+      "answerIndex": 3,
+      "explanation": "Custom hooks share stateful logic while each invocation maintains its own hook state.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Applied practice",
+        "evidence": "Custom hooks share stateful logic while each invocation maintains its own hook state."
+      },
+      "id": "React/13/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Hook logic can compose other hooks.\nB. Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Hook logic can compose other hooks.\nB — Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Testing and dependencies",
+        "evidence": "Hook logic can compose other hooks."
+      },
+      "secondarySource": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior."
+      },
+      "id": "React/13/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Each caller normally has its own state unless using a shared store/context.\nB. Keep subscription setup/cleanup inside hook; prefer hiding arbitrary unrelated behavior.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Each caller normally has its own state unless using a shared store/context.\nB — Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "Each caller normally has its own state unless using a shared store/context."
+      },
+      "secondarySource": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Design reusable behavior",
+        "evidence": "Keep subscription setup/cleanup inside hook; avoid hiding arbitrary unrelated behavior."
+      },
+      "id": "React/13/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Hook logic cannot compose other hooks.\nB. A custom hook is a function named useSomething that calls hooks to share stateful logic.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Hook logic can compose other hooks.\nB — A custom hook is a function named useSomething that calls hooks to share stateful logic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Testing and dependencies",
+        "evidence": "Hook logic can compose other hooks."
+      },
+      "secondarySource": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "A custom hook is a function named useSomething that calls hooks to share stateful logic."
+      },
+      "id": "React/13/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A custom hook is a function named useSomething that calls hooks to share stateful logic.\nB. Each caller normally has its own state unless using a shared store/context.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A custom hook is a function named useSomething that calls hooks to share stateful logic.\nB — Each caller normally has its own state unless using a shared store/context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "A custom hook is a function named useSomething that calls hooks to share stateful logic."
+      },
+      "secondarySource": {
+        "path": "React/13-custom-hooks-reusable-logic.html",
+        "section": "Custom hook contract",
+        "evidence": "Each caller normally has its own state unless using a shared store/context."
+      },
+      "id": "React/13/20"
+    }
+  ]
+}

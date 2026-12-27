@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/02",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 2,
+  "title": "Deploy React frontend (e.g. Vercel/Netlify)",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/02-deploy-react-static-frontend.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/02-deploy-react-static-frontend.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ build locally before deploy.",
+      "options": [
+        "production",
+        "Preview",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Preview build locally before deploy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Preview build locally before deploy."
+      },
+      "id": "Deployment/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStatic SPA needs fallback to ____ for valid client routes, while real assets/API errors should remain correctly handled.",
+      "options": [
+        "index.html",
+        ".gitignore",
+        "README",
+        "vite.config.js"
+      ],
+      "answerIndex": 0,
+      "explanation": "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled."
+      },
+      "id": "Deployment/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInstall lockfile dependencies and run ____; publish dist for typical Vite configuration.",
+      "options": [
+        "npm run dev",
+        "npm run build",
+        "npx",
+        "npm run preview"
+      ],
+      "answerIndex": 1,
+      "explanation": "Install lockfile dependencies and run npm run build; publish dist for typical Vite configuration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Install lockfile dependencies and run npm run build; publish dist for typical Vite configuration."
+      },
+      "id": "Deployment/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConfigure base if served in subpath and API public origin at build ____.",
+      "options": [
+        "code",
+        "abbr",
+        "em",
+        "time"
+      ],
+      "answerIndex": 3,
+      "explanation": "Configure base if served in subpath and API public origin at build time.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Configure base if served in subpath and API public origin at build time."
+      },
+      "id": "Deployment/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHosting project root and ____ must match repo.",
+      "options": [
+        "health check",
+        "port",
+        "start command",
+        "build command"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hosting project root and build command must match repo.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Hosting project root and build command must match repo."
+      },
+      "id": "Deployment/02/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Build settings”?",
+      "options": [
+        "Preview build locally before deploy.",
+        "Always include private backend keys.",
+        "Direct route requests must not reach client router entry.",
+        "Hosting project root and build command must not match repo."
+      ],
+      "answerIndex": 0,
+      "explanation": "Preview build locally before deploy. The other choices reverse or contradict the lesson’s guidance: Hosting project root and build command must match repo.; Direct route requests must reach client router entry.; Never include private backend keys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Preview build locally before deploy."
+      },
+      "id": "Deployment/02/06"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+        "Direct route requests must not reach client router entry.",
+        "Deploy test frontend to authorized static host; verify direct nested route, responsive design, API base and actual URL.",
+        "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should not remain correctly handled."
+      ],
+      "answerIndex": 2,
+      "explanation": "Deploy test frontend to authorized static host; verify direct nested route, responsive design, API base and actual URL. The other choices reverse or contradict the lesson’s guidance: Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.; Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.; Direct route requests must reach client router entry..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/qa/02-deploy-react-static-frontend.html",
+        "section": "Practical scenario",
+        "evidence": "Deploy test frontend to authorized static host; verify direct nested route, responsive design, API base and actual URL."
+      },
+      "id": "Deployment/02/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Routing and base”?",
+      "options": [
+        "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.",
+        "Always include private backend keys.",
+        "Do not check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+        "Direct route requests must not reach client router entry."
+      ],
+      "answerIndex": 0,
+      "explanation": "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled. The other choices reverse or contradict the lesson’s guidance: Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.; Never include private backend keys.; Direct route requests must reach client router entry..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled."
+      },
+      "id": "Deployment/02/08"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should not remain correctly handled.",
+        "Do not check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+        "Direct route requests must reach client router entry.",
+        "Hosting project root and build command must not match repo."
+      ],
+      "answerIndex": 2,
+      "explanation": "Direct route requests must reach client router entry. The other choices reverse or contradict the lesson’s guidance: Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.; Hosting project root and build command must match repo.; Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Interview practice",
+        "evidence": "Direct route requests must reach client router entry."
+      },
+      "id": "Deployment/02/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “URLs and routes”?",
+      "options": [
+        "Source",
+        "Host",
+        "Smoke",
+        "Build"
+      ],
+      "answerIndex": 2,
+      "explanation": "Smoke: URLs and routes. Process: Source → Build → Host → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Interactive diagram",
+        "evidence": "Smoke | URLs and routes"
+      },
+      "id": "Deployment/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Static assets”?",
+      "options": [
+        "Host",
+        "Build",
+        "Source",
+        "Smoke"
+      ],
+      "answerIndex": 1,
+      "explanation": "Build: Static assets. Process: Source → Build → Host → Smoke.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Interactive diagram",
+        "evidence": "Build | Static assets"
+      },
+      "id": "Deployment/02/11"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Routing and base”?",
+      "options": [
+        "Hosting project root and build command must not match repo.",
+        "Never include private backend keys.",
+        "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should not remain correctly handled.",
+        "Direct route requests must not reach client router entry."
+      ],
+      "answerIndex": 1,
+      "explanation": "Never include private backend keys. The other choices reverse or contradict the lesson’s guidance: Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.; Hosting project root and build command must match repo.; Direct route requests must reach client router entry..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Never include private backend keys."
+      },
+      "id": "Deployment/02/12"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Build settings”?",
+      "options": [
+        "Install lockfile dependencies and run npm run build; publish dist for typical Vite configuration.",
+        "Always include private backend keys.",
+        "Hosting project root and build command must not match repo.",
+        "Avoid chosen provider’s current official hosting instructions."
+      ],
+      "answerIndex": 0,
+      "explanation": "Install lockfile dependencies and run npm run build; publish dist for typical Vite configuration. The other choices reverse or contradict the lesson’s guidance: Hosting project root and build command must match repo.; Use chosen provider’s current official hosting instructions.; Never include private backend keys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Install lockfile dependencies and run npm run build; publish dist for typical Vite configuration."
+      },
+      "id": "Deployment/02/13"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Routing and base”?\n(Review item 14)",
+      "options": [
+        "Hosting project root and build command must not match repo.",
+        "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should not remain correctly handled.",
+        "Configure base if served in subpath and API public origin at build time.",
+        "Always include private backend keys."
+      ],
+      "answerIndex": 2,
+      "explanation": "Configure base if served in subpath and API public origin at build time. The other choices reverse or contradict the lesson’s guidance: Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.; Never include private backend keys.; Hosting project root and build command must match repo..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Configure base if served in subpath and API public origin at build time."
+      },
+      "id": "Deployment/02/14"
+    },
+    {
+      "prompt": "For Deploy React frontend (e.g. Vercel/Netlify):\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Hosting project root and build command must not match repo.",
+        "Do not check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+        "Typically dist after Vite build; check configuration.",
+        "Direct route requests must not reach client router entry."
+      ],
+      "answerIndex": 2,
+      "explanation": "Typically dist after Vite build; check configuration. The other choices reverse or contradict the lesson’s guidance: Direct route requests must reach client router entry.; Hosting project root and build command must match repo.; Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Interview practice",
+        "evidence": "Typically dist after Vite build; check configuration."
+      },
+      "id": "Deployment/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use chosen provider’s current official hosting instructions.\nB. Do not check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use chosen provider’s current official hosting instructions.\nB — Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Verification",
+        "evidence": "Use chosen provider’s current official hosting instructions."
+      },
+      "secondarySource": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Verification",
+        "evidence": "Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live."
+      },
+      "id": "Deployment/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Hosting project root and build command must match repo.\nB. Direct route requests must reach client router entry.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Hosting project root and build command must match repo.\nB — Direct route requests must reach client router entry.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Build settings",
+        "evidence": "Hosting project root and build command must match repo."
+      },
+      "secondarySource": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Interview practice",
+        "evidence": "Direct route requests must reach client router entry."
+      },
+      "id": "Deployment/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid chosen provider’s current official hosting instructions.\nB. Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use chosen provider’s current official hosting instructions.\nB — Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Verification",
+        "evidence": "Use chosen provider’s current official hosting instructions."
+      },
+      "secondarySource": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Static SPA needs fallback to index.html for valid client routes, while real assets/API errors should remain correctly handled."
+      },
+      "id": "Deployment/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always include private backend keys.\nB. Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Never include private backend keys.\nB — Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Routing and base",
+        "evidence": "Never include private backend keys."
+      },
+      "secondarySource": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Verification",
+        "evidence": "Check deployment logs, HTTPS, asset MIME/404, cache behavior, route refresh and API errors; record verified URL only when live."
+      },
+      "id": "Deployment/02/19"
+    },
+    {
+      "prompt": "For a standard Vite static frontend, which folder is typically published after the build?",
+      "options": [
+        ".git",
+        "node_modules",
+        "src only",
+        "dist"
+      ],
+      "answerIndex": 3,
+      "explanation": "The build produces deployable static assets in dist by default.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/02-deploy-react-static-frontend.html",
+        "section": "Applied practice",
+        "evidence": "The build produces deployable static assets in dist by default."
+      },
+      "id": "Deployment/02/20"
+    }
+  ]
+}

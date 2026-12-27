@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/04",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 4,
+  "title": "Components, props, composition, children",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/04-components-props-composition-children.html"
+  ],
+  "qaPaths": [
+    "React/qa/04-components-props-composition-children.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not copy ____ into state unnecessarily; derive values during render.",
+      "options": [
+        "ref",
+        "children",
+        "props",
+        "context"
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not copy props into state unnecessarily; derive values during render.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Do not copy props into state unnecessarily; derive values during render."
+      },
+      "id": "React/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ are read-only inputs; notify the owner via callbacks or shared state.",
+      "options": [
+        "ref",
+        "children",
+        "Props",
+        "context"
+      ],
+      "answerIndex": 2,
+      "explanation": "Props are read-only inputs; notify the owner via callbacks or shared state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interview practice",
+        "evidence": "Props are read-only inputs; notify the owner via callbacks or shared state."
+      },
+      "id": "React/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEvent callbacks communicate child intent upward ____ the owning parent handles state.",
+      "options": [
+        "do-while",
+        "for...of",
+        "while",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "Event callbacks communicate child intent upward while the owning parent handles state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Composition",
+        "evidence": "Event callbacks communicate child intent upward while the owning parent handles state."
+      },
+      "id": "React/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProps are read-only inputs from a parent, not mutable ____ state.",
+      "options": [
+        "derived",
+        "local",
+        "global",
+        "controlled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Props are read-only inputs from a parent, not mutable local state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "Props are read-only inputs from a parent, not mutable local state."
+      },
+      "id": "React/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ renders based on props and state; use descriptively named props and explicit defaults.",
+      "options": [
+        "component",
+        "prop",
+        "hook",
+        "element"
+      ],
+      "answerIndex": 0,
+      "explanation": "A component renders based on props and state; use descriptively named props and explicit defaults.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "A component renders based on props and state; use descriptively named props and explicit defaults."
+      },
+      "id": "React/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Props and components”?",
+      "options": [
+        "Do copy props into state unnecessarily; derive values during render.",
+        "Props are not read-only inputs; notify the owner via callbacks or shared state.",
+        "Do not keep component definitions outside parent render to preserve identity.",
+        "Props are read-only inputs from a parent, not mutable local state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Props are read-only inputs from a parent, not mutable local state. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs; notify the owner via callbacks or shared state.; Do not copy props into state unnecessarily; derive values during render.; Keep component definitions outside parent render to preserve identity..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "Props are read-only inputs from a parent, not mutable local state."
+      },
+      "id": "React/04/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Composition”?",
+      "options": [
+        "Combine presentational components from data/behavior when it improves reuse.",
+        "Prefer assembling components rather than inheriting UI classes.",
+        "Do copy props into state unnecessarily; derive values during render.",
+        "Props are not read-only inputs; notify the owner via callbacks or shared state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Prefer assembling components rather than inheriting UI classes. The other choices reverse or contradict the lesson’s guidance: Separate presentational components from data/behavior when it improves reuse.; Do not copy props into state unnecessarily; derive values during render.; Props are read-only inputs; notify the owner via callbacks or shared state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Composition",
+        "evidence": "Prefer assembling components rather than inheriting UI classes."
+      },
+      "id": "React/04/07"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Composition”?",
+      "options": [
+        "children carries nested React content, enabling reusable cards, layouts and dialogs.",
+        "Do not keep component definitions outside parent render to preserve identity.",
+        "Props are not read-only inputs from a parent, not mutable local state.",
+        "Avoid assembling components rather than inheriting UI classes."
+      ],
+      "answerIndex": 0,
+      "explanation": "children carries nested React content, enabling reusable cards, layouts and dialogs. The other choices reverse or contradict the lesson’s guidance: Prefer assembling components rather than inheriting UI classes.; Props are read-only inputs from a parent, not mutable local state.; Keep component definitions outside parent render to preserve identity..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Composition",
+        "evidence": "children carries nested React content, enabling reusable cards, layouts and dialogs."
+      },
+      "id": "React/04/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pass props”?",
+      "options": [
+        "Callback",
+        "Children",
+        "Component",
+        "Parent"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parent: Pass props. Process: Parent → Component → Children → Callback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interactive diagram",
+        "evidence": "Parent | Pass props"
+      },
+      "id": "React/04/09"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Building larger UI by combining components and passing nested content.",
+        "Combine presentational components from data/behavior when it improves reuse.",
+        "Avoid assembling components rather than inheriting UI classes.",
+        "Props are not read-only inputs; notify the owner via callbacks or shared state."
+      ],
+      "answerIndex": 0,
+      "explanation": "Building larger UI by combining components and passing nested content. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs; notify the owner via callbacks or shared state.; Prefer assembling components rather than inheriting UI classes.; Separate presentational components from data/behavior when it improves reuse..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interview practice",
+        "evidence": "Building larger UI by combining components and passing nested content."
+      },
+      "id": "React/04/10"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Props and components”?",
+      "options": [
+        "Do copy props into state unnecessarily; derive values during render.",
+        "Props are not read-only inputs; notify the owner via callbacks or shared state.",
+        "Props are not read-only inputs from a parent, not mutable local state.",
+        "A component renders based on props and state; use descriptively named props and explicit defaults."
+      ],
+      "answerIndex": 3,
+      "explanation": "A component renders based on props and state; use descriptively named props and explicit defaults. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs from a parent, not mutable local state.; Do not copy props into state unnecessarily; derive values during render.; Props are read-only inputs; notify the owner via callbacks or shared state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "A component renders based on props and state; use descriptively named props and explicit defaults."
+      },
+      "id": "React/04/11"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "Props are not read-only inputs from a parent, not mutable local state.",
+        "Props are read-only inputs; notify the owner via callbacks or shared state.",
+        "Combine presentational components from data/behavior when it improves reuse.",
+        "Do copy props into state unnecessarily; derive values during render."
+      ],
+      "answerIndex": 1,
+      "explanation": "Props are read-only inputs; notify the owner via callbacks or shared state. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs from a parent, not mutable local state.; Do not copy props into state unnecessarily; derive values during render.; Separate presentational components from data/behavior when it improves reuse..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interview practice",
+        "evidence": "Props are read-only inputs; notify the owner via callbacks or shared state."
+      },
+      "id": "React/04/12"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Composition”?\n(Review item 13)",
+      "options": [
+        "Props are not read-only inputs from a parent, not mutable local state.",
+        "Avoid assembling components rather than inheriting UI classes.",
+        "Props are not read-only inputs; notify the owner via callbacks or shared state.",
+        "Event callbacks communicate child intent upward while the owning parent handles state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Event callbacks communicate child intent upward while the owning parent handles state. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs; notify the owner via callbacks or shared state.; Props are read-only inputs from a parent, not mutable local state.; Prefer assembling components rather than inheriting UI classes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Composition",
+        "evidence": "Event callbacks communicate child intent upward while the owning parent handles state."
+      },
+      "id": "React/04/13"
+    },
+    {
+      "prompt": "For Components, props, composition, children:\nWhich statement matches the lesson’s guidance in “Props and components”?\n(Review item 14)",
+      "options": [
+        "Do copy props into state unnecessarily; derive values during render.",
+        "Avoid assembling components rather than inheriting UI classes.",
+        "Values may include functions, objects or React nodes.",
+        "Props are not read-only inputs from a parent, not mutable local state."
+      ],
+      "answerIndex": 2,
+      "explanation": "Values may include functions, objects or React nodes. The other choices reverse or contradict the lesson’s guidance: Props are read-only inputs from a parent, not mutable local state.; Do not copy props into state unnecessarily; derive values during render.; Prefer assembling components rather than inheriting UI classes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "Values may include functions, objects or React nodes."
+      },
+      "id": "React/04/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Report intent”?",
+      "options": [
+        "Component",
+        "Children",
+        "Parent",
+        "Callback"
+      ],
+      "answerIndex": 3,
+      "explanation": "Callback: Report intent. Process: Parent → Component → Children → Callback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interactive diagram",
+        "evidence": "Callback | Report intent"
+      },
+      "id": "React/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep component definitions outside parent render to preserve identity.\nB. Props are not read-only inputs; notify the owner via callbacks or shared state.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep component definitions outside parent render to preserve identity.\nB — Props are read-only inputs; notify the owner via callbacks or shared state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Keep component definitions outside parent render to preserve identity."
+      },
+      "secondarySource": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Interview practice",
+        "evidence": "Props are read-only inputs; notify the owner via callbacks or shared state."
+      },
+      "id": "React/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Combine presentational components from data/behavior when it improves reuse.\nB. Props are read-only inputs from a parent, not mutable local state.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Separate presentational components from data/behavior when it improves reuse.\nB — Props are read-only inputs from a parent, not mutable local state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Separate presentational components from data/behavior when it improves reuse."
+      },
+      "secondarySource": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Props and components",
+        "evidence": "Props are read-only inputs from a parent, not mutable local state."
+      },
+      "id": "React/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do copy props into state unnecessarily; derive values during render.\nB. Separate presentational components from data/behavior when it improves reuse.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not copy props into state unnecessarily; derive values during render.\nB — Separate presentational components from data/behavior when it improves reuse.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Do not copy props into state unnecessarily; derive values during render."
+      },
+      "secondarySource": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Separate presentational components from data/behavior when it improves reuse."
+      },
+      "id": "React/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep component definitions outside parent render to preserve identity.\nB. Prefer assembling components rather than inheriting UI classes.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Keep component definitions outside parent render to preserve identity.\nB — Prefer assembling components rather than inheriting UI classes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Boundary decisions",
+        "evidence": "Keep component definitions outside parent render to preserve identity."
+      },
+      "secondarySource": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Composition",
+        "evidence": "Prefer assembling components rather than inheriting UI classes."
+      },
+      "id": "React/04/19"
+    },
+    {
+      "prompt": "A parent needs to pass a title to a child component. What mechanism is intended?",
+      "options": [
+        "Direct mutation of the browser DOM",
+        "An effect without dependencies",
+        "Props",
+        "localStorage for every title"
+      ],
+      "answerIndex": 2,
+      "explanation": "Props pass values from parent to child; children should not mutate received props.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/04-components-props-composition-children.html",
+        "section": "Applied practice",
+        "evidence": "Props pass values from parent to child; children should not mutate received props."
+      },
+      "id": "React/04/20"
+    }
+  ]
+}

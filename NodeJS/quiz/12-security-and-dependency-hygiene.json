@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/12",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 12,
+  "title": "Security and dependency hygiene",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/12-node-security-dependency-hygiene.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/12-node-security-dependency-hygiene.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____, least-privilege service accounts, secure logs and graceful shutdown are complementary.",
+      "options": [
+        "HSTS",
+        "CSP",
+        "HTTPS",
+        "TLS"
+      ],
+      "answerIndex": 3,
+      "explanation": "TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary."
+      },
+      "id": "NodeJS/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce ____ and size/rate limits.",
+      "options": [
+        "identification",
+        "authorization",
+        "auditing",
+        "authentication"
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Threat surfaces",
+        "evidence": "Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits."
+      },
+      "id": "NodeJS/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep runtime and dependencies in supported ____ lines.",
+      "options": [
+        "release",
+        "migration",
+        "rollback",
+        "backup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keep runtime and dependencies in supported release lines.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Threat surfaces",
+        "evidence": "Keep runtime and dependencies in supported release lines."
+      },
+      "id": "NodeJS/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA scanner does not prove security; ____ access-control and failure scenarios specifically.",
+      "options": [
+        "production",
+        "development",
+        "test",
+        "staging"
+      ],
+      "answerIndex": 2,
+      "explanation": "A scanner does not prove security; test access-control and failure scenarios specifically.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "A scanner does not prove security; test access-control and failure scenarios specifically."
+      },
+      "id": "NodeJS/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReview defaults and ____ unnecessary endpoints/dependencies.",
+      "options": [
+        "append",
+        "replaceChildren",
+        "insertBefore",
+        "remove"
+      ],
+      "answerIndex": 3,
+      "explanation": "Review defaults and remove unnecessary endpoints/dependencies.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "Review defaults and remove unnecessary endpoints/dependencies."
+      },
+      "id": "NodeJS/12/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Dependency review”?",
+      "options": [
+        "Monitor patched releases and test before deploying.",
+        "Avoid npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.",
+        "Use lockfile, reproducible installs and scoped permissions; do force upgrades blindly.",
+        "A scanner does prove security; test access-control and failure scenarios specifically."
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitor patched releases and test before deploying. The other choices reverse or contradict the lesson’s guidance: Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.; Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly.; A scanner does not prove security; test access-control and failure scenarios specifically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Dependency review",
+        "evidence": "Monitor patched releases and test before deploying."
+      },
+      "id": "NodeJS/12/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "staging",
+        "development",
+        "production",
+        "test"
+      ],
+      "answerIndex": 3,
+      "explanation": "In a disposable repo, record dependencies and known advisories, review one update and test. In the example the missing token is test.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Worked example",
+        "evidence": "npm ci\nnpm audit\nnpm outdated\nnpm test\n# Review findings and apply tested compatible updates."
+      },
+      "code": "npm ci\nnpm audit\nnpm outdated\nnpm ____\n# Review findings and apply tested compatible updates.",
+      "language": "bash",
+      "id": "NodeJS/12/07"
+    },
+    {
+      "prompt": "For Security and dependency hygiene:\nWhich statement matches the lesson’s guidance in “Dependency review”?",
+      "options": [
+        "Avoid npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.",
+        "Always paste secrets into reports.",
+        "Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly.",
+        "TLS, least-privilege service accounts, secure logs and graceful shutdown are not complementary."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly. The other choices reverse or contradict the lesson’s guidance: Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.; Never paste secrets into reports.; TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Dependency review",
+        "evidence": "Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly."
+      },
+      "id": "NodeJS/12/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Threat surfaces”?",
+      "options": [
+        "Do not keep runtime and dependencies in supported release lines.",
+        "Servers accept untrusted data, files and network traffic.",
+        "Validate schemas, parameterize database queries, prefer eval/unsafe shell, protect secrets, enforce authorization and size/rate limits.",
+        "Avoid npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance."
+      ],
+      "answerIndex": 1,
+      "explanation": "Servers accept untrusted data, files and network traffic. The other choices reverse or contradict the lesson’s guidance: Keep runtime and dependencies in supported release lines.; Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits.; Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Threat surfaces",
+        "evidence": "Servers accept untrusted data, files and network traffic."
+      },
+      "id": "NodeJS/12/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Review”?",
+      "options": [
+        "Runtime",
+        "Dependencies",
+        "Monitor",
+        "Input"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dependencies: Review. Process: Input → Dependencies → Runtime → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Interactive diagram",
+        "evidence": "Dependencies | Review"
+      },
+      "id": "NodeJS/12/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate”?",
+      "options": [
+        "Monitor",
+        "Dependencies",
+        "Runtime",
+        "Input"
+      ],
+      "answerIndex": 3,
+      "explanation": "Input: Validate. Process: Input → Dependencies → Runtime → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Interactive diagram",
+        "evidence": "Input | Validate"
+      },
+      "id": "NodeJS/12/11"
+    },
+    {
+      "prompt": "For Security and dependency hygiene:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Avoid npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.",
+        "Always paste secrets into reports.",
+        "Do not keep runtime and dependencies in supported release lines.",
+        "In a disposable repo, record dependencies and known advisories, review one update and test."
+      ],
+      "answerIndex": 3,
+      "explanation": "In a disposable repo, record dependencies and known advisories, review one update and test. The other choices reverse or contradict the lesson’s guidance: Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.; Never paste secrets into reports.; Keep runtime and dependencies in supported release lines..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/qa/12-node-security-dependency-hygiene.html",
+        "section": "Practical scenario",
+        "evidence": "In a disposable repo, record dependencies and known advisories, review one update and test."
+      },
+      "id": "NodeJS/12/12"
+    },
+    {
+      "prompt": "For Security and dependency hygiene:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.",
+        "Always paste secrets into reports.",
+        "No; it identifies known advisory patterns, not all app flaws or reachable attacks.",
+        "A scanner does prove security; test access-control and failure scenarios specifically."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; it identifies known advisory patterns, not all app flaws or reachable attacks. The other choices reverse or contradict the lesson’s guidance: Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.; A scanner does not prove security; test access-control and failure scenarios specifically.; Never paste secrets into reports..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Interview practice",
+        "evidence": "No; it identifies known advisory patterns, not all app flaws or reachable attacks."
+      },
+      "id": "NodeJS/12/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Operational safety”?",
+      "options": [
+        "TLS, least-privilege service accounts, secure logs and graceful shutdown are not complementary.",
+        "A scanner does prove security; test access-control and failure scenarios specifically.",
+        "Review defaults and remove unnecessary endpoints/dependencies.",
+        "Do not keep runtime and dependencies in supported release lines."
+      ],
+      "answerIndex": 2,
+      "explanation": "Review defaults and remove unnecessary endpoints/dependencies. The other choices reverse or contradict the lesson’s guidance: A scanner does not prove security; test access-control and failure scenarios specifically.; TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary.; Keep runtime and dependencies in supported release lines..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "Review defaults and remove unnecessary endpoints/dependencies."
+      },
+      "id": "NodeJS/12/14"
+    },
+    {
+      "prompt": "For Security and dependency hygiene:\nWhich statement matches the lesson’s guidance in “Dependency review”?\n(Review item 15)",
+      "options": [
+        "Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.",
+        "Use lockfile, reproducible installs and scoped permissions; do force upgrades blindly.",
+        "Do not keep runtime and dependencies in supported release lines.",
+        "TLS, least-privilege service accounts, secure logs and graceful shutdown are not complementary."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance. The other choices reverse or contradict the lesson’s guidance: Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly.; TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary.; Keep runtime and dependencies in supported release lines..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Dependency review",
+        "evidence": "Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance."
+      },
+      "id": "NodeJS/12/15"
+    },
+    {
+      "prompt": "Which practice improves dependency security?",
+      "options": [
+        "Review advisories and update affected dependencies with tests",
+        "Expose npm credentials in client files",
+        "Disable all package-lock files",
+        "Install random unreviewed packages"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dependency hygiene involves known vulnerability review, controlled updates and regression testing.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Applied practice",
+        "evidence": "Dependency hygiene involves known vulnerability review, controlled updates and regression testing."
+      },
+      "id": "NodeJS/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary.\nB. Do not keep runtime and dependencies in supported release lines.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary.\nB — Keep runtime and dependencies in supported release lines.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "TLS, least-privilege service accounts, secure logs and graceful shutdown are complementary."
+      },
+      "secondarySource": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Threat surfaces",
+        "evidence": "Keep runtime and dependencies in supported release lines."
+      },
+      "id": "NodeJS/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always paste secrets into reports.\nB. Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never paste secrets into reports.\nB — Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/qa/12-node-security-dependency-hygiene.html",
+        "section": "Practical scenario",
+        "evidence": "Never paste secrets into reports."
+      },
+      "secondarySource": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Dependency review",
+        "evidence": "Use lockfile, reproducible installs and scoped permissions; do not force upgrades blindly."
+      },
+      "id": "NodeJS/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never paste secrets into reports.\nB. Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never paste secrets into reports.\nB — Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/qa/12-node-security-dependency-hygiene.html",
+        "section": "Practical scenario",
+        "evidence": "Never paste secrets into reports."
+      },
+      "secondarySource": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Threat surfaces",
+        "evidence": "Validate schemas, parameterize database queries, avoid eval/unsafe shell, protect secrets, enforce authorization and size/rate limits."
+      },
+      "id": "NodeJS/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.\nB. A scanner does not prove security; test access-control and failure scenarios specifically.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance.\nB — A scanner does not prove security; test access-control and failure scenarios specifically.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Dependency review",
+        "evidence": "Use npm audit as one signal, inspect advisories and reachable paths, review package provenance/maintenance."
+      },
+      "secondarySource": {
+        "path": "NodeJS/12-node-security-dependency-hygiene.html",
+        "section": "Operational safety",
+        "evidence": "A scanner does not prove security; test access-control and failure scenarios specifically."
+      },
+      "id": "NodeJS/12/20"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/05",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 5,
+  "title": "SOLID and separation of concerns basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/05-solid-separation-concerns.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/05-solid-separation-concerns.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid over-engineering ____ features with unnecessary abstractions.",
+      "options": [
+        "strong",
+        "blockquote",
+        "small",
+        "pre"
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid over-engineering small features with unnecessary abstractions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Avoid over-engineering small features with unnecessary abstractions."
+      },
+      "id": "Quality-Testing/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSingle responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; ____ inversion: high-level rules depend on abstractions rather than concrete infrastructure.",
+      "options": [
+        "peerDependency",
+        "dependency",
+        "devDependency",
+        "optionalDependency"
+      ],
+      "answerIndex": 1,
+      "explanation": "Single responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; dependency inversion: high-level rules depend on abstractions rather than concrete infrastructure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "SOLID basics",
+        "evidence": "Single responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; dependency inversion: high-level rules depend on abstractions rather than concrete infrastructure."
+      },
+      "id": "Quality-Testing/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRefactor around actual changes and ____ contracts.",
+      "options": [
+        "production",
+        "staging",
+        "test",
+        "development"
+      ],
+      "answerIndex": 2,
+      "explanation": "Refactor around actual changes and test contracts.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Refactor around actual changes and test contracts."
+      },
+      "id": "Quality-Testing/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ can violate substitutability; composition may be simpler.",
+      "options": [
+        "Inheritance",
+        "source order",
+        "importance",
+        "cascade"
+      ],
+      "answerIndex": 0,
+      "explanation": "Inheritance can violate substitutability; composition may be simpler.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Inheritance can violate substitutability; composition may be simpler."
+      },
+      "id": "Quality-Testing/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCompose functions and inject dependencies so tests replace ____/email boundaries.",
+      "options": [
+        "browser",
+        "proxy",
+        "database",
+        "client"
+      ],
+      "answerIndex": 2,
+      "explanation": "Compose functions and inject dependencies so tests replace database/email boundaries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Compose functions and inject dependencies so tests replace database/email boundaries."
+      },
+      "id": "Quality-Testing/05/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Separation”?",
+      "options": [
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Compose functions and inject dependencies so tests replace database/email boundaries.",
+        "Prefer over-engineering small features with unnecessary abstractions."
+      ],
+      "answerIndex": 2,
+      "explanation": "Compose functions and inject dependencies so tests replace database/email boundaries. The other choices reverse or contradict the lesson’s guidance: Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Avoid over-engineering small features with unnecessary abstractions.; Avoid general-purpose god service or shared utility dumping ground..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Compose functions and inject dependencies so tests replace database/email boundaries."
+      },
+      "id": "Quality-Testing/05/06"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Prefer over-engineering small features with unnecessary abstractions.",
+        "Inheritance cannot violate substitutability; composition may be simpler.",
+        "Refactor around actual changes and test contracts."
+      ],
+      "answerIndex": 3,
+      "explanation": "Refactor around actual changes and test contracts. The other choices reverse or contradict the lesson’s guidance: Inheritance can violate substitutability; composition may be simpler.; Avoid general-purpose god service or shared utility dumping ground.; Avoid over-engineering small features with unnecessary abstractions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Refactor around actual changes and test contracts."
+      },
+      "id": "Quality-Testing/05/07"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Domain logic depends on an abstraction/contract, not infrastructure detail.",
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Prefer over-engineering small features with unnecessary abstractions."
+      ],
+      "answerIndex": 0,
+      "explanation": "Domain logic depends on an abstraction/contract, not infrastructure detail. The other choices reverse or contradict the lesson’s guidance: Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Avoid general-purpose god service or shared utility dumping ground.; Avoid over-engineering small features with unnecessary abstractions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Interview practice",
+        "evidence": "Domain logic depends on an abstraction/contract, not infrastructure detail."
+      },
+      "id": "Quality-Testing/05/08"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 9)",
+      "options": [
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Inheritance cannot violate substitutability; composition may be simpler.",
+        "Unneeded abstraction increases complexity without proven value.",
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate."
+      ],
+      "answerIndex": 2,
+      "explanation": "Unneeded abstraction increases complexity without proven value. The other choices reverse or contradict the lesson’s guidance: Avoid general-purpose god service or shared utility dumping ground.; Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Inheritance can violate substitutability; composition may be simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Interview practice",
+        "evidence": "Unneeded abstraction increases complexity without proven value."
+      },
+      "id": "Quality-Testing/05/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “SOLID basics”?",
+      "options": [
+        "Inheritance cannot violate substitutability; composition may be simpler.",
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Prefer over-engineering small features with unnecessary abstractions.",
+        "JavaScript applies these as design principles, not mandatory classes."
+      ],
+      "answerIndex": 3,
+      "explanation": "JavaScript applies these as design principles, not mandatory classes. The other choices reverse or contradict the lesson’s guidance: Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Inheritance can violate substitutability; composition may be simpler.; Avoid over-engineering small features with unnecessary abstractions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "SOLID basics",
+        "evidence": "JavaScript applies these as design principles, not mandatory classes."
+      },
+      "id": "Quality-Testing/05/10"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Separation”?",
+      "options": [
+        "Prefer over-engineering small features with unnecessary abstractions.",
+        "Inheritance cannot violate substitutability; composition may be simpler.",
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Keep UI rendering, HTTP adaptation, domain rules and persistence separate."
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep UI rendering, HTTP adaptation, domain rules and persistence separate. The other choices reverse or contradict the lesson’s guidance: Avoid over-engineering small features with unnecessary abstractions.; Inheritance can violate substitutability; composition may be simpler.; Avoid general-purpose god service or shared utility dumping ground..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Keep UI rendering, HTTP adaptation, domain rules and persistence separate."
+      },
+      "id": "Quality-Testing/05/11"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?\n(Review item 12)",
+      "options": [
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Inheritance can violate substitutability; composition may be simpler.",
+        "Prefer over-engineering small features with unnecessary abstractions.",
+        "Prefer general-purpose god service or shared utility dumping ground."
+      ],
+      "answerIndex": 1,
+      "explanation": "Inheritance can violate substitutability; composition may be simpler. The other choices reverse or contradict the lesson’s guidance: Avoid general-purpose god service or shared utility dumping ground.; Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Avoid over-engineering small features with unnecessary abstractions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Inheritance can violate substitutability; composition may be simpler."
+      },
+      "id": "Quality-Testing/05/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Domain rule”?",
+      "options": [
+        "Service",
+        "Implementation",
+        "Contract",
+        "Controller"
+      ],
+      "answerIndex": 0,
+      "explanation": "Service: Domain rule. Process: Controller → Service → Contract → Implementation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Interactive diagram",
+        "evidence": "Service | Domain rule"
+      },
+      "id": "Quality-Testing/05/13"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “SOLID basics”?",
+      "options": [
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Single responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; dependency inversion: high-level rules depend on abstractions rather than concrete infrastructure.",
+        "Prefer over-engineering small features with unnecessary abstractions.",
+        "Inheritance cannot violate substitutability; composition may be simpler."
+      ],
+      "answerIndex": 1,
+      "explanation": "Single responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; dependency inversion: high-level rules depend on abstractions rather than concrete infrastructure. The other choices reverse or contradict the lesson’s guidance: Avoid over-engineering small features with unnecessary abstractions.; Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Inheritance can violate substitutability; composition may be simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "SOLID basics",
+        "evidence": "Single responsibility: coherent reason to change; open/closed: extend via intended abstractions; Liskov: substitutable contracts; interface segregation: small focused interfaces; dependency inversion: high-level rules depend on abstractions rather than concrete infrastructure."
+      },
+      "id": "Quality-Testing/05/14"
+    },
+    {
+      "prompt": "For SOLID and separation of concerns basics:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Swap implementation without modifying service logic.",
+        "Prefer general-purpose god service or shared utility dumping ground.",
+        "Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+        "Prefer over-engineering small features with unnecessary abstractions."
+      ],
+      "answerIndex": 0,
+      "explanation": "Swap implementation without modifying service logic. The other choices reverse or contradict the lesson’s guidance: Avoid general-purpose god service or shared utility dumping ground.; Keep UI rendering, HTTP adaptation, domain rules and persistence separate.; Avoid over-engineering small features with unnecessary abstractions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/qa/05-solid-separation-concerns.html",
+        "section": "Practical scenario",
+        "evidence": "Swap implementation without modifying service logic."
+      },
+      "id": "Quality-Testing/05/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Adapt inputs”?",
+      "options": [
+        "Service",
+        "Controller",
+        "Contract",
+        "Implementation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Controller: Adapt inputs. Process: Controller → Service → Contract → Implementation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Interactive diagram",
+        "evidence": "Controller | Adapt inputs"
+      },
+      "id": "Quality-Testing/05/16"
+    },
+    {
+      "prompt": "A module handles HTTP, business decisions and email delivery. Which principle motivates splitting responsibilities?",
+      "options": [
+        "Single responsibility",
+        "Always create one giant module",
+        "Always use inheritance",
+        "Duplicate every function"
+      ],
+      "answerIndex": 0,
+      "explanation": "Separation of responsibilities keeps changes and testing focused.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Applied practice",
+        "evidence": "Separation of responsibilities keeps changes and testing focused."
+      },
+      "id": "Quality-Testing/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer over-engineering small features with unnecessary abstractions.\nB. Avoid general-purpose god service or shared utility dumping ground.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid over-engineering small features with unnecessary abstractions.\nB — Avoid general-purpose god service or shared utility dumping ground.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Avoid over-engineering small features with unnecessary abstractions."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Avoid general-purpose god service or shared utility dumping ground."
+      },
+      "id": "Quality-Testing/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer general-purpose god service or shared utility dumping ground.\nB. Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid general-purpose god service or shared utility dumping ground.\nB — Keep UI rendering, HTTP adaptation, domain rules and persistence separate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Tradeoffs",
+        "evidence": "Avoid general-purpose god service or shared utility dumping ground."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Keep UI rendering, HTTP adaptation, domain rules and persistence separate."
+      },
+      "id": "Quality-Testing/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep UI rendering, HTTP adaptation, domain rules and persistence separate.\nB. Avoid over-engineering small features with unnecessary abstractions.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep UI rendering, HTTP adaptation, domain rules and persistence separate.\nB — Avoid over-engineering small features with unnecessary abstractions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Keep UI rendering, HTTP adaptation, domain rules and persistence separate."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/05-solid-separation-concerns.html",
+        "section": "Separation",
+        "evidence": "Avoid over-engineering small features with unnecessary abstractions."
+      },
+      "id": "Quality-Testing/05/20"
+    }
+  ]
+}

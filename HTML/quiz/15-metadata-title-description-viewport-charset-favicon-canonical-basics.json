@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/15",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 15,
+  "title": "Metadata: title, description, viewport, charset, favicon, canonical basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/13-metadata-title-seo-scripts.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/13-metadata-title-seo-scripts.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nThe viewport meta tag helps a page use the device's actual viewport ____ on mobile devices.",
+      "options": [
+        "max-width",
+        "width",
+        "border-box",
+        "inline-size"
+      ],
+      "answerIndex": 1,
+      "explanation": "The viewport meta tag helps a page use the device's actual viewport width on mobile devices.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Viewport Metadata",
+        "evidence": "The viewport meta tag helps a page use the device's actual viewport width on mobile devices."
+      },
+      "id": "HTML/15/01"
+    },
+    {
+      "prompt": "What Is Metadata?",
+      "options": [
+        "Metadata is not information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+        "No. It executes when ready; defer preserves order for external classic scripts.",
+        "No. Restrict access with server-side authentication/authorization; indexing directives are not security.",
+        "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page."
+      ],
+      "answerIndex": 3,
+      "explanation": "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "What Is Metadata?",
+        "evidence": "Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page."
+      },
+      "id": "HTML/15/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nwidth=device-width: use the device's CSS ____ width.",
+      "options": [
+        "breakpoint",
+        "container query",
+        "viewport",
+        "media query"
+      ],
+      "answerIndex": 2,
+      "explanation": "width=device-width: use the device's CSS viewport width.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Viewport Metadata",
+        "evidence": "width=device-width: use the device's CSS viewport width."
+      },
+      "id": "HTML/15/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ and viewport declarations are present.",
+      "options": [
+        "title",
+        "Charset",
+        "favicon",
+        "description"
+      ],
+      "answerIndex": 1,
+      "explanation": "Charset and viewport declarations are present.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/13-metadata-title-seo-scripts.html",
+        "section": "Practical verification checklist",
+        "evidence": "Charset and viewport declarations are present."
+      },
+      "id": "HTML/15/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____, publicly accessible URLs for social preview images and canonical URLs.",
+      "options": [
+        "relative",
+        "absolute",
+        "sticky",
+        "static"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use absolute, publicly accessible URLs for social preview images and canonical URLs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Open Graph and Social Sharing Metadata",
+        "evidence": "Use absolute, publicly accessible URLs for social preview images and canonical URLs."
+      },
+      "id": "HTML/15/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCrawlable links and correct ____ URLs.",
+      "options": [
+        "viewport",
+        "title",
+        "description",
+        "canonical"
+      ],
+      "answerIndex": 3,
+      "explanation": "Crawlable links and correct canonical URLs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "SEO Basics in HTML",
+        "evidence": "Crawlable links and correct canonical URLs."
+      },
+      "id": "HTML/15/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Decode source”?",
+      "options": [
+        "Bytes + charset",
+        "Body DOM",
+        "Script loading",
+        "Head metadata"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bytes + charset: Decode source. Process: Bytes + charset → Head metadata → Script loading → Body DOM.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Interactive diagram",
+        "evidence": "Bytes + charset | Decode source"
+      },
+      "id": "HTML/15/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Quick Revision”?",
+      "options": [
+        "What does not the title tag do?It defines the document title shown in browser tabs and often used as a search-result title.",
+        "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do preserve document execution order; defer external classic scripts execute after parsing in document order.",
+        "<title> sets the browser document title.",
+        "async runs as soon as ready; order is guaranteed."
+      ],
+      "answerIndex": 2,
+      "explanation": "<title> sets the browser document title. The other choices reverse or contradict the lesson’s guidance: What does the title tag do?It defines the document title shown in browser tabs and often used as a search-result title.; async runs as soon as ready; order is not guaranteed.; Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Quick Revision",
+        "evidence": "<title> sets the browser document title."
+      },
+      "id": "HTML/15/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Block / defer / async”?",
+      "options": [
+        "Script loading",
+        "Body DOM",
+        "Bytes + charset",
+        "Head metadata"
+      ],
+      "answerIndex": 0,
+      "explanation": "Script loading: Block / defer / async. Process: Bytes + charset → Head metadata → Script loading → Body DOM.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Interactive diagram",
+        "evidence": "Script loading | Block / defer / async"
+      },
+      "id": "HTML/15/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Viewport Metadata”?",
+      "options": [
+        "Server response status, redirects and rendering also affect discoverability; meta keywords are a modern SEO strategy.",
+        "nofollow: do follow links on the page.",
+        "A meta description is a guaranteed ranking boost and search engines may generate a different snippet.",
+        "Avoid disabling user zoom with restrictive maximum-scale or user-scalable=no; users may need to zoom."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid disabling user zoom with restrictive maximum-scale or user-scalable=no; users may need to zoom. The other choices reverse or contradict the lesson’s guidance: A meta description is not a guaranteed ranking boost and search engines may generate a different snippet.; Server response status, redirects and rendering also affect discoverability; meta keywords are not a modern SEO strategy.; nofollow: do not follow links on the page..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Viewport Metadata",
+        "evidence": "Avoid disabling user zoom with restrictive maximum-scale or user-scalable=no; users may need to zoom."
+      },
+      "id": "HTML/15/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "title",
+        "description",
+        "viewport",
+        "charset"
+      ],
+      "answerIndex": 3,
+      "explanation": "Charset and viewport declarations are present. In the example the missing token is charset.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Character Encoding",
+        "evidence": "<meta charset=\"UTF-8\">"
+      },
+      "code": "<meta ____=\"UTF-8\">",
+      "language": "html",
+      "id": "HTML/15/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Robots Metadata”?",
+      "options": [
+        "Robots metadata communicates crawling and indexing preferences to compliant search engines.",
+        "What is not metadata in HTML?Metadata is information about a document, commonly placed inside <head>, that describes the page to browsers, search engines, and other services.",
+        "Metadata is not information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.",
+        "A robots meta tag is access control; protect private pages with authentication and authorization."
+      ],
+      "answerIndex": 0,
+      "explanation": "Robots metadata communicates crawling and indexing preferences to compliant search engines. The other choices reverse or contradict the lesson’s guidance: Metadata is information about an HTML document. It is usually written inside the <head> element and helps browsers, search engines, and social platforms understand the page.; What is metadata in HTML?Metadata is information about a document, commonly placed inside <head>, that describes the page to browsers, search engines, and other services.; A robots meta tag is not access control; protect private pages with authentication and authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Robots Metadata",
+        "evidence": "Robots metadata communicates crawling and indexing preferences to compliant search engines."
+      },
+      "id": "HTML/15/12"
+    },
+    {
+      "prompt": "For Metadata: title, description, viewport, charset, favicon, canonical basics:\nWhich statement matches the lesson’s guidance in “Viewport Metadata”?",
+      "options": [
+        "initial-scale=1.0: start at the normal zoom level.",
+        "Metadata is not generally not displayed as normal page content.",
+        "Prefer disabling user zoom with restrictive maximum-scale or user-scalable=no; users may need to zoom.",
+        "Normal — Parsing is not paused while fetched — Immediately when ready at that parser position"
+      ],
+      "answerIndex": 0,
+      "explanation": "initial-scale=1.0: start at the normal zoom level. The other choices reverse or contradict the lesson’s guidance: Avoid disabling user zoom with restrictive maximum-scale or user-scalable=no; users may need to zoom.; Normal — Parsing is paused while fetched — Immediately when ready at that parser position; Metadata is generally not displayed as normal page content..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Viewport Metadata",
+        "evidence": "initial-scale=1.0: start at the normal zoom level."
+      },
+      "id": "HTML/15/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "charset",
+        "viewport",
+        "favicon",
+        "title"
+      ],
+      "answerIndex": 2,
+      "explanation": "A favicon is the small icon associated with a website or browser tab. In the example the missing token is favicon.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Favicon",
+        "evidence": "<link rel=\"icon\" href=\"/favicon.ico\">\n<link rel=\"icon\" type=\"image/png\" href=\"/favicon-32x32.png\">"
+      },
+      "code": "<link rel=\"icon\" href=\"/____.ico\">\n<link rel=\"icon\" type=\"image/png\" href=\"/favicon-32x32.png\">",
+      "language": "html",
+      "id": "HTML/15/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Description, Author and Theme Color”?",
+      "options": [
+        "Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do preserve document execution order; defer external classic scripts execute after parsing in document order.",
+        "A meta description is a guaranteed ranking boost and search engines may generate a different snippet.",
+        "Author: identifies the document author.",
+        "What is not a canonical URL?It identifies the preferred URL for a page among duplicate or similar URLs."
+      ],
+      "answerIndex": 2,
+      "explanation": "Author: identifies the document author. The other choices reverse or contradict the lesson’s guidance: A meta description is not a guaranteed ranking boost and search engines may generate a different snippet.; Classic blocking scripts execute as parsing reaches them; async external scripts run as soon as available and do not preserve document execution order; defer external classic scripts execute after parsing in document order.; What is a canonical URL?It identifies the preferred URL for a page among duplicate or similar URLs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Description, Author and Theme Color",
+        "evidence": "Author: identifies the document author."
+      },
+      "id": "HTML/15/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not copy the same canonical URL onto every page unless they genuinely represent the same content.\nB. Use the correct absolute URL for the current page.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not copy the same canonical URL onto every page unless they genuinely represent the same content.\nB — Use the correct absolute URL for the current page.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Canonical URL",
+        "evidence": "Do not copy the same canonical URL onto every page unless they genuinely represent the same content."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Canonical URL",
+        "evidence": "Use the correct absolute URL for the current page."
+      },
+      "id": "HTML/15/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The referenced file must actually exist at that path.\nB. nofollow: do not follow links on the page.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The referenced file must actually exist at that path.\nB — nofollow: do not follow links on the page.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Favicon",
+        "evidence": "The referenced file must actually exist at that path."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Robots Metadata",
+        "evidence": "nofollow: do not follow links on the page."
+      },
+      "id": "HTML/15/17"
+    },
+    {
+      "prompt": "Which metadata setting helps a responsive mobile page use the device's viewport width?",
+      "options": [
+        "name=\"description\"",
+        "charset=\"UTF-8\"",
+        "name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+        "rel=\"canonical\""
+      ],
+      "answerIndex": 2,
+      "explanation": "Viewport metadata sets a suitable layout viewport; charset chooses encoding.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Applied practice",
+        "evidence": "Viewport metadata sets a suitable layout viewport; charset chooses encoding."
+      },
+      "id": "HTML/15/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. noindex: do not include the page in search results.\nB. Do use noindex on a page you want appearing in search results.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — noindex: do not include the page in search results.\nB — Do not use noindex on a page you want appearing in search results.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Robots Metadata",
+        "evidence": "noindex: do not include the page in search results."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Robots Metadata",
+        "evidence": "Do not use noindex on a page you want appearing in search results."
+      },
+      "id": "HTML/15/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not metadata in HTML?Metadata is information about a document, commonly placed inside <head>, that describes the page to browsers, search engines, and other services.\nB. Metadata is information about an HTML document.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — What is metadata in HTML?Metadata is information about a document, commonly placed inside <head>, that describes the page to browsers, search engines, and other services.\nB — Metadata is information about an HTML document.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "Interview Questions and Answers",
+        "evidence": "What is metadata in HTML?Metadata is information about a document, commonly placed inside <head>, that describes the page to browsers, search engines, and other services."
+      },
+      "secondarySource": {
+        "path": "HTML/13-metadata-title-seo-scripts.html",
+        "section": "What Is Metadata?",
+        "evidence": "Metadata is information about an HTML document."
+      },
+      "id": "HTML/15/20"
+    }
+  ]
+}

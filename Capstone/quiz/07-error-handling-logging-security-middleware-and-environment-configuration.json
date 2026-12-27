@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/07",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 7,
+  "title": "Error handling, logging, security middleware and environment configuration.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/07-capstone-errors-logging-config-security.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/07-capstone-errors-logging-config-security.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDomain errors have safe codes/status; centralized handler maps known ____/auth/conflict; unexpected 500 generic with correlation ID.",
+      "options": [
+        "Helmet",
+        "rate limiting",
+        "validation",
+        "CORS"
+      ],
+      "answerIndex": 2,
+      "explanation": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Error contract",
+        "evidence": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID."
+      },
+      "id": "Capstone/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate config before serving, use test/prod isolation and ____.",
+      "options": [
+        "secret manager",
+        "key rotation",
+        "environment variable",
+        "least privilege"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate config before serving, use test/prod isolation and least privilege.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "Validate config before serving, use test/prod isolation and least privilege."
+      },
+      "id": "Capstone/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ config before serving, use test/prod isolation and least privilege.",
+      "options": [
+        "Validate",
+        "enum",
+        "required",
+        "unique"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate config before serving, use test/prod isolation and least privilege.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "Validate config before serving, use test/prod isolation and least privilege."
+      },
+      "id": "Capstone/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.",
+      "options": [
+        "Secure",
+        "Max-Age",
+        "HttpOnly",
+        "Domain"
+      ],
+      "answerIndex": 3,
+      "explanation": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Error contract",
+        "evidence": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID."
+      },
+      "id": "Capstone/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not ____ security complete from one scanner.",
+      "options": [
+        "code",
+        "mark",
+        "strong",
+        "time"
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not mark security complete from one scanner.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Reliability",
+        "evidence": "Do not mark security complete from one scanner."
+      },
+      "id": "Capstone/07/05"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "422",
+        "429",
+        "201",
+        "500"
+      ],
+      "answerIndex": 3,
+      "explanation": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID. In the example the missing token is 500.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Worked example",
+        "evidence": "app.use((err,req,res,next)=>{if(res.headersSent)return next(err);console.error(JSON.stringify({event:\"request_failed\",id:req.id,type:err.name}));res.status(500).json({error:\"Unexpected error\",requestId:req.id})});\n// Map known domain errors earlier; redact details and validate config."
+      },
+      "code": "app.use((err,req,res,next)=>{if(res.headersSent)return next(err);console.error(JSON.stringify({event:\"request_failed\",id:req.id,type:err.name}));res.status(____).json({error:\"Unexpected error\",requestId:req.id})});\n// Map known domain errors earlier; redact details and validate config.",
+      "language": "express",
+      "id": "Capstone/07/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Config”?",
+      "options": [
+        "Do not validate config before serving, use test/prod isolation and least privilege.",
+        "HTTPS, configured CORS/cookies/CSRF, Helmet, bounded JSON/upload/rates.",
+        "Do mark security complete from one scanner.",
+        "Combine .env.example names, frontend public API config and backend secret manager."
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTPS, configured CORS/cookies/CSRF, Helmet, bounded JSON/upload/rates. The other choices reverse or contradict the lesson’s guidance: Validate config before serving, use test/prod isolation and least privilege.; Separate .env.example names, frontend public API config and backend secret manager.; Do not mark security complete from one scanner..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "HTTPS, configured CORS/cookies/CSRF, Helmet, bounded JSON/upload/rates."
+      },
+      "id": "Capstone/07/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Security middleware”?",
+      "options": [
+        "Error",
+        "Monitor",
+        "Request",
+        "Config"
+      ],
+      "answerIndex": 2,
+      "explanation": "Request: Security middleware. Process: Config → Request → Error → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Security middleware"
+      },
+      "id": "Capstone/07/08"
+    },
+    {
+      "prompt": "For Error handling, logging, security middleware and environment configuration.:\nWhich statement matches the lesson’s guidance in “Reliability”?",
+      "options": [
+        "Backups and restore test, incident runbook and release rollback.",
+        "Do not validate config before serving, use test/prod isolation and least privilege.",
+        "Do mark security complete from one scanner.",
+        "Combine .env.example names, frontend public API config and backend secret manager."
+      ],
+      "answerIndex": 0,
+      "explanation": "Backups and restore test, incident runbook and release rollback. The other choices reverse or contradict the lesson’s guidance: Do not mark security complete from one scanner.; Validate config before serving, use test/prod isolation and least privilege.; Separate .env.example names, frontend public API config and backend secret manager..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Reliability",
+        "evidence": "Backups and restore test, incident runbook and release rollback."
+      },
+      "id": "Capstone/07/09"
+    },
+    {
+      "prompt": "For Error handling, logging, security middleware and environment configuration.:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Backend environment/secret store, always public bundle/repo.",
+        "Trace related request, server errors and operational investigation.",
+        "Do mark security complete from one scanner.",
+        "Domain errors do not have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID."
+      ],
+      "answerIndex": 1,
+      "explanation": "Trace related request, server errors and operational investigation. The other choices reverse or contradict the lesson’s guidance: Backend environment/secret store, never public bundle/repo.; Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.; Do not mark security complete from one scanner..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interview practice",
+        "evidence": "Trace related request, server errors and operational investigation."
+      },
+      "id": "Capstone/07/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "required",
+        "enum",
+        "validate",
+        "default"
+      ],
+      "answerIndex": 2,
+      "explanation": "Validate config before serving, use test/prod isolation and least privilege. In the example the missing token is validate.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Worked example",
+        "evidence": "app.use((err,req,res,next)=>{if(res.headersSent)return next(err);console.error(JSON.stringify({event:\"request_failed\",id:req.id,type:err.name}));res.status(500).json({error:\"Unexpected error\",requestId:req.id})});\n// Map known domain errors earlier; redact details and validate config."
+      },
+      "code": "app.use((err,req,res,next)=>{if(res.headersSent)return next(err);console.error(JSON.stringify({event:\"request_failed\",id:req.id,type:err.name}));res.status(500).json({error:\"Unexpected error\",requestId:req.id})});\n// Map known domain errors earlier; redact details and ____ config.",
+      "language": "express",
+      "id": "Capstone/07/11"
+    },
+    {
+      "prompt": "For Error handling, logging, security middleware and environment configuration.:\nWhich statement matches the lesson’s guidance in “Reliability”?\n(Review item 12)",
+      "options": [
+        "Domain errors do not have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.",
+        "Do mark security complete from one scanner.",
+        "Backend environment/secret store, always public bundle/repo.",
+        "Health/readiness, metrics, graceful shutdown, bounded retries; verify failure modes."
+      ],
+      "answerIndex": 3,
+      "explanation": "Health/readiness, metrics, graceful shutdown, bounded retries; verify failure modes. The other choices reverse or contradict the lesson’s guidance: Do not mark security complete from one scanner.; Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.; Backend environment/secret store, never public bundle/repo..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Reliability",
+        "evidence": "Health/readiness, metrics, graceful shutdown, bounded retries; verify failure modes."
+      },
+      "id": "Capstone/07/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Readiness/alerts”?",
+      "options": [
+        "Monitor",
+        "Request",
+        "Error",
+        "Config"
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitor: Readiness/alerts. Process: Config → Request → Error → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interactive diagram",
+        "evidence": "Monitor | Readiness/alerts"
+      },
+      "id": "Capstone/07/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Error contract”?",
+      "options": [
+        "Request IDs and structured log fields connect frontend report to server, no sensitive body or token.",
+        "Combine .env.example names, frontend public API config and backend secret manager.",
+        "Do mark security complete from one scanner.",
+        "Domain errors do not have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID."
+      ],
+      "answerIndex": 0,
+      "explanation": "Request IDs and structured log fields connect frontend report to server, no sensitive body or token. The other choices reverse or contradict the lesson’s guidance: Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.; Separate .env.example names, frontend public API config and backend secret manager.; Do not mark security complete from one scanner..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Error contract",
+        "evidence": "Request IDs and structured log fields connect frontend report to server, no sensitive body or token."
+      },
+      "id": "Capstone/07/14"
+    },
+    {
+      "prompt": "For Error handling, logging, security middleware and environment configuration.:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Combine .env.example names, frontend public API config and backend secret manager.",
+        "Do not validate config before serving, use test/prod isolation and least privilege.",
+        "Backend environment/secret store, never public bundle/repo.",
+        "Do mark security complete from one scanner."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backend environment/secret store, never public bundle/repo. The other choices reverse or contradict the lesson’s guidance: Separate .env.example names, frontend public API config and backend secret manager.; Validate config before serving, use test/prod isolation and least privilege.; Do not mark security complete from one scanner..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interview practice",
+        "evidence": "Backend environment/secret store, never public bundle/repo."
+      },
+      "id": "Capstone/07/15"
+    },
+    {
+      "prompt": "An API route encounters an unexpected error. What is the best production response?",
+      "options": [
+        "Return a safe error and log sanitized context",
+        "Crash without diagnostics",
+        "Expose connection credentials",
+        "Return success regardless"
+      ],
+      "answerIndex": 0,
+      "explanation": "Centralized error handling preserves user safety and supports troubleshooting.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Applied practice",
+        "evidence": "Centralized error handling preserves user safety and supports troubleshooting."
+      },
+      "id": "Capstone/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not mark security complete from one scanner.\nB. Validate config before serving, use test/prod isolation and least privilege.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not mark security complete from one scanner.\nB — Validate config before serving, use test/prod isolation and least privilege.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Reliability",
+        "evidence": "Do not mark security complete from one scanner."
+      },
+      "secondarySource": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "Validate config before serving, use test/prod isolation and least privilege."
+      },
+      "id": "Capstone/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Backend environment/secret store, always public bundle/repo.\nB. Combine .env.example names, frontend public API config and backend secret manager.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Backend environment/secret store, never public bundle/repo.\nB — Separate .env.example names, frontend public API config and backend secret manager.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interview practice",
+        "evidence": "Backend environment/secret store, never public bundle/repo."
+      },
+      "secondarySource": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "Separate .env.example names, frontend public API config and backend secret manager."
+      },
+      "id": "Capstone/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Domain errors do not have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.\nB. Backend environment/secret store, always public bundle/repo.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID.\nB — Backend environment/secret store, never public bundle/repo.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Error contract",
+        "evidence": "Domain errors have safe codes/status; centralized handler maps known validation/auth/conflict; unexpected 500 generic with correlation ID."
+      },
+      "secondarySource": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Interview practice",
+        "evidence": "Backend environment/secret store, never public bundle/repo."
+      },
+      "id": "Capstone/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do mark security complete from one scanner.\nB. Combine .env.example names, frontend public API config and backend secret manager.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not mark security complete from one scanner.\nB — Separate .env.example names, frontend public API config and backend secret manager.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Reliability",
+        "evidence": "Do not mark security complete from one scanner."
+      },
+      "secondarySource": {
+        "path": "Capstone/07-capstone-errors-logging-config-security.html",
+        "section": "Config",
+        "evidence": "Separate .env.example names, frontend public API config and backend secret manager."
+      },
+      "id": "Capstone/07/20"
+    }
+  ]
+}

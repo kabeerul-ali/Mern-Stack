@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/15",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 15,
+  "title": "Execution context, call stack, lexical environment, scope chain, closures",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/14-execution-context-call-stack-closures.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/14-execution-context-call-stack-closures.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why let works?",
+      "options": [
+        "Global code's context and a context created for each function invocation.",
+        "All callbacks reference the same function-scoped var binding, read after loop ends.",
+        "A per-iteration binding is created for loop iterations.",
+        "It typically captures access to lexical bindings; later changes to a binding can be observed."
+      ],
+      "answerIndex": 2,
+      "explanation": "A per-iteration binding is created for loop iterations.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "A per-iteration binding is created for loop iterations."
+      },
+      "id": "JavaScript/15/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ code's context and a context created for each function invocation.",
+      "options": [
+        "Global",
+        "uncontrolled",
+        "derived",
+        "controlled"
+      ],
+      "answerIndex": 0,
+      "explanation": "Global code's context and a context created for each function invocation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Global code's context and a context created for each function invocation."
+      },
+      "id": "JavaScript/15/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExcessive ____ or nested calls without unwinding.",
+      "options": [
+        "merge sort",
+        "binary search",
+        "insertion sort",
+        "recursion"
+      ],
+      "answerIndex": 3,
+      "explanation": "Excessive recursion or nested calls without unwinding.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Excessive recursion or nested calls without unwinding."
+      },
+      "id": "JavaScript/15/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe period after lexical binding creation and before initialization; access throws ____.",
+      "options": [
+        "SyntaxError",
+        "Error",
+        "ReferenceError",
+        "TypeError"
+      ],
+      "answerIndex": 2,
+      "explanation": "The period after lexical binding creation and before initialization; access throws ReferenceError.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "The period after lexical binding creation and before initialization; access throws ReferenceError."
+      },
+      "id": "JavaScript/15/04"
+    },
+    {
+      "prompt": "Why does var timer loop print same value?",
+      "options": [
+        "It typically captures access to lexical bindings; later changes to a binding can be observed.",
+        "A per-iteration binding is created for loop iterations.",
+        "All callbacks reference the same function-scoped var binding, read after loop ends.",
+        "The period after lexical binding creation and before initialization; access throws ReferenceError."
+      ],
+      "answerIndex": 2,
+      "explanation": "All callbacks reference the same function-scoped var binding, read after loop ends.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "All callbacks reference the same function-scoped var binding, read after loop ends."
+      },
+      "id": "JavaScript/15/05"
+    },
+    {
+      "prompt": "What is call stack?",
+      "options": [
+        "LIFO structure tracking active function calls.",
+        "Excessive recursion or nested calls without unwinding.",
+        "Each call creates its own lexical environment.",
+        "Global code's context and a context created for each function invocation."
+      ],
+      "answerIndex": 0,
+      "explanation": "LIFO structure tracking active function calls.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "LIFO structure tracking active function calls."
+      },
+      "id": "JavaScript/15/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA function that retains access to its ____, even after outer execution returns.",
+      "options": [
+        "scope chain",
+        "closure",
+        "lexical environment",
+        "call stack"
+      ],
+      "answerIndex": 2,
+      "explanation": "A function that retains access to its lexical environment, even after outer execution returns.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "A function that retains access to its lexical environment, even after outer execution returns."
+      },
+      "id": "JavaScript/15/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nScope determined by source definition/nesting ____.",
+      "options": [
+        "location",
+        "URL",
+        "history.pushState",
+        "history.replaceState"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scope determined by source definition/nesting location.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Scope determined by source definition/nesting location."
+      },
+      "id": "JavaScript/15/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Execution context, call stack, lexical environment, scope chain, closures”?",
+      "options": [
+        "Not inherently; excessive long-lived references cannot retain memory.",
+        "Observable declaration/binding setup behavior before statement execution, not literal source movement.",
+        "Hoisting describes observable binding behavior; it does mean source code is literally moved.",
+        "A per-iteration binding is not created for loop iterations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Observable declaration/binding setup behavior before statement execution, not literal source movement. The other choices reverse or contradict the lesson’s guidance: Hoisting describes observable binding behavior; it does not mean source code is literally moved.; A per-iteration binding is created for loop iterations.; Not inherently; excessive long-lived references can retain memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Observable declaration/binding setup behavior before statement execution, not literal source movement."
+      },
+      "id": "JavaScript/15/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “count = 1, 2”?",
+      "options": [
+        "Later calls",
+        "outer environment",
+        "Returned closure",
+        "Global"
+      ],
+      "answerIndex": 0,
+      "explanation": "Later calls: count = 1, 2. Process: Global → outer environment → Returned closure → Later calls.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Interactive diagram",
+        "evidence": "Later calls | count = 1, 2"
+      },
+      "id": "JavaScript/15/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Call outer()”?",
+      "options": [
+        "Returned closure",
+        "Global",
+        "outer environment",
+        "Later calls"
+      ],
+      "answerIndex": 1,
+      "explanation": "Global: Call outer(). Process: Global → outer environment → Returned closure → Later calls.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Interactive diagram",
+        "evidence": "Global | Call outer()"
+      },
+      "id": "JavaScript/15/11"
+    },
+    {
+      "prompt": "For Execution context, call stack, lexical environment, scope chain, closures:\nWhich statement matches the lesson’s guidance in “Execution context, call stack, lexical environment, scope chain, closures”?",
+      "options": [
+        "An execution context is not the conceptual environment in which JavaScript evaluates code.",
+        "Each factory invocation does not have its own environment; an independent counter therefore has separate private state.",
+        "Not inherently; excessive long-lived references cannot retain memory.",
+        "The environment/state in which JS evaluates code and maintains relevant bindings."
+      ],
+      "answerIndex": 3,
+      "explanation": "The environment/state in which JS evaluates code and maintains relevant bindings. The other choices reverse or contradict the lesson’s guidance: Each factory invocation has its own environment; an independent counter therefore has separate private state.; An execution context is the conceptual environment in which JavaScript evaluates code.; Not inherently; excessive long-lived references can retain memory..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "The environment/state in which JS evaluates code and maintains relevant bindings."
+      },
+      "id": "JavaScript/15/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "JSON",
+        "Markdown",
+        "JSX",
+        "JavaScript"
+      ],
+      "answerIndex": 3,
+      "explanation": "An execution context is the conceptual environment in which JavaScript evaluates code. In the example the missing token is JavaScript.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Practice",
+        "evidence": "JavaScript/projects/closures-execution/\n├── index.html\n├── css/style.css\n└── js/script.js"
+      },
+      "code": "____/projects/closures-execution/\n├── index.html\n├── css/style.css\n└── js/script.js",
+      "language": "text",
+      "id": "JavaScript/15/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "doctype",
+        "link",
+        "script",
+        "head"
+      ],
+      "answerIndex": 2,
+      "explanation": "A script begins with a global execution context. In the example the missing token is script.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Practice",
+        "evidence": "JavaScript/projects/closures-execution/\n├── index.html\n├── css/style.css\n└── js/script.js"
+      },
+      "code": "JavaScript/projects/closures-execution/\n├── index.html\n├── css/style.css\n└── js/____.js",
+      "language": "text",
+      "id": "JavaScript/15/14"
+    },
+    {
+      "prompt": "For Execution context, call stack, lexical environment, scope chain, closures:\nWhich statement matches the lesson’s guidance in “Execution context, call stack, lexical environment, scope chain, closures”?\n(Review item 15)",
+      "options": [
+        "Not inherently; excessive long-lived references cannot retain memory.",
+        "No; it captures lexical this.",
+        "Lexical scope is not determined by where code is defined.",
+        "A per-iteration binding is not created for loop iterations."
+      ],
+      "answerIndex": 1,
+      "explanation": "No; it captures lexical this. The other choices reverse or contradict the lesson’s guidance: A per-iteration binding is created for loop iterations.; Not inherently; excessive long-lived references can retain memory.; Lexical scope is determined by where code is defined..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "No; it captures lexical this."
+      },
+      "id": "JavaScript/15/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Not inherently; excessive long-lived references cannot retain memory.\nB. A per-iteration binding is created for loop iterations.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Not inherently; excessive long-lived references can retain memory.\nB — A per-iteration binding is created for loop iterations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Not inherently; excessive long-lived references can retain memory."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "A per-iteration binding is created for loop iterations."
+      },
+      "id": "JavaScript/15/16"
+    },
+    {
+      "prompt": "What does the second call return?",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "undefined"
+      ],
+      "answerIndex": 0,
+      "explanation": "The returned closure retains access to the same lexical n binding across calls.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Applied practice",
+        "evidence": "The returned closure retains access to the same lexical n binding across calls."
+      },
+      "code": "function make() {\n let n = 0;\n return () => ++n;\n}\nconst count = make();\ncount();\ncount();",
+      "language": "javascript",
+      "id": "JavaScript/15/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Not inherently; excessive long-lived references can retain memory.\nB. Lexical scope is determined by where code is defined.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Not inherently; excessive long-lived references can retain memory.\nB — Lexical scope is determined by where code is defined.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Not inherently; excessive long-lived references can retain memory."
+      },
+      "secondarySource": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Lexical environment and scope chain",
+        "evidence": "Lexical scope is determined by where code is defined."
+      },
+      "id": "JavaScript/15/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Each factory invocation does not have its own environment; an independent counter therefore has separate private state.\nB. A per-iteration binding is not created for loop iterations.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Each factory invocation has its own environment; an independent counter therefore has separate private state.\nB — A per-iteration binding is created for loop iterations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Closures keep bindings, not snapshots",
+        "evidence": "Each factory invocation has its own environment; an independent counter therefore has separate private state."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "A per-iteration binding is created for loop iterations."
+      },
+      "id": "JavaScript/15/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An execution context is the conceptual environment in which JavaScript evaluates code.\nB. Not inherently; excessive long-lived references cannot retain memory.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — An execution context is the conceptual environment in which JavaScript evaluates code.\nB — Not inherently; excessive long-lived references can retain memory.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/14-execution-context-call-stack-closures.html",
+        "section": "Execution Context",
+        "evidence": "An execution context is the conceptual environment in which JavaScript evaluates code."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/14-execution-context-call-stack-closures.html",
+        "section": "Execution context, call stack, lexical environment, scope chain, closures",
+        "evidence": "Not inherently; excessive long-lived references can retain memory."
+      },
+      "id": "JavaScript/15/20"
+    }
+  ]
+}

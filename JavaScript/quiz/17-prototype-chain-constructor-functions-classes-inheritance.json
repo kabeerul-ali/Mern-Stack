@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/17",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 17,
+  "title": "Prototype chain, constructor functions, classes, inheritance",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/16-prototype-chain-classes-inheritance.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/16-prototype-chain-classes-inheritance.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What does extends do?",
+      "options": [
+        "Establishes inheritance between a subclass and superclass.",
+        "Building behavior by combining objects/capabilities rather than relying on an inheritance hierarchy.",
+        "A subclass provides its own implementation of an inherited method name.",
+        "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism."
+      ],
+      "answerIndex": 0,
+      "explanation": "Establishes inheritance between a subclass and superclass.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "Establishes inheritance between a subclass and superclass."
+      },
+      "id": "JavaScript/17/01"
+    },
+    {
+      "prompt": "What is the prototype chain?",
+      "options": [
+        "A property directly defined on the object itself.",
+        "The sequence of prototype links followed during property lookup, ending at null.",
+        "No. It is normally the object used as the prototype of new instances.",
+        "An object used as the next link for property lookup when a property is not found on the current object."
+      ],
+      "answerIndex": 1,
+      "explanation": "The sequence of prototype links followed during property lookup, ending at null.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "The sequence of prototype links followed during property lookup, ending at null."
+      },
+      "id": "JavaScript/17/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe object that instances created with new Constructor() use as their ____.",
+      "options": [
+        "static",
+        "prototype",
+        "super",
+        "class"
+      ],
+      "answerIndex": 1,
+      "explanation": "The object that instances created with new Constructor() use as their prototype.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "The object that instances created with new Constructor() use as their prototype."
+      },
+      "id": "JavaScript/17/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nJavaScript uses prototype-based ____. Class syntax is a higher-level syntax over that mechanism.",
+      "options": [
+        "specificity",
+        "importance",
+        "inheritance",
+        "cascade"
+      ],
+      "answerIndex": 2,
+      "explanation": "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism."
+      },
+      "id": "JavaScript/17/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAn object used as the ____ link for property lookup when a property is not found on the current object.",
+      "options": [
+        "next(error)",
+        "throw",
+        "return",
+        "next"
+      ],
+      "answerIndex": 3,
+      "explanation": "An object used as the next link for property lookup when a property is not found on the current object.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "An object used as the next link for property lookup when a property is not found on the current object."
+      },
+      "id": "JavaScript/17/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.",
+      "options": [
+        "JSON",
+        "Markdown",
+        "JavaScript",
+        "CSS"
+      ],
+      "answerIndex": 2,
+      "explanation": "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism."
+      },
+      "id": "JavaScript/17/06"
+    },
+    {
+      "prompt": "What is composition?",
+      "options": [
+        "Building behavior by combining objects/capabilities rather than relying on an inheritance hierarchy.",
+        "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.",
+        "Establishes inheritance between a subclass and superclass.",
+        "Independent behaviors can be combined without tightly coupling classes into a hierarchy."
+      ],
+      "answerIndex": 0,
+      "explanation": "Building behavior by combining objects/capabilities rather than relying on an inheritance hierarchy.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "Building behavior by combining objects/capabilities rather than relying on an inheritance hierarchy."
+      },
+      "id": "JavaScript/17/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe object that instances created with new ____() use as their prototype.",
+      "options": [
+        "extends",
+        "class",
+        "super",
+        "Constructor"
+      ],
+      "answerIndex": 3,
+      "explanation": "The object that instances created with new Constructor() use as their prototype.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "The object that instances created with new Constructor() use as their prototype."
+      },
+      "id": "JavaScript/17/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Prototype chain, constructor functions, classes, inheritance”?",
+      "options": [
+        "Ordinary class methods are not placed on User.prototype, not copied into every instance.",
+        "An object used as the next link for property lookup when a property is found on the current object.",
+        "JavaScript uses prototype-based inheritance. Class syntax is not a higher-level syntax over that mechanism.",
+        "A method on the class itself, called as ClassName.method(), not normally through an instance."
+      ],
+      "answerIndex": 3,
+      "explanation": "A method on the class itself, called as ClassName.method(), not normally through an instance. The other choices reverse or contradict the lesson’s guidance: JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.; Ordinary class methods are placed on User.prototype, not copied into every instance.; An object used as the next link for property lookup when a property is not found on the current object..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "A method on the class itself, called as ClassName.method(), not normally through an instance."
+      },
+      "id": "JavaScript/17/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Inherited lookup”?",
+      "options": [
+        "Parent prototype",
+        "Prototype",
+        "null",
+        "Instance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Parent prototype: Inherited lookup. Process: Instance → Prototype → Parent prototype → null.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Interactive diagram",
+        "evidence": "Parent prototype | Inherited lookup"
+      },
+      "id": "JavaScript/17/10"
+    },
+    {
+      "prompt": "For Prototype chain, constructor functions, classes, inheritance:\nWhich statement matches the lesson’s guidance in “Prototype chain, constructor functions, classes, inheritance”?",
+      "options": [
+        "Assigning an own property cannot shadow an inherited property without changing the prototype.",
+        "A child object's own property takes precedence over an inherited property with the same key.",
+        "An object used as the next link for property lookup when a property is found on the current object.",
+        "JavaScript uses prototype-based inheritance. Class syntax is not a higher-level syntax over that mechanism."
+      ],
+      "answerIndex": 1,
+      "explanation": "A child object's own property takes precedence over an inherited property with the same key. The other choices reverse or contradict the lesson’s guidance: An object used as the next link for property lookup when a property is not found on the current object.; Assigning an own property can shadow an inherited property without changing the prototype.; JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "A child object's own property takes precedence over an inherited property with the same key."
+      },
+      "id": "JavaScript/17/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Markdown",
+        "SVG",
+        "JSON",
+        "JavaScript"
+      ],
+      "answerIndex": 3,
+      "explanation": "JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism. In the example the missing token is JavaScript.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Practice project — Employee Directory",
+        "evidence": "JavaScript/projects/prototypes-classes/\n├── index.html\n├── css/style.css\n└── js/script.js"
+      },
+      "code": "____/projects/prototypes-classes/\n├── index.html\n├── css/style.css\n└── js/script.js",
+      "language": "text",
+      "id": "JavaScript/17/12"
+    },
+    {
+      "prompt": "For Prototype chain, constructor functions, classes, inheritance:\nWhich statement matches the lesson’s guidance in “Prototype chain, constructor functions, classes, inheritance”?\n(Review item 13)",
+      "options": [
+        "Ordinary class methods are not placed on User.prototype, not copied into every instance.",
+        "On the class's prototype, so instances share the method.",
+        "JavaScript uses prototype-based inheritance. Class syntax is not a higher-level syntax over that mechanism.",
+        "Object.getPrototypeOf retrieves that link; constructor.prototype is not a separate object referenced by instances created with new."
+      ],
+      "answerIndex": 1,
+      "explanation": "On the class's prototype, so instances share the method. The other choices reverse or contradict the lesson’s guidance: JavaScript uses prototype-based inheritance. Class syntax is a higher-level syntax over that mechanism.; Ordinary class methods are placed on User.prototype, not copied into every instance.; Object.getPrototypeOf retrieves that link; constructor.prototype is a separate object referenced by instances created with new..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "On the class's prototype, so instances share the method."
+      },
+      "id": "JavaScript/17/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "sticky",
+        "static",
+        "relative",
+        "absolute"
+      ],
+      "answerIndex": 1,
+      "explanation": "Methods are generally shared on prototypes and static members belong to the class constructor. In the example the missing token is static.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Static methods",
+        "evidence": "class User {\n  static isValidName(name) {\n    return typeof name === \"string\" && name.trim().length > 0;\n  }\n}\nconsole.log(User.isValidName(\"Kabeer\")); // true\nconst user = new User();\n// user.isValidName(\"Kabeer\"); // TypeError"
+      },
+      "code": "class User {\n  ____ isValidName(name) {\n    return typeof name === \"string\" && name.trim().length > 0;\n  }\n}\nconsole.log(User.isValidName(\"Kabeer\")); // true\nconst user = new User();\n// user.isValidName(\"Kabeer\"); // TypeError",
+      "language": "js",
+      "id": "JavaScript/17/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Shared methods”?",
+      "options": [
+        "Parent prototype",
+        "Instance",
+        "Prototype",
+        "null"
+      ],
+      "answerIndex": 2,
+      "explanation": "Prototype: Shared methods. Process: Instance → Prototype → Parent prototype → null.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Interactive diagram",
+        "evidence": "Prototype | Shared methods"
+      },
+      "id": "JavaScript/17/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Assigning an own property can shadow an inherited property without changing the prototype.\nB. When a property is not found directly on an object, JavaScript looks up that object's prototype, then the prototype's prototype, and so on.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Assigning an own property can shadow an inherited property without changing the prototype.\nB — When a property is not found directly on an object, JavaScript looks up that object's prototype, then the prototype's prototype, and so on.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Property lookup mechanism",
+        "evidence": "Assigning an own property can shadow an inherited property without changing the prototype."
+      },
+      "secondarySource": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "JavaScript uses prototype-based inheritance",
+        "evidence": "When a property is not found directly on an object, JavaScript looks up that object's prototype, then the prototype's prototype, and so on."
+      },
+      "id": "JavaScript/17/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The function's own internal prototype is not a separate concept.\nB. An object used as the next link for property lookup when a property is found on the current object.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — The function's own internal prototype is a separate concept.\nB — An object used as the next link for property lookup when a property is not found on the current object.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Constructor prototype vs instance prototype",
+        "evidence": "The function's own internal prototype is a separate concept."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/16-prototype-chain-classes-inheritance.html",
+        "section": "Prototype chain, constructor functions, classes, inheritance",
+        "evidence": "An object used as the next link for property lookup when a property is not found on the current object."
+      },
+      "id": "JavaScript/17/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Object.getPrototypeOf retrieves that link; constructor.prototype is not a separate object referenced by instances created with new.\nB. A normal constructor function has a prototype property.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Object.getPrototypeOf retrieves that link; constructor.prototype is a separate object referenced by instances created with new.\nB — A normal constructor function has a prototype property.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Property lookup mechanism",
+        "evidence": "Object.getPrototypeOf retrieves that link; constructor.prototype is a separate object referenced by instances created with new."
+      },
+      "secondarySource": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Constructor prototype vs instance prototype",
+        "evidence": "A normal constructor function has a prototype property."
+      },
+      "id": "JavaScript/17/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Classes use JavaScript's prototype mechanism; they do replace it.\nB. Ordinary class methods are not placed on User.prototype, not copied into every instance.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Classes use JavaScript's prototype mechanism; they do not replace it.\nB — Ordinary class methods are placed on User.prototype, not copied into every instance.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "ES classes",
+        "evidence": "Classes use JavaScript's prototype mechanism; they do not replace it."
+      },
+      "secondarySource": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "ES classes",
+        "evidence": "Ordinary class methods are placed on User.prototype, not copied into every instance."
+      },
+      "id": "JavaScript/17/19"
+    },
+    {
+      "prompt": "What is printed?",
+      "options": [
+        "B",
+        "TypeError",
+        "A",
+        "undefined"
+      ],
+      "answerIndex": 2,
+      "explanation": "B instances inherit speak through the prototype chain because B extends A.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/16-prototype-chain-classes-inheritance.html",
+        "section": "Applied practice",
+        "evidence": "B instances inherit speak through the prototype chain because B extends A."
+      },
+      "code": "class A { speak() { return 'A'; } }\nclass B extends A {}\nconsole.log(new B().speak());",
+      "language": "javascript",
+      "id": "JavaScript/17/20"
+    }
+  ]
+}

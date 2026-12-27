@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/05",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 5,
+  "title": "Events and event handlers",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/05-react-events-event-handlers.html"
+  ],
+  "qaPaths": [
+    "React/qa/05-react-events-event-handlers.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRead necessary event fields promptly and ____ input.",
+      "options": [
+        "validate",
+        "unique",
+        "required",
+        "type"
+      ],
+      "answerIndex": 0,
+      "explanation": "Read necessary event fields promptly and validate input.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Read necessary event fields promptly and validate input."
+      },
+      "id": "React/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact supplies an event object for supported ____.",
+      "options": [
+        "path",
+        "events",
+        "fs",
+        "crypto"
+      ],
+      "answerIndex": 1,
+      "explanation": "React supplies an event object for supported events.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Event handler contract",
+        "evidence": "React supplies an event object for supported events."
+      },
+      "id": "React/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHandlers are a suitable place for effects of a specific user ____, such as updating state or submitting.",
+      "options": [
+        "initial state",
+        "effect",
+        "action",
+        "dispatch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Handlers are a suitable place for effects of a specific user action, such as updating state or submitting."
+      },
+      "id": "React/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse preventDefault to cancel native actions when intentionally replacing them, and ____ only when necessary.",
+      "options": [
+        "removeEventListener",
+        "stopPropagation",
+        "addEventListener",
+        "dispatchEvent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Event handler contract",
+        "evidence": "Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary."
+      },
+      "id": "React/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; it prevents a ____ default action.",
+      "options": [
+        "event.type",
+        "target",
+        "cancelable",
+        "bubbles"
+      ],
+      "answerIndex": 2,
+      "explanation": "No; it prevents a cancelable default action.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Interview practice",
+        "evidence": "No; it prevents a cancelable default action."
+      },
+      "id": "React/05/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Queue update”?",
+      "options": [
+        "Set state",
+        "User",
+        "Handler",
+        "Render"
+      ],
+      "answerIndex": 0,
+      "explanation": "Set state: Queue update. Process: User → Handler → Set state → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Interactive diagram",
+        "evidence": "Set state | Queue update"
+      },
+      "id": "React/05/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Activate native control”?",
+      "options": [
+        "User",
+        "Handler",
+        "Set state",
+        "Render"
+      ],
+      "answerIndex": 0,
+      "explanation": "User: Activate native control. Process: User → Handler → Set state → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Interactive diagram",
+        "evidence": "User | Activate native control"
+      },
+      "id": "React/05/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “State updates from interaction”?",
+      "options": [
+        "Read necessary event fields promptly and validate input.",
+        "Handlers are not a suitable place for effects of a specific user action, such as updating state or submitting.",
+        "Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred."
+      ],
+      "answerIndex": 0,
+      "explanation": "Read necessary event fields promptly and validate input. The other choices reverse or contradict the lesson’s guidance: Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.; Avoid initiating user-action mutations during render or effect solely because a render occurred.; Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Read necessary event fields promptly and validate input."
+      },
+      "id": "React/05/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Accessibility”?",
+      "options": [
+        "Do not set type=\"button\" inside a form when not submitting.",
+        "Prefer div buttons without behavior.",
+        "Use buttons for actions and forms for submission so keyboard works.",
+        "Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use buttons for actions and forms for submission so keyboard works. The other choices reverse or contradict the lesson’s guidance: Avoid div buttons without behavior.; Set type=\"button\" inside a form when not submitting.; Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Use buttons for actions and forms for submission so keyboard works."
+      },
+      "id": "React/05/09"
+    },
+    {
+      "prompt": "For Events and event handlers:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Explain why onClick={setCount(1)} calls during render.",
+        "Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+        "Avoid buttons for actions and forms for submission so keyboard works.",
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred."
+      ],
+      "answerIndex": 0,
+      "explanation": "Explain why onClick={setCount(1)} calls during render. The other choices reverse or contradict the lesson’s guidance: Avoid initiating user-action mutations during render or effect solely because a render occurred.; Use buttons for actions and forms for submission so keyboard works.; Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/05-react-events-event-handlers.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why onClick={setCount(1)} calls during render."
+      },
+      "id": "React/05/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Event handler contract”?",
+      "options": [
+        "Avoid buttons for actions and forms for submission so keyboard works.",
+        "Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+        "Prefer div buttons without behavior.",
+        "React supplies an event object for supported events."
+      ],
+      "answerIndex": 3,
+      "explanation": "React supplies an event object for supported events. The other choices reverse or contradict the lesson’s guidance: Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.; Use buttons for actions and forms for submission so keyboard works.; Avoid div buttons without behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Event handler contract",
+        "evidence": "React supplies an event object for supported events."
+      },
+      "id": "React/05/11"
+    },
+    {
+      "prompt": "For Events and event handlers:\nWhich statement matches the lesson’s guidance in “Event handler contract”?",
+      "options": [
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred.",
+        "Pass a function to onClick or onChange, not the result of calling it.",
+        "Prefer div buttons without behavior.",
+        "Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary."
+      ],
+      "answerIndex": 1,
+      "explanation": "Pass a function to onClick or onChange, not the result of calling it. The other choices reverse or contradict the lesson’s guidance: Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.; Avoid initiating user-action mutations during render or effect solely because a render occurred.; Avoid div buttons without behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Event handler contract",
+        "evidence": "Pass a function to onClick or onChange, not the result of calling it."
+      },
+      "id": "React/05/12"
+    },
+    {
+      "prompt": "For Events and event handlers:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid buttons for actions and forms for submission so keyboard works.",
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred.",
+        "Handlers are not a suitable place for effects of a specific user action, such as updating state or submitting.",
+        "No; it prevents a cancelable default action."
+      ],
+      "answerIndex": 3,
+      "explanation": "No; it prevents a cancelable default action. The other choices reverse or contradict the lesson’s guidance: Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.; Use buttons for actions and forms for submission so keyboard works.; Avoid initiating user-action mutations during render or effect solely because a render occurred..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Interview practice",
+        "evidence": "No; it prevents a cancelable default action."
+      },
+      "id": "React/05/13"
+    },
+    {
+      "prompt": "For Events and event handlers:\nWhich statement matches the lesson’s guidance in “Accessibility”?",
+      "options": [
+        "Avoid buttons for actions and forms for submission so keyboard works.",
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred.",
+        "Do not set type=\"button\" inside a form when not submitting.",
+        "Avoid div buttons without behavior."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid div buttons without behavior. The other choices reverse or contradict the lesson’s guidance: Use buttons for actions and forms for submission so keyboard works.; Set type=\"button\" inside a form when not submitting.; Avoid initiating user-action mutations during render or effect solely because a render occurred..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Avoid div buttons without behavior."
+      },
+      "id": "React/05/14"
+    },
+    {
+      "prompt": "For Events and event handlers:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Prefer initiating user-action mutations during render or effect solely because a render occurred.",
+        "React invokes the handler when the event occurs, rather than during render.",
+        "Handlers are not a suitable place for effects of a specific user action, such as updating state or submitting.",
+        "Avoid buttons for actions and forms for submission so keyboard works."
+      ],
+      "answerIndex": 1,
+      "explanation": "React invokes the handler when the event occurs, rather than during render. The other choices reverse or contradict the lesson’s guidance: Avoid initiating user-action mutations during render or effect solely because a render occurred.; Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.; Use buttons for actions and forms for submission so keyboard works..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Interview practice",
+        "evidence": "React invokes the handler when the event occurs, rather than during render."
+      },
+      "id": "React/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Set type=\"button\" inside a form when not submitting.\nB. Avoid preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Set type=\"button\" inside a form when not submitting.\nB — Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Set type=\"button\" inside a form when not submitting."
+      },
+      "secondarySource": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Event handler contract",
+        "evidence": "Use preventDefault to cancel native actions when intentionally replacing them, and stopPropagation only when necessary."
+      },
+      "id": "React/05/16"
+    },
+    {
+      "prompt": "Which JSX handler passes a function to run on click instead of calling it during render?",
+      "options": [
+        "onClick={handleClick()}",
+        "onClick={true}",
+        "onClick=\"handleClick()\"",
+        "onClick={handleClick}"
+      ],
+      "answerIndex": 3,
+      "explanation": "React expects an event handler function; calling it in JSX evaluates it during rendering.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Applied practice",
+        "evidence": "React expects an event handler function; calling it in JSX evaluates it during rendering."
+      },
+      "id": "React/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Set type=\"button\" inside a form when not submitting.\nB. Use buttons for actions and forms for submission so keyboard works.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Set type=\"button\" inside a form when not submitting.\nB — Use buttons for actions and forms for submission so keyboard works.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Set type=\"button\" inside a form when not submitting."
+      },
+      "secondarySource": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Use buttons for actions and forms for submission so keyboard works."
+      },
+      "id": "React/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid initiating user-action mutations during render or effect solely because a render occurred.\nB. Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Avoid initiating user-action mutations during render or effect solely because a render occurred.\nB — Handlers are a suitable place for effects of a specific user action, such as updating state or submitting.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Avoid initiating user-action mutations during render or effect solely because a render occurred."
+      },
+      "secondarySource": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Handlers are a suitable place for effects of a specific user action, such as updating state or submitting."
+      },
+      "id": "React/05/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer div buttons without behavior.\nB. Avoid initiating user-action mutations during render or effect solely because a render occurred.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid div buttons without behavior.\nB — Avoid initiating user-action mutations during render or effect solely because a render occurred.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "Accessibility",
+        "evidence": "Avoid div buttons without behavior."
+      },
+      "secondarySource": {
+        "path": "React/05-react-events-event-handlers.html",
+        "section": "State updates from interaction",
+        "evidence": "Avoid initiating user-action mutations during render or effect solely because a render occurred."
+      },
+      "id": "React/05/20"
+    }
+  ]
+}

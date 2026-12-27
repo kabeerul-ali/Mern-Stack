@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/06",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 6,
+  "title": "MVC, service layer, repository patterns and trade-offs",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/06-mvc-service-repository-tradeoffs.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/06-mvc-service-repository-tradeoffs.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nService expresses use-case errors and coordinates ____ with repository.",
+      "options": [
+        "transaction",
+        "atomicity",
+        "session",
+        "commit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Service expresses use-case errors and coordinates transaction with repository.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Service expresses use-case errors and coordinates transaction with repository."
+      },
+      "id": "Quality-Testing/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSimple CRUD may not need extra ____ layer over model; add when query contracts and test substitution justify it.",
+      "options": [
+        "controller",
+        "service",
+        "repository",
+        "middleware"
+      ],
+      "answerIndex": 2,
+      "explanation": "Simple CRUD may not need extra repository layer over model; add when query contracts and test substitution justify it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Tradeoffs",
+        "evidence": "Simple CRUD may not need extra repository layer over model; add when query contracts and test substitution justify it."
+      },
+      "id": "Quality-Testing/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRefactor existing CRUD into clear boundaries; test service fake repository and controllers using ____ integration.",
+      "options": [
+        "crypto",
+        "events",
+        "process",
+        "HTTP"
+      ],
+      "answerIndex": 3,
+      "explanation": "Refactor existing CRUD into clear boundaries; test service fake repository and controllers using HTTP integration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/qa/06-mvc-service-repository-tradeoffs.html",
+        "section": "Practical scenario",
+        "evidence": "Refactor existing CRUD into clear boundaries; test service fake repository and controllers using HTTP integration."
+      },
+      "id": "Quality-Testing/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep ____ explicit and scoped.",
+      "options": [
+        "auditing",
+        "authentication",
+        "authorization",
+        "identification"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep authorization explicit and scoped.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Keep authorization explicit and scoped."
+      },
+      "id": "Quality-Testing/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nController maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/____ enforces data shape.",
+      "options": [
+        "collection",
+        "query",
+        "document",
+        "schema"
+      ],
+      "answerIndex": 3,
+      "explanation": "Controller maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/schema enforces data shape.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Responsibilities",
+        "evidence": "Controller maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/schema enforces data shape."
+      },
+      "id": "Quality-Testing/06/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Error and transaction boundaries”?",
+      "options": [
+        "Do not keep authorization explicit and scoped.",
+        "Prefer sending HTTP res inside repository.",
+        "Service expresses use-case errors and coordinates transaction with repository.",
+        "Prefer duplicating business logic across controllers."
+      ],
+      "answerIndex": 2,
+      "explanation": "Service expresses use-case errors and coordinates transaction with repository. The other choices reverse or contradict the lesson’s guidance: Avoid sending HTTP res inside repository.; Keep authorization explicit and scoped.; Avoid duplicating business logic across controllers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Service expresses use-case errors and coordinates transaction with repository."
+      },
+      "id": "Quality-Testing/06/06"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prefer duplicating business logic across controllers.",
+        "Dependency direction should not keep business rules independent from HTTP details.",
+        "HTTP adapter vs business use case.",
+        "Prefer sending HTTP res inside repository."
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTP adapter vs business use case. The other choices reverse or contradict the lesson’s guidance: Dependency direction should keep business rules independent from HTTP details.; Avoid duplicating business logic across controllers.; Avoid sending HTTP res inside repository..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Interview practice",
+        "evidence": "HTTP adapter vs business use case."
+      },
+      "id": "Quality-Testing/06/07"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Error and transaction boundaries”?",
+      "options": [
+        "Prefer duplicating business logic across controllers.",
+        "Do not keep authorization explicit and scoped.",
+        "Controller maps recognized errors to status.",
+        "Prefer sending HTTP res inside repository."
+      ],
+      "answerIndex": 2,
+      "explanation": "Controller maps recognized errors to status. The other choices reverse or contradict the lesson’s guidance: Keep authorization explicit and scoped.; Avoid sending HTTP res inside repository.; Avoid duplicating business logic across controllers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Controller maps recognized errors to status."
+      },
+      "id": "Quality-Testing/06/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “HTTP method”?",
+      "options": [
+        "Route",
+        "Service",
+        "Repo/model",
+        "Controller"
+      ],
+      "answerIndex": 0,
+      "explanation": "Route: HTTP method. Process: Route → Controller → Service → Repo/model.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Interactive diagram",
+        "evidence": "Route | HTTP method"
+      },
+      "id": "Quality-Testing/06/09"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "Document boundaries and dependency injection.",
+        "Prefer duplicating business logic across controllers.",
+        "Dependency direction should not keep business rules independent from HTTP details.",
+        "Do not keep authorization explicit and scoped."
+      ],
+      "answerIndex": 0,
+      "explanation": "Document boundaries and dependency injection. The other choices reverse or contradict the lesson’s guidance: Avoid duplicating business logic across controllers.; Dependency direction should keep business rules independent from HTTP details.; Keep authorization explicit and scoped..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Tradeoffs",
+        "evidence": "Document boundaries and dependency injection."
+      },
+      "id": "Quality-Testing/06/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsibilities”?",
+      "options": [
+        "Prefer duplicating business logic across controllers.",
+        "Controller maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/schema enforces data shape.",
+        "Prefer sending HTTP res inside repository.",
+        "Dependency direction should not keep business rules independent from HTTP details."
+      ],
+      "answerIndex": 1,
+      "explanation": "Controller maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/schema enforces data shape. The other choices reverse or contradict the lesson’s guidance: Dependency direction should keep business rules independent from HTTP details.; Avoid duplicating business logic across controllers.; Avoid sending HTTP res inside repository..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Responsibilities",
+        "evidence": "Controller maps request/response; service orchestrates domain logic; repository wraps persistence queries; model/schema enforces data shape."
+      },
+      "id": "Quality-Testing/06/11"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Refactor existing CRUD into clear boundaries; test service fake repository and controllers using HTTP integration.",
+        "Prefer duplicating business logic across controllers.",
+        "Prefer sending HTTP res inside repository.",
+        "Dependency direction should not keep business rules independent from HTTP details."
+      ],
+      "answerIndex": 0,
+      "explanation": "Refactor existing CRUD into clear boundaries; test service fake repository and controllers using HTTP integration. The other choices reverse or contradict the lesson’s guidance: Avoid sending HTTP res inside repository.; Dependency direction should keep business rules independent from HTTP details.; Avoid duplicating business logic across controllers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/qa/06-mvc-service-repository-tradeoffs.html",
+        "section": "Practical scenario",
+        "evidence": "Refactor existing CRUD into clear boundaries; test service fake repository and controllers using HTTP integration."
+      },
+      "id": "Quality-Testing/06/12"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Error and transaction boundaries”?\n(Review item 13)",
+      "options": [
+        "Dependency direction should not keep business rules independent from HTTP details.",
+        "Avoid sending HTTP res inside repository.",
+        "Prefer duplicating business logic across controllers.",
+        "Do not keep authorization explicit and scoped."
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid sending HTTP res inside repository. The other choices reverse or contradict the lesson’s guidance: Keep authorization explicit and scoped.; Avoid duplicating business logic across controllers.; Dependency direction should keep business rules independent from HTTP details..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Avoid sending HTTP res inside repository."
+      },
+      "id": "Quality-Testing/06/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Persistence”?",
+      "options": [
+        "Service",
+        "Repo/model",
+        "Route",
+        "Controller"
+      ],
+      "answerIndex": 1,
+      "explanation": "Repo/model: Persistence. Process: Route → Controller → Service → Repo/model.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Interactive diagram",
+        "evidence": "Repo/model | Persistence"
+      },
+      "id": "Quality-Testing/06/14"
+    },
+    {
+      "prompt": "For MVC, service layer, repository patterns and trade-offs:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "When it isolates persistence contracts, query complexity or test substitution.",
+        "Prefer duplicating business logic across controllers.",
+        "Do not keep authorization explicit and scoped.",
+        "Prefer sending HTTP res inside repository."
+      ],
+      "answerIndex": 0,
+      "explanation": "When it isolates persistence contracts, query complexity or test substitution. The other choices reverse or contradict the lesson’s guidance: Avoid duplicating business logic across controllers.; Keep authorization explicit and scoped.; Avoid sending HTTP res inside repository..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Interview practice",
+        "evidence": "When it isolates persistence contracts, query complexity or test substitution."
+      },
+      "id": "Quality-Testing/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Dependency direction should not keep business rules independent from HTTP details.\nB. Prefer sending HTTP res inside repository.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Dependency direction should keep business rules independent from HTTP details.\nB — Avoid sending HTTP res inside repository.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Responsibilities",
+        "evidence": "Dependency direction should keep business rules independent from HTTP details."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Avoid sending HTTP res inside repository."
+      },
+      "id": "Quality-Testing/06/16"
+    },
+    {
+      "prompt": "What is the repository layer commonly responsible for?",
+      "options": [
+        "Styling buttons",
+        "Routing browser URLs",
+        "Rendering HTML animations",
+        "Data-access operations"
+      ],
+      "answerIndex": 3,
+      "explanation": "A repository encapsulates persistence details behind a data-access interface.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Applied practice",
+        "evidence": "A repository encapsulates persistence details behind a data-access interface."
+      },
+      "id": "Quality-Testing/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid duplicating business logic across controllers.\nB. Do not keep authorization explicit and scoped.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid duplicating business logic across controllers.\nB — Keep authorization explicit and scoped.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Tradeoffs",
+        "evidence": "Avoid duplicating business logic across controllers."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Keep authorization explicit and scoped."
+      },
+      "id": "Quality-Testing/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid sending HTTP res inside repository.\nB. Keep authorization explicit and scoped.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid sending HTTP res inside repository.\nB — Keep authorization explicit and scoped.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Avoid sending HTTP res inside repository."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Error and transaction boundaries",
+        "evidence": "Keep authorization explicit and scoped."
+      },
+      "id": "Quality-Testing/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer duplicating business logic across controllers.\nB. Dependency direction should not keep business rules independent from HTTP details.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid duplicating business logic across controllers.\nB — Dependency direction should keep business rules independent from HTTP details.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Tradeoffs",
+        "evidence": "Avoid duplicating business logic across controllers."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/06-mvc-service-repository-tradeoffs.html",
+        "section": "Responsibilities",
+        "evidence": "Dependency direction should keep business rules independent from HTTP details."
+      },
+      "id": "Quality-Testing/06/20"
+    }
+  ]
+}

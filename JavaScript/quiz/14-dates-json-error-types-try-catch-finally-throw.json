@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/14",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 14,
+  "title": "Dates, JSON, error types, try/catch/finally, throw",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/13-dates-json-error-handling.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/13-dates-json-error-handling.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nException handling: catch handles thrown errors, ____ performs cleanup regardless of normal/exceptional completion.",
+      "options": [
+        "then",
+        "finally",
+        "await",
+        "async"
+      ],
+      "answerIndex": 1,
+      "explanation": "Exception handling: catch handles thrown errors, finally performs cleanup regardless of normal/exceptional completion.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Exception handling: catch handles thrown errors, finally performs cleanup regardless of normal/exceptional completion."
+      },
+      "id": "JavaScript/14/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA timestamp in milliseconds ____ to Unix epoch; methods expose local/UTC representations.",
+      "options": [
+        "relative",
+        "sticky",
+        "static",
+        "fixed"
+      ],
+      "answerIndex": 0,
+      "explanation": "A timestamp in milliseconds relative to Unix epoch; methods expose local/UTC representations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "A timestamp in milliseconds relative to Unix epoch; methods expose local/UTC representations."
+      },
+      "id": "JavaScript/14/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nOnly if the promise is awaited within try, or explicitly caught with .____().",
+      "options": [
+        "catch",
+        "finally",
+        "then",
+        "await"
+      ],
+      "answerIndex": 0,
+      "explanation": "Only if the promise is awaited within try, or explicitly caught with .catch().",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Only if the promise is awaited within try, or explicitly caught with .catch()."
+      },
+      "id": "JavaScript/14/03"
+    },
+    {
+      "prompt": "What does Date store internally?",
+      "options": [
+        "No. Inspect response.ok or status and handle it explicitly.",
+        "No. Dates usually become strings; explicitly validate and convert when needed.",
+        "A timestamp in milliseconds relative to Unix epoch; methods expose local/UTC representations.",
+        "A UTC ISO-8601 string ending in Z; invalid Date causes RangeError."
+      ],
+      "answerIndex": 2,
+      "explanation": "A timestamp in milliseconds relative to Unix epoch; methods expose local/UTC representations.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "A timestamp in milliseconds relative to Unix epoch; methods expose local/UTC representations."
+      },
+      "id": "JavaScript/14/04"
+    },
+    {
+      "prompt": "What values does JSON not represent?",
+      "options": [
+        "stringify serializes supported values to JSON text; parse turns valid JSON text into JS values.",
+        "Error carries name/message and typically stack trace, enabling better diagnostics.",
+        "A domain-specific class extending Error, such as ValidationError.",
+        "Functions, undefined, symbols, BigInt and object identity/cycles; behavior varies (omit/null/error)."
+      ],
+      "answerIndex": 3,
+      "explanation": "Functions, undefined, symbols, BigInt and object identity/cycles; behavior varies (omit/null/error).",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Functions, undefined, symbols, BigInt and object identity/cycles; behavior varies (omit/null/error)."
+      },
+      "id": "JavaScript/14/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA UTC ISO-8601 string ending in Z; invalid Date causes ____.",
+      "options": [
+        "TypeError",
+        "RangeError",
+        "SyntaxError",
+        "Error"
+      ],
+      "answerIndex": 1,
+      "explanation": "A UTC ISO-8601 string ending in Z; invalid Date causes RangeError.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "A UTC ISO-8601 string ending in Z; invalid Date causes RangeError."
+      },
+      "id": "JavaScript/14/06"
+    },
+    {
+      "prompt": "What is try/catch/finally?",
+      "options": [
+        "No. Inspect response.ok or status and handle it explicitly.",
+        "Exception handling: catch handles thrown errors, finally performs cleanup regardless of normal/exceptional completion.",
+        "No. Dates usually become strings; explicitly validate and convert when needed.",
+        "Only if the promise is awaited within try, or explicitly caught with .catch()."
+      ],
+      "answerIndex": 1,
+      "explanation": "Exception handling: catch handles thrown errors, finally performs cleanup regardless of normal/exceptional completion.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Exception handling: catch handles thrown errors, finally performs cleanup regardless of normal/exceptional completion."
+      },
+      "id": "JavaScript/14/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThrow Error objects with meaningful messages. catch handles errors from the try block, finally runs on both ____/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok.",
+      "options": [
+        "success",
+        "redirection",
+        "informational response",
+        "client error"
+      ],
+      "answerIndex": 0,
+      "explanation": "Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Error propagation and finally",
+        "evidence": "Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok."
+      },
+      "id": "JavaScript/14/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Dates, JSON, error types, try/catch/finally, throw”?",
+      "options": [
+        "Only if the promise is not awaited within try, or explicitly caught with .catch().",
+        "throw raises an exception; thrown values should not generally be Error objects.",
+        "A domain-specific class extending Error, such as ValidationError.",
+        "Parsing JSON does revive class instances or dates automatically."
+      ],
+      "answerIndex": 2,
+      "explanation": "A domain-specific class extending Error, such as ValidationError. The other choices reverse or contradict the lesson’s guidance: Only if the promise is awaited within try, or explicitly caught with .catch().; Parsing JSON does not revive class instances or dates automatically.; throw raises an exception; thrown values should generally be Error objects..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "A domain-specific class extending Error, such as ValidationError."
+      },
+      "id": "JavaScript/14/09"
+    },
+    {
+      "prompt": "For Dates, JSON, error types, try/catch/finally, throw:\nWhich statement matches the lesson’s guidance in “Dates, JSON, error types, try/catch/finally, throw”?",
+      "options": [
+        "Custom errors cannot extend Error.",
+        "Error carries name/message and typically stack trace, enabling better diagnostics.",
+        "throw raises an exception; thrown values should not generally be Error objects.",
+        "Only if the promise is not awaited within try, or explicitly caught with .catch()."
+      ],
+      "answerIndex": 1,
+      "explanation": "Error carries name/message and typically stack trace, enabling better diagnostics. The other choices reverse or contradict the lesson’s guidance: Only if the promise is awaited within try, or explicitly caught with .catch().; Custom errors can extend Error.; throw raises an exception; thrown values should generally be Error objects..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Error carries name/message and typically stack trace, enabling better diagnostics."
+      },
+      "id": "JavaScript/14/10"
+    },
+    {
+      "prompt": "For Dates, JSON, error types, try/catch/finally, throw:\nWhich statement matches the lesson’s guidance in “Dates, JSON, error types, try/catch/finally, throw”?\n(Review item 11)",
+      "options": [
+        "BigInt and circular references make stringify throw unless custom handling is not provided.",
+        "Calendar arithmetic cannot be tricky around month lengths and daylight-saving zones.",
+        "Compare timestamps, e.g. dateA.getTime() < dateB.getTime().",
+        "Only if the promise is not awaited within try, or explicitly caught with .catch()."
+      ],
+      "answerIndex": 2,
+      "explanation": "Compare timestamps, e.g. dateA.getTime() < dateB.getTime(). The other choices reverse or contradict the lesson’s guidance: Only if the promise is awaited within try, or explicitly caught with .catch().; Calendar arithmetic can be tricky around month lengths and daylight-saving zones.; BigInt and circular references make stringify throw unless custom handling is provided..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Compare timestamps, e.g. dateA.getTime() < dateB.getTime()."
+      },
+      "id": "JavaScript/14/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "await",
+        "then",
+        "async",
+        "catch"
+      ],
+      "answerIndex": 3,
+      "explanation": "Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok. In the example the missing token is catch.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Errors and exception handling",
+        "evidence": "try {\n  const data = JSON.parse('{\"ok\": true}');\n  console.log(data.ok);\n} catch (error) {\n  console.error(\"Could not parse:\", error.message);\n} finally {\n  console.log(\"Cleanup runs whether success or failure\");\n}"
+      },
+      "code": "try {\n  const data = JSON.parse('{\"ok\": true}');\n  console.log(data.ok);\n} ____ (error) {\n  console.error(\"Could not parse:\", error.message);\n} finally {\n  console.log(\"Cleanup runs whether success or failure\");\n}",
+      "language": "js",
+      "id": "JavaScript/14/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "JSON",
+        "JSX",
+        "JavaScript",
+        "Markdown"
+      ],
+      "answerIndex": 2,
+      "explanation": "JSON is a text format for exchanging data, not a JavaScript object. In the example the missing token is JavaScript.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Practice",
+        "evidence": "JavaScript/projects/dates-json-errors/\n├── index.html\n├── css/style.css\n└── js/script.js"
+      },
+      "code": "____/projects/dates-json-errors/\n├── index.html\n├── css/style.css\n└── js/script.js",
+      "language": "text",
+      "id": "JavaScript/14/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cleanup regardless of result”?",
+      "options": [
+        "Transform",
+        "Input",
+        "Finally",
+        "Parse / validate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Finally: Cleanup regardless of result. Process: Input → Parse / validate → Transform → Finally.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Interactive diagram",
+        "evidence": "Finally | Cleanup regardless of result"
+      },
+      "id": "JavaScript/14/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Possible error”?",
+      "options": [
+        "Finally",
+        "Transform",
+        "Input",
+        "Parse / validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parse / validate: Possible error. Process: Input → Parse / validate → Transform → Finally.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Interactive diagram",
+        "evidence": "Parse / validate | Possible error"
+      },
+      "id": "JavaScript/14/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. toISOString() never serializes in UTC and can throw RangeError for invalid dates.\nB. BigInt and circular references make stringify throw unless custom handling is provided.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — toISOString() always serializes in UTC and can throw RangeError for invalid dates.\nB — BigInt and circular references make stringify throw unless custom handling is provided.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Date fundamentals",
+        "evidence": "toISOString() always serializes in UTC and can throw RangeError for invalid dates."
+      },
+      "secondarySource": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "JSON serialization",
+        "evidence": "BigInt and circular references make stringify throw unless custom handling is provided."
+      },
+      "id": "JavaScript/14/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does reject merely because HTTP status is 404/500, so check response.ok.\nB. finally is not cleanup, not a replacement for catch.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok.\nB — finally is cleanup, not a replacement for catch.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Error propagation and finally",
+        "evidence": "Throw Error objects with meaningful messages. catch handles errors from the try block, finally runs on both success/failure; a return or throw in finally can override earlier completion. await rejected promises inside try/catch; fetch does not reject merely because HTTP status is 404/500, so check response.ok."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Quick revision",
+        "evidence": "finally is cleanup, not a replacement for catch."
+      },
+      "id": "JavaScript/14/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. JSON cloning loses non-JSON types and is not a general deep-cloning strategy.\nB. Parsing JSON does revive class instances or dates automatically.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — JSON cloning loses non-JSON types and is not a general deep-cloning strategy.\nB — Parsing JSON does not revive class instances or dates automatically.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "JSON serialization",
+        "evidence": "JSON cloning loses non-JSON types and is not a general deep-cloning strategy."
+      },
+      "secondarySource": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Serialization boundaries",
+        "evidence": "Parsing JSON does not revive class instances or dates automatically."
+      },
+      "id": "JavaScript/14/18"
+    },
+    {
+      "prompt": "Which value is printed?",
+      "options": [
+        "TypeError",
+        "RangeError",
+        "ReferenceError",
+        "SyntaxError"
+      ],
+      "answerIndex": 3,
+      "explanation": "Malformed JSON causes JSON.parse to throw SyntaxError, which the catch block handles.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Applied practice",
+        "evidence": "Malformed JSON causes JSON.parse to throw SyntaxError, which the catch block handles."
+      },
+      "code": "try { JSON.parse('{bad}'); }\ncatch (e) { console.log(e.name); }",
+      "language": "javascript",
+      "id": "JavaScript/14/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Only if the promise is not awaited within try, or explicitly caught with .catch().\nB. A rejected promise is not caught by a surrounding synchronous try/catch unless awaited inside it.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Only if the promise is awaited within try, or explicitly caught with .catch().\nB — A rejected promise is not caught by a surrounding synchronous try/catch unless awaited inside it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/13-dates-json-error-handling.html",
+        "section": "Dates, JSON, error types, try/catch/finally, throw",
+        "evidence": "Only if the promise is awaited within try, or explicitly caught with .catch()."
+      },
+      "secondarySource": {
+        "path": "JavaScript/13-dates-json-error-handling.html",
+        "section": "Async error handling and fetch",
+        "evidence": "A rejected promise is not caught by a surrounding synchronous try/catch unless awaited inside it."
+      },
+      "id": "JavaScript/14/20"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/07",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 7,
+  "title": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/07-grid.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/07-grid.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat are ____?A visual named-area notation for describing and assigning regions of a grid.",
+      "options": [
+        "grid-template-rows",
+        "grid-row",
+        "grid-template-areas",
+        "grid-template-columns"
+      ],
+      "answerIndex": 2,
+      "explanation": "What are grid-template-areas?A visual named-area notation for describing and assigning regions of a grid.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What are grid-template-areas?A visual named-area notation for describing and assigning regions of a grid."
+      },
+      "id": "CSS/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is minmax() used for?It defines a ____'s minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).",
+      "options": [
+        "track",
+        "figcaption",
+        "figure",
+        "source"
+      ],
+      "answerIndex": 0,
+      "explanation": "What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr)."
+      },
+      "id": "CSS/07/02"
+    },
+    {
+      "prompt": "What is CSS Grid?",
+      "options": [
+        "CSS Grid is not a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.",
+        "CSS Grid is a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.",
+        "Both repeat tracks; auto-fit collapses empty tracks, while auto-fill keeps the empty tracks available.",
+        "A row or column created by auto-placement beyond the explicitly defined tracks."
+      ],
+      "answerIndex": 1,
+      "explanation": "CSS Grid is a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "What is CSS Grid?",
+        "evidence": "CSS Grid is a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts."
+      },
+      "id": "CSS/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDifference between auto-fit and auto-fill?Both create as many tracks as fit. auto-fit collapses ____ tracks; auto-fill retains them.",
+      "options": [
+        "error",
+        "loading",
+        "idle",
+        "empty"
+      ],
+      "answerIndex": 3,
+      "explanation": "Difference between auto-fit and auto-fill?Both create as many tracks as fit. auto-fit collapses empty tracks; auto-fill retains them.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "Difference between auto-fit and auto-fill?Both create as many tracks as fit. auto-fit collapses empty tracks; auto-fill retains them."
+      },
+      "id": "CSS/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is CSS ____?A two-dimensional layout system that manages rows and columns together.",
+      "options": [
+        "flex",
+        "Grid",
+        "none",
+        "block"
+      ],
+      "answerIndex": 1,
+      "explanation": "What is CSS Grid?A two-dimensional layout system that manages rows and columns together.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What is CSS Grid?A two-dimensional layout system that manages rows and columns together."
+      },
+      "id": "CSS/07/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat does the fr unit represent?A proportional share of the available space in the ____ container after other sizing constraints are accounted for.",
+      "options": [
+        "grid",
+        "inline",
+        "block",
+        "flex"
+      ],
+      "answerIndex": 0,
+      "explanation": "What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for."
+      },
+      "id": "CSS/07/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “fr and minmax”?",
+      "options": [
+        "Area / alignment",
+        "Track sizes",
+        "Grid lines",
+        "Auto placement"
+      ],
+      "answerIndex": 1,
+      "explanation": "Track sizes: fr and minmax. Process: Grid lines → Track sizes → Auto placement → Area / alignment.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "Interactive diagram",
+        "evidence": "Track sizes | fr and minmax"
+      },
+      "id": "CSS/07/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Grid: tracks, fractions, repeat, minmax, areas, auto placement”?",
+      "options": [
+        "Placement cannot use line numbers, named lines, or span.",
+        "What is not CSS Grid?A two-dimensional layout system that manages rows and columns together.",
+        "What does not repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).",
+        "How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;."
+      ],
+      "answerIndex": 3,
+      "explanation": "How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;. The other choices reverse or contradict the lesson’s guidance: What is CSS Grid?A two-dimensional layout system that manages rows and columns together.; What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).; Placement can use line numbers, named lines, or span..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;."
+      },
+      "id": "CSS/07/08"
+    },
+    {
+      "prompt": "For Grid: tracks, fractions, repeat, minmax, areas, auto placement:\nWhich statement matches the lesson’s guidance in “Grid: tracks, fractions, repeat, minmax, areas, auto placement”?",
+      "options": [
+        "Flexbox is not primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.",
+        "CSS Grid is not a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.",
+        "What is not CSS Grid?A two-dimensional layout system that manages rows and columns together.",
+        "How does Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements."
+      ],
+      "answerIndex": 3,
+      "explanation": "How does Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements. The other choices reverse or contradict the lesson’s guidance: Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.; CSS Grid is a layout system designed to control rows and columns together. Flexbox is primarily one-dimensional (a row or a column); Grid handles two-dimensional layouts.; What is CSS Grid?A two-dimensional layout system that manages rows and columns together..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "How does Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements."
+      },
+      "id": "CSS/07/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "grid-column",
+        "grid-auto-flow",
+        "grid-template-columns",
+        "grid-template-areas"
+      ],
+      "answerIndex": 0,
+      "explanation": "How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;. In the example the missing token is grid-column.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "Explicit item placement",
+        "evidence": ".featured {\n  grid-column: 1 / 3; /* grid lines: span two columns */\n}\n.tall {\n  grid-row: span 2;\n}"
+      },
+      "code": ".featured {\n  ____: 1 / 3; /* grid lines: span two columns */\n}\n.tall {\n  grid-row: span 2;\n}",
+      "language": "css",
+      "id": "CSS/07/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "grid-auto-flow",
+        "grid-template-areas",
+        "grid-template-columns",
+        "grid-column"
+      ],
+      "answerIndex": 2,
+      "explanation": "How do you make a responsive card grid without fixed breakpoints?grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));. In the example the missing token is grid-template-columns.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "Grid tracks and sizing",
+        "evidence": ".grid {\n  display: grid;\n  grid-template-columns: 200px 1fr 2fr;\n  grid-template-rows: auto 180px;\n  gap: 12px 20px; /* row-gap column-gap */\n}"
+      },
+      "code": ".grid {\n  display: grid;\n  ____: 200px 1fr 2fr;\n  grid-template-rows: auto 180px;\n  gap: 12px 20px; /* row-gap column-gap */\n}",
+      "language": "css",
+      "id": "CSS/07/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Position each item”?",
+      "options": [
+        "Area / alignment",
+        "Track sizes",
+        "Grid lines",
+        "Auto placement"
+      ],
+      "answerIndex": 0,
+      "explanation": "Area / alignment: Position each item. Process: Grid lines → Track sizes → Auto placement → Area / alignment.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "Interactive diagram",
+        "evidence": "Area / alignment | Position each item"
+      },
+      "id": "CSS/07/12"
+    },
+    {
+      "prompt": "For Grid: tracks, fractions, repeat, minmax, areas, auto placement:\nWhich statement matches the lesson’s guidance in “Grid: tracks, fractions, repeat, minmax, areas, auto placement”?\n(Review item 13)",
+      "options": [
+        "What does not the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.",
+        "How do you make a responsive card grid without fixed breakpoints?grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));.",
+        "What is not minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).",
+        "What does not repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr)."
+      ],
+      "answerIndex": 1,
+      "explanation": "How do you make a responsive card grid without fixed breakpoints?grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));. The other choices reverse or contradict the lesson’s guidance: What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.; What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).; What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr)..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "How do you make a responsive card grid without fixed breakpoints?grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));."
+      },
+      "id": "CSS/07/13"
+    },
+    {
+      "prompt": "For Grid: tracks, fractions, repeat, minmax, areas, auto placement:\nWhich statement matches the lesson’s guidance in “Grid: tracks, fractions, repeat, minmax, areas, auto placement”?\n(Review item 14)",
+      "options": [
+        "What does not the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.",
+        "How cannot an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;.",
+        "What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).",
+        "What is not CSS Grid?A two-dimensional layout system that manages rows and columns together."
+      ],
+      "answerIndex": 2,
+      "explanation": "What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr). The other choices reverse or contradict the lesson’s guidance: How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;.; What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.; What is CSS Grid?A two-dimensional layout system that manages rows and columns together..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr)."
+      },
+      "id": "CSS/07/14"
+    },
+    {
+      "prompt": "For Grid: tracks, fractions, repeat, minmax, areas, auto placement:\nWhich statement matches the lesson’s guidance in “Grid: tracks, fractions, repeat, minmax, areas, auto placement”?\n(Review item 15)",
+      "options": [
+        "justify-content / align-content: align the whole grid when there is not extra container space.",
+        "justify-items aligns within inline axis; align-items within block axis. justify-content/align-content align the grid as a whole when it does fill the container.",
+        "Difference between justify-items and justify-content?justify-items aligns each item within its grid area; justify-content aligns the grid tracks as a whole within the container.",
+        "What does not the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for."
+      ],
+      "answerIndex": 2,
+      "explanation": "Difference between justify-items and justify-content?justify-items aligns each item within its grid area; justify-content aligns the grid tracks as a whole within the container. The other choices reverse or contradict the lesson’s guidance: justify-items aligns within inline axis; align-items within block axis. justify-content/align-content align the grid as a whole when it does not fill the container.; justify-content / align-content: align the whole grid when there is extra container space.; What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "Difference between justify-items and justify-content?justify-items aligns each item within its grid area; justify-content aligns the grid tracks as a whole within the container."
+      },
+      "id": "CSS/07/15"
+    },
+    {
+      "prompt": "Which declaration makes two equal flexible columns?",
+      "options": [
+        "grid-template-columns: 1fr 1fr",
+        "grid-template-rows: 1fr 1fr",
+        "grid-auto-flow: column",
+        "grid-template-columns: 2fr 1fr"
+      ],
+      "answerIndex": 0,
+      "explanation": "The two equal fractional column tracks divide available grid track space equally.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/07-grid.html",
+        "section": "Applied practice",
+        "evidence": "The two equal fractional column tracks divide available grid track space equally."
+      },
+      "id": "CSS/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What are grid-template-areas?A visual named-area notation for describing and assigning regions of a grid.\nB. What is not CSS Grid?A two-dimensional layout system that manages rows and columns together.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — What are grid-template-areas?A visual named-area notation for describing and assigning regions of a grid.\nB — What is CSS Grid?A two-dimensional layout system that manages rows and columns together.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What are grid-template-areas?A visual named-area notation for describing and assigning regions of a grid."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What is CSS Grid?A two-dimensional layout system that manages rows and columns together."
+      },
+      "id": "CSS/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).\nB. How does not Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr).\nB — How does Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What is minmax() used for?It defines a track's minimum and maximum sizing bounds, e.g. minmax(220px, 1fr)."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "How does Grid differ from Flexbox?Grid is suited to coordinated two-dimensional layouts; Flexbox is suited to one-dimensional arrangements."
+      },
+      "id": "CSS/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does not repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).\nB. What does not the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).\nB — What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr)."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What does the fr unit represent?A proportional share of the available space in the grid container after other sizing constraints are accounted for."
+      },
+      "id": "CSS/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).\nB. How cannot an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr).\nB — How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "What does repeat() do?Repeats a track-size pattern, such as repeat(3, 1fr)."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/07-grid.html",
+        "section": "Grid: tracks, fractions, repeat, minmax, areas, auto placement",
+        "evidence": "How can an item span two columns?grid-column: span 2; or use explicit grid-line placement such as grid-column: 1 / 3;."
+      },
+      "id": "CSS/07/20"
+    }
+  ]
+}

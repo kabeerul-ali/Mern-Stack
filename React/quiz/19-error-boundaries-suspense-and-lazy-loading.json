@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/19",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 19,
+  "title": "Error boundaries, Suspense and lazy loading",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/19-error-boundaries-suspense-lazy.html"
+  ],
+  "qaPaths": [
+    "React/qa/19-error-boundaries-suspense-lazy.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid hiding failure details from logs but never expose ____ traces or secrets to users.",
+      "options": [
+        "stack",
+        "linked list",
+        "hash map",
+        "queue"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid hiding failure details from logs but never expose stack traces or secrets to users.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Recovery",
+        "evidence": "Avoid hiding failure details from logs but never expose stack traces or secrets to users."
+      },
+      "id": "React/19/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProvide retry/reset when useful; handle rejected chunks and ____ gracefully.",
+      "options": [
+        "decoding",
+        "width",
+        "loading",
+        "sizes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Provide retry/reset when useful; handle rejected chunks and loading gracefully.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Recovery",
+        "evidence": "Provide retry/reset when useful; handle rejected chunks and loading gracefully."
+      },
+      "id": "React/19/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; it handles supported suspending resources, not arbitrary effect-driven ____.",
+      "options": [
+        "fetch",
+        "EventSource",
+        "XMLHttpRequest",
+        "WebSocket"
+      ],
+      "answerIndex": 0,
+      "explanation": "No; it handles supported suspending resources, not arbitrary effect-driven fetch.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Interview practice",
+        "evidence": "No; it handles supported suspending resources, not arbitrary effect-driven fetch."
+      },
+      "id": "React/19/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact.lazy loads a ____ via dynamic import and expects a default export (adapt named export if necessary).",
+      "options": [
+        "prop",
+        "state",
+        "context",
+        "component"
+      ],
+      "answerIndex": 3,
+      "explanation": "React.lazy loads a component via dynamic import and expects a default export (adapt named export if necessary).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "React.lazy loads a component via dynamic import and expects a default export (adapt named export if necessary)."
+      },
+      "id": "React/19/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSuspense provides a fallback for supported suspending resources; arbitrary fetch inside ____ does not automatically suspend.",
+      "options": [
+        "hydrateRoot",
+        "ReactDOM.render",
+        "useEffect",
+        "createRoot"
+      ],
+      "answerIndex": 2,
+      "explanation": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend."
+      },
+      "id": "React/19/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Code splitting”?",
+      "options": [
+        "React.lazy loads a component via dynamic import and expects a default export (adapt named export if necessary).",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Boundaries should not isolate failures near meaningful UI.",
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses."
+      ],
+      "answerIndex": 0,
+      "explanation": "React.lazy loads a component via dynamic import and expects a default export (adapt named export if necessary). The other choices reverse or contradict the lesson’s guidance: Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Boundaries should isolate failures near meaningful UI.; Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "React.lazy loads a component via dynamic import and expects a default export (adapt named export if necessary)."
+      },
+      "id": "React/19/06"
+    },
+    {
+      "prompt": "For Error boundaries, Suspense and lazy loading:\nWhich statement matches the lesson’s guidance in “Code splitting”?",
+      "options": [
+        "Boundaries should isolate failures near meaningful UI.",
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses."
+      ],
+      "answerIndex": 0,
+      "explanation": "Boundaries should isolate failures near meaningful UI. The other choices reverse or contradict the lesson’s guidance: Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Avoid hiding failure details from logs but never expose stack traces or secrets to users..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Boundaries should isolate failures near meaningful UI."
+      },
+      "id": "React/19/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Render failure handling”?",
+      "options": [
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.",
+        "Boundaries should not isolate failures near meaningful UI."
+      ],
+      "answerIndex": 2,
+      "explanation": "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses. The other choices reverse or contradict the lesson’s guidance: Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Boundaries should isolate failures near meaningful UI.; Avoid hiding failure details from logs but never expose stack traces or secrets to users..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Render failure handling",
+        "evidence": "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses."
+      },
+      "id": "React/19/08"
+    },
+    {
+      "prompt": "For Error boundaries, Suspense and lazy loading:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "No; it handles supported suspending resources, not arbitrary effect-driven fetch.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; it handles supported suspending resources, not arbitrary effect-driven fetch. The other choices reverse or contradict the lesson’s guidance: Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Avoid hiding failure details from logs but never expose stack traces or secrets to users..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Interview practice",
+        "evidence": "No; it handles supported suspending resources, not arbitrary effect-driven fetch."
+      },
+      "id": "React/19/09"
+    },
+    {
+      "prompt": "For Error boundaries, Suspense and lazy loading:\nWhich statement matches the lesson’s guidance in “Code splitting”?\n(Review item 10)",
+      "options": [
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses.",
+        "Boundaries should not isolate failures near meaningful UI.",
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend."
+      ],
+      "answerIndex": 3,
+      "explanation": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend. The other choices reverse or contradict the lesson’s guidance: Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Boundaries should isolate failures near meaningful UI.; Avoid hiding failure details from logs but never expose stack traces or secrets to users..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend."
+      },
+      "id": "React/19/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Request chunk”?",
+      "options": [
+        "Boundary",
+        "Route",
+        "Lazy module",
+        "Suspense"
+      ],
+      "answerIndex": 1,
+      "explanation": "Route: Request chunk. Process: Route → Suspense → Lazy module → Boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Interactive diagram",
+        "evidence": "Route | Request chunk"
+      },
+      "id": "React/19/11"
+    },
+    {
+      "prompt": "For Error boundaries, Suspense and lazy loading:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses.",
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Descendant render/lifecycle errors within its supported boundary scope, not every async or handler error.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend."
+      ],
+      "answerIndex": 2,
+      "explanation": "Descendant render/lifecycle errors within its supported boundary scope, not every async or handler error. The other choices reverse or contradict the lesson’s guidance: Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Avoid hiding failure details from logs but never expose stack traces or secrets to users..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Interview practice",
+        "evidence": "Descendant render/lifecycle errors within its supported boundary scope, not every async or handler error."
+      },
+      "id": "React/19/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Show fallback”?",
+      "options": [
+        "Route",
+        "Suspense",
+        "Lazy module",
+        "Boundary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Suspense: Show fallback. Process: Route → Suspense → Lazy module → Boundary.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Interactive diagram",
+        "evidence": "Suspense | Show fallback"
+      },
+      "id": "React/19/13"
+    },
+    {
+      "prompt": "For Error boundaries, Suspense and lazy loading:\nWhich statement matches the lesson’s guidance in “Render failure handling”?",
+      "options": [
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses.",
+        "A class boundary uses getDerivedStateFromError/componentDidCatch, or use a maintained boundary library.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Boundaries should not isolate failures near meaningful UI."
+      ],
+      "answerIndex": 1,
+      "explanation": "A class boundary uses getDerivedStateFromError/componentDidCatch, or use a maintained boundary library. The other choices reverse or contradict the lesson’s guidance: Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.; Boundaries should isolate failures near meaningful UI..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Render failure handling",
+        "evidence": "A class boundary uses getDerivedStateFromError/componentDidCatch, or use a maintained boundary library."
+      },
+      "id": "React/19/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Recovery”?",
+      "options": [
+        "Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+        "Provide retry/reset when useful; handle rejected chunks and loading gracefully.",
+        "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+        "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses."
+      ],
+      "answerIndex": 1,
+      "explanation": "Provide retry/reset when useful; handle rejected chunks and loading gracefully. The other choices reverse or contradict the lesson’s guidance: Avoid hiding failure details from logs but never expose stack traces or secrets to users.; Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.; Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Recovery",
+        "evidence": "Provide retry/reset when useful; handle rejected chunks and loading gracefully."
+      },
+      "id": "React/19/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do replace error handling for event handlers, arbitrary async operations or server responses.\nB. Boundaries should isolate failures near meaningful UI.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.\nB — Boundaries should isolate failures near meaningful UI.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Render failure handling",
+        "evidence": "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses."
+      },
+      "secondarySource": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Boundaries should isolate failures near meaningful UI."
+      },
+      "id": "React/19/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid hiding failure details from logs but always expose stack traces or secrets to users.\nB. Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid hiding failure details from logs but never expose stack traces or secrets to users.\nB — Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Recovery",
+        "evidence": "Avoid hiding failure details from logs but never expose stack traces or secrets to users."
+      },
+      "secondarySource": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend."
+      },
+      "id": "React/19/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.\nB. Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does automatically suspend.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses.\nB — Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Render failure handling",
+        "evidence": "Error boundaries catch certain errors during rendering/commit in descendant components and show fallback UI; they do not replace error handling for event handlers, arbitrary async operations or server responses."
+      },
+      "secondarySource": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Suspense provides a fallback for supported suspending resources; arbitrary fetch inside useEffect does not automatically suspend."
+      },
+      "id": "React/19/18"
+    },
+    {
+      "prompt": "Which component supplies a fallback while a lazy-loaded component is pending?",
+      "options": [
+        "ErrorBoundary only",
+        "Provider",
+        "Fragment",
+        "Suspense"
+      ],
+      "answerIndex": 3,
+      "explanation": "Suspense displays its fallback while a supported child suspends, such as lazy component loading.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Applied practice",
+        "evidence": "Suspense displays its fallback while a supported child suspends, such as lazy component loading."
+      },
+      "id": "React/19/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Boundaries should not isolate failures near meaningful UI.\nB. Avoid hiding failure details from logs but always expose stack traces or secrets to users.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Boundaries should isolate failures near meaningful UI.\nB — Avoid hiding failure details from logs but never expose stack traces or secrets to users.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Code splitting",
+        "evidence": "Boundaries should isolate failures near meaningful UI."
+      },
+      "secondarySource": {
+        "path": "React/19-error-boundaries-suspense-lazy.html",
+        "section": "Recovery",
+        "evidence": "Avoid hiding failure details from logs but never expose stack traces or secrets to users."
+      },
+      "id": "React/19/20"
+    }
+  ]
+}

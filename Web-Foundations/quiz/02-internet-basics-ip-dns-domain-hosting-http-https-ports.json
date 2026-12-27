@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "id": "Web-Foundations/02",
+  "subject": "Web-Foundations",
+  "phase": 0,
+  "topicNumber": 2,
+  "title": "Internet basics: IP, DNS, domain, hosting, HTTP/HTTPS, ports",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Web-Foundations/02-internet-dns-http-https-ports.html"
+  ],
+  "qaPaths": [
+    "Web-Foundations/qa/02-internet-dns-http-https-ports.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nHTTP defines request/response semantics; ____ protects HTTP transport using TLS and verifies server identity via certificates.",
+      "options": [
+        "CSP",
+        "HSTS",
+        "CORS",
+        "HTTPS"
+      ],
+      "answerIndex": 3,
+      "explanation": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates."
+      },
+      "id": "Web-Foundations/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHTTP defines request/response semantics; HTTPS protects HTTP transport using ____ and verifies server identity via certificates.",
+      "options": [
+        "HSTS",
+        "CORS",
+        "TLS",
+        "CSP"
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates."
+      },
+      "id": "Web-Foundations/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHTTP/3 uses QUIC over UDP ____ many earlier HTTP connections use TCP.",
+      "options": [
+        "for...in",
+        "for...of",
+        "while",
+        "do-while"
+      ],
+      "answerIndex": 2,
+      "explanation": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP."
+      },
+      "id": "Web-Foundations/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDNS resolution alone does not guarantee connection or certificate ____.",
+      "options": [
+        "success",
+        "redirection",
+        "informational response",
+        "server error"
+      ],
+      "answerIndex": 0,
+      "explanation": "DNS resolution alone does not guarantee connection or certificate success.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Origins and diagnostics",
+        "evidence": "DNS resolution alone does not guarantee connection or certificate success."
+      },
+      "id": "Web-Foundations/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHTTP/3 uses QUIC over UDP while many earlier HTTP connections use ____.",
+      "options": [
+        "DNS",
+        "WebSocket",
+        "TLS",
+        "TCP"
+      ],
+      "answerIndex": 3,
+      "explanation": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP."
+      },
+      "id": "Web-Foundations/02/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTypical default ports are 80 and 443; ____ apps often use other ports.",
+      "options": [
+        "uncontrolled",
+        "controlled",
+        "global",
+        "local"
+      ],
+      "answerIndex": 3,
+      "explanation": "Typical default ports are 80 and 443; local apps often use other ports.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "Typical default ports are 80 and 443; local apps often use other ports."
+      },
+      "id": "Web-Foundations/02/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDNS resolution alone does not guarantee ____ or certificate success.",
+      "options": [
+        "connection",
+        "session",
+        "redirect",
+        "request"
+      ],
+      "answerIndex": 0,
+      "explanation": "DNS resolution alone does not guarantee connection or certificate success.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Origins and diagnostics",
+        "evidence": "DNS resolution alone does not guarantee connection or certificate success."
+      },
+      "id": "Web-Foundations/02/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “IP, DNS and domains”?",
+      "options": [
+        "DNS resolution alone does guarantee connection or certificate success.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "IP addresses identify network endpoints; DNS resolves names to records such as A/AAAA or aliases, often through resolver caches.",
+        "Typical default ports are not 80 and 443; local apps often use other ports."
+      ],
+      "answerIndex": 2,
+      "explanation": "IP addresses identify network endpoints; DNS resolves names to records such as A/AAAA or aliases, often through resolver caches. The other choices reverse or contradict the lesson’s guidance: A domain is a human-readable namespace, not a server itself.; Typical default ports are 80 and 443; local apps often use other ports.; DNS resolution alone does not guarantee connection or certificate success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "IP, DNS and domains",
+        "evidence": "IP addresses identify network endpoints; DNS resolves names to records such as A/AAAA or aliases, often through resolver caches."
+      },
+      "id": "Web-Foundations/02/08"
+    },
+    {
+      "prompt": "For Internet basics: IP, DNS, domain, hosting, HTTP/HTTPS, ports:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "DNS resolution alone does guarantee connection or certificate success.",
+        "A distributed naming system used to resolve domain names into records such as IP addresses.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "Typical default ports are not 80 and 443; local apps often use other ports."
+      ],
+      "answerIndex": 1,
+      "explanation": "A distributed naming system used to resolve domain names into records such as IP addresses. The other choices reverse or contradict the lesson’s guidance: A domain is a human-readable namespace, not a server itself.; DNS resolution alone does not guarantee connection or certificate success.; Typical default ports are 80 and 443; local apps often use other ports..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Interview practice",
+        "evidence": "A distributed naming system used to resolve domain names into records such as IP addresses."
+      },
+      "id": "Web-Foundations/02/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Transport and encryption”?",
+      "options": [
+        "DNS resolution alone does guarantee connection or certificate success.",
+        "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "Typical default ports are not 80 and 443; local apps often use other ports."
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates. The other choices reverse or contradict the lesson’s guidance: Typical default ports are 80 and 443; local apps often use other ports.; A domain is a human-readable namespace, not a server itself.; DNS resolution alone does not guarantee connection or certificate success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates."
+      },
+      "id": "Web-Foundations/02/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "http",
+        "fs",
+        "os",
+        "events"
+      ],
+      "answerIndex": 0,
+      "explanation": "HTTP defines request/response semantics; HTTPS protects HTTP transport using TLS and verifies server identity via certificates. In the example the missing token is http.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Worked example",
+        "evidence": "nslookup example.com\ncurl.exe -I https://example.com\n# For your own local app:\ncurl.exe -i http://localhost:3000/health"
+      },
+      "code": "nslookup example.com\ncurl.exe -I https://example.com\n# For your own local app:\ncurl.exe -i ____://localhost:3000/health",
+      "language": "powershell",
+      "id": "Web-Foundations/02/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Origins and diagnostics”?",
+      "options": [
+        "DNS resolution alone does guarantee connection or certificate success.",
+        "Origin includes scheme, host and port.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "Typical default ports are not 80 and 443; local apps often use other ports."
+      ],
+      "answerIndex": 1,
+      "explanation": "Origin includes scheme, host and port. The other choices reverse or contradict the lesson’s guidance: DNS resolution alone does not guarantee connection or certificate success.; Typical default ports are 80 and 443; local apps often use other ports.; A domain is a human-readable namespace, not a server itself..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Origins and diagnostics",
+        "evidence": "Origin includes scheme, host and port."
+      },
+      "id": "Web-Foundations/02/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “TCP/QUIC and TLS”?",
+      "options": [
+        "HTTP",
+        "DNS",
+        "Connection",
+        "Domain"
+      ],
+      "answerIndex": 2,
+      "explanation": "Connection: TCP/QUIC and TLS. Process: Domain → DNS → Connection → HTTP.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Interactive diagram",
+        "evidence": "Connection | TCP/QUIC and TLS"
+      },
+      "id": "Web-Foundations/02/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resolve records”?",
+      "options": [
+        "Domain",
+        "DNS",
+        "Connection",
+        "HTTP"
+      ],
+      "answerIndex": 1,
+      "explanation": "DNS: Resolve records. Process: Domain → DNS → Connection → HTTP.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Interactive diagram",
+        "evidence": "DNS | Resolve records"
+      },
+      "id": "Web-Foundations/02/14"
+    },
+    {
+      "prompt": "For Internet basics: IP, DNS, domain, hosting, HTTP/HTTPS, ports:\nWhich statement matches the lesson’s guidance in “Origins and diagnostics”?",
+      "options": [
+        "Typical default ports are not 80 and 443; local apps often use other ports.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "DNS resolution alone does guarantee connection or certificate success.",
+        "Distinguish name resolution, connectivity, TLS and application status with DevTools and local diagnostic tools."
+      ],
+      "answerIndex": 3,
+      "explanation": "Distinguish name resolution, connectivity, TLS and application status with DevTools and local diagnostic tools. The other choices reverse or contradict the lesson’s guidance: DNS resolution alone does not guarantee connection or certificate success.; Typical default ports are 80 and 443; local apps often use other ports.; A domain is a human-readable namespace, not a server itself..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Origins and diagnostics",
+        "evidence": "Distinguish name resolution, connectivity, TLS and application status with DevTools and local diagnostic tools."
+      },
+      "id": "Web-Foundations/02/15"
+    },
+    {
+      "prompt": "For Internet basics: IP, DNS, domain, hosting, HTTP/HTTPS, ports:\nWhich statement matches the lesson’s guidance in “Transport and encryption”?",
+      "options": [
+        "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP.",
+        "Typical default ports are not 80 and 443; local apps often use other ports.",
+        "A domain is not a human-readable namespace, not a server itself.",
+        "DNS resolution alone does guarantee connection or certificate success."
+      ],
+      "answerIndex": 0,
+      "explanation": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP. The other choices reverse or contradict the lesson’s guidance: Typical default ports are 80 and 443; local apps often use other ports.; A domain is a human-readable namespace, not a server itself.; DNS resolution alone does not guarantee connection or certificate success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Transport and encryption",
+        "evidence": "HTTP/3 uses QUIC over UDP while many earlier HTTP connections use TCP."
+      },
+      "id": "Web-Foundations/02/16"
+    },
+    {
+      "prompt": "For Internet basics: IP, DNS, domain, hosting, HTTP/HTTPS, ports:\nWhich statement matches the lesson’s guidance in “IP, DNS and domains”?",
+      "options": [
+        "A domain is not a human-readable namespace, not a server itself.",
+        "Typical default ports are not 80 and 443; local apps often use other ports.",
+        "Hosting provides compute/storage on which a web service runs.",
+        "DNS resolution alone does guarantee connection or certificate success."
+      ],
+      "answerIndex": 2,
+      "explanation": "Hosting provides compute/storage on which a web service runs. The other choices reverse or contradict the lesson’s guidance: A domain is a human-readable namespace, not a server itself.; Typical default ports are 80 and 443; local apps often use other ports.; DNS resolution alone does not guarantee connection or certificate success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "IP, DNS and domains",
+        "evidence": "Hosting provides compute/storage on which a web service runs."
+      },
+      "id": "Web-Foundations/02/17"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "global",
+        "local",
+        "derived",
+        "uncontrolled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Typical default ports are 80 and 443; local apps often use other ports. In the example the missing token is local.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Worked example",
+        "evidence": "nslookup example.com\ncurl.exe -I https://example.com\n# For your own local app:\ncurl.exe -i http://localhost:3000/health"
+      },
+      "code": "nslookup example.com\ncurl.exe -I https://example.com\n# For your own ____ app:\ncurl.exe -i http://localhost:3000/health",
+      "language": "powershell",
+      "id": "Web-Foundations/02/18"
+    },
+    {
+      "prompt": "www.example.com resolves to a new IP address. Which system provided that mapping?",
+      "options": [
+        "DNS",
+        "TLS",
+        "Git",
+        "HTML"
+      ],
+      "answerIndex": 0,
+      "explanation": "DNS resolves host names to records such as IP addresses. TLS protects the connection, not the name mapping.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Applied practice",
+        "evidence": "DNS resolves host names to records such as IP addresses. TLS protects the connection, not the name mapping."
+      },
+      "id": "Web-Foundations/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A domain is a human-readable namespace, not a server itself.\nB. DNS resolution alone does guarantee connection or certificate success.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A domain is a human-readable namespace, not a server itself.\nB — DNS resolution alone does not guarantee connection or certificate success.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "IP, DNS and domains",
+        "evidence": "A domain is a human-readable namespace, not a server itself."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/02-internet-dns-http-https-ports.html",
+        "section": "Origins and diagnostics",
+        "evidence": "DNS resolution alone does not guarantee connection or certificate success."
+      },
+      "id": "Web-Foundations/02/20"
+    }
+  ]
+}

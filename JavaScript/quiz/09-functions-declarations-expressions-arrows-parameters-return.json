@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/09",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 9,
+  "title": "Functions: declarations, expressions, arrows, parameters, return",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/09-functions.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/09-functions.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is a callback?",
+      "options": [
+        "A function passed to another function so that the receiving function can invoke it, often to customize behavior or respond to an event.",
+        "They provide optional context. A value-only callback ignores extra arguments; an index-aware callback uses them.",
+        "A declaration defines a function directly and is hoisted with its body. An expression creates a function value assigned or otherwise used in an expression; its availability follows the surrounding binding's initialization rules.",
+        "A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable."
+      ],
+      "answerIndex": 0,
+      "explanation": "A function passed to another function so that the receiving function can invoke it, often to customize behavior or respond to an event.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a callback?",
+        "evidence": "A function passed to another function so that the receiving function can invoke it, often to customize behavior or respond to an event."
+      },
+      "id": "JavaScript/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____: variable in the function definition.",
+      "options": [
+        "rest parameter",
+        "Parameter",
+        "return value",
+        "argument"
+      ],
+      "answerIndex": 1,
+      "explanation": "Parameter: variable in the function definition.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Parameters, arguments, and return",
+        "evidence": "Parameter: variable in the function definition."
+      },
+      "id": "JavaScript/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____: actual value passed during a call.",
+      "options": [
+        "return value",
+        "parameter",
+        "default parameter",
+        "Argument"
+      ],
+      "answerIndex": 3,
+      "explanation": "Argument: actual value passed during a call.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Parameters, arguments, and return",
+        "evidence": "Argument: actual value passed during a call."
+      },
+      "id": "JavaScript/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFunction expressions and arrow functions are not independently hoisted as callable values; their binding is subject to let/const ____ and TDZ.",
+      "options": [
+        "declaration",
+        "assignment",
+        "hoisting",
+        "initialization"
+      ],
+      "answerIndex": 3,
+      "explanation": "Function expressions and arrow functions are not independently hoisted as callable values; their binding is subject to let/const initialization and TDZ.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Hoisting distinctions",
+        "evidence": "Function expressions and arrow functions are not independently hoisted as callable values; their binding is subject to let/const initialization and TDZ."
+      },
+      "id": "JavaScript/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally ____ a value. Functions help organize behavior, reduce duplication, and make code testable.",
+      "options": [
+        "break",
+        "return",
+        "case",
+        "else"
+      ],
+      "answerIndex": 1,
+      "explanation": "A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "What is a function?",
+        "evidence": "A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable."
+      },
+      "id": "JavaScript/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIf execution reaches the end without a return, the result is ____.",
+      "options": [
+        "undefined",
+        "symbol",
+        "object",
+        "null"
+      ],
+      "answerIndex": 0,
+      "explanation": "If execution reaches the end without a return, the result is undefined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Parameters, arguments, and return",
+        "evidence": "If execution reaches the end without a return, the result is undefined."
+      },
+      "id": "JavaScript/09/06"
+    },
+    {
+      "prompt": "What is a default parameter?",
+      "options": [
+        "A parameter is a named placeholder in the definition; an argument is the actual value supplied during invocation.",
+        "No. It logs to the console; its return value is undefined.",
+        "A declaration defines a function directly and is hoisted with its body. An expression creates a function value assigned or otherwise used in an expression; its availability follows the surrounding binding's initialization rules.",
+        "A parameter initializer used when the corresponding argument is omitted or is undefined."
+      ],
+      "answerIndex": 3,
+      "explanation": "A parameter initializer used when the corresponding argument is omitted or is undefined.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a default parameter?",
+        "evidence": "A parameter initializer used when the corresponding argument is omitted or is undefined."
+      },
+      "id": "JavaScript/09/07"
+    },
+    {
+      "prompt": "What is a closure?",
+      "options": [
+        "A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.",
+        "A function retaining access to lexical variables from the scope where it was created, even after that outer function has returned.",
+        "Generally yes within its scope due to declaration hoisting. Do not confuse this with calling a const-bound arrow/function expression before initialization.",
+        "Usually not when the method needs its receiver as this, because arrow functions inherit this from their surrounding lexical scope."
+      ],
+      "answerIndex": 1,
+      "explanation": "A function retaining access to lexical variables from the scope where it was created, even after that outer function has returned.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a closure?",
+        "evidence": "A function retaining access to lexical variables from the scope where it was created, even after that outer function has returned."
+      },
+      "id": "JavaScript/09/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?",
+      "options": [
+        "Rest collects remaining arguments into an array and must not be last in the parameter list.",
+        "Rest is not a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.",
+        "Unlike the arguments object, rest works in arrow functions.",
+        "Rest parameters collect remaining arguments into a real array, must be last, and can have a default."
+      ],
+      "answerIndex": 2,
+      "explanation": "Unlike the arguments object, rest works in arrow functions. The other choices reverse or contradict the lesson’s guidance: Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default.; Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.; Rest collects remaining arguments into an array and must be last in the parameter list..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Unlike the arguments object, rest works in arrow functions."
+      },
+      "id": "JavaScript/09/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Parameters, arguments, and return”?",
+      "options": [
+        "Do not return ends execution and passes a value to the caller; implicit return is undefined except arrow expression bodies.",
+        "If execution reaches the end without a return, the result is not undefined.",
+        "Do not return: produces a result for caller.",
+        "return: sends a result to the caller and ends that function invocation."
+      ],
+      "answerIndex": 3,
+      "explanation": "return: sends a result to the caller and ends that function invocation. The other choices reverse or contradict the lesson’s guidance: If execution reaches the end without a return, the result is undefined.; Return: produces a result for caller.; Return ends execution and passes a value to the caller; implicit return is undefined except arrow expression bodies..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Parameters, arguments, and return",
+        "evidence": "return: sends a result to the caller and ends that function invocation."
+      },
+      "id": "JavaScript/09/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Arguments, defaults, rest and spread”?",
+      "options": [
+        "Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must not be last.",
+        "A compact function expression. It captures this lexically and has no own arguments; it can be called with new.",
+        "Spread passes iterable elements as arguments or expands object properties in an object literal, which is not shallow.",
+        "Arrows capture surrounding this and arguments instead of defining their own."
+      ],
+      "answerIndex": 3,
+      "explanation": "Arrows capture surrounding this and arguments instead of defining their own. The other choices reverse or contradict the lesson’s guidance: Spread passes iterable elements as arguments or expands object properties in an object literal, which is shallow.; Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.; A compact function expression. It captures this lexically and has no own arguments; it cannot be called with new..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Arguments, defaults, rest and spread",
+        "evidence": "Arrows capture surrounding this and arguments instead of defining their own."
+      },
+      "id": "JavaScript/09/11"
+    },
+    {
+      "prompt": "For Functions: declarations, expressions, arrows, parameters, return:\nWhich statement matches the lesson’s guidance in “Parameters, arguments, and return”?",
+      "options": [
+        "Do not return ends execution and passes a value to the caller; implicit return is undefined except arrow expression bodies.",
+        "If execution reaches the end without a return, the result is not undefined.",
+        "console.log displays a value; it does not return that value.",
+        "A function is a reusable block of code designed to perform a task. It cannot accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable."
+      ],
+      "answerIndex": 2,
+      "explanation": "console.log displays a value; it does not return that value. The other choices reverse or contradict the lesson’s guidance: If execution reaches the end without a return, the result is undefined.; Return ends execution and passes a value to the caller; implicit return is undefined except arrow expression bodies.; A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Parameters, arguments, and return",
+        "evidence": "console.log displays a value; it does not return that value."
+      },
+      "id": "JavaScript/09/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Caller receives result”?",
+      "options": [
+        "Context",
+        "Call",
+        "Return",
+        "Callback / body"
+      ],
+      "answerIndex": 2,
+      "explanation": "Return: Caller receives result. Process: Call → Context → Callback / body → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Interactive diagram",
+        "evidence": "Return | Caller receives result"
+      },
+      "id": "JavaScript/09/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Arguments passed”?",
+      "options": [
+        "Callback / body",
+        "Call",
+        "Return",
+        "Context"
+      ],
+      "answerIndex": 1,
+      "explanation": "Call: Arguments passed. Process: Call → Context → Callback / body → Return.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Interactive diagram",
+        "evidence": "Call | Arguments passed"
+      },
+      "id": "JavaScript/09/14"
+    },
+    {
+      "prompt": "For Functions: declarations, expressions, arrows, parameters, return:\nWhich statement matches the lesson’s guidance in “Extended lesson: Default, rest, spread and callbacks”?",
+      "options": [
+        "Pass fn rather than fn() when a function reference is not required.",
+        "A function is a reusable block of code designed to perform a task. It cannot accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.",
+        "Higher-order functions accept or return functions.",
+        "Deeply nested dependent callbacks cannot cause callback hell; promises help flatten it."
+      ],
+      "answerIndex": 2,
+      "explanation": "Higher-order functions accept or return functions. The other choices reverse or contradict the lesson’s guidance: A function is a reusable block of code designed to perform a task. It can accept input (parameters), execute logic, and optionally return a value. Functions help organize behavior, reduce duplication, and make code testable.; Pass fn rather than fn() when a function reference is required.; Deeply nested dependent callbacks can cause callback hell; promises help flatten it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Higher-order functions accept or return functions."
+      },
+      "id": "JavaScript/09/15"
+    },
+    {
+      "prompt": "What does f(3) return?",
+      "options": [
+        "3",
+        "null",
+        "undefined",
+        "6"
+      ],
+      "answerIndex": 2,
+      "explanation": "An arrow with a block body requires an explicit return. A bare expression statement does not return a value.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Applied practice",
+        "evidence": "An arrow with a block body requires an explicit return. A bare expression statement does not return a value."
+      },
+      "code": "const f = n => { n * 2; };",
+      "language": "javascript",
+      "id": "JavaScript/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.\nB. Rest parameters collect remaining arguments into a real array, must be last, and can have a default.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions.\nB — Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "Extended interview Q&A",
+        "evidence": "Rest is a real array of remaining arguments; arguments is array-like and contains all supplied arguments in ordinary functions."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Extended lesson: Default, rest, spread and callbacks",
+        "evidence": "Rest parameters collect remaining arguments into a real array, must be last, and cannot have a default."
+      },
+      "id": "JavaScript/09/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.\nB. Rest collects remaining arguments into an array and must be last in the parameter list.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last.\nB — Rest collects remaining arguments into an array and must be last in the parameter list.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Arguments, defaults, rest and spread",
+        "evidence": "Default expressions evaluate for undefined (not null); rest collects remaining arguments into an array and must be last."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Default and rest parameters",
+        "evidence": "Rest collects remaining arguments into an array and must be last in the parameter list."
+      },
+      "id": "JavaScript/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A function is a reusable block of code designed to perform a task.\nB. Function declarations can be called before their declaration in the same scope.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A function is a reusable block of code designed to perform a task.\nB — Function declarations can be called before their declaration in the same scope.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/09-functions.html",
+        "section": "What is a function?",
+        "evidence": "A function is a reusable block of code designed to perform a task."
+      },
+      "secondarySource": {
+        "path": "JavaScript/09-functions.html",
+        "section": "Hoisting distinctions",
+        "evidence": "Function declarations can be called before their declaration in the same scope."
+      },
+      "id": "JavaScript/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A function whose result depends only on its inputs and which causes no observable side effects. Pure functions are easier to test and reason about.\nB. Pure functions are easier to test and reason about.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A function whose result depends only on its inputs and which causes no observable side effects. Pure functions are easier to test and reason about.\nB — Pure functions are easier to test and reason about.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a pure function?",
+        "evidence": "A function whose result depends only on its inputs and which causes no observable side effects. Pure functions are easier to test and reason about."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/09-functions.html",
+        "section": "What is a pure function?",
+        "evidence": "Pure functions are easier to test and reason about."
+      },
+      "id": "JavaScript/09/20"
+    }
+  ]
+}

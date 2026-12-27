@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/12",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 12,
+  "title": "Objects: properties, methods, destructuring, computed keys, copying, optional chaining",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/11-objects-destructuring.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/11-objects-destructuring.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDestructuring extracts object properties or ____ elements.",
+      "options": [
+        "array",
+        "stack",
+        "hash map",
+        "queue"
+      ],
+      "answerIndex": 0,
+      "explanation": "Destructuring extracts object properties or array elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Interview revision",
+        "evidence": "Destructuring extracts object properties or array elements."
+      },
+      "id": "JavaScript/12/01"
+    },
+    {
+      "prompt": "What is nested destructuring?",
+      "options": [
+        "Copy every level along the path: { ...user, address: { ...user.address, city: \"Mumbai\" } }.",
+        "user.address?.city returns undefined if address is null or undefined instead of throwing an error.",
+        "It extracts properties into variables: const { name, email } = user. Renaming uses { name: displayName }; defaults use { role = \"user\" }.",
+        "It extracts a property from a nested object, for example const { address: { city } } = user. The nested path must exist unless guarded with a default or optional access strategy."
+      ],
+      "answerIndex": 3,
+      "explanation": "It extracts a property from a nested object, for example const { address: { city } } = user. The nested path must exist unless guarded with a default or optional access strategy.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/11-objects-destructuring.html",
+        "section": "What is nested destructuring?",
+        "evidence": "It extracts a property from a nested object, for example const { address: { city } } = user. The nested path must exist unless guarded with a default or optional access strategy."
+      },
+      "id": "JavaScript/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAn object stores related data as key-value pairs. Keys are strings or symbols; values can be any ____ value, including functions and other objects.",
+      "options": [
+        "JSON",
+        "JSX",
+        "HTML",
+        "JavaScript"
+      ],
+      "answerIndex": 3,
+      "explanation": "An object stores related data as key-value pairs. Keys are strings or symbols; values can be any JavaScript value, including functions and other objects.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "What is an object?",
+        "evidence": "An object stores related data as key-value pairs. Keys are strings or symbols; values can be any JavaScript value, including functions and other objects."
+      },
+      "id": "JavaScript/12/03"
+    },
+    {
+      "prompt": "What is a computed property name?",
+      "options": [
+        "A property key written as an expression in brackets, e.g. const key = \"email\"; const obj = { [key]: \"a@example.com\" }.",
+        "Dot notation uses a literal identifier, such as user.name. Bracket notation evaluates an expression, such as user[field], and supports dynamic keys.",
+        "It extracts properties into variables: const { name, email } = user. Renaming uses { name: displayName }; defaults use { role = \"user\" }.",
+        "It extracts a property from a nested object, for example const { address: { city } } = user. The nested path must exist unless guarded with a default or optional access strategy."
+      ],
+      "answerIndex": 0,
+      "explanation": "A property key written as an expression in brackets, e.g. const key = \"email\"; const obj = { [key]: \"a@example.com\" }.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/11-objects-destructuring.html",
+        "section": "What is a computed property name?",
+        "evidence": "A property key written as an expression in brackets, e.g. const key = \"email\"; const obj = { [key]: \"a@example.com\" }."
+      },
+      "id": "JavaScript/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDot notation accesses a ____ identifier; bracket notation allows computed keys.",
+      "options": [
+        "relative",
+        "sticky",
+        "fixed",
+        "static"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dot notation accesses a fixed identifier; bracket notation allows computed keys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Properties and prototypes",
+        "evidence": "Dot notation accesses a fixed identifier; bracket notation allows computed keys."
+      },
+      "id": "JavaScript/12/05"
+    },
+    {
+      "prompt": "What is optional chaining?",
+      "options": [
+        "It extracts a property from a nested object, for example const { address: { city } } = user. The nested path must exist unless guarded with a default or optional access strategy.",
+        "Copy every level along the path: { ...user, address: { ...user.address, city: \"Mumbai\" } }.",
+        "Dot notation uses a literal identifier, such as user.name. Bracket notation evaluates an expression, such as user[field], and supports dynamic keys.",
+        "user.address?.city returns undefined if address is null or undefined instead of throwing an error."
+      ],
+      "answerIndex": 3,
+      "explanation": "user.address?.city returns undefined if address is null or undefined instead of throwing an error.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/11-objects-destructuring.html",
+        "section": "What is optional chaining?",
+        "evidence": "user.address?.city returns undefined if address is null or undefined instead of throwing an error."
+      },
+      "id": "JavaScript/12/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRender them with map, add a search filter, use destructuring and optional chaining, display property names with ____, and implement an immutable user update with spread.",
+      "options": [
+        "Object.assign",
+        "Object.values",
+        "Object.keys",
+        "Object.entries"
+      ],
+      "answerIndex": 2,
+      "explanation": "Render them with map, add a search filter, use destructuring and optional chaining, display property names with Object.keys, and implement an immutable user update with spread.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Practice",
+        "evidence": "Render them with map, add a search filter, use destructuring and optional chaining, display property names with Object.keys, and implement an immutable user update with spread."
+      },
+      "id": "JavaScript/12/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse optional chaining (customer.address?.city) when an intermediate value may be null or ____.",
+      "options": [
+        "Infinity",
+        "undefined",
+        "NaN",
+        "false"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use optional chaining (customer.address?.city) when an intermediate value may be null or undefined.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Nested objects and arrays of objects",
+        "evidence": "Use optional chaining (customer.address?.city) when an intermediate value may be null or undefined."
+      },
+      "id": "JavaScript/12/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Spread and shallow copying”?",
+      "options": [
+        "You cannot also use new Object() or a constructor function.",
+        "Avoid Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.",
+        "Spread copies enumerable own properties into a new object.",
+        "An object is not a collection of properties represented as key-value pairs."
+      ],
+      "answerIndex": 2,
+      "explanation": "Spread copies enumerable own properties into a new object. The other choices reverse or contradict the lesson’s guidance: Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.; You can also use new Object() or a constructor function.; An object is a collection of properties represented as key-value pairs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Spread and shallow copying",
+        "evidence": "Spread copies enumerable own properties into a new object."
+      },
+      "id": "JavaScript/12/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Destructuring and shallow updates”?",
+      "options": [
+        "Rest creates a shallow object of remaining enumerable own properties.",
+        "Avoid Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.",
+        "Freeze prevents adding, deleting and changing own properties. Seal prevents adding and deleting, while existing writable properties cannot still change. Both are shallow.",
+        "Object.freeze is not shallow, not a deep-freeze operation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Rest creates a shallow object of remaining enumerable own properties. The other choices reverse or contradict the lesson’s guidance: Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.; Freeze prevents adding, deleting and changing own properties. Seal prevents adding and deleting, while existing writable properties can still change. Both are shallow.; Object.freeze is shallow, not a deep-freeze operation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Destructuring and shallow updates",
+        "evidence": "Rest creates a shallow object of remaining enumerable own properties."
+      },
+      "id": "JavaScript/12/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Methods, this and computed properties”?",
+      "options": [
+        "Arrow functions do create their own this; a later lesson explores this in depth.",
+        "Object.seal(obj): prevents adding/removing properties, but existing writable values cannot change.",
+        "A method is a function stored on an object.",
+        "You cannot also use new Object() or a constructor function."
+      ],
+      "answerIndex": 2,
+      "explanation": "A method is a function stored on an object. The other choices reverse or contradict the lesson’s guidance: You can also use new Object() or a constructor function.; Arrow functions do not create their own this; a later lesson explores this in depth.; Object.seal(obj): prevents adding/removing properties, but existing writable values can change..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Methods, this and computed properties",
+        "evidence": "A method is a function stored on an object."
+      },
+      "id": "JavaScript/12/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Properties and prototypes”?",
+      "options": [
+        "Avoid Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.",
+        "An object stores related data as key-value pairs. Keys are strings or symbols; values cannot be any JavaScript value, including functions and other objects.",
+        "Keys are strings or symbols; values cannot be any JavaScript value, including functions and other objects.",
+        "Objects have property keys that are strings or symbols."
+      ],
+      "answerIndex": 3,
+      "explanation": "Objects have property keys that are strings or symbols. The other choices reverse or contradict the lesson’s guidance: Keys are strings or symbols; values can be any JavaScript value, including functions and other objects.; An object stores related data as key-value pairs. Keys are strings or symbols; values can be any JavaScript value, including functions and other objects.; Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Properties and prototypes",
+        "evidence": "Objects have property keys that are strings or symbols."
+      },
+      "id": "JavaScript/12/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Own vs inherited”?",
+      "options": [
+        "Property access",
+        "Update path",
+        "Object identity",
+        "Copy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Property access: Own vs inherited. Process: Object identity → Property access → Copy → Update path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Interactive diagram",
+        "evidence": "Property access | Own vs inherited"
+      },
+      "id": "JavaScript/12/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “New nested object”?",
+      "options": [
+        "Property access",
+        "Update path",
+        "Object identity",
+        "Copy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Update path: New nested object. Process: Object identity → Property access → Copy → Update path.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Interactive diagram",
+        "evidence": "Update path | New nested object"
+      },
+      "id": "JavaScript/12/14"
+    },
+    {
+      "prompt": "For Objects: properties, methods, destructuring, computed keys, copying, optional chaining:\nWhich statement matches the lesson’s guidance in “Methods, this and computed properties”?",
+      "options": [
+        "Dot notation is not concise; bracket notation supports dynamic keys.",
+        "A method is not a function stored on an object.",
+        "Arrow functions do create their own this; a later lesson explores this in depth.",
+        "For a normal method call, this usually refers to the object before the dot."
+      ],
+      "answerIndex": 3,
+      "explanation": "For a normal method call, this usually refers to the object before the dot. The other choices reverse or contradict the lesson’s guidance: A method is a function stored on an object.; Arrow functions do not create their own this; a later lesson explores this in depth.; Dot notation is concise; bracket notation supports dynamic keys..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Methods, this and computed properties",
+        "evidence": "For a normal method call, this usually refers to the object before the dot."
+      },
+      "id": "JavaScript/12/15"
+    },
+    {
+      "prompt": "What is printed?",
+      "options": [
+        "undefined",
+        "TypeError",
+        "7",
+        "1"
+      ],
+      "answerIndex": 2,
+      "explanation": "Object spread makes a shallow copy: a.inner and b.inner refer to the same nested object.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Applied practice",
+        "evidence": "Object spread makes a shallow copy: a.inner and b.inner refer to the same nested object."
+      },
+      "code": "const a = { inner: { n: 1 } };\nconst b = { ...a };\nb.inner.n = 7;\nconsole.log(a.inner.n);",
+      "language": "javascript",
+      "id": "JavaScript/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keys are strings or symbols; values cannot be any JavaScript value, including functions and other objects.\nB. Arrow functions do create their own this; a later lesson explores this in depth.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keys are strings or symbols; values can be any JavaScript value, including functions and other objects.\nB — Arrow functions do not create their own this; a later lesson explores this in depth.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "What is an object?",
+        "evidence": "Keys are strings or symbols; values can be any JavaScript value, including functions and other objects."
+      },
+      "secondarySource": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Methods, this and computed properties",
+        "evidence": "Arrow functions do not create their own this; a later lesson explores this in depth."
+      },
+      "id": "JavaScript/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. API responses: shape objects deliberately and avoid returning secrets such as password hashes.\nB. Avoid arrays for ordered collections and objects for describing an entity with named properties.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — API responses: shape objects deliberately and avoid returning secrets such as password hashes.\nB — Use arrays for ordered collections and objects for describing an entity with named properties.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Objects in MERN applications",
+        "evidence": "API responses: shape objects deliberately and avoid returning secrets such as password hashes."
+      },
+      "secondarySource": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "What is an object?",
+        "evidence": "Use arrays for ordered collections and objects for describing an entity with named properties."
+      },
+      "id": "JavaScript/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Object.seal(obj): prevents adding/removing properties, but existing writable values cannot change.\nB. Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Object.seal(obj): prevents adding/removing properties, but existing writable values can change.\nB — Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Useful object utilities",
+        "evidence": "Object.seal(obj): prevents adding/removing properties, but existing writable values can change."
+      },
+      "secondarySource": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Dynamic keys and safe data",
+        "evidence": "Use Object.keys/values/entries for own enumerable string properties; Object.fromEntries converts pairs into an object."
+      },
+      "id": "JavaScript/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid a colon to rename and = to supply a default when the property is undefined.\nB. The nested path must exist unless guarded with a default or optional access strategy.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use a colon to rename and = to supply a default when the property is undefined.\nB — The nested path must exist unless guarded with a default or optional access strategy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/11-objects-destructuring.html",
+        "section": "Destructuring",
+        "evidence": "Use a colon to rename and = to supply a default when the property is undefined."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/11-objects-destructuring.html",
+        "section": "What is nested destructuring?",
+        "evidence": "The nested path must exist unless guarded with a default or optional access strategy."
+      },
+      "id": "JavaScript/12/20"
+    }
+  ]
+}

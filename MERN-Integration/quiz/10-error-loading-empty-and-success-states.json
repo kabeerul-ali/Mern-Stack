@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/10",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 10,
+  "title": "Error, loading, empty, and success states",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/10-loading-error-empty-success-states.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/10-loading-error-empty-success-states.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDisable duplicate submission only when necessary and restore in ____.",
+      "options": [
+        "finally",
+        "then",
+        "await",
+        "catch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Disable duplicate submission only when necessary and restore in finally.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Accessibility",
+        "evidence": "Disable duplicate submission only when necessary and restore in finally."
+      },
+      "id": "MERN-Integration/10/01"
+    },
+    {
+      "prompt": "Why discriminated status?",
+      "options": [
+        "Prevents impossible combinations such as loading and error at once.",
+        "Prevents impossible combinations such as width and error at once.",
+        "No, a valid successful response with no records.",
+        "Prevents impossible combinations such as decoding and error at once."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prevents impossible combinations such as loading and error at once.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Interview practice",
+        "evidence": "Prevents impossible combinations such as loading and error at once."
+      },
+      "id": "MERN-Integration/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is successful response with no items, not failure.",
+      "options": [
+        "idle",
+        "loading",
+        "error",
+        "Empty"
+      ],
+      "answerIndex": 3,
+      "explanation": "Empty is successful response with no items, not failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Empty is successful response with no items, not failure."
+      },
+      "id": "MERN-Integration/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid contradictory booleans by modeling state as discriminated status: idle/____/success/error.",
+      "options": [
+        "pending",
+        "rejected",
+        "settled",
+        "fulfilled"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error."
+      },
+      "id": "MERN-Integration/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse mock ____ responses to verify all states and canceled request.",
+      "options": [
+        "uncontrolled",
+        "local",
+        "controlled",
+        "derived"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use mock local responses to verify all states and canceled request.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/qa/10-loading-error-empty-success-states.html",
+        "section": "Practical scenario",
+        "evidence": "Use mock local responses to verify all states and canceled request."
+      },
+      "id": "MERN-Integration/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nShow clear user-actionable message and retry ____ for safe queries; do not show raw stack.",
+      "options": [
+        "datalist",
+        "button",
+        "fieldset",
+        "label"
+      ],
+      "answerIndex": 1,
+      "explanation": "Show clear user-actionable message and retry button for safe queries; do not show raw stack.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Errors and retries",
+        "evidence": "Show clear user-actionable message and retry button for safe queries; do not show raw stack."
+      },
+      "id": "MERN-Integration/10/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Errors and retries”?",
+      "options": [
+        "Show clear user-actionable message and retry button for safe queries; do show raw stack.",
+        "Prefer contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Do retry unsafe mutations blindly.",
+        "Distinguish auth expiry, invalid input, network and unexpected server error."
+      ],
+      "answerIndex": 3,
+      "explanation": "Distinguish auth expiry, invalid input, network and unexpected server error. The other choices reverse or contradict the lesson’s guidance: Do not retry unsafe mutations blindly.; Show clear user-actionable message and retry button for safe queries; do not show raw stack.; Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Errors and retries",
+        "evidence": "Distinguish auth expiry, invalid input, network and unexpected server error."
+      },
+      "id": "MERN-Integration/10/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Explicit state”?",
+      "options": [
+        "Skeletons/spinners need accessible status, avoid layout shift, and do eliminate focus.",
+        "Do retry unsafe mutations blindly.",
+        "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Empty is not successful response with no items, not failure."
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error. The other choices reverse or contradict the lesson’s guidance: Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.; Empty is successful response with no items, not failure.; Do not retry unsafe mutations blindly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error."
+      },
+      "id": "MERN-Integration/10/08"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nWhich statement matches the lesson’s guidance in “Accessibility”?",
+      "options": [
+        "Empty is not successful response with no items, not failure.",
+        "Disable duplicate submission only when necessary and restore in finally.",
+        "Avoid mock local responses to verify all states and canceled request.",
+        "Skeletons/spinners need accessible status, avoid layout shift, and do eliminate focus."
+      ],
+      "answerIndex": 1,
+      "explanation": "Disable duplicate submission only when necessary and restore in finally. The other choices reverse or contradict the lesson’s guidance: Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.; Empty is successful response with no items, not failure.; Use mock local responses to verify all states and canceled request..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Accessibility",
+        "evidence": "Disable duplicate submission only when necessary and restore in finally."
+      },
+      "id": "MERN-Integration/10/09"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nWhich statement matches the lesson’s guidance in “Explicit state”?",
+      "options": [
+        "Prefer contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Empty is not successful response with no items, not failure.",
+        "Preserve prior data during refresh when suitable.",
+        "Skeletons/spinners need accessible status, avoid layout shift, and do eliminate focus."
+      ],
+      "answerIndex": 2,
+      "explanation": "Preserve prior data during refresh when suitable. The other choices reverse or contradict the lesson’s guidance: Empty is successful response with no items, not failure.; Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.; Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Preserve prior data during refresh when suitable."
+      },
+      "id": "MERN-Integration/10/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Before”?",
+      "options": [
+        "Error",
+        "Pending",
+        "Idle",
+        "Success/empty"
+      ],
+      "answerIndex": 2,
+      "explanation": "Idle: Before. Process: Idle → Pending → Success/empty → Error.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Interactive diagram",
+        "evidence": "Idle | Before"
+      },
+      "id": "MERN-Integration/10/11"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nWhich statement matches the lesson’s guidance in “Errors and retries”?",
+      "options": [
+        "Prefer contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Empty is not successful response with no items, not failure.",
+        "Do not retry unsafe mutations blindly.",
+        "Show clear user-actionable message and retry button for safe queries; do show raw stack."
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not retry unsafe mutations blindly. The other choices reverse or contradict the lesson’s guidance: Show clear user-actionable message and retry button for safe queries; do not show raw stack.; Empty is successful response with no items, not failure.; Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Errors and retries",
+        "evidence": "Do not retry unsafe mutations blindly."
+      },
+      "id": "MERN-Integration/10/12"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prevents impossible combinations such as loading and error at once.",
+        "Prefer contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Show clear user-actionable message and retry button for safe queries; do show raw stack.",
+        "Empty is not successful response with no items, not failure."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prevents impossible combinations such as loading and error at once. The other choices reverse or contradict the lesson’s guidance: Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.; Empty is successful response with no items, not failure.; Show clear user-actionable message and retry button for safe queries; do not show raw stack..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Interview practice",
+        "evidence": "Prevents impossible combinations such as loading and error at once."
+      },
+      "id": "MERN-Integration/10/13"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nIn the lesson’s process, which stage corresponds to “Request”?",
+      "options": [
+        "Error",
+        "Pending",
+        "Success/empty",
+        "Idle"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pending: Request. Process: Idle → Pending → Success/empty → Error.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Interactive diagram",
+        "evidence": "Pending | Request"
+      },
+      "id": "MERN-Integration/10/14"
+    },
+    {
+      "prompt": "For Error, loading, empty, and success states:\nWhich statement matches the lesson’s guidance in “Accessibility”?\n(Review item 15)",
+      "options": [
+        "Prefer contradictory booleans by modeling state as discriminated status: idle/pending/success/error.",
+        "Show clear user-actionable message and retry button for safe queries; do show raw stack.",
+        "Skeletons/spinners need accessible status, avoid layout shift, and do eliminate focus.",
+        "Handle cancellation without false error."
+      ],
+      "answerIndex": 3,
+      "explanation": "Handle cancellation without false error. The other choices reverse or contradict the lesson’s guidance: Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.; Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.; Show clear user-actionable message and retry button for safe queries; do not show raw stack..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Accessibility",
+        "evidence": "Handle cancellation without false error."
+      },
+      "id": "MERN-Integration/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.\nB. Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error.\nB — Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Avoid contradictory booleans by modeling state as discriminated status: idle/pending/success/error."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Accessibility",
+        "evidence": "Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus."
+      },
+      "id": "MERN-Integration/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid mock local responses to verify all states and canceled request.\nB. Empty is not successful response with no items, not failure.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use mock local responses to verify all states and canceled request.\nB — Empty is successful response with no items, not failure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/qa/10-loading-error-empty-success-states.html",
+        "section": "Practical scenario",
+        "evidence": "Use mock local responses to verify all states and canceled request."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Empty is successful response with no items, not failure."
+      },
+      "id": "MERN-Integration/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Empty is not successful response with no items, not failure.\nB. Skeletons/spinners need accessible status, avoid layout shift, and do eliminate focus.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Empty is successful response with no items, not failure.\nB — Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Explicit state",
+        "evidence": "Empty is successful response with no items, not failure."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Accessibility",
+        "evidence": "Skeletons/spinners need accessible status, avoid layout shift, and do not eliminate focus."
+      },
+      "id": "MERN-Integration/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Show clear user-actionable message and retry button for safe queries; do not show raw stack.\nB. Do retry unsafe mutations blindly.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Show clear user-actionable message and retry button for safe queries; do not show raw stack.\nB — Do not retry unsafe mutations blindly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Errors and retries",
+        "evidence": "Show clear user-actionable message and retry button for safe queries; do not show raw stack."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Errors and retries",
+        "evidence": "Do not retry unsafe mutations blindly."
+      },
+      "id": "MERN-Integration/10/19"
+    },
+    {
+      "prompt": "The API successfully returns an empty array. Which UI state should be displayed?",
+      "options": [
+        "Infinite loading",
+        "Network error state",
+        "A fabricated list of results",
+        "Empty state with useful next action"
+      ],
+      "answerIndex": 3,
+      "explanation": "A successful response with no records differs from loading or failure.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/10-loading-error-empty-success-states.html",
+        "section": "Applied practice",
+        "evidence": "A successful response with no records differs from loading or failure."
+      },
+      "id": "MERN-Integration/10/20"
+    }
+  ]
+}

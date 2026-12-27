@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/08",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 8,
+  "title": "Create an HTTP server",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/08-node-http-server.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/08-node-http-server.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRequest exposes method, URL, headers and readable body; response sets status, headers and writes/ends body. listen binds a host/____.",
+      "options": [
+        "publish directory",
+        "health check",
+        "port",
+        "start command"
+      ],
+      "answerIndex": 2,
+      "explanation": "Request exposes method, URL, headers and readable body; response sets status, headers and writes/ends body. listen binds a host/port.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Server model",
+        "evidence": "Request exposes method, URL, headers and readable body; response sets status, headers and writes/ends body. listen binds a host/port."
+      },
+      "id": "NodeJS/08/01"
+    },
+    {
+      "prompt": "Why inspect method as well as path?",
+      "options": [
+        "Different resource actions may share a path but use distinct HTTPS methods.",
+        "Finishes sending a response body/stream.",
+        "Different resource actions may share a path but use distinct HTTP methods.",
+        "Different resource actions may share a path but use distinct TCP methods."
+      ],
+      "answerIndex": 2,
+      "explanation": "Different resource actions may share a path but use distinct HTTP methods.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interview practice",
+        "evidence": "Different resource actions may share a path but use distinct HTTP methods."
+      },
+      "id": "NodeJS/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress layers abstractions over this ____.",
+      "options": [
+        "primitive",
+        "reference",
+        "function",
+        "object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Express layers abstractions over this primitive.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Routing and body limits",
+        "evidence": "Express layers abstractions over this primitive."
+      },
+      "id": "NodeJS/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnode:____ createServer accepts a request listener.",
+      "options": [
+        "http",
+        "path",
+        "events",
+        "fs"
+      ],
+      "answerIndex": 0,
+      "explanation": "node:http createServer accepts a request listener.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Server model",
+        "evidence": "node:http createServer accepts a request listener."
+      },
+      "id": "NodeJS/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn local practice bind 127.0.0.1; ____ hosting determines bind address and port policy.",
+      "options": [
+        "development",
+        "production",
+        "staging",
+        "test"
+      ],
+      "answerIndex": 1,
+      "explanation": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Lifecycle",
+        "evidence": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy."
+      },
+      "id": "NodeJS/08/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ content type, avoid double response, handle errors and use graceful shutdown.",
+      "options": [
+        "next",
+        "Return",
+        "next(error)",
+        "throw"
+      ],
+      "answerIndex": 1,
+      "explanation": "Return content type, avoid double response, handle errors and use graceful shutdown.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Lifecycle",
+        "evidence": "Return content type, avoid double response, handle errors and use graceful shutdown."
+      },
+      "id": "NodeJS/08/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn local practice bind 127.0.0.1; production hosting determines bind address and ____ policy.",
+      "options": [
+        "start command",
+        "build command",
+        "publish directory",
+        "port"
+      ],
+      "answerIndex": 3,
+      "explanation": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Lifecycle",
+        "evidence": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy."
+      },
+      "id": "NodeJS/08/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDifferent resource actions may share a path but use distinct ____ methods.",
+      "options": [
+        "HTTP",
+        "TCP",
+        "FTP",
+        "DNS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Different resource actions may share a path but use distinct HTTP methods.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interview practice",
+        "evidence": "Different resource actions may share a path but use distinct HTTP methods."
+      },
+      "id": "NodeJS/08/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn ____ practice bind 127.0.0.1; production hosting determines bind address and port policy.",
+      "options": [
+        "local",
+        "global",
+        "derived",
+        "controlled"
+      ],
+      "answerIndex": 0,
+      "explanation": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Lifecycle",
+        "evidence": "In local practice bind 127.0.0.1; production hosting determines bind address and port policy."
+      },
+      "id": "NodeJS/08/09"
+    },
+    {
+      "prompt": "Which stage follows “Handler” in the lesson diagram?",
+      "options": [
+        "Client",
+        "Handler",
+        "Node server",
+        "Response"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Node server | Handler | Response"
+      },
+      "id": "NodeJS/08/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Headers/status/body”?",
+      "options": [
+        "Client",
+        "Node server",
+        "Handler",
+        "Response"
+      ],
+      "answerIndex": 3,
+      "explanation": "Response: Headers/status/body. Process: Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Response | Headers/status/body"
+      },
+      "id": "NodeJS/08/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “HTTP request”?",
+      "options": [
+        "Node server",
+        "Client",
+        "Response",
+        "Handler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Client: HTTP request. Process: Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | HTTP request"
+      },
+      "id": "NodeJS/08/12"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Server model” section?",
+      "options": [
+        "For body input, enforce byte limits before parsing JSON, validate data and return appropriate errors.",
+        "Return content type, avoid double response, handle errors and use graceful shutdown.",
+        "node:http createServer accepts a request listener.",
+        "Express layers abstractions over this primitive."
+      ],
+      "answerIndex": 2,
+      "explanation": "node:http createServer accepts a request listener.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Server model",
+        "evidence": "node:http createServer accepts a request listener."
+      },
+      "id": "NodeJS/08/13"
+    },
+    {
+      "prompt": "Which stage follows “Client” in the lesson diagram?",
+      "options": [
+        "Client",
+        "Node server",
+        "Response",
+        "Handler"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Node server | Handler | Response"
+      },
+      "id": "NodeJS/08/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Route method/path”?",
+      "options": [
+        "Client",
+        "Response",
+        "Handler",
+        "Node server"
+      ],
+      "answerIndex": 2,
+      "explanation": "Handler: Route method/path. Process: Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Handler | Route method/path"
+      },
+      "id": "NodeJS/08/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Parse request”?",
+      "options": [
+        "Handler",
+        "Client",
+        "Node server",
+        "Response"
+      ],
+      "answerIndex": 2,
+      "explanation": "Node server: Parse request. Process: Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Node server | Parse request"
+      },
+      "id": "NodeJS/08/16"
+    },
+    {
+      "prompt": "Which stage follows “Node server” in the lesson diagram?",
+      "options": [
+        "Response",
+        "Client",
+        "Node server",
+        "Handler"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Node server | Handler | Response"
+      },
+      "id": "NodeJS/08/17"
+    },
+    {
+      "prompt": "For Create an HTTP server:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Response",
+        "Client",
+        "Node server",
+        "Handler"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Client → Node server → Handler → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Node server | Handler | Response"
+      },
+      "id": "NodeJS/08/18"
+    },
+    {
+      "prompt": "Which built-in API creates a basic HTTP server?",
+      "options": [
+        "fs.createReadStream(handler)",
+        "path.join(handler)",
+        "crypto.randomBytes(handler)",
+        "http.createServer(handler)"
+      ],
+      "answerIndex": 3,
+      "explanation": "The http module creates an HTTP server with a request listener.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Applied practice",
+        "evidence": "The http module creates an HTTP server with a request listener."
+      },
+      "id": "NodeJS/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep connections and handlers bounded.\nB. Return content type, prefer double response, handle errors and use graceful shutdown.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep connections and handlers bounded.\nB — Return content type, avoid double response, handle errors and use graceful shutdown.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Server model",
+        "evidence": "Keep connections and handlers bounded."
+      },
+      "secondarySource": {
+        "path": "NodeJS/08-node-http-server.html",
+        "section": "Lifecycle",
+        "evidence": "Return content type, avoid double response, handle errors and use graceful shutdown."
+      },
+      "id": "NodeJS/08/20"
+    }
+  ]
+}

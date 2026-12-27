@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/02",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 2,
+  "title": "Ways to add CSS; cascade, inheritance, specificity, source order",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/01-introduction-selectors.html",
+    "CSS/02-cascade-inheritance-specificity.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/01-introduction-selectors.html",
+    "CSS/qa/02-cascade-inheritance-specificity.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is ____?A selector weight compared when declarations compete at the relevant cascade stage.",
+      "options": [
+        "source order",
+        "importance",
+        "specificity",
+        "inheritance"
+      ],
+      "answerIndex": 2,
+      "explanation": "What is specificity?A selector weight compared when declarations compete at the relevant cascade stage.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is specificity?A selector weight compared when declarations compete at the relevant cascade stage."
+      },
+      "id": "CSS/02/01"
+    },
+    {
+      "prompt": "What is the specificity of :where(.card #x)?",
+      "options": [
+        "Yes. Origin, importance and layers are compared before specificity.",
+        "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+        "It controls presentation and layout; it does not ordinarily change the DOM structure.",
+        "Zero; the selector arguments do not add specificity to :where()."
+      ],
+      "answerIndex": 3,
+      "explanation": "Zero; the selector arguments do not add specificity to :where().",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/02-cascade-inheritance-specificity.html",
+        "section": "Interview practice",
+        "evidence": "Zero; the selector arguments do not add specificity to :where()."
+      },
+      "id": "CSS/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the specificity of a ____?0-0-1.",
+      "options": [
+        "ID selector",
+        "universal selector",
+        "attribute selector",
+        "type selector"
+      ],
+      "answerIndex": 3,
+      "explanation": "What is the specificity of a type selector?0-0-1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the specificity of a type selector?0-0-1."
+      },
+      "id": "CSS/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the usual specificity of an ____?1-0-0 in the common tuple notation.",
+      "options": [
+        "class selector",
+        "ID selector",
+        "type selector",
+        "universal selector"
+      ],
+      "answerIndex": 1,
+      "explanation": "What is the usual specificity of an ID selector?1-0-0 in the common tuple notation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the usual specificity of an ID selector?1-0-0 in the common tuple notation."
+      },
+      "id": "CSS/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the specificity of a ____?0-1-0.",
+      "options": [
+        "attribute selector",
+        "type selector",
+        "ID selector",
+        "class selector"
+      ],
+      "answerIndex": 3,
+      "explanation": "What is the specificity of a class selector?0-1-0.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the specificity of a class selector?0-1-0."
+      },
+      "id": "CSS/02/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____, importance and cascade layers can take precedence; specificity only resolves competition at its stage.",
+      "options": [
+        "path",
+        "hostname",
+        "port",
+        "Origin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Origin, importance and cascade layers can take precedence; specificity only resolves competition at its stage.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "Origin, importance and cascade layers can take precedence; specificity only resolves competition at its stage."
+      },
+      "id": "CSS/02/06"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhy can a matching selector have no visible effect?",
+      "options": [
+        "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+        "Zero; the selector arguments do not add specificity to :where().",
+        "Yes. Origin, importance and layers are compared before specificity.",
+        "It controls presentation and layout; it does not ordinarily change the DOM structure."
+      ],
+      "answerIndex": 0,
+      "explanation": "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/01-introduction-selectors.html",
+        "section": "Interview practice",
+        "evidence": "The declaration may lose the cascade, be invalid, or set a property whose effect is not visible in that context."
+      },
+      "id": "CSS/02/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Ways to add CSS; cascade, inheritance, specificity, source order”?",
+      "options": [
+        "What does not unset do?It acts as inherit for inherited properties and initial for non-inherited properties.",
+        "What is not the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order.",
+        "Does margin inherit by default?No, margin is inherited by default.",
+        "Name commonly inherited CSS properties.color, font-family, font-size and line-height."
+      ],
+      "answerIndex": 3,
+      "explanation": "Name commonly inherited CSS properties.color, font-family, font-size and line-height. The other choices reverse or contradict the lesson’s guidance: What does unset do?It acts as inherit for inherited properties and initial for non-inherited properties.; What is the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order.; Does margin inherit by default?No, margin is not inherited by default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "Name commonly inherited CSS properties.color, font-family, font-size and line-height."
+      },
+      "id": "CSS/02/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Selector and condition”?",
+      "options": [
+        "Origin / layer",
+        "Relevant rules",
+        "Source order",
+        "Specificity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Relevant rules: Selector and condition. Process: Relevant rules → Origin / layer → Specificity → Source order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/02-cascade-inheritance-specificity.html",
+        "section": "Interactive diagram",
+        "evidence": "Relevant rules | Selector and condition"
+      },
+      "id": "CSS/02/09"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhich statement matches the lesson’s guidance in “Ways to add CSS; cascade, inheritance, specificity, source order”?",
+      "options": [
+        "What does inherit do?Forces the property to take the parent's computed value.",
+        "What does not unset do?It acts as inherit for inherited properties and initial for non-inherited properties.",
+        "color and font-family usually inherit; margin and border normally do. initial uses the property initial value, inherit takes the parent computed value, unset chooses inherit or initial depending on the property, revert rolls back to a previous origin and revert-layer to an earlier layer.",
+        "Does margin inherit by default?No, margin is inherited by default."
+      ],
+      "answerIndex": 0,
+      "explanation": "What does inherit do?Forces the property to take the parent's computed value. The other choices reverse or contradict the lesson’s guidance: color and font-family usually inherit; margin and border normally do not. initial uses the property initial value, inherit takes the parent computed value, unset chooses inherit or initial depending on the property, revert rolls back to a previous origin and revert-layer to an earlier layer.; What does unset do?It acts as inherit for inherited properties and initial for non-inherited properties.; Does margin inherit by default?No, margin is not inherited by default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What does inherit do?Forces the property to take the parent's computed value."
+      },
+      "id": "CSS/02/10"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhich missing token restores the worked example for this lesson?",
+      "options": [
+        "stylesheet",
+        "blocking",
+        "module",
+        "async"
+      ],
+      "answerIndex": 0,
+      "explanation": "CSS (Cascading Style Sheets) is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects. In the example the missing token is stylesheet.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "External CSS (recommended)",
+        "evidence": "<link rel=\"stylesheet\" href=\"style.css\">"
+      },
+      "code": "<link rel=\"____\" href=\"style.css\">",
+      "language": "text",
+      "id": "CSS/02/11"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhich statement matches the lesson’s guidance in “Ways to add CSS; cascade, inheritance, specificity, source order”?\n(Review item 12)",
+      "options": [
+        "!important affects importance in the cascade; it is a numeric specificity score.",
+        "Is !important a specificity score?No.",
+        "What is not the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order.",
+        "What is not the specificity of a type selector?0-0-1."
+      ],
+      "answerIndex": 1,
+      "explanation": "Is !important a specificity score?No. The other choices reverse or contradict the lesson’s guidance: !important affects importance in the cascade; it is not a numeric specificity score.; What is the specificity of a type selector?0-0-1.; What is the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "Is !important a specificity score?No."
+      },
+      "id": "CSS/02/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Tie breaker”?",
+      "options": [
+        "Specificity",
+        "Origin / layer",
+        "Source order",
+        "Relevant rules"
+      ],
+      "answerIndex": 2,
+      "explanation": "Source order: Tie breaker. Process: Relevant rules → Origin / layer → Specificity → Source order.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/02-cascade-inheritance-specificity.html",
+        "section": "Interactive diagram",
+        "evidence": "Source order | Tie breaker"
+      },
+      "id": "CSS/02/13"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhich missing token restores the worked example for this lesson?",
+      "options": [
+        "script",
+        "title",
+        "link",
+        "meta"
+      ],
+      "answerIndex": 2,
+      "explanation": "Store rules in a separate style.css file and link it from HTML. In the example the missing token is link.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "External CSS (recommended)",
+        "evidence": "<link rel=\"stylesheet\" href=\"style.css\">"
+      },
+      "code": "<____ rel=\"stylesheet\" href=\"style.css\">",
+      "language": "text",
+      "id": "CSS/02/14"
+    },
+    {
+      "prompt": "For Ways to add CSS; cascade, inheritance, specificity, source order:\nWhich statement matches the lesson’s guidance in “Ways to add CSS; cascade, inheritance, specificity, source order”?\n(Review item 15)",
+      "options": [
+        "How cannot DevTools help debug cascade conflicts?Inspect matching and crossed-out declarations, selector specificity, layers and source order to identify the winning rule.",
+        "What is not the specificity of a class selector?0-1-0.",
+        "What is the usual specificity of an ID selector?1-0-0 in the common tuple notation.",
+        "What is not the specificity of a type selector?0-0-1."
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the usual specificity of an ID selector?1-0-0 in the common tuple notation. The other choices reverse or contradict the lesson’s guidance: What is the specificity of a type selector?0-0-1.; How can DevTools help debug cascade conflicts?Inspect matching and crossed-out declarations, selector specificity, layers and source order to identify the winning rule.; What is the specificity of a class selector?0-1-0..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the usual specificity of an ID selector?1-0-0 in the common tuple notation."
+      },
+      "id": "CSS/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What does not unset do?It acts as inherit for inherited properties and initial for non-inherited properties.\nB. Does margin inherit by default?No, margin is inherited by default.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — What does unset do?It acts as inherit for inherited properties and initial for non-inherited properties.\nB — Does margin inherit by default?No, margin is not inherited by default.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What does unset do?It acts as inherit for inherited properties and initial for non-inherited properties."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "Does margin inherit by default?No, margin is not inherited by default."
+      },
+      "id": "CSS/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not the specificity of a type selector?0-0-1.\nB. What is not the specificity of a class selector?0-1-0.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — What is the specificity of a type selector?0-0-1.\nB — What is the specificity of a class selector?0-1-0.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the specificity of a type selector?0-0-1."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the specificity of a class selector?0-1-0."
+      },
+      "id": "CSS/02/17"
+    },
+    {
+      "prompt": "Which rule wins for normal author declarations of equal specificity in the same cascade layer?",
+      "options": [
+        "The later rule: blue",
+        "The earlier rule: red",
+        "Neither rule",
+        "Both colors"
+      ],
+      "answerIndex": 0,
+      "explanation": "When origin, importance, layer and specificity tie, later source order wins.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "CSS/01-introduction-selectors.html",
+        "section": "Applied practice",
+        "evidence": "When origin, importance, layer and specificity tie, later source order wins."
+      },
+      "code": "p { color: red; }\np { color: blue; }",
+      "language": "css",
+      "id": "CSS/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Does an ID selector always win?No.\nB. What is specificity?A selector weight compared when declarations compete at the relevant cascade stage.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Does an ID selector always win?No.\nB — What is specificity?A selector weight compared when declarations compete at the relevant cascade stage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "Does an ID selector always win?No."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is specificity?A selector weight compared when declarations compete at the relevant cascade stage."
+      },
+      "id": "CSS/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. How can DevTools help debug cascade conflicts?Inspect matching and crossed-out declarations, selector specificity, layers and source order to identify the winning rule.\nB. What is the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — How can DevTools help debug cascade conflicts?Inspect matching and crossed-out declarations, selector specificity, layers and source order to identify the winning rule.\nB — What is the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "How can DevTools help debug cascade conflicts?Inspect matching and crossed-out declarations, selector specificity, layers and source order to identify the winning rule."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/02-cascade-inheritance-specificity.html",
+        "section": "Ways to add CSS; cascade, inheritance, specificity, source order",
+        "evidence": "What is the cascade?The algorithm that resolves competing CSS declarations using cascade precedence, including origin/importance, layers, specificity and source order."
+      },
+      "id": "CSS/02/20"
+    }
+  ]
+}

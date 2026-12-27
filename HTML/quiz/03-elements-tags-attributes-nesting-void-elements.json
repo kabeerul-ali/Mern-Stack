@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/03",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 3,
+  "title": "Elements, tags, attributes, nesting, void elements",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/03-tags-elements-attributes-nesting.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/03-tags-elements-attributes-nesting.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nClasses are reusable; they are commonly used for CSS styling and ____ selection.",
+      "options": [
+        "JavaScript",
+        "SVG",
+        "Markdown",
+        "JSON"
+      ],
+      "answerIndex": 0,
+      "explanation": "Classes are reusable; they are commonly used for CSS styling and JavaScript selection.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "Can the same class be used on several elements?",
+        "evidence": "Classes are reusable; they are commonly used for CSS styling and JavaScript selection."
+      },
+      "id": "HTML/03/01"
+    },
+    {
+      "prompt": "What is nesting?",
+      "options": [
+        "An id should uniquely identify one element in the document. A class can be applied to multiple elements and can contain multiple class tokens.",
+        "A void element cannot contain child content and has no closing tag. Examples include img, input, br, hr and meta.",
+        "Nesting means placing one element inside another. Proper nesting follows the reverse order of opening and also respects each element's content model.",
+        "An element is the complete HTML structure, often including opening tag, content and closing tag, for example <p>Hello</p>."
+      ],
+      "answerIndex": 2,
+      "explanation": "Nesting means placing one element inside another. Proper nesting follows the reverse order of opening and also respects each element's content model.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "What is nesting?",
+        "evidence": "Nesting means placing one element inside another. Proper nesting follows the reverse order of opening and also respects each element's content model."
+      },
+      "id": "HTML/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBrowsers attempt error recovery, but invalid nesting can lead to unexpected ____ structures, rendering or accessibility issues. Write valid markup.",
+      "options": [
+        "BOM",
+        "DOM",
+        "HTML",
+        "event loop"
+      ],
+      "answerIndex": 1,
+      "explanation": "Browsers attempt error recovery, but invalid nesting can lead to unexpected DOM structures, rendering or accessibility issues. Write valid markup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "What happens if tags are improperly nested?",
+        "evidence": "Browsers attempt error recovery, but invalid nesting can lead to unexpected DOM structures, rendering or accessibility issues. Write valid markup."
+      },
+      "id": "HTML/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not put secrets or ____ decisions into HTML attributes; users can inspect and edit them.",
+      "options": [
+        "authentication",
+        "schema validation",
+        "sanitization",
+        "authorization"
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not put secrets or authorization decisions into HTML attributes; users can inspect and edit them.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Escaping and custom data",
+        "evidence": "Do not put secrets or authorization decisions into HTML attributes; users can inspect and edit them."
+      },
+      "id": "HTML/03/04"
+    },
+    {
+      "prompt": "Why inspect DOM after invalid nesting?",
+      "options": [
+        "Browsers attempt error recovery, but invalid nesting can lead to unexpected DOM structures, rendering or accessibility issues. Write valid markup.",
+        "A tag is markup in angle brackets, such as <p> or </p>, used to mark an element's start or end where applicable.",
+        "No. A boolean attribute is true when present. Remove disabled or set the DOM property to false.",
+        "The parser may repair markup, so the actual parent-child relationships can differ from the source."
+      ],
+      "answerIndex": 3,
+      "explanation": "The parser may repair markup, so the actual parent-child relationships can differ from the source.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Interview practice",
+        "evidence": "The parser may repair markup, so the actual parent-child relationships can differ from the source."
+      },
+      "id": "HTML/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVoid elements cannot ____ child content and do not have closing tags.",
+      "options": [
+        "fill",
+        "cover",
+        "none",
+        "contain"
+      ],
+      "answerIndex": 3,
+      "explanation": "Void elements cannot contain child content and do not have closing tags.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "Void elements cannot contain child content and do not have closing tags."
+      },
+      "id": "HTML/03/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMost ____ elements can contain content and have opening and closing tags.",
+      "options": [
+        "body",
+        "head",
+        "HTML",
+        "meta"
+      ],
+      "answerIndex": 2,
+      "explanation": "Most HTML elements can contain content and have opening and closing tags.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "Most HTML elements can contain content and have opening and closing tags."
+      },
+      "id": "HTML/03/07"
+    },
+    {
+      "prompt": "What is a void element?",
+      "options": [
+        "An element is the complete HTML structure, often including opening tag, content and closing tag, for example <p>Hello</p>.",
+        "A void element cannot contain child content and has no closing tag. Examples include img, input, br, hr and meta.",
+        "In HTML, img is a void element. The slash in <img /> is accepted but is not what makes it void.",
+        "A tag is markup in angle brackets, such as <p> or </p>, used to mark an element's start or end where applicable."
+      ],
+      "answerIndex": 1,
+      "explanation": "A void element cannot contain child content and has no closing tag. Examples include img, input, br, hr and meta.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "What is a void element?",
+        "evidence": "A void element cannot contain child content and has no closing tag. Examples include img, input, br, hr and meta."
+      },
+      "id": "HTML/03/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Normal and Void Elements”?",
+      "options": [
+        "Void elements cannot contain child content and do have closing tags.",
+        "area, base, br, col, embed, hr, img, input, link, meta, source, track, and wbr.",
+        "A void element can contain child content and has no closing tag. Examples include img, input, br, hr and meta.",
+        "In HTML, <img /> is accepted, but the slash does make it an XML-style self-closing element; it remains a void element."
+      ],
+      "answerIndex": 1,
+      "explanation": "area, base, br, col, embed, hr, img, input, link, meta, source, track, and wbr. The other choices reverse or contradict the lesson’s guidance: A void element cannot contain child content and has no closing tag. Examples include img, input, br, hr and meta.; In HTML, <img /> is accepted, but the slash does not make it an XML-style self-closing element; it remains a void element.; Void elements cannot contain child content and do not have closing tags..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "area, base, br, col, embed, hr, img, input, link, meta, source, track, and wbr."
+      },
+      "id": "HTML/03/09"
+    },
+    {
+      "prompt": "For Elements, tags, attributes, nesting, void elements:\nWhich statement matches the lesson’s guidance in “Normal and Void Elements”?",
+      "options": [
+        "In HTML, <img /> is accepted, but the slash does not make it an XML-style self-closing element; it remains a void element.",
+        "The slash in <img /> is accepted but is what makes it void.",
+        "In HTML, img is a void element. The slash in <img /> is accepted but is what makes it void.",
+        "In HTML, img is not a void element."
+      ],
+      "answerIndex": 0,
+      "explanation": "In HTML, <img /> is accepted, but the slash does not make it an XML-style self-closing element; it remains a void element. The other choices reverse or contradict the lesson’s guidance: In HTML, img is a void element. The slash in <img /> is accepted but is not what makes it void.; In HTML, img is a void element.; The slash in <img /> is accepted but is not what makes it void..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "In HTML, <img /> is accepted, but the slash does not make it an XML-style self-closing element; it remains a void element."
+      },
+      "id": "HTML/03/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Elements”?",
+      "options": [
+        "Most HTML elements cannot contain content and have opening and closing tags.",
+        "Do write closing tags for void elements.",
+        "Void elements cannot contain child content and do have closing tags.",
+        "Tags and elements are related but not interchangeable terms."
+      ],
+      "answerIndex": 3,
+      "explanation": "Tags and elements are related but not interchangeable terms. The other choices reverse or contradict the lesson’s guidance: Void elements cannot contain child content and do not have closing tags.; Most HTML elements can contain content and have opening and closing tags.; Do not write closing tags for void elements..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Elements",
+        "evidence": "Tags and elements are related but not interchangeable terms."
+      },
+      "id": "HTML/03/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Child elements”?",
+      "options": [
+        "Opening tag",
+        "Closing tag",
+        "Nested content",
+        "Attributes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nested content: Child elements. Process: Opening tag → Attributes → Nested content → Closing tag.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Interactive diagram",
+        "evidence": "Nested content | Child elements"
+      },
+      "id": "HTML/03/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Best Practices”?",
+      "options": [
+        "Void elements cannot contain child content and do have closing tags.",
+        "Do not write closing tags for void elements.",
+        "Tags and elements are not related but not interchangeable terms.",
+        "Most HTML elements cannot contain content and have opening and closing tags."
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not write closing tags for void elements. The other choices reverse or contradict the lesson’s guidance: Void elements cannot contain child content and do not have closing tags.; Most HTML elements can contain content and have opening and closing tags.; Tags and elements are related but not interchangeable terms..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Best Practices",
+        "evidence": "Do not write closing tags for void elements."
+      },
+      "id": "HTML/03/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "src",
+        "title",
+        "lang",
+        "href"
+      ],
+      "answerIndex": 3,
+      "explanation": "href is the attribute name. In the example the missing token is href.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Attributes",
+        "evidence": "<a href=\"https://example.com\" target=\"_blank\">Visit Example</a>"
+      },
+      "code": "<a ____=\"https://example.com\" target=\"_blank\">Visit Example</a>",
+      "language": "html",
+      "id": "HTML/03/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Set configuration”?",
+      "options": [
+        "Attributes",
+        "Opening tag",
+        "Nested content",
+        "Closing tag"
+      ],
+      "answerIndex": 0,
+      "explanation": "Attributes: Set configuration. Process: Opening tag → Attributes → Nested content → Closing tag.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Interactive diagram",
+        "evidence": "Attributes | Set configuration"
+      },
+      "id": "HTML/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. In HTML, img is a void element. The slash in <img /> is accepted but is what makes it void.\nB. Browsers attempt error recovery, but invalid nesting cannot lead to unexpected DOM structures, rendering or accessibility issues.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — In HTML, img is a void element. The slash in <img /> is accepted but is not what makes it void.\nB — Browsers attempt error recovery, but invalid nesting can lead to unexpected DOM structures, rendering or accessibility issues.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "Is img a self-closing element?",
+        "evidence": "In HTML, img is a void element. The slash in <img /> is accepted but is not what makes it void."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "What happens if tags are improperly nested?",
+        "evidence": "Browsers attempt error recovery, but invalid nesting can lead to unexpected DOM structures, rendering or accessibility issues."
+      },
+      "id": "HTML/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An id should uniquely identify one element in the document. A class can be applied to multiple elements and can contain multiple class tokens.\nB. Most HTML elements cannot contain content and have opening and closing tags.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — An id should uniquely identify one element in the document. A class can be applied to multiple elements and can contain multiple class tokens.\nB — Most HTML elements can contain content and have opening and closing tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/qa/03-tags-elements-attributes-nesting.html",
+        "section": "What is the difference between id and class?",
+        "evidence": "An id should uniquely identify one element in the document. A class can be applied to multiple elements and can contain multiple class tokens."
+      },
+      "secondarySource": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "Most HTML elements can contain content and have opening and closing tags."
+      },
+      "id": "HTML/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An HTML element is not the complete structure, commonly consisting of an opening tag, content and closing tag.\nB. Void elements cannot contain child content and do not have closing tags.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — An HTML element is the complete structure, commonly consisting of an opening tag, content and closing tag.\nB — Void elements cannot contain child content and do not have closing tags.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Elements",
+        "evidence": "An HTML element is the complete structure, commonly consisting of an opening tag, content and closing tag."
+      },
+      "secondarySource": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Normal and Void Elements",
+        "evidence": "Void elements cannot contain child content and do not have closing tags."
+      },
+      "id": "HTML/03/18"
+    },
+    {
+      "prompt": "Which change enables this button?",
+      "options": [
+        "Change disabled to an empty string",
+        "Change disabled to \"0\"",
+        "Remove the disabled attribute",
+        "Add another disabled attribute"
+      ],
+      "answerIndex": 2,
+      "explanation": "disabled is a boolean attribute: its presence disables the control, regardless of its string value.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Applied practice",
+        "evidence": "disabled is a boolean attribute: its presence disables the control, regardless of its string value."
+      },
+      "code": "<button disabled=\"false\">Save</button>",
+      "language": "html",
+      "id": "HTML/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. IDs should not be unique per document; classes can be reused.\nB. An attribute is not only meaningful on elements where it is supported.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — IDs should be unique per document; classes can be reused.\nB — An attribute is only meaningful on elements where it is supported.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Boolean and global attributes",
+        "evidence": "IDs should be unique per document; classes can be reused."
+      },
+      "secondarySource": {
+        "path": "HTML/03-tags-elements-attributes-nesting.html",
+        "section": "Attributes",
+        "evidence": "An attribute is only meaningful on elements where it is supported."
+      },
+      "id": "HTML/03/20"
+    }
+  ]
+}

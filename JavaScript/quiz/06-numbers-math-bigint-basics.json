@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/06",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 6,
+  "title": "Numbers, Math, BigInt basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/06-numbers-math-conversion.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/06-numbers.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA special numeric value indicating an invalid numeric ____.",
+      "options": [
+        "result",
+        "decision",
+        "architecture",
+        "problem"
+      ],
+      "answerIndex": 0,
+      "explanation": "A special numeric value indicating an invalid numeric result.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "A special numeric value indicating an invalid numeric result."
+      },
+      "id": "JavaScript/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____(value), which does not coerce its argument.",
+      "options": [
+        "instanceof",
+        "Number.isNaN",
+        "Object.is",
+        "Array.isArray"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use Number.isNaN(value), which does not coerce its argument.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Use Number.isNaN(value), which does not coerce its argument."
+      },
+      "id": "JavaScript/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNumber converts the whole input; ____ parses an integer prefix and stops at a non-digit.",
+      "options": [
+        "parseFloat",
+        "String",
+        "Boolean",
+        "parseInt"
+      ],
+      "answerIndex": 3,
+      "explanation": "Number converts the whole input; parseInt parses an integer prefix and stops at a non-digit.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Number converts the whole input; parseInt parses an integer prefix and stops at a non-digit."
+      },
+      "id": "JavaScript/06/03"
+    },
+    {
+      "prompt": "parseInt() vs parseFloat()?",
+      "options": [
+        "Finite binary floating-point representation approximates many decimal fractions.",
+        "Commonly integer minor units (paise/cents) or a decimal library, with authoritative server-side calculations.",
+        "Number converts the whole input; parseInt parses an integer prefix and stops at a non-digit.",
+        "parseInt returns an integer prefix; parseFloat can parse a decimal prefix."
+      ],
+      "answerIndex": 3,
+      "explanation": "parseInt returns an integer prefix; parseFloat can parse a decimal prefix.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "parseInt returns an integer prefix; parseFloat can parse a decimal prefix."
+      },
+      "id": "JavaScript/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is not cryptographically secure.",
+      "options": [
+        "Math.ceil",
+        "Math.random",
+        "Math.floor",
+        "Math.trunc"
+      ],
+      "answerIndex": 1,
+      "explanation": "Math.random is not cryptographically secure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Interview recap",
+        "evidence": "Math.random is not cryptographically secure."
+      },
+      "id": "JavaScript/06/05"
+    },
+    {
+      "prompt": "What does Number(\"\") return?",
+      "options": [
+        "Number converts the whole input; parseInt parses an integer prefix and stops at a non-digit.",
+        "Use Number.isNaN(value), which does not coerce its argument.",
+        "NaN is defined as a special value within the Number type.",
+        "0; explicitly validate empty form values before conversion."
+      ],
+      "answerIndex": 3,
+      "explanation": "0; explicitly validate empty form values before conversion.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "0; explicitly validate empty form values before conversion."
+      },
+      "id": "JavaScript/06/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; use cryptographic randomness from Node ____.",
+      "options": [
+        "fs",
+        "http",
+        "crypto",
+        "path"
+      ],
+      "answerIndex": 2,
+      "explanation": "No; use cryptographic randomness from Node crypto.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "No; use cryptographic randomness from Node crypto."
+      },
+      "id": "JavaScript/06/07"
+    },
+    {
+      "prompt": "floor vs ceil?",
+      "options": [
+        "Finite binary floating-point representation approximates many decimal fractions.",
+        "A double-precision IEEE 754 floating-point numeric type used for integers and decimals.",
+        "No; it returns a formatted string.",
+        "floor toward negative infinity; ceil toward positive infinity."
+      ],
+      "answerIndex": 3,
+      "explanation": "floor toward negative infinity; ceil toward positive infinity.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "floor toward negative infinity; ceil toward positive infinity."
+      },
+      "id": "JavaScript/06/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Object.is",
+        "Array.isArray",
+        "typeof",
+        "instanceof"
+      ],
+      "answerIndex": 2,
+      "explanation": "Note that typeof NaN is \"number\", and NaN === NaN is false. In the example the missing token is typeof.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Validation helpers",
+        "evidence": "const big = 9007199254740993n;\ntypeof big; // \"bigint\"\n10n + 5n; // 15n\n// 10n + 5; // TypeError: cannot mix BigInt and Number arithmetic"
+      },
+      "code": "const big = 9007199254740993n;\n____ big; // \"bigint\"\n10n + 5n; // 15n\n// 10n + 5; // TypeError: cannot mix BigInt and Number arithmetic",
+      "language": "js",
+      "id": "JavaScript/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “String”?",
+      "options": [
+        "Calculate",
+        "Format",
+        "Convert + validate",
+        "User input"
+      ],
+      "answerIndex": 3,
+      "explanation": "User input: String. Process: User input → Convert + validate → Calculate → Format.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Interactive diagram",
+        "evidence": "User input | String"
+      },
+      "id": "JavaScript/06/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Numbers, Math, BigInt basics”?",
+      "options": [
+        "Safe integer additionally must not lie within the exact safe integer range.",
+        "NaN is defined as a special value within the Number type.",
+        "NaN is not a special Number value; use Number.isNaN.",
+        "Use Number.isNaN(value), which does coerce its argument."
+      ],
+      "answerIndex": 1,
+      "explanation": "NaN is defined as a special value within the Number type. The other choices reverse or contradict the lesson’s guidance: NaN is a special Number value; use Number.isNaN.; Use Number.isNaN(value), which does not coerce its argument.; Safe integer additionally must lie within the exact safe integer range..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "NaN is defined as a special value within the Number type."
+      },
+      "id": "JavaScript/06/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Finite number”?",
+      "options": [
+        "Convert + validate",
+        "User input",
+        "Format",
+        "Calculate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Convert + validate: Finite number. Process: User input → Convert + validate → Calculate → Format.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Interactive diagram",
+        "evidence": "Convert + validate | Finite number"
+      },
+      "id": "JavaScript/06/12"
+    },
+    {
+      "prompt": "For Numbers, Math, BigInt basics:\nWhich statement matches the lesson’s guidance in “Numbers, Math, BigInt basics”?",
+      "options": [
+        "For money, use integer minor units where feasible or an explicit decimal strategy; rounding display does make all arithmetic exact.",
+        "Safe integer range is not -(2^53 - 1) through +(2^53 - 1).",
+        "Safe integer additionally must lie within the exact safe integer range.",
+        "NaN is not defined as a special value within the Number type."
+      ],
+      "answerIndex": 2,
+      "explanation": "Safe integer additionally must lie within the exact safe integer range. The other choices reverse or contradict the lesson’s guidance: Safe integer range is -(2^53 - 1) through +(2^53 - 1).; NaN is defined as a special value within the Number type.; For money, use integer minor units where feasible or an explicit decimal strategy; rounding display does not make all arithmetic exact..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Safe integer additionally must lie within the exact safe integer range."
+      },
+      "id": "JavaScript/06/13"
+    },
+    {
+      "prompt": "For Numbers, Math, BigInt basics:\nWhich statement matches the lesson’s guidance in “Numbers, Math, BigInt basics”?\n(Review item 14)",
+      "options": [
+        "A double-precision IEEE 754 floating-point numeric type used for integers and decimals.",
+        "NaN is not defined as a special value within the Number type.",
+        "Number represents integers and decimals; there is not no separate JS int/float primitive.",
+        "Binary floating-point can exactly represent some decimal fractions."
+      ],
+      "answerIndex": 0,
+      "explanation": "A double-precision IEEE 754 floating-point numeric type used for integers and decimals. The other choices reverse or contradict the lesson’s guidance: Binary floating-point cannot exactly represent some decimal fractions.; NaN is defined as a special value within the Number type.; Number represents integers and decimals; there is no separate JS int/float primitive..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "A double-precision IEEE 754 floating-point numeric type used for integers and decimals."
+      },
+      "id": "JavaScript/06/14"
+    },
+    {
+      "prompt": "For Numbers, Math, BigInt basics:\nWhich statement matches the lesson’s guidance in “Numbers, Math, BigInt basics”?\n(Review item 15)",
+      "options": [
+        "Binary floating-point can exactly represent some decimal fractions.",
+        "Commonly integer minor units (paise/cents) or a decimal library, with authoritative server-side calculations.",
+        "Safe integer additionally must not lie within the exact safe integer range.",
+        "For money, use integer minor units where feasible or an explicit decimal strategy; rounding display does make all arithmetic exact."
+      ],
+      "answerIndex": 1,
+      "explanation": "Commonly integer minor units (paise/cents) or a decimal library, with authoritative server-side calculations. The other choices reverse or contradict the lesson’s guidance: For money, use integer minor units where feasible or an explicit decimal strategy; rounding display does not make all arithmetic exact.; Binary floating-point cannot exactly represent some decimal fractions.; Safe integer additionally must lie within the exact safe integer range..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Commonly integer minor units (paise/cents) or a decimal library, with authoritative server-side calculations."
+      },
+      "id": "JavaScript/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Math.random is not suitable for non-security examples, not passwords or tokens.\nB. Binary floating-point cannot exactly represent some decimal fractions.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Math.random is suitable for non-security examples, not passwords or tokens.\nB — Binary floating-point cannot exactly represent some decimal fractions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Rounding and random values",
+        "evidence": "Math.random is suitable for non-security examples, not passwords or tokens."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Binary floating-point cannot exactly represent some decimal fractions."
+      },
+      "id": "JavaScript/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. BigInt handles integers and can be freely mixed with Number.\nB. Safe integer additionally must lie within the exact safe integer range.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — BigInt handles integers and cannot be freely mixed with Number.\nB — Safe integer additionally must lie within the exact safe integer range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "IEEE floating point and precision",
+        "evidence": "BigInt handles integers and cannot be freely mixed with Number."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Safe integer additionally must lie within the exact safe integer range."
+      },
+      "id": "JavaScript/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. BigInt and Number cannot be mixed in arithmetic without explicit conversion.\nB. NaN is not defined as a special value within the Number type.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — BigInt and Number cannot be mixed in arithmetic without explicit conversion.\nB — NaN is defined as a special value within the Number type.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Interview recap",
+        "evidence": "BigInt and Number cannot be mixed in arithmetic without explicit conversion."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "NaN is defined as a special value within the Number type."
+      },
+      "id": "JavaScript/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. BigInt can represent larger integers:\nB. Binary floating-point can exactly represent some decimal fractions.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — BigInt can represent larger integers:\nB — Binary floating-point cannot exactly represent some decimal fractions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Validation helpers",
+        "evidence": "BigInt can represent larger integers:"
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/06-numbers.html",
+        "section": "Numbers, Math, BigInt basics",
+        "evidence": "Binary floating-point cannot exactly represent some decimal fractions."
+      },
+      "id": "JavaScript/06/19"
+    },
+    {
+      "prompt": "What does this expression return?",
+      "options": [
+        "1",
+        "2",
+        "-2",
+        "-1"
+      ],
+      "answerIndex": 2,
+      "explanation": "Math.floor rounds toward negative infinity, not toward zero.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/06-numbers-math-conversion.html",
+        "section": "Applied practice",
+        "evidence": "Math.floor rounds toward negative infinity, not toward zero."
+      },
+      "code": "Math.floor(-1.2)",
+      "language": "javascript",
+      "id": "JavaScript/06/20"
+    }
+  ]
+}

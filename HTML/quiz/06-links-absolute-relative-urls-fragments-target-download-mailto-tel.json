@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/06",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 6,
+  "title": "Links: absolute/relative URLs, fragments, target, download, mailto, tel",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/05-links-navigation.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/05-links-navigation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ URL is interpreted in relation to the current URL:",
+      "options": [
+        "static",
+        "Relative",
+        "fixed",
+        "sticky"
+      ],
+      "answerIndex": 1,
+      "explanation": "Relative URL is interpreted in relation to the current URL:",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Absolute vs relative URLs",
+        "evidence": "Relative URL is interpreted in relation to the current URL:"
+      },
+      "id": "HTML/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA relative URL resolves against the document base URL. ./ is the current directory, ../ goes to its parent, / begins at the origin root and #____ points to an element id in the current document.",
+      "options": [
+        "fragment",
+        "portal",
+        "Suspense",
+        "lazy"
+      ],
+      "answerIndex": 0,
+      "explanation": "A relative URL resolves against the document base URL. ./ is the current directory, ../ goes to its parent, / begins at the origin root and #fragment points to an element id in the current document.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Resolving URLs",
+        "evidence": "A relative URL resolves against the document base URL. ./ is the current directory, ../ goes to its parent, / begins at the origin root and #fragment points to an element id in the current document."
+      },
+      "id": "HTML/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nChoose the path based on ____ structure.",
+      "options": [
+        "rollback",
+        "migration",
+        "deployment",
+        "backup"
+      ],
+      "answerIndex": 2,
+      "explanation": "Choose the path based on deployment structure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Absolute vs relative URLs",
+        "evidence": "Choose the path based on deployment structure."
+      },
+      "id": "HTML/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA path that works locally may ____ when deployed under a subpath.",
+      "options": [
+        "switch",
+        "if",
+        "break",
+        "return"
+      ],
+      "answerIndex": 2,
+      "explanation": "A path that works locally may break when deployed under a subpath.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Absolute vs relative URLs",
+        "evidence": "A path that works locally may break when deployed under a subpath."
+      },
+      "id": "HTML/06/04"
+    },
+    {
+      "prompt": "When should a button replace a link?",
+      "options": [
+        "When the intent is not an action rather than navigation to a resource.",
+        "When the intent is an action rather than navigation to a resource.",
+        "A hyperlink connects one resource or location to another. It may open another page, an external website, a section on the current page, an email composer, or a downloadable file.",
+        "No. HTTP requests omit fragments; the browser uses them for client-side navigation or routing."
+      ],
+      "answerIndex": 1,
+      "explanation": "When the intent is an action rather than navigation to a resource.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Interview practice",
+        "evidence": "When the intent is an action rather than navigation to a resource."
+      },
+      "id": "HTML/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a ____ is resolved against the current document URL.",
+      "options": [
+        "mailto link",
+        "tel link",
+        "relative URL",
+        "fragment identifier"
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/05-links-navigation.html",
+        "section": "Core questions",
+        "evidence": "What is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL."
+      },
+      "id": "HTML/06/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Download links”?",
+      "options": [
+        "Browser behavior and cross-origin restrictions may affect it; it is not a guarantee for arbitrary remote files.",
+        "What does not rel=\"noreferrer\" do?Suppresses the Referer header and also provides noopener behavior in modern browsers.",
+        "Browser behavior and same-origin/security restrictions cannot affect it.",
+        "The download attribute expresses an intention, not a universal promise: browser policies and cross-origin resources cannot override it."
+      ],
+      "answerIndex": 0,
+      "explanation": "Browser behavior and cross-origin restrictions may affect it; it is not a guarantee for arbitrary remote files. The other choices reverse or contradict the lesson’s guidance: Browser behavior and same-origin/security restrictions can affect it.; The download attribute expresses an intention, not a universal promise: browser policies and cross-origin resources can override it.; What does rel=\"noreferrer\" do?Suppresses the Referer header and also provides noopener behavior in modern browsers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Download links",
+        "evidence": "Browser behavior and cross-origin restrictions may affect it; it is not a guarantee for arbitrary remote files."
+      },
+      "id": "HTML/06/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Security and download limits”?",
+      "options": [
+        "What does not rel=\"noreferrer\" do?Suppresses the Referer header and also provides noopener behavior in modern browsers.",
+        "What does not target=\"_blank\" request?Opening the destination in a new browsing context, commonly a tab.",
+        "Avoid rel=\"noreferrer\" only when you also want to suppress the Referer header; it implies noopener in modern implementations.",
+        "target=\"_blank\" opens another browsing context; rel=\"noopener\" avoids exposing an opener reference, and noreferrer also suppresses referrer information."
+      ],
+      "answerIndex": 3,
+      "explanation": "target=\"_blank\" opens another browsing context; rel=\"noopener\" avoids exposing an opener reference, and noreferrer also suppresses referrer information. The other choices reverse or contradict the lesson’s guidance: What does rel=\"noreferrer\" do?Suppresses the Referer header and also provides noopener behavior in modern browsers.; What does target=\"_blank\" request?Opening the destination in a new browsing context, commonly a tab.; Use rel=\"noreferrer\" only when you also want to suppress the Referer header; it implies noopener in modern implementations..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Security and download limits",
+        "evidence": "target=\"_blank\" opens another browsing context; rel=\"noopener\" avoids exposing an opener reference, and noreferrer also suppresses referrer information."
+      },
+      "id": "HTML/06/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "database",
+        "collection",
+        "field",
+        "index"
+      ],
+      "answerIndex": 3,
+      "explanation": "Link from pages/contact.html to root index.html. In the example the missing token is index.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Internal page links and relative paths",
+        "evidence": "website/\n├── index.html\n├── about.html\n└── pages/\n    └── contact.html"
+      },
+      "code": "website/\n├── ____.html\n├── about.html\n└── pages/\n    └── contact.html",
+      "language": "text",
+      "id": "HTML/06/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Internal page links and relative paths”?",
+      "options": [
+        "A relative URL resolves against the document base URL. ./ is not the current directory, ../ goes to its parent, / begins at the origin root and #fragment points to an element id in the current document.",
+        "Avoid an anchor for navigation; use a button for an action performed on the current page.",
+        "/: root-relative path on the current origin (not necessarily the filesystem root)",
+        "A relative URL is not resolved against the current document's location."
+      ],
+      "answerIndex": 2,
+      "explanation": "/: root-relative path on the current origin (not necessarily the filesystem root) The other choices reverse or contradict the lesson’s guidance: A relative URL resolves against the document base URL. ./ is the current directory, ../ goes to its parent, / begins at the origin root and #fragment points to an element id in the current document.; A relative URL is resolved against the current document's location.; Use an anchor for navigation; use a button for an action performed on the current page..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Internal page links and relative paths",
+        "evidence": "/: root-relative path on the current origin (not necessarily the filesystem root)"
+      },
+      "id": "HTML/06/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Load or scroll”?",
+      "options": [
+        "Navigation",
+        "Relative href",
+        "Fragment",
+        "Current URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Navigation: Load or scroll. Process: Current URL → Relative href → Fragment → Navigation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Interactive diagram",
+        "evidence": "Navigation | Load or scroll"
+      },
+      "id": "HTML/06/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Base directory”?",
+      "options": [
+        "Navigation",
+        "Relative href",
+        "Fragment",
+        "Current URL"
+      ],
+      "answerIndex": 3,
+      "explanation": "Current URL: Base directory. Process: Current URL → Relative href → Fragment → Navigation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Interactive diagram",
+        "evidence": "Current URL | Base directory"
+      },
+      "id": "HTML/06/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Absolute vs relative URLs”?",
+      "options": [
+        "Relative URL is not interpreted in relation to the current URL:",
+        "A link cannot point to any valid URL scheme supported by the browser and context.",
+        "What is not the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL.",
+        "Absolute URL includes the full destination, typically scheme and host:"
+      ],
+      "answerIndex": 3,
+      "explanation": "Absolute URL includes the full destination, typically scheme and host: The other choices reverse or contradict the lesson’s guidance: What is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL.; Relative URL is interpreted in relation to the current URL:; A link can point to any valid URL scheme supported by the browser and context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Absolute vs relative URLs",
+        "evidence": "Absolute URL includes the full destination, typically scheme and host:"
+      },
+      "id": "HTML/06/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Completion checklist”?",
+      "options": [
+        "Use mailto, tel and download",
+        "A fragment cannot also target an element on another page, e.g. about.html#team.",
+        "The download attribute expresses an intention, not a universal promise: browser policies and cross-origin resources cannot override it.",
+        "URL query values should not be URL-encoded where necessary."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use mailto, tel and download The other choices reverse or contradict the lesson’s guidance: The download attribute expresses an intention, not a universal promise: browser policies and cross-origin resources can override it.; A fragment can also target an element on another page, e.g. about.html#team.; URL query values should be URL-encoded where necessary..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Completion checklist",
+        "evidence": "Use mailto, tel and download"
+      },
+      "id": "HTML/06/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "target",
+        "lang",
+        "src",
+        "href"
+      ],
+      "answerIndex": 3,
+      "explanation": "How do you create an email link?<a href=\"mailto:person@example.com\">Email</a>. In the example the missing token is href.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Absolute vs relative URLs",
+        "evidence": "<a href=\"https://example.com/products\">Products</a>"
+      },
+      "code": "<a ____=\"https://example.com/products\">Products</a>",
+      "language": "html",
+      "id": "HTML/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid javascript: URLs and untrusted href values.\nB. A base element cannot change resolution for relative URLs, so use it carefully.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid javascript: URLs and untrusted href values.\nB — A base element can change resolution for relative URLs, so use it carefully.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Security and download limits",
+        "evidence": "Avoid javascript: URLs and untrusted href values."
+      },
+      "secondarySource": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Resolving URLs",
+        "evidence": "A base element can change resolution for relative URLs, so use it carefully."
+      },
+      "id": "HTML/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep the destination and purpose understandable from the link text and surrounding context.\nB. What is wrong with “Click here” as the only link text?It does communicate the destination/purpose clearly, especially when links are encountered out of context.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Keep the destination and purpose understandable from the link text and surrounding context.\nB — What is wrong with “Click here” as the only link text?It does not communicate the destination/purpose clearly, especially when links are encountered out of context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Link text and accessibility",
+        "evidence": "Keep the destination and purpose understandable from the link text and surrounding context."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/05-links-navigation.html",
+        "section": "Practical questions",
+        "evidence": "What is wrong with “Click here” as the only link text?It does not communicate the destination/purpose clearly, especially when links are encountered out of context."
+      },
+      "id": "HTML/06/17"
+    },
+    {
+      "prompt": "A page at /docs/start.html links to /docs/help.html. Which relative href works?",
+      "options": [
+        "help.html",
+        "#help.html",
+        "../help.html",
+        "/start/help.html"
+      ],
+      "answerIndex": 0,
+      "explanation": "The relative URL resolves from the current document's directory.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Applied practice",
+        "evidence": "The relative URL resolves from the current document's directory."
+      },
+      "id": "HTML/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A link cannot point to any valid URL scheme supported by the browser and context.\nB. A relative URL is not resolved against the current document's location.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A link can point to any valid URL scheme supported by the browser and context.\nB — A relative URL is resolved against the current document's location.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "External links",
+        "evidence": "A link can point to any valid URL scheme supported by the browser and context."
+      },
+      "secondarySource": {
+        "path": "HTML/05-links-navigation.html",
+        "section": "Internal page links and relative paths",
+        "evidence": "A relative URL is resolved against the current document's location."
+      },
+      "id": "HTML/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. What is not the purpose of the nav element?It identifies a major navigation landmark containing navigation links.\nB. What is not the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — What is the purpose of the nav element?It identifies a major navigation landmark containing navigation links.\nB — What is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/qa/05-links-navigation.html",
+        "section": "Core questions",
+        "evidence": "What is the purpose of the nav element?It identifies a major navigation landmark containing navigation links."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/05-links-navigation.html",
+        "section": "Core questions",
+        "evidence": "What is the difference between absolute and relative URLs?An absolute URL specifies the complete destination (including scheme/host in typical web URLs); a relative URL is resolved against the current document URL."
+      },
+      "id": "HTML/06/20"
+    }
+  ]
+}

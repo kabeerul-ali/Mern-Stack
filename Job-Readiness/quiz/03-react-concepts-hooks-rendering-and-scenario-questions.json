@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "Job-Readiness/03",
+  "subject": "Job-Readiness",
+  "phase": 14,
+  "topicNumber": 3,
+  "title": "React concepts, hooks, rendering and scenario questions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Job-Readiness/03-react-interview-hooks-rendering.html"
+  ],
+  "qaPaths": [
+    "Job-Readiness/qa/03-react-interview-hooks-rendering.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nuseState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; ____/context model shared transitions.",
+      "options": [
+        "effect",
+        "reducer",
+        "action",
+        "initial state"
+      ],
+      "answerIndex": 1,
+      "explanation": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Hooks",
+        "evidence": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions."
+      },
+      "id": "Job-Readiness/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDistinguish suspense for supported resources from arbitrary ____.",
+      "options": [
+        "service layer",
+        "fetch",
+        "interceptor",
+        "base URL"
+      ],
+      "answerIndex": 1,
+      "explanation": "Distinguish suspense for supported resources from arbitrary fetch.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Scenarios",
+        "evidence": "Distinguish suspense for supported resources from arbitrary fetch."
+      },
+      "id": "Job-Readiness/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nComponents render from ____/state snapshots; React commits host updates and preserves state based on component identity.",
+      "options": [
+        "props",
+        "context",
+        "ref",
+        "children"
+      ],
+      "answerIndex": 0,
+      "explanation": "Components render from props/state snapshots; React commits host updates and preserves state based on component identity.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Render model",
+        "evidence": "Components render from props/state snapshots; React commits host updates and preserves state based on component identity."
+      },
+      "id": "Job-Readiness/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nuseState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; ____ stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "options": [
+        "forwardRef",
+        "createPortal",
+        "useImperativeHandle",
+        "useRef"
+      ],
+      "answerIndex": 3,
+      "explanation": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Hooks",
+        "evidence": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions."
+      },
+      "id": "Job-Readiness/03/04"
+    },
+    {
+      "prompt": "useEffect vs useMemo?",
+      "options": [
+        "Effect synchronizes external system; memo caches calculation as optimization.",
+        "Preserve item identity across list changes.",
+        "render synchronizes external system; memo caches calculation as optimization.",
+        "commit synchronizes external system; memo caches calculation as optimization."
+      ],
+      "answerIndex": 0,
+      "explanation": "Effect synchronizes external system; memo caches calculation as optimization.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Effect synchronizes external system; memo caches calculation as optimization."
+      },
+      "id": "Job-Readiness/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nuseState functional updates for previous state; ____ syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "options": [
+        "ReactDOM.render",
+        "hydrateRoot",
+        "useEffect",
+        "createRoot"
+      ],
+      "answerIndex": 2,
+      "explanation": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Hooks",
+        "evidence": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions."
+      },
+      "id": "Job-Readiness/03/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nComponents render from props/state snapshots; React commits host updates and preserves state based on ____ identity.",
+      "options": [
+        "element",
+        "prop",
+        "hook",
+        "component"
+      ],
+      "answerIndex": 3,
+      "explanation": "Components render from props/state snapshots; React commits host updates and preserves state based on component identity.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Render model",
+        "evidence": "Components render from props/state snapshots; React commits host updates and preserves state based on component identity."
+      },
+      "id": "Job-Readiness/03/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nEffect synchronizes external system; ____ caches calculation as optimization.",
+      "options": [
+        "useMemo",
+        "useCallback",
+        "memo",
+        "useRef"
+      ],
+      "answerIndex": 2,
+      "explanation": "Effect synchronizes external system; memo caches calculation as optimization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Effect synchronizes external system; memo caches calculation as optimization."
+      },
+      "id": "Job-Readiness/03/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExplain server ____ and API failure states.",
+      "options": [
+        "authorization",
+        "identification",
+        "auditing",
+        "authentication"
+      ],
+      "answerIndex": 0,
+      "explanation": "Explain server authorization and API failure states.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Scenarios",
+        "evidence": "Explain server authorization and API failure states."
+      },
+      "id": "Job-Readiness/03/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ synchronizes external system; memo caches calculation as optimization.",
+      "options": [
+        "initial state",
+        "action",
+        "reducer",
+        "Effect"
+      ],
+      "answerIndex": 3,
+      "explanation": "Effect synchronizes external system; memo caches calculation as optimization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Effect synchronizes external system; memo caches calculation as optimization."
+      },
+      "id": "Job-Readiness/03/10"
+    },
+    {
+      "prompt": "Which stage follows “Commit” in the lesson diagram?",
+      "options": [
+        "Effect",
+        "State",
+        "Render",
+        "Commit"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Render | Commit | Effect"
+      },
+      "id": "Job-Readiness/03/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pure UI”?",
+      "options": [
+        "Effect",
+        "State",
+        "Commit",
+        "Render"
+      ],
+      "answerIndex": 3,
+      "explanation": "Render: Pure UI. Process: State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Pure UI"
+      },
+      "id": "Job-Readiness/03/12"
+    },
+    {
+      "prompt": "For React concepts, hooks, rendering and scenario questions:\nWhich statement belongs to the lesson’s “Practical scenario” section?",
+      "options": [
+        "Effect synchronizes external system; memo caches calculation as optimization.",
+        "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+        "Prepare 60-second explanation of a React project hook, real issue and resolution; implement a counter and list/filter.",
+        "Debug repeated effects, stale fetch results, unnecessary rerenders, controlled forms, protected routes and accessible UI."
+      ],
+      "answerIndex": 2,
+      "explanation": "Prepare 60-second explanation of a React project hook, real issue and resolution; implement a counter and list/filter.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Job-Readiness/qa/03-react-interview-hooks-rendering.html",
+        "section": "Practical scenario",
+        "evidence": "Prepare 60-second explanation of a React project hook, real issue and resolution; implement a counter and list/filter."
+      },
+      "id": "Job-Readiness/03/13"
+    },
+    {
+      "prompt": "For React concepts, hooks, rendering and scenario questions:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Render",
+        "State",
+        "Effect",
+        "Commit"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Render | Commit | Effect"
+      },
+      "id": "Job-Readiness/03/14"
+    },
+    {
+      "prompt": "Which stage follows “Render” in the lesson diagram?",
+      "options": [
+        "Effect",
+        "State",
+        "Render",
+        "Commit"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Render | Commit | Effect"
+      },
+      "id": "Job-Readiness/03/15"
+    },
+    {
+      "prompt": "For React concepts, hooks, rendering and scenario questions:\nIn the lesson’s process, which stage corresponds to “Snapshot”?",
+      "options": [
+        "Commit",
+        "Render",
+        "State",
+        "Effect"
+      ],
+      "answerIndex": 2,
+      "explanation": "State: Snapshot. Process: State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Snapshot"
+      },
+      "id": "Job-Readiness/03/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “External sync”?",
+      "options": [
+        "Effect",
+        "State",
+        "Render",
+        "Commit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Effect: External sync. Process: State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Effect | External sync"
+      },
+      "id": "Job-Readiness/03/17"
+    },
+    {
+      "prompt": "Which stage follows “State” in the lesson diagram?",
+      "options": [
+        "State",
+        "Commit",
+        "Render",
+        "Effect"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is State → Render → Commit → Effect.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Render | Commit | Effect"
+      },
+      "id": "Job-Readiness/03/18"
+    },
+    {
+      "prompt": "Why might setState followed immediately by reading the old state variable show the previous value?",
+      "options": [
+        "JavaScript deletes state after every render",
+        "The event handler sees the state snapshot of its render",
+        "State is always stored in localStorage",
+        "React never updates state"
+      ],
+      "answerIndex": 1,
+      "explanation": "State updates schedule a future render; the existing handler retains its render snapshot.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Applied practice",
+        "evidence": "State updates schedule a future render; the existing handler retains its render snapshot."
+      },
+      "id": "Job-Readiness/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer direct side effects during render.\nB. useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid direct side effects during render.\nB — useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Render model",
+        "evidence": "Avoid direct side effects during render."
+      },
+      "secondarySource": {
+        "path": "Job-Readiness/03-react-interview-hooks-rendering.html",
+        "section": "Hooks",
+        "evidence": "useState functional updates for previous state; useEffect syncs external systems with dependencies/cleanup; useRef stores mutable values without rendering; useMemo/useCallback/memo are measured optimizations; reducer/context model shared transitions."
+      },
+      "id": "Job-Readiness/03/20"
+    }
+  ]
+}

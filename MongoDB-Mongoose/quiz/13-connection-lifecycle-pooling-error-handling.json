@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/13",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 13,
+  "title": "Connection lifecycle, pooling, error handling",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/13-connection-pooling-lifecycle.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/13-connection-pooling-lifecycle.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nPool sizes must fit workload and ____ constraints.",
+      "options": [
+        "migration",
+        "rollback",
+        "release",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pool sizes must fit workload and deployment constraints.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Connection lifecycle",
+        "evidence": "Pool sizes must fit workload and deployment constraints."
+      },
+      "id": "MongoDB-Mongoose/13/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIsolate test/____ credentials and data.",
+      "options": [
+        "production",
+        "staging",
+        "development",
+        "preview"
+      ],
+      "answerIndex": 0,
+      "explanation": "Isolate test/production credentials and data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Shutdown",
+        "evidence": "Isolate test/production credentials and data."
+      },
+      "id": "MongoDB-Mongoose/13/02"
+    },
+    {
+      "prompt": "What should happen to the database client at graceful shutdown?",
+      "options": [
+        "Close it after stopping or draining work",
+        "Delete all collections",
+        "Leave all requests running indefinitely",
+        "Rotate every user's password"
+      ],
+      "answerIndex": 0,
+      "explanation": "Graceful shutdown closes resources without abruptly abandoning in-flight work.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Graceful shutdown closes resources without abruptly abandoning in-flight work."
+      },
+      "id": "MongoDB-Mongoose/13/03"
+    },
+    {
+      "prompt": "When should a Node API generally open its database connection?",
+      "options": [
+        "After every rendered HTML element",
+        "During application startup or controlled initialization",
+        "On every document field read",
+        "Only after the process exits"
+      ],
+      "answerIndex": 1,
+      "explanation": "Establishing connections during startup supports reuse and readiness checks.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Establishing connections during startup supports reuse and readiness checks."
+      },
+      "id": "MongoDB-Mongoose/13/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBound selection/timeouts, handle network/auth/____ and avoid infinite noisy retries.",
+      "options": [
+        "HTTPS",
+        "HTTP",
+        "DNS",
+        "TCP"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bound selection/timeouts, handle network/auth/DNS and avoid infinite noisy retries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Failure handling",
+        "evidence": "Bound selection/timeouts, handle network/auth/DNS and avoid infinite noisy retries."
+      },
+      "id": "MongoDB-Mongoose/13/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDrivers manage connections; ____ readiness before dependent traffic.",
+      "options": [
+        "await",
+        "finally",
+        "async",
+        "catch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Drivers manage connections; await readiness before dependent traffic.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Connection lifecycle",
+        "evidence": "Drivers manage connections; await readiness before dependent traffic."
+      },
+      "id": "MongoDB-Mongoose/13/06"
+    },
+    {
+      "prompt": "Which configuration value should be treated as a secret?",
+      "options": [
+        "A public product name",
+        "A public API path",
+        "A CSS color",
+        "A MongoDB URI containing credentials"
+      ],
+      "answerIndex": 3,
+      "explanation": "Authenticated database URIs may contain credentials and must stay in protected server configuration.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Authenticated database URIs may contain credentials and must stay in protected server configuration."
+      },
+      "id": "MongoDB-Mongoose/13/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPool ____ must fit workload and deployment constraints.",
+      "options": [
+        "decoding",
+        "alt",
+        "srcset",
+        "sizes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pool sizes must fit workload and deployment constraints.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Connection lifecycle",
+        "evidence": "Pool sizes must fit workload and deployment constraints."
+      },
+      "id": "MongoDB-Mongoose/13/08"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Connection lifecycle” section?",
+      "options": [
+        "Bound selection/timeouts, handle network/auth/DNS and avoid infinite noisy retries.",
+        "Stop accepting work, drain bounded requests, close server and DB connections.",
+        "Reuse connections and manage concurrency.",
+        "Pool sizes must fit workload and deployment constraints."
+      ],
+      "answerIndex": 3,
+      "explanation": "Pool sizes must fit workload and deployment constraints.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Connection lifecycle",
+        "evidence": "Pool sizes must fit workload and deployment constraints."
+      },
+      "id": "MongoDB-Mongoose/13/09"
+    },
+    {
+      "prompt": "Which stage follows “Connect” in the lesson diagram?",
+      "options": [
+        "Connect",
+        "Shutdown",
+        "Startup",
+        "Requests"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Startup → Connect → Requests → Shutdown.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Startup | Connect | Requests | Shutdown"
+      },
+      "id": "MongoDB-Mongoose/13/10"
+    },
+    {
+      "prompt": "What does a connection pool do?",
+      "options": [
+        "Reuses established connections for operations",
+        "Stores passwords in React",
+        "Creates a new database for every query",
+        "Embeds all documents in memory"
+      ],
+      "answerIndex": 0,
+      "explanation": "A pool manages reusable network connections and limits concurrency.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "A pool manages reusable network connections and limits concurrency."
+      },
+      "id": "MongoDB-Mongoose/13/11"
+    },
+    {
+      "prompt": "Why monitor connection acquisition latency?",
+      "options": [
+        "It proves all queries are indexed",
+        "It determines CSS specificity",
+        "It can reveal waiting for available pool connections",
+        "It measures browser paint timing"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pool wait time can reveal capacity pressure or slow operations.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Pool wait time can reveal capacity pressure or slow operations."
+      },
+      "id": "MongoDB-Mongoose/13/12"
+    },
+    {
+      "prompt": "Which stage follows “Requests” in the lesson diagram?",
+      "options": [
+        "Connect",
+        "Shutdown",
+        "Startup",
+        "Requests"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Startup → Connect → Requests → Shutdown.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Startup | Connect | Requests | Shutdown"
+      },
+      "id": "MongoDB-Mongoose/13/13"
+    },
+    {
+      "prompt": "Which stage follows “Startup” in the lesson diagram?",
+      "options": [
+        "Requests",
+        "Connect",
+        "Startup",
+        "Shutdown"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Startup → Connect → Requests → Shutdown.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Startup | Connect | Requests | Shutdown"
+      },
+      "id": "MongoDB-Mongoose/13/14"
+    },
+    {
+      "prompt": "For Connection lifecycle, pooling, error handling:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Connect",
+        "Startup",
+        "Requests",
+        "Shutdown"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Startup → Connect → Requests → Shutdown.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Startup | Connect | Requests | Shutdown"
+      },
+      "id": "MongoDB-Mongoose/13/15"
+    },
+    {
+      "prompt": "What should an application do if its initial MongoDB connection fails?",
+      "options": [
+        "Handle the failure and avoid declaring itself ready",
+        "Ignore the error and store credentials publicly",
+        "Report readiness regardless",
+        "Silently expose a fake database"
+      ],
+      "answerIndex": 0,
+      "explanation": "Readiness should reflect ability to serve database-dependent traffic.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Readiness should reflect ability to serve database-dependent traffic."
+      },
+      "id": "MongoDB-Mongoose/13/16"
+    },
+    {
+      "prompt": "What can a configured maximum pool size help control?",
+      "options": [
+        "The number of Git branches",
+        "The length of all HTML files",
+        "The number of concurrently maintained database connections",
+        "The maximum BSON document size"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pool size controls connection resource usage, not document limits.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Pool size controls connection resource usage, not document limits."
+      },
+      "id": "MongoDB-Mongoose/13/17"
+    },
+    {
+      "prompt": "For Connection lifecycle, pooling, error handling:\nIn the lesson’s process, which stage corresponds to “Validate”?",
+      "options": [
+        "Connect",
+        "Startup",
+        "Shutdown",
+        "Requests"
+      ],
+      "answerIndex": 1,
+      "explanation": "Startup: Validate. Process: Startup → Connect → Requests → Shutdown.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Interactive diagram",
+        "evidence": "Startup | Validate"
+      },
+      "id": "MongoDB-Mongoose/13/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Bound selection/timeouts, handle network/auth/DNS and prefer infinite noisy retries.\nB. Pool sizes must fit workload and deployment constraints.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Bound selection/timeouts, handle network/auth/DNS and avoid infinite noisy retries.\nB — Pool sizes must fit workload and deployment constraints.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Failure handling",
+        "evidence": "Bound selection/timeouts, handle network/auth/DNS and avoid infinite noisy retries."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Connection lifecycle",
+        "evidence": "Pool sizes must fit workload and deployment constraints."
+      },
+      "id": "MongoDB-Mongoose/13/19"
+    },
+    {
+      "prompt": "An Express service handles many API requests against the same MongoDB database. What is the preferred connection strategy?",
+      "options": [
+        "Connect and disconnect for each database operation",
+        "Store the connection string in the browser",
+        "Reuse a long-lived client and connection pool",
+        "Open an independent pool for every document"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reusing a client and its pool avoids repeated network handshakes and connection churn. The client belongs on the trusted server.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/13-connection-pooling-lifecycle.html",
+        "section": "Applied practice",
+        "evidence": "Reusing a client and its pool avoids repeated network handshakes and connection churn. The client belongs on the trusted server."
+      },
+      "id": "MongoDB-Mongoose/13/20"
+    }
+  ]
+}

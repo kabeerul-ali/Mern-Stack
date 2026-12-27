@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/03",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 3,
+  "title": "Authentication flow and protected routes",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/03-mern-auth-protected-routes.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/03-mern-auth-protected-routes.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse safe ____ paths after login and consistent 401 handling.",
+      "options": [
+        "next",
+        "return",
+        "next(error)",
+        "throw"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use safe return paths after login and consistent 401 handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Use safe return paths after login and consistent 401 handling."
+      },
+      "id": "MERN-Integration/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUI loads /me on startup to establish trusted ____ state.",
+      "options": [
+        "session",
+        "transaction",
+        "atomicity",
+        "commit"
+      ],
+      "answerIndex": 0,
+      "explanation": "UI loads /me on startup to establish trusted session state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "UI loads /me on startup to establish trusted session state."
+      },
+      "id": "MERN-Integration/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse safe return paths after login and consistent ____ handling.",
+      "options": [
+        "409",
+        "201",
+        "401",
+        "204"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use safe return paths after login and consistent 401 handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Use safe return paths after login and consistent 401 handling."
+      },
+      "id": "MERN-Integration/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nObtain current ____ identity from server instead of guessing browser state.",
+      "options": [
+        "cache entry",
+        "session",
+        "request",
+        "response"
+      ],
+      "answerIndex": 1,
+      "explanation": "Obtain current session identity from server instead of guessing browser state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Interview practice",
+        "evidence": "Obtain current session identity from server instead of guessing browser state."
+      },
+      "id": "MERN-Integration/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFor cookie mutations implement appropriate ____ checks.",
+      "options": [
+        "brute force",
+        "XSS",
+        "CSRF",
+        "NoSQL injection"
+      ],
+      "answerIndex": 2,
+      "explanation": "For cookie mutations implement appropriate CSRF checks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Logout/refresh",
+        "evidence": "For cookie mutations implement appropriate CSRF checks."
+      },
+      "id": "MERN-Integration/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClient route guard shows login or allowed layout; server verifies ____ and action/resource on every API call.",
+      "options": [
+        "session",
+        "cookie",
+        "refresh token",
+        "JWT"
+      ],
+      "answerIndex": 0,
+      "explanation": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call."
+      },
+      "id": "MERN-Integration/03/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHandle unknown/loading before route ____.",
+      "options": [
+        "cache entry",
+        "connection",
+        "request",
+        "redirect"
+      ],
+      "answerIndex": 3,
+      "explanation": "Handle unknown/loading before route redirect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "Handle unknown/loading before route redirect."
+      },
+      "id": "MERN-Integration/03/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHandle unknown/____ before route redirect.",
+      "options": [
+        "sizes",
+        "loading",
+        "decoding",
+        "srcset"
+      ],
+      "answerIndex": 1,
+      "explanation": "Handle unknown/loading before route redirect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "Handle unknown/loading before route redirect."
+      },
+      "id": "MERN-Integration/03/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClient route guard shows ____ or allowed layout; server verifies session and action/resource on every API call.",
+      "options": [
+        "login",
+        "password reset",
+        "registration",
+        "logout"
+      ],
+      "answerIndex": 0,
+      "explanation": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call."
+      },
+      "id": "MERN-Integration/03/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nLogin form submits via ____ to Express, server verifies hash and creates session/token.",
+      "options": [
+        "DNS",
+        "TCP",
+        "WebSocket",
+        "HTTPS"
+      ],
+      "answerIndex": 3,
+      "explanation": "Login form submits via HTTPS to Express, server verifies hash and creates session/token.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "Login form submits via HTTPS to Express, server verifies hash and creates session/token."
+      },
+      "id": "MERN-Integration/03/10"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClient route guard shows login or allowed layout; server verifies session and ____/resource on every API call.",
+      "options": [
+        "action",
+        "dispatch",
+        "effect",
+        "initial state"
+      ],
+      "answerIndex": 0,
+      "explanation": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call."
+      },
+      "id": "MERN-Integration/03/11"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ form submits via HTTPS to Express, server verifies hash and creates session/token.",
+      "options": [
+        "registration",
+        "logout",
+        "Login",
+        "password reset"
+      ],
+      "answerIndex": 2,
+      "explanation": "Login form submits via HTTPS to Express, server verifies hash and creates session/token.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "Login form submits via HTTPS to Express, server verifies hash and creates session/token."
+      },
+      "id": "MERN-Integration/03/12"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse safe return paths after ____ and consistent 401 handling.",
+      "options": [
+        "password reset",
+        "login",
+        "email verification",
+        "logout"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use safe return paths after login and consistent 401 handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Protected routes",
+        "evidence": "Use safe return paths after login and consistent 401 handling."
+      },
+      "id": "MERN-Integration/03/13"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nLogin ____ submits via HTTPS to Express, server verifies hash and creates session/token.",
+      "options": [
+        "input",
+        "textarea",
+        "form",
+        "select"
+      ],
+      "answerIndex": 2,
+      "explanation": "Login form submits via HTTPS to Express, server verifies hash and creates session/token.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Identity flow",
+        "evidence": "Login form submits via HTTPS to Express, server verifies hash and creates session/token."
+      },
+      "id": "MERN-Integration/03/14"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFor ____ mutations implement appropriate CSRF checks.",
+      "options": [
+        "access token",
+        "session",
+        "cookie",
+        "refresh token"
+      ],
+      "answerIndex": 2,
+      "explanation": "For cookie mutations implement appropriate CSRF checks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Logout/refresh",
+        "evidence": "For cookie mutations implement appropriate CSRF checks."
+      },
+      "id": "MERN-Integration/03/15"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nObtain current session identity from server instead of guessing ____ state.",
+      "options": [
+        "client",
+        "DNS resolver",
+        "router",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Obtain current session identity from server instead of guessing browser state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Interview practice",
+        "evidence": "Obtain current session identity from server instead of guessing browser state."
+      },
+      "id": "MERN-Integration/03/16"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "logout",
+        "password reset",
+        "email verification",
+        "login"
+      ],
+      "answerIndex": 3,
+      "explanation": "Client route guard shows login or allowed layout; server verifies session and action/resource on every API call. In the example the missing token is login.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Worked example",
+        "evidence": "function Protected({session,children}){if(session.status===\"loading\")return <p>Checking login…</p>;if(session.status!==\"authenticated\")return <p>Please sign in</p>;return children}\n// Server protects every request, including direct API calls."
+      },
+      "code": "function Protected({session,children}){if(session.status===\"loading\")return <p>Checking ____…</p>;if(session.status!==\"authenticated\")return <p>Please sign in</p>;return children}\n// Server protects every request, including direct API calls.",
+      "language": "jsx",
+      "id": "MERN-Integration/03/17"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Server issues”?",
+      "options": [
+        "Login",
+        "UI",
+        "API",
+        "Session"
+      ],
+      "answerIndex": 3,
+      "explanation": "Session: Server issues. Process: Login → Session → UI → API.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Interactive diagram",
+        "evidence": "Session | Server issues"
+      },
+      "id": "MERN-Integration/03/18"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Authorize”?",
+      "options": [
+        "API",
+        "UI",
+        "Login",
+        "Session"
+      ],
+      "answerIndex": 0,
+      "explanation": "API: Authorize. Process: Login → Session → UI → API.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Interactive diagram",
+        "evidence": "API | Authorize"
+      },
+      "id": "MERN-Integration/03/19"
+    },
+    {
+      "prompt": "After the access session expires, what should the UI do when a protected request cannot authenticate?",
+      "options": [
+        "Ignore every 401 forever",
+        "Follow the designed refresh or re-login flow",
+        "Display private data without verification",
+        "Create an admin account automatically"
+      ],
+      "answerIndex": 1,
+      "explanation": "Authentication failure requires a controlled recovery flow and server verification.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/03-mern-auth-protected-routes.html",
+        "section": "Applied practice",
+        "evidence": "Authentication failure requires a controlled recovery flow and server verification."
+      },
+      "id": "MERN-Integration/03/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/02",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 2,
+  "title": "API service layer, Axios instance, interceptors",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/02-api-service-axios-interceptors.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/02-api-service-axios-interceptors.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nComponents call intent-named functions instead of duplicating ____/axios details.",
+      "options": [
+        "interceptor",
+        "base URL",
+        "fetch",
+        "service layer"
+      ],
+      "answerIndex": 2,
+      "explanation": "Components call intent-named functions instead of duplicating fetch/axios details.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Components call intent-named functions instead of duplicating fetch/axios details."
+      },
+      "id": "MERN-Integration/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFor auth renewal, avoid multiple parallel refreshes, infinite response ____ loops and retrying unsafe operations without idempotency.",
+      "options": [
+        "service layer",
+        "interceptor",
+        "base URL",
+        "fetch"
+      ],
+      "answerIndex": 1,
+      "explanation": "For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Refresh and failures",
+        "evidence": "For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency."
+      },
+      "id": "MERN-Integration/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInfinite retries or duplicate ____ leading to repeated work.",
+      "options": [
+        "registration",
+        "email verification",
+        "logout",
+        "password reset"
+      ],
+      "answerIndex": 0,
+      "explanation": "Infinite retries or duplicate registration leading to repeated work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Interview practice",
+        "evidence": "Infinite retries or duplicate registration leading to repeated work."
+      },
+      "id": "MERN-Integration/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep status codes accessible; on failure clear ____ according to policy and show user feedback.",
+      "options": [
+        "transaction",
+        "session",
+        "rollback",
+        "atomicity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep status codes accessible; on failure clear session according to policy and show user feedback.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Refresh and failures",
+        "evidence": "Keep status codes accessible; on failure clear session according to policy and show user feedback."
+      },
+      "id": "MERN-Integration/02/04"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Axios instance”?",
+      "options": [
+        "Prefer logging tokens and indiscriminate retry.",
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+        "Do not keep status codes accessible; on failure clear session according to policy and show user feedback."
+      ],
+      "answerIndex": 1,
+      "explanation": "axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors. The other choices reverse or contradict the lesson’s guidance: Avoid logging tokens and indiscriminate retry.; For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.; Keep status codes accessible; on failure clear session according to policy and show user feedback..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors."
+      },
+      "id": "MERN-Integration/02/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Normalize outcome”?",
+      "options": [
+        "Instance",
+        "UI",
+        "API",
+        "Interceptor"
+      ],
+      "answerIndex": 3,
+      "explanation": "Interceptor: Normalize outcome. Process: UI → Instance → API → Interceptor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Interactive diagram",
+        "evidence": "Interceptor | Normalize outcome"
+      },
+      "id": "MERN-Integration/02/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Service layer”?",
+      "options": [
+        "Do not keep status codes accessible; on failure clear session according to policy and show user feedback.",
+        "Components call intent-named functions instead of duplicating fetch/axios details.",
+        "Prefer coupling API helpers to entire UI.",
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors."
+      ],
+      "answerIndex": 1,
+      "explanation": "Components call intent-named functions instead of duplicating fetch/axios details. The other choices reverse or contradict the lesson’s guidance: Avoid coupling API helpers to entire UI.; axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; Keep status codes accessible; on failure clear session according to policy and show user feedback..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Components call intent-named functions instead of duplicating fetch/axios details."
+      },
+      "id": "MERN-Integration/02/07"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Axios instance”?",
+      "options": [
+        "Install interceptors once or eject on cleanup.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+        "Prefer logging tokens and indiscriminate retry.",
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors."
+      ],
+      "answerIndex": 0,
+      "explanation": "Install interceptors once or eject on cleanup. The other choices reverse or contradict the lesson’s guidance: axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; Avoid logging tokens and indiscriminate retry.; For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "Install interceptors once or eject on cleanup."
+      },
+      "id": "MERN-Integration/02/08"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Service layer”?",
+      "options": [
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+        "Prefer coupling API helpers to entire UI.",
+        "Centralize API base URL, response parsing, error mapping and endpoint functions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Centralize API base URL, response parsing, error mapping and endpoint functions. The other choices reverse or contradict the lesson’s guidance: Avoid coupling API helpers to entire UI.; axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Centralize API base URL, response parsing, error mapping and endpoint functions."
+      },
+      "id": "MERN-Integration/02/09"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.",
+        "One scoped config and consistent service behavior.",
+        "Prefer coupling API helpers to entire UI.",
+        "Prefer logging tokens and indiscriminate retry."
+      ],
+      "answerIndex": 1,
+      "explanation": "One scoped config and consistent service behavior. The other choices reverse or contradict the lesson’s guidance: axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; Avoid logging tokens and indiscriminate retry.; Avoid coupling API helpers to entire UI..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Interview practice",
+        "evidence": "One scoped config and consistent service behavior."
+      },
+      "id": "MERN-Integration/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Apply request config”?",
+      "options": [
+        "Interceptor",
+        "UI",
+        "API",
+        "Instance"
+      ],
+      "answerIndex": 3,
+      "explanation": "Instance: Apply request config. Process: UI → Instance → API → Interceptor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Interactive diagram",
+        "evidence": "Instance | Apply request config"
+      },
+      "id": "MERN-Integration/02/11"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Service layer”?\n(Review item 12)",
+      "options": [
+        "Avoid coupling API helpers to entire UI.",
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.",
+        "Prefer logging tokens and indiscriminate retry.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid coupling API helpers to entire UI. The other choices reverse or contradict the lesson’s guidance: Avoid logging tokens and indiscriminate retry.; For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.; axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Avoid coupling API helpers to entire UI."
+      },
+      "id": "MERN-Integration/02/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Refresh and failures”?",
+      "options": [
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+        "Keep status codes accessible; on failure clear session according to policy and show user feedback.",
+        "Prefer coupling API helpers to entire UI."
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep status codes accessible; on failure clear session according to policy and show user feedback. The other choices reverse or contradict the lesson’s guidance: For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.; axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; Avoid coupling API helpers to entire UI..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Refresh and failures",
+        "evidence": "Keep status codes accessible; on failure clear session according to policy and show user feedback."
+      },
+      "id": "MERN-Integration/02/13"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Prefer logging tokens and indiscriminate retry.",
+        "Do not keep status codes accessible; on failure clear session according to policy and show user feedback.",
+        "Infinite retries or duplicate registration leading to repeated work.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency."
+      ],
+      "answerIndex": 2,
+      "explanation": "Infinite retries or duplicate registration leading to repeated work. The other choices reverse or contradict the lesson’s guidance: For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.; Keep status codes accessible; on failure clear session according to policy and show user feedback.; Avoid logging tokens and indiscriminate retry..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Interview practice",
+        "evidence": "Infinite retries or duplicate registration leading to repeated work."
+      },
+      "id": "MERN-Integration/02/14"
+    },
+    {
+      "prompt": "For API service layer, Axios instance, interceptors:\nWhich statement matches the lesson’s guidance in “Axios instance”?\n(Review item 15)",
+      "options": [
+        "Avoid logging tokens and indiscriminate retry.",
+        "For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+        "Prefer coupling API helpers to entire UI.",
+        "axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid logging tokens and indiscriminate retry. The other choices reverse or contradict the lesson’s guidance: axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.; Avoid coupling API helpers to entire UI.; For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "Avoid logging tokens and indiscriminate retry."
+      },
+      "id": "MERN-Integration/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer coupling API helpers to entire UI.\nB. Avoid logging tokens and indiscriminate retry.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid coupling API helpers to entire UI.\nB — Avoid logging tokens and indiscriminate retry.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Avoid coupling API helpers to entire UI."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "Avoid logging tokens and indiscriminate retry."
+      },
+      "id": "MERN-Integration/02/16"
+    },
+    {
+      "prompt": "Why centralize API requests through an Axios instance?",
+      "options": [
+        "Bypass the need for server authorization",
+        "Convert REST APIs into MongoDB connections",
+        "Store server database credentials in each component",
+        "Share base URL and consistent request/response handling"
+      ],
+      "answerIndex": 3,
+      "explanation": "An instance supports shared configuration and interceptors while keeping network code organized.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Applied practice",
+        "evidence": "An instance supports shared configuration and interceptors while keeping network code organized."
+      },
+      "id": "MERN-Integration/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.\nB. For auth renewal, prefer multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.\nB — For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Refresh and failures",
+        "evidence": "For auth renewal, avoid multiple parallel refreshes, infinite response interceptor loops and retrying unsafe operations without idempotency."
+      },
+      "id": "MERN-Integration/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. axios.create sets baseURL, timeout and credentials policy; request/response interceptors cannot attach scoped metadata or normalize errors.\nB. Avoid coupling API helpers to entire UI.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors.\nB — Avoid coupling API helpers to entire UI.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "axios.create sets baseURL, timeout and credentials policy; request/response interceptors can attach scoped metadata or normalize errors."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Service layer",
+        "evidence": "Avoid coupling API helpers to entire UI."
+      },
+      "id": "MERN-Integration/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer logging tokens and indiscriminate retry.\nB. Keep status codes accessible; on failure clear session according to policy and show user feedback.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid logging tokens and indiscriminate retry.\nB — Keep status codes accessible; on failure clear session according to policy and show user feedback.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Axios instance",
+        "evidence": "Avoid logging tokens and indiscriminate retry."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/02-api-service-axios-interceptors.html",
+        "section": "Refresh and failures",
+        "evidence": "Keep status codes accessible; on failure clear session according to policy and show user feedback."
+      },
+      "id": "MERN-Integration/02/20"
+    }
+  ]
+}

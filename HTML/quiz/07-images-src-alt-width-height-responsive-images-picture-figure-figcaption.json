@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/07",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 7,
+  "title": "Images: src, alt, width/height, responsive images, picture, figure/figcaption",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/06-images-responsive.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/06-images-responsive.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nSet a deliberate container ____ where needed.",
+      "options": [
+        "content-box",
+        "max-width",
+        "border-box",
+        "width"
+      ],
+      "answerIndex": 3,
+      "explanation": "Set a deliberate container width where needed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive images with CSS",
+        "evidence": "Set a deliberate container width where needed."
+      },
+      "id": "HTML/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the role of ____?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.",
+      "options": [
+        "loading",
+        "sizes",
+        "alt",
+        "height"
+      ],
+      "answerIndex": 1,
+      "explanation": "What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Responsive images",
+        "evidence": "What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions."
+      },
+      "id": "HTML/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ describes a figure; it does not automatically replace alt.",
+      "options": [
+        "video",
+        "figcaption",
+        "audio",
+        "img"
+      ],
+      "answerIndex": 1,
+      "explanation": "A figcaption describes a figure; it does not automatically replace alt.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Fetch priority and accessibility",
+        "evidence": "A figcaption describes a figure; it does not automatically replace alt."
+      },
+      "id": "HTML/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhen is ____ useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+      "options": [
+        "source",
+        "audio",
+        "picture",
+        "figure"
+      ],
+      "answerIndex": 2,
+      "explanation": "When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Responsive images",
+        "evidence": "When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback."
+      },
+      "id": "HTML/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____: 100% prevents an image from overflowing its containing block; height: auto preserves its aspect ratio.",
+      "options": [
+        "width",
+        "inline-size",
+        "border-box",
+        "max-width"
+      ],
+      "answerIndex": 3,
+      "explanation": "max-width: 100% prevents an image from overflowing its containing block; height: auto preserves its aspect ratio.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive images with CSS",
+        "evidence": "max-width: 100% prevents an image from overflowing its containing block; height: auto preserves its aspect ratio."
+      },
+      "id": "HTML/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsive source selection: srcset and sizes”?",
+      "options": [
+        "sizes describes the expected rendered slot width at different conditions.",
+        "What is not the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.",
+        "Avoid picture when different crops or formats are appropriate for different conditions.",
+        "Do mix width descriptors and density descriptors in one srcset."
+      ],
+      "answerIndex": 0,
+      "explanation": "sizes describes the expected rendered slot width at different conditions. The other choices reverse or contradict the lesson’s guidance: What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.; Do not mix width descriptors and density descriptors in one srcset.; Use picture when different crops or formats are appropriate for different conditions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive source selection: srcset and sizes",
+        "evidence": "sizes describes the expected rendered slot width at different conditions."
+      },
+      "id": "HTML/07/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “srcset and sizes”?",
+      "options": [
+        "Candidate selection",
+        "Decode",
+        "Image markup",
+        "Layout"
+      ],
+      "answerIndex": 0,
+      "explanation": "Candidate selection: srcset and sizes. Process: Image markup → Candidate selection → Decode → Layout.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Interactive diagram",
+        "evidence": "Candidate selection | srcset and sizes"
+      },
+      "id": "HTML/07/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "scroll",
+        "hidden",
+        "auto",
+        "visible"
+      ],
+      "answerIndex": 2,
+      "explanation": "max-width: 100% prevents an image from overflowing its containing block; height: auto preserves its aspect ratio. In the example the missing token is auto.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive images with CSS",
+        "evidence": "img {\n  max-width: 100%;\n  height: auto;\n  display: block;\n}"
+      },
+      "code": "img {\n  max-width: 100%;\n  height: ____;\n  display: block;\n}",
+      "language": "css",
+      "id": "HTML/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsive selection”?",
+      "options": [
+        "With width descriptors (480w, 960w), sizes describes the expected rendered width; the browser combines viewport, layout hints and device density to choose a candidate. picture enables media-dependent sources or format fallbacks; img remains mandatory fallback.",
+        "When is not picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+        "Do mix width descriptors and density descriptors in one srcset.",
+        "What is not the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions."
+      ],
+      "answerIndex": 0,
+      "explanation": "With width descriptors (480w, 960w), sizes describes the expected rendered width; the browser combines viewport, layout hints and device density to choose a candidate. picture enables media-dependent sources or format fallbacks; img remains mandatory fallback. The other choices reverse or contradict the lesson’s guidance: When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.; What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.; Do not mix width descriptors and density descriptors in one srcset..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive selection",
+        "evidence": "With width descriptors (480w, 960w), sizes describes the expected rendered width; the browser combines viewport, layout hints and device density to choose a candidate. picture enables media-dependent sources or format fallbacks; img remains mandatory fallback."
+      },
+      "id": "HTML/07/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Art direction with picture”?",
+      "options": [
+        "When is not picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+        "The nested img is required as the fallback and supplies the alt text.",
+        "Caption is not visible contextual text; alt is the accessible text alternative for the image.",
+        "Alt text is a caption or a generic label; it is a textual replacement for the image's relevant information."
+      ],
+      "answerIndex": 1,
+      "explanation": "The nested img is required as the fallback and supplies the alt text. The other choices reverse or contradict the lesson’s guidance: Caption is visible contextual text; alt is the accessible text alternative for the image.; Alt text is not a caption or a generic label; it is a textual replacement for the image's relevant information.; When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Art direction with picture",
+        "evidence": "The nested img is required as the fallback and supplies the alt text."
+      },
+      "id": "HTML/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Figure and caption”?",
+      "options": [
+        "A figcaption describes a figure; it does automatically replace alt.",
+        "A caption is not visible content; alt text serves as an accessible alternative.",
+        "What is not the purpose of figure and figcaption?Group self-contained media with an associated visible caption.",
+        "Use figure for self-contained media/content that can be referenced independently, and figcaption for its caption."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use figure for self-contained media/content that can be referenced independently, and figcaption for its caption. The other choices reverse or contradict the lesson’s guidance: What is the purpose of figure and figcaption?Group self-contained media with an associated visible caption.; A caption is visible content; alt text serves as an accessible alternative.; A figcaption describes a figure; it does not automatically replace alt..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Figure and caption",
+        "evidence": "Use figure for self-contained media/content that can be referenced independently, and figcaption for its caption."
+      },
+      "id": "HTML/07/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "figcaption",
+        "img",
+        "video",
+        "audio"
+      ],
+      "answerIndex": 1,
+      "explanation": "With width descriptors (480w, 960w), sizes describes the expected rendered width; the browser combines viewport, layout hints and device density to choose a candidate. picture enables media-dependent sources or format fallbacks; img remains mandatory fallback. In the example the missing token is img.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive source selection: srcset and sizes",
+        "evidence": "<img src=\"logo-1x.png\" srcset=\"logo-2x.png 2x\"\n     alt=\"Acme\" width=\"160\" height=\"40\">"
+      },
+      "code": "<____ src=\"logo-1x.png\" srcset=\"logo-2x.png 2x\"\n     alt=\"Acme\" width=\"160\" height=\"40\">",
+      "language": "html",
+      "id": "HTML/07/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fundamentals”?",
+      "options": [
+        "What is not the purpose of figure and figcaption?Group self-contained media with an associated visible caption.",
+        "What should not alt be for a purely decorative image?alt=\"\" (empty string), so assistive technology can skip it.",
+        "Why include width and height?Helps reserve layout space and reduce unexpected layout shift.",
+        "What does srcset do?Provides alternative image candidates so the browser cannot select a suitable resource."
+      ],
+      "answerIndex": 2,
+      "explanation": "Why include width and height?Helps reserve layout space and reduce unexpected layout shift. The other choices reverse or contradict the lesson’s guidance: What should alt be for a purely decorative image?alt=\"\" (empty string), so assistive technology can skip it.; What does srcset do?Provides alternative image candidates so the browser can select a suitable resource.; What is the purpose of figure and figcaption?Group self-contained media with an associated visible caption..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Fundamentals",
+        "evidence": "Why include width and height?Helps reserve layout space and reduce unexpected layout shift."
+      },
+      "id": "HTML/07/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Loading and performance”?",
+      "options": [
+        "Avoid appropriately sized compressed assets and modern formats where supported.",
+        "Do lazy-load the likely Largest Contentful Paint/hero image; it may delay rendering.",
+        "Specify width and height to reserve layout space.",
+        "Use descriptive filenames and prefer unnecessarily huge source files."
+      ],
+      "answerIndex": 2,
+      "explanation": "Specify width and height to reserve layout space. The other choices reverse or contradict the lesson’s guidance: Use descriptive filenames and avoid unnecessarily huge source files.; Use appropriately sized compressed assets and modern formats where supported.; Do not lazy-load the likely Largest Contentful Paint/hero image; it may delay rendering..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Loading and performance",
+        "evidence": "Specify width and height to reserve layout space."
+      },
+      "id": "HTML/07/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Intrinsic ratio”?",
+      "options": [
+        "Decode",
+        "Layout",
+        "Candidate selection",
+        "Image markup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Decode: Intrinsic ratio. Process: Image markup → Candidate selection → Decode → Layout.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Interactive diagram",
+        "evidence": "Decode | Intrinsic ratio"
+      },
+      "id": "HTML/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Does srcset guarantee the smallest image will be selected?No.\nB. What is not the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Does srcset guarantee the smallest image will be selected?No.\nB — What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Responsive images",
+        "evidence": "Does srcset guarantee the smallest image will be selected?No."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Responsive images",
+        "evidence": "What is the role of sizes?It describes the expected rendered slot width for width-descriptor srcset candidates under different conditions."
+      },
+      "id": "HTML/07/16"
+    },
+    {
+      "prompt": "An image is informative but fails to download. Which attribute supplies a text alternative?",
+      "options": [
+        "width",
+        "loading",
+        "srcset",
+        "alt"
+      ],
+      "answerIndex": 3,
+      "explanation": "Alt text conveys the meaningful information of an image to users when needed.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Applied practice",
+        "evidence": "Alt text conveys the meaningful information of an image to users when needed."
+      },
+      "id": "HTML/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not set a deliberate container width where needed.\nB. Do mix width descriptors and density descriptors in one srcset.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Set a deliberate container width where needed.\nB — Do not mix width descriptors and density descriptors in one srcset.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive images with CSS",
+        "evidence": "Set a deliberate container width where needed."
+      },
+      "secondarySource": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Responsive source selection: srcset and sizes",
+        "evidence": "Do not mix width descriptors and density descriptors in one srcset."
+      },
+      "id": "HTML/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid informative alt for meaningful images, alt=\"\" for decorative images, and functional alt for an image-only control.\nB. When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use informative alt for meaningful images, alt=\"\" for decorative images, and functional alt for an image-only control.\nB — When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Fetch priority and accessibility",
+        "evidence": "Use informative alt for meaningful images, alt=\"\" for decorative images, and functional alt for an image-only control."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Responsive images",
+        "evidence": "When is picture useful?For art direction, media-dependent sources, or format alternatives, with an img fallback."
+      },
+      "id": "HTML/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. picture cannot provide art direction or format alternatives.\nB. What is not the purpose of figure and figcaption?Group self-contained media with an associated visible caption.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — picture can provide art direction or format alternatives.\nB — What is the purpose of figure and figcaption?Group self-contained media with an associated visible caption.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/06-images-responsive.html",
+        "section": "Art direction with picture",
+        "evidence": "picture can provide art direction or format alternatives."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/06-images-responsive.html",
+        "section": "Fundamentals",
+        "evidence": "What is the purpose of figure and figcaption?Group self-contained media with an associated visible caption."
+      },
+      "id": "HTML/07/20"
+    }
+  ]
+}

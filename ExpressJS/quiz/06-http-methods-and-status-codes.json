@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/06",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 6,
+  "title": "HTTP methods and status codes",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/06-http-methods-status-codes.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/06-http-methods-status-codes.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDistinguishes ____ failure from insufficient permission.",
+      "options": [
+        "role-based access",
+        "resource-level access",
+        "authentication",
+        "ownership check"
+      ],
+      "answerIndex": 2,
+      "explanation": "Distinguishes authentication failure from insufficient permission.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interview practice",
+        "evidence": "Distinguishes authentication failure from insufficient permission."
+      },
+      "id": "ExpressJS/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid returning ____ for every failure.",
+      "options": [
+        "200",
+        "204",
+        "500",
+        "403"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid returning 200 for every failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Consistent contracts",
+        "evidence": "Avoid returning 200 for every failure."
+      },
+      "id": "ExpressJS/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nYes; resource effect can remain idempotent even when second response is ____.",
+      "options": [
+        "404",
+        "422",
+        "201",
+        "200"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yes; resource effect can remain idempotent even when second response is 404.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interview practice",
+        "evidence": "Yes; resource effect can remain idempotent even when second response is 404."
+      },
+      "id": "ExpressJS/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHEAD returns ____ without body.",
+      "options": [
+        "colspan",
+        "rowspan",
+        "headers",
+        "caption"
+      ],
+      "answerIndex": 2,
+      "explanation": "HEAD returns headers without body.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "HTTP methods",
+        "evidence": "HEAD returns headers without body."
+      },
+      "id": "ExpressJS/06/04"
+    },
+    {
+      "prompt": "What status indicates successful completion with no response content?",
+      "options": [
+        "400",
+        "503",
+        "201",
+        "204"
+      ],
+      "answerIndex": 3,
+      "explanation": "204 No Content indicates success without a response body.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Applied practice",
+        "evidence": "204 No Content indicates success without a response body."
+      },
+      "id": "ExpressJS/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDocument client errors and standardized message/error code; no internal ____ on production.",
+      "options": [
+        "hash map",
+        "stack",
+        "array",
+        "linked list"
+      ],
+      "answerIndex": 1,
+      "explanation": "Document client errors and standardized message/error code; no internal stack on production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Consistent contracts",
+        "evidence": "Document client errors and standardized message/error code; no internal stack on production."
+      },
+      "id": "ExpressJS/06/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nYes; resource ____ can remain idempotent even when second response is 404.",
+      "options": [
+        "commit",
+        "render",
+        "effect",
+        "event handler"
+      ],
+      "answerIndex": 2,
+      "explanation": "Yes; resource effect can remain idempotent even when second response is 404.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interview practice",
+        "evidence": "Yes; resource effect can remain idempotent even when second response is 404."
+      },
+      "id": "ExpressJS/06/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDocument client errors and standardized message/error code; no internal stack on ____.",
+      "options": [
+        "preview",
+        "development",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 3,
+      "explanation": "Document client errors and standardized message/error code; no internal stack on production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Consistent contracts",
+        "evidence": "Document client errors and standardized message/error code; no internal stack on production."
+      },
+      "id": "ExpressJS/06/08"
+    },
+    {
+      "prompt": "Which stage follows “Method” in the lesson diagram?",
+      "options": [
+        "Handler",
+        "Client",
+        "Status",
+        "Method"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | Handler | Status | Client"
+      },
+      "id": "ExpressJS/06/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Outcome semantics”?",
+      "options": [
+        "Method",
+        "Handler",
+        "Status",
+        "Client"
+      ],
+      "answerIndex": 2,
+      "explanation": "Status: Outcome semantics. Process: Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Status | Outcome semantics"
+      },
+      "id": "ExpressJS/06/10"
+    },
+    {
+      "prompt": "Which method is conventionally used for partial modification of a resource?",
+      "options": [
+        "OPTIONS",
+        "PATCH",
+        "HEAD",
+        "GET"
+      ],
+      "answerIndex": 1,
+      "explanation": "PATCH applies a partial modification rather than retrieving a resource.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Applied practice",
+        "evidence": "PATCH applies a partial modification rather than retrieving a resource."
+      },
+      "id": "ExpressJS/06/11"
+    },
+    {
+      "prompt": "Which status represents an unexpected server-side failure?",
+      "options": [
+        "401",
+        "201",
+        "304",
+        "500"
+      ],
+      "answerIndex": 3,
+      "explanation": "500 Internal Server Error indicates an unexpected server error.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Applied practice",
+        "evidence": "500 Internal Server Error indicates an unexpected server error."
+      },
+      "id": "ExpressJS/06/12"
+    },
+    {
+      "prompt": "For HTTP methods and status codes:\nWhich stage follows “Handler” in the lesson diagram?",
+      "options": [
+        "Method",
+        "Client",
+        "Handler",
+        "Status"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | Handler | Status | Client"
+      },
+      "id": "ExpressJS/06/13"
+    },
+    {
+      "prompt": "For HTTP methods and status codes:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Client",
+        "Method",
+        "Handler",
+        "Status"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | Handler | Status | Client"
+      },
+      "id": "ExpressJS/06/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Interpret response”?",
+      "options": [
+        "Client",
+        "Status",
+        "Handler",
+        "Method"
+      ],
+      "answerIndex": 0,
+      "explanation": "Client: Interpret response. Process: Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Client | Interpret response"
+      },
+      "id": "ExpressJS/06/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Evaluate resource”?",
+      "options": [
+        "Method",
+        "Client",
+        "Handler",
+        "Status"
+      ],
+      "answerIndex": 2,
+      "explanation": "Handler: Evaluate resource. Process: Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Handler | Evaluate resource"
+      },
+      "id": "ExpressJS/06/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Intent”?",
+      "options": [
+        "Handler",
+        "Method",
+        "Status",
+        "Client"
+      ],
+      "answerIndex": 1,
+      "explanation": "Method: Intent. Process: Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | Intent"
+      },
+      "id": "ExpressJS/06/17"
+    },
+    {
+      "prompt": "Which stage follows “Status” in the lesson diagram?",
+      "options": [
+        "Status",
+        "Handler",
+        "Method",
+        "Client"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Method → Handler → Status → Client.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interactive diagram",
+        "evidence": "Method | Handler | Status | Client"
+      },
+      "id": "ExpressJS/06/18"
+    },
+    {
+      "prompt": "Which status describes an unauthenticated request requiring credentials?",
+      "options": [
+        "401",
+        "204",
+        "403",
+        "201"
+      ],
+      "answerIndex": 0,
+      "explanation": "401 indicates missing or invalid authentication; 403 indicates access is forbidden.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Applied practice",
+        "evidence": "401 indicates missing or invalid authentication; 403 indicates access is forbidden."
+      },
+      "id": "ExpressJS/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Yes; resource effect cannot remain idempotent even when second response is 404.\nB. Avoid returning 200 for every failure.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Yes; resource effect can remain idempotent even when second response is 404.\nB — Avoid returning 200 for every failure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Interview practice",
+        "evidence": "Yes; resource effect can remain idempotent even when second response is 404."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/06-http-methods-status-codes.html",
+        "section": "Consistent contracts",
+        "evidence": "Avoid returning 200 for every failure."
+      },
+      "id": "ExpressJS/06/20"
+    }
+  ]
+}

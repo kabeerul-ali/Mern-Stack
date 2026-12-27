@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/23",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 23,
+  "title": "React DevTools, debugging, rendering performance",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/23-react-devtools-debug-rendering.html"
+  ],
+  "qaPaths": [
+    "React/qa/23-react-devtools-debug-rendering.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA rerender is not necessarily a DOM ____.",
+      "options": [
+        "shallow copy",
+        "reference",
+        "immutable update",
+        "mutation"
+      ],
+      "answerIndex": 3,
+      "explanation": "A rerender is not necessarily a DOM mutation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Production-aware checks",
+        "evidence": "A rerender is not necessarily a DOM mutation."
+      },
+      "id": "React/23/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBrowser ____/Network reveal runtime and request errors.",
+      "options": [
+        "Storage",
+        "Performance",
+        "Console",
+        "Application"
+      ],
+      "answerIndex": 2,
+      "explanation": "Browser Console/Network reveal runtime and request errors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Browser Console/Network reveal runtime and request errors."
+      },
+      "id": "React/23/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ Console/Network reveal runtime and request errors.",
+      "options": [
+        "proxy",
+        "Browser",
+        "database",
+        "load balancer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Browser Console/Network reveal runtime and request errors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Browser Console/Network reveal runtime and request errors."
+      },
+      "id": "React/23/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA rerender is not necessarily a ____ mutation.",
+      "options": [
+        "event loop",
+        "HTML",
+        "BOM",
+        "DOM"
+      ],
+      "answerIndex": 3,
+      "explanation": "A rerender is not necessarily a DOM mutation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Production-aware checks",
+        "evidence": "A rerender is not necessarily a DOM mutation."
+      },
+      "id": "React/23/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFirst keep state near its usage and avoid duplicate ____ data; only memoize measured expensive work.",
+      "options": [
+        "global",
+        "local",
+        "controlled",
+        "derived"
+      ],
+      "answerIndex": 3,
+      "explanation": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work."
+      },
+      "id": "React/23/05"
+    },
+    {
+      "prompt": "For React DevTools, debugging, rendering performance:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid source maps and breakpoints, not guesses.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "A rerender is necessarily a DOM mutation.",
+        "Measuring render/commit performance to locate bottlenecks."
+      ],
+      "answerIndex": 3,
+      "explanation": "Measuring render/commit performance to locate bottlenecks. The other choices reverse or contradict the lesson’s guidance: Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; Use source maps and breakpoints, not guesses.; A rerender is not necessarily a DOM mutation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Interview practice",
+        "evidence": "Measuring render/commit performance to locate bottlenecks."
+      },
+      "id": "React/23/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Inspect actual state”?",
+      "options": [
+        "First keep state near its usage and prefer duplicate derived data; only memoize measured expensive work.",
+        "React DevTools Components shows props, state/hooks and component hierarchy; Profiler measures commits and rendering work.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "Avoid source maps and breakpoints, not guesses."
+      ],
+      "answerIndex": 1,
+      "explanation": "React DevTools Components shows props, state/hooks and component hierarchy; Profiler measures commits and rendering work. The other choices reverse or contradict the lesson’s guidance: Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.; Use source maps and breakpoints, not guesses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "React DevTools Components shows props, state/hooks and component hierarchy; Profiler measures commits and rendering work."
+      },
+      "id": "React/23/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Production-aware checks”?",
+      "options": [
+        "Development Strict Mode and dev builds add overhead, so verify production build when measuring.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "A rerender is necessarily a DOM mutation.",
+        "Avoid source maps and breakpoints, not guesses."
+      ],
+      "answerIndex": 0,
+      "explanation": "Development Strict Mode and dev builds add overhead, so verify production build when measuring. The other choices reverse or contradict the lesson’s guidance: A rerender is not necessarily a DOM mutation.; Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; Use source maps and breakpoints, not guesses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Production-aware checks",
+        "evidence": "Development Strict Mode and dev builds add overhead, so verify production build when measuring."
+      },
+      "id": "React/23/08"
+    },
+    {
+      "prompt": "For React DevTools, debugging, rendering performance:\nWhich statement matches the lesson’s guidance in “Production-aware checks”?",
+      "options": [
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "Avoid source maps and breakpoints, not guesses.",
+        "Record before/after measurements and ensure accessibility/correctness unchanged.",
+        "A rerender is necessarily a DOM mutation."
+      ],
+      "answerIndex": 2,
+      "explanation": "Record before/after measurements and ensure accessibility/correctness unchanged. The other choices reverse or contradict the lesson’s guidance: A rerender is not necessarily a DOM mutation.; Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; Use source maps and breakpoints, not guesses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Production-aware checks",
+        "evidence": "Record before/after measurements and ensure accessibility/correctness unchanged."
+      },
+      "id": "React/23/09"
+    },
+    {
+      "prompt": "For React DevTools, debugging, rendering performance:\nWhich statement matches the lesson’s guidance in “Inspect actual state”?",
+      "options": [
+        "Browser Console/Network reveal runtime and request errors.",
+        "First keep state near its usage and prefer duplicate derived data; only memoize measured expensive work.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "Avoid source maps and breakpoints, not guesses."
+      ],
+      "answerIndex": 0,
+      "explanation": "Browser Console/Network reveal runtime and request errors. The other choices reverse or contradict the lesson’s guidance: Use source maps and breakpoints, not guesses.; Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Browser Console/Network reveal runtime and request errors."
+      },
+      "id": "React/23/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Slow interaction”?",
+      "options": [
+        "Verify",
+        "Reproduce",
+        "Profile",
+        "Isolate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reproduce: Slow interaction. Process: Reproduce → Profile → Isolate → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Reproduce | Slow interaction"
+      },
+      "id": "React/23/11"
+    },
+    {
+      "prompt": "For React DevTools, debugging, rendering performance:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "A rerender is necessarily a DOM mutation.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "First keep state near its usage and prefer duplicate derived data; only memoize measured expensive work.",
+        "React computes a new tree; commit updates only necessary host changes."
+      ],
+      "answerIndex": 3,
+      "explanation": "React computes a new tree; commit updates only necessary host changes. The other choices reverse or contradict the lesson’s guidance: Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.; A rerender is not necessarily a DOM mutation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Interview practice",
+        "evidence": "React computes a new tree; commit updates only necessary host changes."
+      },
+      "id": "React/23/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Performance diagnosis”?",
+      "options": [
+        "First keep state near its usage and prefer duplicate derived data; only memoize measured expensive work.",
+        "Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.",
+        "Avoid source maps and breakpoints, not guesses.",
+        "A rerender is necessarily a DOM mutation."
+      ],
+      "answerIndex": 1,
+      "explanation": "Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates. The other choices reverse or contradict the lesson’s guidance: First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.; A rerender is not necessarily a DOM mutation.; Use source maps and breakpoints, not guesses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates."
+      },
+      "id": "React/23/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Compare actual measurements”?",
+      "options": [
+        "Verify",
+        "Reproduce",
+        "Isolate",
+        "Profile"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verify: Compare actual measurements. Process: Reproduce → Profile → Isolate → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Interactive diagram",
+        "evidence": "Verify | Compare actual measurements"
+      },
+      "id": "React/23/14"
+    },
+    {
+      "prompt": "For React DevTools, debugging, rendering performance:\nWhich statement matches the lesson’s guidance in “Performance diagnosis”?",
+      "options": [
+        "A rerender is necessarily a DOM mutation.",
+        "Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+        "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.",
+        "Avoid source maps and breakpoints, not guesses."
+      ],
+      "answerIndex": 2,
+      "explanation": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work. The other choices reverse or contradict the lesson’s guidance: Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.; A rerender is not necessarily a DOM mutation.; Use source maps and breakpoints, not guesses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work."
+      },
+      "id": "React/23/15"
+    },
+    {
+      "prompt": "Which tool helps identify components that render frequently and measure render durations?",
+      "options": [
+        "The Git index",
+        "MongoDB Compass",
+        "React DevTools Profiler",
+        "A CSS reset"
+      ],
+      "answerIndex": 2,
+      "explanation": "The profiler records React commits and rendering costs.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Applied practice",
+        "evidence": "The profiler records React commits and rendering costs."
+      },
+      "id": "React/23/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.\nB. Identify which state change causes a costly render, whether children do not have changed props, and whether an effect triggers repeated state updates.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.\nB — Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work."
+      },
+      "secondarySource": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates."
+      },
+      "id": "React/23/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.\nB. Use source maps and breakpoints, not guesses.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates.\nB — Use source maps and breakpoints, not guesses.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "Identify which state change causes a costly render, whether children have changed props, and whether an effect triggers repeated state updates."
+      },
+      "secondarySource": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Use source maps and breakpoints, not guesses."
+      },
+      "id": "React/23/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use source maps and breakpoints, not guesses.\nB. A rerender is necessarily a DOM mutation.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use source maps and breakpoints, not guesses.\nB — A rerender is not necessarily a DOM mutation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Use source maps and breakpoints, not guesses."
+      },
+      "secondarySource": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Production-aware checks",
+        "evidence": "A rerender is not necessarily a DOM mutation."
+      },
+      "id": "React/23/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid source maps and breakpoints, not guesses.\nB. First keep state near its usage and prefer duplicate derived data; only memoize measured expensive work.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use source maps and breakpoints, not guesses.\nB — First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Inspect actual state",
+        "evidence": "Use source maps and breakpoints, not guesses."
+      },
+      "secondarySource": {
+        "path": "React/23-react-devtools-debug-rendering.html",
+        "section": "Performance diagnosis",
+        "evidence": "First keep state near its usage and avoid duplicate derived data; only memoize measured expensive work."
+      },
+      "id": "React/23/20"
+    }
+  ]
+}

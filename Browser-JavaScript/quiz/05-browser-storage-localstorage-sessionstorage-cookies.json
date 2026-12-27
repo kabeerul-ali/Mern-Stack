@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/05",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 5,
+  "title": "Browser storage: localStorage, sessionStorage, cookies",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/05-browser-storage-cookies.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/05-browser-storage-cookies.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nCookies are not a replacement for ____; protect server endpoints and plan CSRF defenses.",
+      "options": [
+        "schema validation",
+        "sanitization",
+        "authentication",
+        "authorization"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses."
+      },
+      "id": "Browser-JavaScript/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nlocalStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab ____.",
+      "options": [
+        "session",
+        "cookie",
+        "JWT",
+        "access token"
+      ],
+      "answerIndex": 0,
+      "explanation": "localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Storage lifetimes and boundaries",
+        "evidence": "localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session."
+      },
+      "id": "Browser-JavaScript/05/02"
+    },
+    {
+      "prompt": "Why not store a JS object directly?",
+      "options": [
+        "Web Storage stores strings; serialize and validate on read.",
+        "Web Performance stores strings; serialize and validate on read.",
+        "No. Scripts on the origin can read it, and sensitive credentials should not be stored there.",
+        "Web Application stores strings; serialize and validate on read."
+      ],
+      "answerIndex": 0,
+      "explanation": "Web Storage stores strings; serialize and validate on read.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Interview practice",
+        "evidence": "Web Storage stores strings; serialize and validate on read."
+      },
+      "id": "Browser-JavaScript/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by ____.",
+      "options": [
+        "body",
+        "script",
+        "doctype",
+        "meta"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script."
+      },
+      "id": "Browser-JavaScript/05/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStorage values are strings; JSON stringify/parse structured preferences with ____ and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.",
+      "options": [
+        "rate limiting",
+        "Helmet",
+        "validation",
+        "request size limit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself."
+      },
+      "id": "Browser-JavaScript/05/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ storage is intentionally blocked.",
+      "options": [
+        "muted",
+        "preload",
+        "loop",
+        "Sandbox"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sandbox storage is intentionally blocked.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/05-browser-storage-cookies.html",
+        "section": "Practical scenario",
+        "evidence": "Sandbox storage is intentionally blocked."
+      },
+      "id": "Browser-JavaScript/05/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Restore defaults”?",
+      "options": [
+        "Preference object",
+        "Origin storage",
+        "Read + parse",
+        "Serialize JSON"
+      ],
+      "answerIndex": 2,
+      "explanation": "Read + parse: Restore defaults. Process: Preference object → Serialize JSON → Origin storage → Read + parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Interactive diagram",
+        "evidence": "Read + parse | Restore defaults"
+      },
+      "id": "Browser-JavaScript/05/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Storage lifetimes and boundaries”?",
+      "options": [
+        "localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.",
+        "Quotas/policies vary, private modes cannot restrict access and file:// behavior is unspecified.",
+        "Do store passwords or sensitive tokens casually in JS-accessible storage.",
+        "Storage values are not strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself."
+      ],
+      "answerIndex": 0,
+      "explanation": "localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session. The other choices reverse or contradict the lesson’s guidance: Quotas/policies vary, private modes can restrict access and file:// behavior is unspecified.; Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.; Do not store passwords or sensitive tokens casually in JS-accessible storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Storage lifetimes and boundaries",
+        "evidence": "localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session."
+      },
+      "id": "Browser-JavaScript/05/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Browser storage: localStorage, sessionStorage and cookies”?",
+      "options": [
+        "Cookies are a replacement for authorization; protect server endpoints and plan CSRF defenses.",
+        "localStorage is not synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.",
+        "Quotas/policies vary, private modes cannot restrict access and file:// behavior is unspecified.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.; Quotas/policies vary, private modes can restrict access and file:// behavior is unspecified.; Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Browser storage: localStorage, sessionStorage and cookies",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/05/09"
+    },
+    {
+      "prompt": "For Browser storage: localStorage, sessionStorage, cookies:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Never provide a fallback when storage is unavailable.",
+        "Do store passwords or sensitive tokens casually in JS-accessible storage.",
+        "Storage values are not strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.",
+        "Web Storage stores strings; serialize and validate on read."
+      ],
+      "answerIndex": 3,
+      "explanation": "Web Storage stores strings; serialize and validate on read. The other choices reverse or contradict the lesson’s guidance: Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.; Do not store passwords or sensitive tokens casually in JS-accessible storage.; Always provide a fallback when storage is unavailable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Interview practice",
+        "evidence": "Web Storage stores strings; serialize and validate on read."
+      },
+      "id": "Browser-JavaScript/05/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Serialization, sync and errors”?",
+      "options": [
+        "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies can be read by script.",
+        "Never provide a fallback when storage is unavailable.",
+        "IndexedDB is an asynchronous database for larger structured data.",
+        "Storage values are not strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself."
+      ],
+      "answerIndex": 2,
+      "explanation": "IndexedDB is an asynchronous database for larger structured data. The other choices reverse or contradict the lesson’s guidance: Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.; Always provide a fallback when storage is unavailable.; Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "IndexedDB is an asynchronous database for larger structured data."
+      },
+      "id": "Browser-JavaScript/05/11"
+    },
+    {
+      "prompt": "For Browser storage: localStorage, sessionStorage, cookies:\nWhich statement matches the lesson’s guidance in “Storage lifetimes and boundaries”?",
+      "options": [
+        "localStorage is not synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.",
+        "Quotas/policies vary, private modes can restrict access and file:// behavior is unspecified.",
+        "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies can be read by script.",
+        "Cookies are a replacement for authorization; protect server endpoints and plan CSRF defenses."
+      ],
+      "answerIndex": 1,
+      "explanation": "Quotas/policies vary, private modes can restrict access and file:// behavior is unspecified. The other choices reverse or contradict the lesson’s guidance: localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session.; Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script.; Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Storage lifetimes and boundaries",
+        "evidence": "Quotas/policies vary, private modes can restrict access and file:// behavior is unspecified."
+      },
+      "id": "Browser-JavaScript/05/12"
+    },
+    {
+      "prompt": "For Browser storage: localStorage, sessionStorage, cookies:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Sandbox storage is not intentionally blocked.",
+        "Implement preference save/restore in a normal same-origin page with try/catch.",
+        "Storage values are not strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.",
+        "localStorage is not synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session."
+      ],
+      "answerIndex": 1,
+      "explanation": "Implement preference save/restore in a normal same-origin page with try/catch. The other choices reverse or contradict the lesson’s guidance: Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.; Sandbox storage is intentionally blocked.; localStorage is synchronous string storage scoped to origin and persists until cleared or browser policy removes it. sessionStorage is origin- and top-level browsing-context scoped and generally lasts that tab session..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/05-browser-storage-cookies.html",
+        "section": "Practical scenario",
+        "evidence": "Implement preference save/restore in a normal same-origin page with try/catch."
+      },
+      "id": "Browser-JavaScript/05/13"
+    },
+    {
+      "prompt": "For Browser storage: localStorage, sessionStorage, cookies:\nIn the lesson’s process, which stage corresponds to “String”?",
+      "options": [
+        "Origin storage",
+        "Serialize JSON",
+        "Preference object",
+        "Read + parse"
+      ],
+      "answerIndex": 1,
+      "explanation": "Serialize JSON: String. Process: Preference object → Serialize JSON → Origin storage → Read + parse.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Interactive diagram",
+        "evidence": "Serialize JSON | String"
+      },
+      "id": "Browser-JavaScript/05/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Cookies and security”?",
+      "options": [
+        "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies can be read by script.",
+        "Cookies are a replacement for authorization; protect server endpoints and plan CSRF defenses.",
+        "Never provide a fallback when storage is unavailable.",
+        "Do not store passwords or sensitive tokens casually in JS-accessible storage."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not store passwords or sensitive tokens casually in JS-accessible storage. The other choices reverse or contradict the lesson’s guidance: Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script.; Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses.; Always provide a fallback when storage is unavailable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Do not store passwords or sensitive tokens casually in JS-accessible storage."
+      },
+      "id": "Browser-JavaScript/05/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not store passwords or sensitive tokens casually in JS-accessible storage.\nB. Sandbox storage is not intentionally blocked.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Do not store passwords or sensitive tokens casually in JS-accessible storage.\nB — Sandbox storage is intentionally blocked.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Do not store passwords or sensitive tokens casually in JS-accessible storage."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/05-browser-storage-cookies.html",
+        "section": "Practical scenario",
+        "evidence": "Sandbox storage is intentionally blocked."
+      },
+      "id": "Browser-JavaScript/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.\nB. Never provide a fallback when storage is unavailable.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself.\nB — Always provide a fallback when storage is unavailable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "Storage values are strings; JSON stringify/parse structured preferences with validation and catch parse/quota errors. storage events notify other same-origin documents, not the writer itself."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "Always provide a fallback when storage is unavailable."
+      },
+      "id": "Browser-JavaScript/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Cookies are a replacement for authorization; protect server endpoints and plan CSRF defenses.\nB. Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses.\nB — Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Cookies are not a replacement for authorization; protect server endpoints and plan CSRF defenses."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Cookies and security",
+        "evidence": "Cookies can be sent automatically on matching requests according to domain/path, expiry, SameSite and Secure attributes; HttpOnly cookies cannot be read by script."
+      },
+      "id": "Browser-JavaScript/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. IndexedDB is an asynchronous database for larger structured data.\nB. Always provide a fallback when storage is unavailable.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — IndexedDB is an asynchronous database for larger structured data.\nB — Always provide a fallback when storage is unavailable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "IndexedDB is an asynchronous database for larger structured data."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Serialization, sync and errors",
+        "evidence": "Always provide a fallback when storage is unavailable."
+      },
+      "id": "Browser-JavaScript/05/19"
+    },
+    {
+      "prompt": "Which storage is scoped to the current tab's page session and survives a reload of that tab?",
+      "options": [
+        "A DOM attribute only",
+        "An ordinary local variable",
+        "sessionStorage",
+        "localStorage"
+      ],
+      "answerIndex": 2,
+      "explanation": "sessionStorage is scoped by origin and page session and survives reloads until the session ends.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/05-browser-storage-cookies.html",
+        "section": "Applied practice",
+        "evidence": "sessionStorage is scoped by origin and page session and survives reloads until the session ends."
+      },
+      "id": "Browser-JavaScript/05/20"
+    }
+  ]
+}

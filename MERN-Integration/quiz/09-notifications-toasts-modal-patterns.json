@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/09",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 9,
+  "title": "Notifications, toasts, modal patterns",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/09-notifications-toast-modal.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/09-notifications-toast-modal.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ state belongs near feature or shared only if necessary.",
+      "options": [
+        "toast",
+        "Modal",
+        "alert",
+        "dialog"
+      ],
+      "answerIndex": 1,
+      "explanation": "Modal state belongs near feature or shared only if necessary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Lifecycle",
+        "evidence": "Modal state belongs near feature or shared only if necessary."
+      },
+      "id": "MERN-Integration/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUser returns to previous context after closing ____.",
+      "options": [
+        "dialog",
+        "status message",
+        "alert",
+        "modal"
+      ],
+      "answerIndex": 3,
+      "explanation": "User returns to previous context after closing modal.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Interview practice",
+        "evidence": "User returns to previous context after closing modal."
+      },
+      "id": "MERN-Integration/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.",
+      "options": [
+        "alert",
+        "Toast",
+        "dialog",
+        "status message"
+      ],
+      "answerIndex": 1,
+      "explanation": "Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Lifecycle",
+        "evidence": "Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event."
+      },
+      "id": "MERN-Integration/09/03"
+    },
+    {
+      "prompt": "When toast vs inline error?",
+      "options": [
+        "Toast for asynchronous general feedback; inline-block for actionable field-specific errors.",
+        "Toast for asynchronous general feedback; block for actionable field-specific errors.",
+        "User returns to previous context after closing modal.",
+        "Toast for asynchronous general feedback; inline for actionable field-specific errors."
+      ],
+      "answerIndex": 3,
+      "explanation": "Toast for asynchronous general feedback; inline for actionable field-specific errors.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Interview practice",
+        "evidence": "Toast for asynchronous general feedback; inline for actionable field-specific errors."
+      },
+      "id": "MERN-Integration/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse live region role=status or appropriate alert for urgent error; do not steal focus for ordinary ____.",
+      "options": [
+        "client error",
+        "redirection",
+        "success",
+        "informational response"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success."
+      },
+      "id": "MERN-Integration/09/05"
+    },
+    {
+      "prompt": "Why focus restore?",
+      "options": [
+        "User returns to previous context after closing dialog.",
+        "User returns to previous context after closing status message.",
+        "User returns to previous context after closing modal.",
+        "Toast for asynchronous general feedback; inline for actionable field-specific errors."
+      ],
+      "answerIndex": 2,
+      "explanation": "User returns to previous context after closing modal.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Interview practice",
+        "evidence": "User returns to previous context after closing modal."
+      },
+      "id": "MERN-Integration/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ errors belong near affected fields; toast/status informs non-blocking outcomes.",
+      "options": [
+        "Inline",
+        "inline-block",
+        "flex",
+        "none"
+      ],
+      "answerIndex": 0,
+      "explanation": "Inline errors belong near affected fields; toast/status informs non-blocking outcomes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Inline errors belong near affected fields; toast/status informs non-blocking outcomes."
+      },
+      "id": "MERN-Integration/09/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for...in",
+        "do-while",
+        "for",
+        "for...of"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Worked example",
+        "evidence": "import {useState} from \"react\";\nexport default function App(){const [msg,setMsg]=useState(\"\");return <><button onClick={()=>setMsg(\"Saved in local demo\")}>Save</button><p role=\"status\">{msg}</p></>}\n// Use a native dialog/accessible library for true modal behavior."
+      },
+      "code": "import {useState} from \"react\";\nexport default function App(){const [msg,setMsg]=useState(\"\");return <><button onClick={()=>setMsg(\"Saved in local demo\")}>Save</button><p role=\"status\">{msg}</p></>}\n// Use a native dialog/accessible library ____ true modal behavior.",
+      "language": "jsx",
+      "id": "MERN-Integration/09/08"
+    },
+    {
+      "prompt": "For Notifications, toasts, modal patterns:\nWhich statement matches the lesson’s guidance in “Lifecycle”?",
+      "options": [
+        "Toast queue needs stable IDs, timers cleanup and manual dismissal; prefer repeated notifications for same event.",
+        "Use live region role=status or appropriate alert for urgent error; do steal focus for ordinary success.",
+        "Do communicate meaning through color only.",
+        "Modal state belongs near feature or shared only if necessary."
+      ],
+      "answerIndex": 3,
+      "explanation": "Modal state belongs near feature or shared only if necessary. The other choices reverse or contradict the lesson’s guidance: Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.; Do not communicate meaning through color only.; Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Lifecycle",
+        "evidence": "Modal state belongs near feature or shared only if necessary."
+      },
+      "id": "MERN-Integration/09/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "status message",
+        "dialog",
+        "alert",
+        "toast"
+      ],
+      "answerIndex": 1,
+      "explanation": "Native dialog or accessible library manages modal semantics; ensure labeling, initial focus, focus containment/restoration, Escape and background inertness. In the example the missing token is dialog.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Worked example",
+        "evidence": "import {useState} from \"react\";\nexport default function App(){const [msg,setMsg]=useState(\"\");return <><button onClick={()=>setMsg(\"Saved in local demo\")}>Save</button><p role=\"status\">{msg}</p></>}\n// Use a native dialog/accessible library for true modal behavior."
+      },
+      "code": "import {useState} from \"react\";\nexport default function App(){const [msg,setMsg]=useState(\"\");return <><button onClick={()=>setMsg(\"Saved in local demo\")}>Save</button><p role=\"status\">{msg}</p></>}\n// Use a native ____/accessible library for true modal behavior.",
+      "language": "jsx",
+      "id": "MERN-Integration/09/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trigger”?",
+      "options": [
+        "Dialog",
+        "Feedback",
+        "Action",
+        "State"
+      ],
+      "answerIndex": 2,
+      "explanation": "Action: Trigger. Process: Action → State → Feedback → Dialog.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Interactive diagram",
+        "evidence": "Action | Trigger"
+      },
+      "id": "MERN-Integration/09/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Modal design”?",
+      "options": [
+        "Confirmation should identify target and consequences.",
+        "Use live region role=status or appropriate alert for urgent error; do steal focus for ordinary success.",
+        "Toast queue needs stable IDs, timers cleanup and manual dismissal; prefer repeated notifications for same event.",
+        "Do communicate meaning through color only."
+      ],
+      "answerIndex": 0,
+      "explanation": "Confirmation should identify target and consequences. The other choices reverse or contradict the lesson’s guidance: Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.; Do not communicate meaning through color only.; Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Modal design",
+        "evidence": "Confirmation should identify target and consequences."
+      },
+      "id": "MERN-Integration/09/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pending/success”?",
+      "options": [
+        "Dialog",
+        "Action",
+        "State",
+        "Feedback"
+      ],
+      "answerIndex": 2,
+      "explanation": "State: Pending/success. Process: Action → State → Feedback → Dialog.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Pending/success"
+      },
+      "id": "MERN-Integration/09/13"
+    },
+    {
+      "prompt": "For Notifications, toasts, modal patterns:\nWhich statement matches the lesson’s guidance in “Modal design”?",
+      "options": [
+        "Do communicate meaning through color only.",
+        "Native dialog or accessible library manages modal semantics; ensure labeling, initial focus, focus containment/restoration, Escape and background inertness.",
+        "Confirmation should not identify target and consequences.",
+        "Use live region role=status or appropriate alert for urgent error; do steal focus for ordinary success."
+      ],
+      "answerIndex": 1,
+      "explanation": "Native dialog or accessible library manages modal semantics; ensure labeling, initial focus, focus containment/restoration, Escape and background inertness. The other choices reverse or contradict the lesson’s guidance: Confirmation should identify target and consequences.; Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.; Do not communicate meaning through color only..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Modal design",
+        "evidence": "Native dialog or accessible library manages modal semantics; ensure labeling, initial focus, focus containment/restoration, Escape and background inertness."
+      },
+      "id": "MERN-Integration/09/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Feedback semantics”?",
+      "options": [
+        "Toast queue needs stable IDs, timers cleanup and manual dismissal; prefer repeated notifications for same event.",
+        "Confirmation should not identify target and consequences.",
+        "Use live region role=status or appropriate alert for urgent error; do steal focus for ordinary success.",
+        "Do not communicate meaning through color only."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not communicate meaning through color only. The other choices reverse or contradict the lesson’s guidance: Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.; Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.; Confirmation should identify target and consequences..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Do not communicate meaning through color only."
+      },
+      "id": "MERN-Integration/09/15"
+    },
+    {
+      "prompt": "Which interface suits a brief non-blocking save confirmation?",
+      "options": [
+        "An invisible console message",
+        "Toast or live status message",
+        "A full new browser tab",
+        "Blocking modal requiring extra steps"
+      ],
+      "answerIndex": 1,
+      "explanation": "A toast/status message can announce transient feedback without unnecessarily interrupting the workflow.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Applied practice",
+        "evidence": "A toast/status message can announce transient feedback without unnecessarily interrupting the workflow."
+      },
+      "id": "MERN-Integration/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Confirmation should identify target and consequences.\nB. Toast queue needs stable IDs, timers cleanup and manual dismissal; prefer repeated notifications for same event.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Confirmation should identify target and consequences.\nB — Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Modal design",
+        "evidence": "Confirmation should identify target and consequences."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Lifecycle",
+        "evidence": "Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event."
+      },
+      "id": "MERN-Integration/09/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not communicate meaning through color only.\nB. Use live region role=status or appropriate alert for urgent error; do steal focus for ordinary success.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not communicate meaning through color only.\nB — Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Do not communicate meaning through color only."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success."
+      },
+      "id": "MERN-Integration/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Toast queue needs stable IDs, timers cleanup and manual dismissal; prefer repeated notifications for same event.\nB. Do communicate meaning through color only.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event.\nB — Do not communicate meaning through color only.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Lifecycle",
+        "evidence": "Toast queue needs stable IDs, timers cleanup and manual dismissal; avoid repeated notifications for same event."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Do not communicate meaning through color only."
+      },
+      "id": "MERN-Integration/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Confirmation should identify target and consequences.\nB. Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Confirmation should identify target and consequences.\nB — Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Modal design",
+        "evidence": "Confirmation should identify target and consequences."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/09-notifications-toast-modal.html",
+        "section": "Feedback semantics",
+        "evidence": "Use live region role=status or appropriate alert for urgent error; do not steal focus for ordinary success."
+      },
+      "id": "MERN-Integration/09/20"
+    }
+  ]
+}

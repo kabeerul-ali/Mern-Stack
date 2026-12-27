@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/03",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 3,
+  "title": "MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/03-capstone-mongo-schemas-indexes.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/03-capstone-mongo-schemas-indexes.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nSnapshot ____ prices from authoritative product data.",
+      "options": [
+        "flex-basis",
+        "order",
+        "flex-grow",
+        "gap"
+      ],
+      "answerIndex": 1,
+      "explanation": "Snapshot order prices from authoritative product data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Snapshot order prices from authoritative product data."
+      },
+      "id": "Capstone/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate required lengths/types/enums/positive quantity and safe integer currency; ____ key for scoped identifiers.",
+      "options": [
+        "default",
+        "enum",
+        "type",
+        "unique"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers."
+      },
+      "id": "Capstone/03/02"
+    },
+    {
+      "prompt": "Why tenant + owner filter?",
+      "options": [
+        "Protect isolation and support scoped query/index.",
+        "Historical item price/name should remain consistent after catalogue edits.",
+        "Protect isolation and support scoped query/field.",
+        "Protect isolation and support scoped query/collection."
+      ],
+      "answerIndex": 0,
+      "explanation": "Protect isolation and support scoped query/index.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interview practice",
+        "evidence": "Protect isolation and support scoped query/index."
+      },
+      "id": "Capstone/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+      "options": [
+        "enum",
+        "type",
+        "default",
+        "Validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers."
+      },
+      "id": "Capstone/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse conditional stock updates and ____ for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+      "options": [
+        "session",
+        "rollback",
+        "atomicity",
+        "transaction"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      },
+      "id": "Capstone/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProtect isolation and support scoped query/____.",
+      "options": [
+        "collection",
+        "index",
+        "field",
+        "database"
+      ],
+      "answerIndex": 1,
+      "explanation": "Protect isolation and support scoped query/index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interview practice",
+        "evidence": "Protect isolation and support scoped query/index."
+      },
+      "id": "Capstone/03/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Data model”?",
+      "options": [
+        "Always let client supply role, total, owner or unvalidated query object.",
+        "Products: tenantId, name, pricePaise, bounded stock, active flag.",
+        "Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+        "Historical item price/name should not remain consistent after catalogue edits."
+      ],
+      "answerIndex": 1,
+      "explanation": "Products: tenantId, name, pricePaise, bounded stock, active flag. The other choices reverse or contradict the lesson’s guidance: Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.; Historical item price/name should remain consistent after catalogue edits.; Never let client supply role, total, owner or unvalidated query object..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Data model",
+        "evidence": "Products: tenantId, name, pricePaise, bounded stock, active flag."
+      },
+      "id": "Capstone/03/07"
+    },
+    {
+      "prompt": "For MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.:\nWhich statement matches the lesson’s guidance in “Data model”?",
+      "options": [
+        "Users: normalized unique email, passwordHash, tenantId, role and status.",
+        "Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+        "Historical item price/name should not remain consistent after catalogue edits.",
+        "Always let client supply role, total, owner or unvalidated query object."
+      ],
+      "answerIndex": 0,
+      "explanation": "Users: normalized unique email, passwordHash, tenantId, role and status. The other choices reverse or contradict the lesson’s guidance: Never let client supply role, total, owner or unvalidated query object.; Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.; Historical item price/name should remain consistent after catalogue edits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Data model",
+        "evidence": "Users: normalized unique email, passwordHash, tenantId, role and status."
+      },
+      "id": "Capstone/03/08"
+    },
+    {
+      "prompt": "For MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.:\nWhich statement matches the lesson’s guidance in “Data model”?\n(Review item 9)",
+      "options": [
+        "Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+        "Historical item price/name should not remain consistent after catalogue edits.",
+        "Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+        "Orders: tenantId, ownerId, item snapshots with productId/name/unitPricePaise/qty, totals, status/timestamps."
+      ],
+      "answerIndex": 3,
+      "explanation": "Orders: tenantId, ownerId, item snapshots with productId/name/unitPricePaise/qty, totals, status/timestamps. The other choices reverse or contradict the lesson’s guidance: Historical item price/name should remain consistent after catalogue edits.; Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.; Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Data model",
+        "evidence": "Orders: tenantId, ownerId, item snapshots with productId/name/unitPricePaise/qty, totals, status/timestamps."
+      },
+      "id": "Capstone/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Integrity”?",
+      "options": [
+        "Snapshot order prices from authoritative product data.",
+        "Always let client supply role, total, owner or unvalidated query object.",
+        "Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+        "Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      ],
+      "answerIndex": 0,
+      "explanation": "Snapshot order prices from authoritative product data. The other choices reverse or contradict the lesson’s guidance: Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.; Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.; Never let client supply role, total, owner or unvalidated query object..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Snapshot order prices from authoritative product data."
+      },
+      "id": "Capstone/03/10"
+    },
+    {
+      "prompt": "For MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+        "Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+        "Historical item price/name should remain consistent after catalogue edits.",
+        "Always let client supply role, total, owner or unvalidated query object."
+      ],
+      "answerIndex": 2,
+      "explanation": "Historical item price/name should remain consistent after catalogue edits. The other choices reverse or contradict the lesson’s guidance: Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.; Never let client supply role, total, owner or unvalidated query object.; Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interview practice",
+        "evidence": "Historical item price/name should remain consistent after catalogue edits."
+      },
+      "id": "Capstone/03/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "index",
+        "collection",
+        "document",
+        "field"
+      ],
+      "answerIndex": 0,
+      "explanation": "Index tenant/owner + createdAt + _id for order pagination, product tenant/filter/sort based on workload; inspect explain. In the example the missing token is index.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Worked example",
+        "evidence": "const orderSchema=new mongoose.Schema({tenantId:{type:mongoose.Schema.Types.ObjectId,required:true},ownerId:{type:mongoose.Schema.Types.ObjectId,required:true},totalPaise:{type:Number,required:true,min:0},status:{type:String,enum:[\"pending\",\"paid\",\"canceled\"],default:\"pending\"}},{timestamps:true});\norderSchema.index({tenantId:1,ownerId:1,createdAt:-1,_id:-1});\n// Define validated line-item snapshot schema separately."
+      },
+      "code": "const orderSchema=new mongoose.Schema({tenantId:{type:mongoose.Schema.Types.ObjectId,required:true},ownerId:{type:mongoose.Schema.Types.ObjectId,required:true},totalPaise:{type:Number,required:true,min:0},status:{type:String,enum:[\"pending\",\"paid\",\"canceled\"],default:\"pending\"}},{timestamps:true});\norderSchema.____({tenantId:1,ownerId:1,createdAt:-1,_id:-1});\n// Define validated line-item snapshot schema separately.",
+      "language": "mongoose",
+      "id": "Capstone/03/12"
+    },
+    {
+      "prompt": "For MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.:\nIn the lesson’s process, which stage corresponds to “Snapshot”?",
+      "options": [
+        "Order",
+        "User",
+        "Product",
+        "Index"
+      ],
+      "answerIndex": 0,
+      "explanation": "Order: Snapshot. Process: User → Product → Order → Index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interactive diagram",
+        "evidence": "Order | Snapshot"
+      },
+      "id": "Capstone/03/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Scoped access”?",
+      "options": [
+        "Order",
+        "User",
+        "Index",
+        "Product"
+      ],
+      "answerIndex": 2,
+      "explanation": "Index: Scoped access. Process: User → Product → Order → Index.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interactive diagram",
+        "evidence": "Index | Scoped access"
+      },
+      "id": "Capstone/03/14"
+    },
+    {
+      "prompt": "For MongoDB + Mongoose schemas, references, indexes and aggregation where appropriate.:\nWhich statement matches the lesson’s guidance in “Integrity”?",
+      "options": [
+        "Always let client supply role, total, owner or unvalidated query object.",
+        "Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.",
+        "Index tenant/owner + createdAt + _id for order pagination, product tenant/filter/sort based on workload; inspect explain.",
+        "Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      ],
+      "answerIndex": 2,
+      "explanation": "Index tenant/owner + createdAt + _id for order pagination, product tenant/filter/sort based on workload; inspect explain. The other choices reverse or contradict the lesson’s guidance: Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.; Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.; Never let client supply role, total, owner or unvalidated query object..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Index tenant/owner + createdAt + _id for order pagination, product tenant/filter/sort based on workload; inspect explain."
+      },
+      "id": "Capstone/03/15"
+    },
+    {
+      "prompt": "A capstone stores products and queries by seller and status frequently. Which design step is useful?",
+      "options": [
+        "Index every possible field without checking",
+        "Evaluate a compound index using actual query patterns",
+        "Duplicate the database connection for each record",
+        "Remove all filtering"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indexes should support measured query patterns while considering write and storage costs.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Applied practice",
+        "evidence": "Indexes should support measured query patterns while considering write and storage costs."
+      },
+      "id": "Capstone/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.\nB. Never let client supply role, total, owner or unvalidated query object.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.\nB — Never let client supply role, total, owner or unvalidated query object.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      },
+      "secondarySource": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Never let client supply role, total, owner or unvalidated query object."
+      },
+      "id": "Capstone/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.\nB. Avoid conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers.\nB — Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Integrity",
+        "evidence": "Validate required lengths/types/enums/positive quantity and safe integer currency; unique key for scoped identifiers."
+      },
+      "secondarySource": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      },
+      "id": "Capstone/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never let client supply role, total, owner or unvalidated query object.\nB. Historical item price/name should not remain consistent after catalogue edits.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never let client supply role, total, owner or unvalidated query object.\nB — Historical item price/name should remain consistent after catalogue edits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Never let client supply role, total, owner or unvalidated query object."
+      },
+      "secondarySource": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interview practice",
+        "evidence": "Historical item price/name should remain consistent after catalogue edits."
+      },
+      "id": "Capstone/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.\nB. Historical item price/name should not remain consistent after catalogue edits.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process.\nB — Historical item price/name should remain consistent after catalogue edits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Consistency",
+        "evidence": "Use conditional stock updates and transaction for order creation across documents when supported; external mail/notification via outbox or reliability process."
+      },
+      "secondarySource": {
+        "path": "Capstone/03-capstone-mongo-schemas-indexes.html",
+        "section": "Interview practice",
+        "evidence": "Historical item price/name should remain consistent after catalogue edits."
+      },
+      "id": "Capstone/03/20"
+    }
+  ]
+}

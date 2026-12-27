@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/03",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 3,
+  "title": "Sessions vs JWT; access and refresh token concepts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/03-sessions-jwt-access-refresh.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/03-sessions-jwt-access-refresh.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRotate session ID on ____ and use bounded expiry.",
+      "options": [
+        "identification",
+        "authentication",
+        "authorization",
+        "auditing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rotate session ID on authentication and use bounded expiry.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Rotate session ID on authentication and use bounded expiry."
+      },
+      "id": "Authentication-Security/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAccess token short lifetime; refresh token renews ____ and needs rotation/reuse handling and revocation strategy.",
+      "options": [
+        "commit",
+        "session",
+        "transaction",
+        "atomicity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Access token short lifetime; refresh token renews session and needs rotation/reuse handling and revocation strategy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Token model",
+        "evidence": "Access token short lifetime; refresh token renews session and needs rotation/reuse handling and revocation strategy."
+      },
+      "id": "Authentication-Security/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nServer stores session state keyed by unpredictable identifier; ____ often holds identifier in secure cookie.",
+      "options": [
+        "libuv",
+        "browser",
+        "V8",
+        "npm"
+      ],
+      "answerIndex": 1,
+      "explanation": "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie."
+      },
+      "id": "Authentication-Security/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ contains claims and signature; not encrypted by default.",
+      "options": [
+        "cookie",
+        "refresh token",
+        "JWT",
+        "session"
+      ],
+      "answerIndex": 2,
+      "explanation": "JWT contains claims and signature; not encrypted by default.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Token model",
+        "evidence": "JWT contains claims and signature; not encrypted by default."
+      },
+      "id": "Authentication-Security/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____/revocation can invalidate server state.",
+      "options": [
+        "login",
+        "Logout",
+        "password reset",
+        "registration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Logout/revocation can invalidate server state.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Logout/revocation can invalidate server state."
+      },
+      "id": "Authentication-Security/03/05"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Always trust decoded JWT alone.",
+        "Logout/revocation cannot invalidate server state.",
+        "Stateful sessions simplify central revocation, tokens suit distributed verification but introduce key/expiry/revocation complexity."
+      ],
+      "answerIndex": 3,
+      "explanation": "Stateful sessions simplify central revocation, tokens suit distributed verification but introduce key/expiry/revocation complexity. The other choices reverse or contradict the lesson’s guidance: Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone.; Logout/revocation can invalidate server state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Tradeoffs",
+        "evidence": "Stateful sessions simplify central revocation, tokens suit distributed verification but introduce key/expiry/revocation complexity."
+      },
+      "id": "Authentication-Security/03/06"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Limits exposure duration, with separate renewal/revocation policy.",
+        "Always trust decoded JWT alone.",
+        "Logout/revocation cannot invalidate server state."
+      ],
+      "answerIndex": 1,
+      "explanation": "Limits exposure duration, with separate renewal/revocation policy. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Never trust decoded JWT alone.; Do not store long-lived credentials casually in JS-accessible storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Interview practice",
+        "evidence": "Limits exposure duration, with separate renewal/revocation policy."
+      },
+      "id": "Authentication-Security/03/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "rotate",
+        "translate",
+        "scale",
+        "skew"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rotate session ID on authentication and use bounded expiry. In the example the missing token is rotate.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Worked example",
+        "evidence": "Session: login -> server creates random session ID -> HttpOnly cookie -> request -> session lookup -> authorization.\nJWT: login -> issue short-lived signed access token -> verify signature/claims per request -> authorization.\nRefresh: rotate refresh credential server-side -> revoke old token family on reuse as designed."
+      },
+      "code": "Session: login -> server creates random session ID -> HttpOnly cookie -> request -> session lookup -> authorization.\nJWT: login -> issue short-lived signed access token -> verify signature/claims per request -> authorization.\nRefresh: ____ refresh credential server-side -> revoke old token family on reuse as designed.",
+      "language": "text",
+      "id": "Authentication-Security/03/08"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 9)",
+      "options": [
+        "Logout/revocation cannot invalidate server state.",
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "No; signed claims may be readable.",
+        "Always trust decoded JWT alone."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; signed claims may be readable. The other choices reverse or contradict the lesson’s guidance: Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone.; Logout/revocation can invalidate server state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Interview practice",
+        "evidence": "No; signed claims may be readable."
+      },
+      "id": "Authentication-Security/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Session model”?",
+      "options": [
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Always trust decoded JWT alone.",
+        "Logout/revocation cannot invalidate server state.",
+        "Rotate session ID on authentication and use bounded expiry."
+      ],
+      "answerIndex": 3,
+      "explanation": "Rotate session ID on authentication and use bounded expiry. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Never trust decoded JWT alone.; Do not store long-lived credentials casually in JS-accessible storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Rotate session ID on authentication and use bounded expiry."
+      },
+      "id": "Authentication-Security/03/10"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nIn the lesson’s process, which stage corresponds to “Verify identity”?",
+      "options": [
+        "Request",
+        "Issue",
+        "Revoke/expire",
+        "Login"
+      ],
+      "answerIndex": 0,
+      "explanation": "Request: Verify identity. Process: Login → Issue → Request → Revoke/expire.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Verify identity"
+      },
+      "id": "Authentication-Security/03/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "IndexedDB",
+        "localStorage",
+        "sessionStorage",
+        "cookie"
+      ],
+      "answerIndex": 3,
+      "explanation": "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie. In the example the missing token is cookie.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Worked example",
+        "evidence": "Session: login -> server creates random session ID -> HttpOnly cookie -> request -> session lookup -> authorization.\nJWT: login -> issue short-lived signed access token -> verify signature/claims per request -> authorization.\nRefresh: rotate refresh credential server-side -> revoke old token family on reuse as designed."
+      },
+      "code": "Session: login -> server creates random session ID -> HttpOnly ____ -> request -> session lookup -> authorization.\nJWT: login -> issue short-lived signed access token -> verify signature/claims per request -> authorization.\nRefresh: rotate refresh credential server-side -> revoke old token family on reuse as designed.",
+      "language": "text",
+      "id": "Authentication-Security/03/12"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Session model”?",
+      "options": [
+        "Always trust decoded JWT alone.",
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie.",
+        "Logout/revocation cannot invalidate server state."
+      ],
+      "answerIndex": 2,
+      "explanation": "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Server stores session state keyed by unpredictable identifier; browser often holds identifier in secure cookie."
+      },
+      "id": "Authentication-Security/03/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Lifecycle”?",
+      "options": [
+        "Revoke/expire",
+        "Request",
+        "Issue",
+        "Login"
+      ],
+      "answerIndex": 0,
+      "explanation": "Revoke/expire: Lifecycle. Process: Login → Issue → Request → Revoke/expire.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Interactive diagram",
+        "evidence": "Revoke/expire | Lifecycle"
+      },
+      "id": "Authentication-Security/03/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Token model”?",
+      "options": [
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Logout/revocation cannot invalidate server state.",
+        "Always trust decoded JWT alone.",
+        "Access token short lifetime; refresh token renews session and needs rotation/reuse handling and revocation strategy."
+      ],
+      "answerIndex": 3,
+      "explanation": "Access token short lifetime; refresh token renews session and needs rotation/reuse handling and revocation strategy. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Token model",
+        "evidence": "Access token short lifetime; refresh token renews session and needs rotation/reuse handling and revocation strategy."
+      },
+      "id": "Authentication-Security/03/15"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Token model”?",
+      "options": [
+        "Logout/revocation cannot invalidate server state.",
+        "Always trust decoded JWT alone.",
+        "Server verifies trusted algorithm/key, issuer, audience, expiration and required claims.",
+        "Do store long-lived credentials casually in JS-accessible storage."
+      ],
+      "answerIndex": 2,
+      "explanation": "Server verifies trusted algorithm/key, issuer, audience, expiration and required claims. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Token model",
+        "evidence": "Server verifies trusted algorithm/key, issuer, audience, expiration and required claims."
+      },
+      "id": "Authentication-Security/03/16"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do store long-lived credentials casually in JS-accessible storage.",
+        "Logout/revocation cannot invalidate server state.",
+        "Always trust decoded JWT alone.",
+        "Diagram both strategies, compare logout and stolen-token handling; identify trusted server boundary."
+      ],
+      "answerIndex": 3,
+      "explanation": "Diagram both strategies, compare logout and stolen-token handling; identify trusted server boundary. The other choices reverse or contradict the lesson’s guidance: Logout/revocation can invalidate server state.; Do not store long-lived credentials casually in JS-accessible storage.; Never trust decoded JWT alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/qa/03-sessions-jwt-access-refresh.html",
+        "section": "Practical scenario",
+        "evidence": "Diagram both strategies, compare logout and stolen-token handling; identify trusted server boundary."
+      },
+      "id": "Authentication-Security/03/17"
+    },
+    {
+      "prompt": "For Sessions vs JWT; access and refresh token concepts:\nWhich statement matches the lesson’s guidance in “Token model”?\n(Review item 18)",
+      "options": [
+        "Always trust decoded JWT alone.",
+        "Logout/revocation cannot invalidate server state.",
+        "JWT contains claims and signature; not encrypted by default.",
+        "Do store long-lived credentials casually in JS-accessible storage."
+      ],
+      "answerIndex": 2,
+      "explanation": "JWT contains claims and signature; not encrypted by default. The other choices reverse or contradict the lesson’s guidance: Never trust decoded JWT alone.; Do not store long-lived credentials casually in JS-accessible storage.; Logout/revocation can invalidate server state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Token model",
+        "evidence": "JWT contains claims and signature; not encrypted by default."
+      },
+      "id": "Authentication-Security/03/18"
+    },
+    {
+      "prompt": "Why should an access token generally have a short lifetime?",
+      "options": [
+        "Limit exposure if the token is stolen",
+        "Avoid all server authorization checks",
+        "Make it impossible to steal",
+        "Remove the need for HTTPS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Short expiration limits the period of misuse; authorization and secure transport remain necessary.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Applied practice",
+        "evidence": "Short expiration limits the period of misuse; authorization and secure transport remain necessary."
+      },
+      "id": "Authentication-Security/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Logout/revocation can invalidate server state.\nB. Do store long-lived credentials casually in JS-accessible storage.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Logout/revocation can invalidate server state.\nB — Do not store long-lived credentials casually in JS-accessible storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Session model",
+        "evidence": "Logout/revocation can invalidate server state."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/03-sessions-jwt-access-refresh.html",
+        "section": "Tradeoffs",
+        "evidence": "Do not store long-lived credentials casually in JS-accessible storage."
+      },
+      "id": "Authentication-Security/03/20"
+    }
+  ]
+}

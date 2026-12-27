@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/09",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 9,
+  "title": "Environment variables, process arguments, configuration",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/09-node-environment-config-argv.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/09-node-environment-config-argv.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nprocess.env values are strings or ____; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+      "options": [
+        "null",
+        "NaN",
+        "Infinity",
+        "undefined"
+      ],
+      "answerIndex": 3,
+      "explanation": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      },
+      "id": "NodeJS/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNode supports environment-file options in compatible releases; libraries may load local .env in ____.",
+      "options": [
+        "production",
+        "staging",
+        "development",
+        "preview"
+      ],
+      "answerIndex": 2,
+      "explanation": "Node supports environment-file options in compatible releases; libraries may load local .env in development.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Node supports environment-file options in compatible releases; libraries may load local .env in development."
+      },
+      "id": "NodeJS/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nprocess.env values are strings or undefined; parse and ____ them. process.argv supplies explicit positional/flag arguments.",
+      "options": [
+        "default",
+        "type",
+        "validate",
+        "required"
+      ],
+      "answerIndex": 2,
+      "explanation": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      },
+      "id": "NodeJS/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ secret injection and .env.example placeholders.",
+      "options": [
+        "release",
+        "backup",
+        "migration",
+        "deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use deployment secret injection and .env.example placeholders.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Use deployment secret injection and .env.example placeholders."
+      },
+      "id": "NodeJS/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse a ____ or small parser for CLI config, distinguish required values from defaults.",
+      "options": [
+        "document",
+        "schema",
+        "collection",
+        "query"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use a schema or small parser for CLI config, distinguish required values from defaults.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "Use a schema or small parser for CLI config, distinguish required values from defaults."
+      },
+      "id": "NodeJS/09/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Read strings”?",
+      "options": [
+        "Environment",
+        "Parse",
+        "Start",
+        "Validate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Environment: Read strings. Process: Environment → Parse → Validate → Start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Interactive diagram",
+        "evidence": "Environment | Read strings"
+      },
+      "id": "NodeJS/09/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fail fast”?",
+      "options": [
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+        "Do not keep DB URIs, tokens and private keys out of code, frontend bundles and logs.",
+        "To prefer accidental cross-environment data access and distinguish policies.",
+        "Validate port, allowed origins, mode and connection settings before starting."
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate port, allowed origins, mode and connection settings before starting. The other choices reverse or contradict the lesson’s guidance: process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.; To avoid accidental cross-environment data access and distinguish policies.; Keep DB URIs, tokens and private keys out of code, frontend bundles and logs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Fail fast",
+        "evidence": "Validate port, allowed origins, mode and connection settings before starting."
+      },
+      "id": "NodeJS/09/07"
+    },
+    {
+      "prompt": "For Environment variables, process arguments, configuration:\nWhich statement matches the lesson’s guidance in “Fail fast”?",
+      "options": [
+        "Do not validate port, allowed origins, mode and connection settings before starting.",
+        "Avoid a schema or small parser for CLI config, distinguish required values from defaults.",
+        "Fail with a message naming a missing config key, not exposing its value.",
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      ],
+      "answerIndex": 2,
+      "explanation": "Fail with a message naming a missing config key, not exposing its value. The other choices reverse or contradict the lesson’s guidance: Validate port, allowed origins, mode and connection settings before starting.; Use a schema or small parser for CLI config, distinguish required values from defaults.; process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Fail fast",
+        "evidence": "Fail with a message naming a missing config key, not exposing its value."
+      },
+      "id": "NodeJS/09/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Runtime config”?",
+      "options": [
+        "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+        "Avoid a schema or small parser for CLI config, distinguish required values from defaults.",
+        "Do not validate port, allowed origins, mode and connection settings before starting.",
+        "Avoid deployment secret injection and .env.example placeholders."
+      ],
+      "answerIndex": 0,
+      "explanation": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments. The other choices reverse or contradict the lesson’s guidance: Use a schema or small parser for CLI config, distinguish required values from defaults.; Validate port, allowed origins, mode and connection settings before starting.; Use deployment secret injection and .env.example placeholders..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      },
+      "id": "NodeJS/09/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Secret handling”?",
+      "options": [
+        "Use deployment secret injection and .env.example placeholders.",
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+        "Avoid a schema or small parser for CLI config, distinguish required values from defaults.",
+        "Do not keep DB URIs, tokens and private keys out of code, frontend bundles and logs."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use deployment secret injection and .env.example placeholders. The other choices reverse or contradict the lesson’s guidance: Keep DB URIs, tokens and private keys out of code, frontend bundles and logs.; process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.; Use a schema or small parser for CLI config, distinguish required values from defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Use deployment secret injection and .env.example placeholders."
+      },
+      "id": "NodeJS/09/10"
+    },
+    {
+      "prompt": "For Environment variables, process arguments, configuration:\nWhich statement matches the lesson’s guidance in “Secret handling”?",
+      "options": [
+        "Avoid deployment secret injection and .env.example placeholders.",
+        "Keep DB URIs, tokens and private keys out of code, frontend bundles and logs.",
+        "To prefer accidental cross-environment data access and distinguish policies.",
+        "Avoid a schema or small parser for CLI config, distinguish required values from defaults."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep DB URIs, tokens and private keys out of code, frontend bundles and logs. The other choices reverse or contradict the lesson’s guidance: Use deployment secret injection and .env.example placeholders.; To avoid accidental cross-environment data access and distinguish policies.; Use a schema or small parser for CLI config, distinguish required values from defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Keep DB URIs, tokens and private keys out of code, frontend bundles and logs."
+      },
+      "id": "NodeJS/09/11"
+    },
+    {
+      "prompt": "For Environment variables, process arguments, configuration:\nWhich statement matches the lesson’s guidance in “Secret handling”?\n(Review item 12)",
+      "options": [
+        "Node supports environment-file options in compatible releases; libraries may load local .env in development.",
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.",
+        "Avoid deployment secret injection and .env.example placeholders.",
+        "Do not keep DB URIs, tokens and private keys out of code, frontend bundles and logs."
+      ],
+      "answerIndex": 0,
+      "explanation": "Node supports environment-file options in compatible releases; libraries may load local .env in development. The other choices reverse or contradict the lesson’s guidance: Use deployment secret injection and .env.example placeholders.; Keep DB URIs, tokens and private keys out of code, frontend bundles and logs.; process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Node supports environment-file options in compatible releases; libraries may load local .env in development."
+      },
+      "id": "NodeJS/09/12"
+    },
+    {
+      "prompt": "For Environment variables, process arguments, configuration:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid a schema or small parser for CLI config, distinguish required values from defaults.",
+        "Do not validate port, allowed origins, mode and connection settings before starting.",
+        "To avoid accidental cross-environment data access and distinguish policies.",
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      ],
+      "answerIndex": 2,
+      "explanation": "To avoid accidental cross-environment data access and distinguish policies. The other choices reverse or contradict the lesson’s guidance: Use a schema or small parser for CLI config, distinguish required values from defaults.; Validate port, allowed origins, mode and connection settings before starting.; process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Interview practice",
+        "evidence": "To avoid accidental cross-environment data access and distinguish policies."
+      },
+      "id": "NodeJS/09/13"
+    },
+    {
+      "prompt": "For Environment variables, process arguments, configuration:\nWhich statement matches the lesson’s guidance in “Runtime config”?",
+      "options": [
+        "Avoid deployment secret injection and .env.example placeholders.",
+        "To prefer accidental cross-environment data access and distinguish policies.",
+        "Use a schema or small parser for CLI config, distinguish required values from defaults.",
+        "process.env values are not strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use a schema or small parser for CLI config, distinguish required values from defaults. The other choices reverse or contradict the lesson’s guidance: process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.; To avoid accidental cross-environment data access and distinguish policies.; Use deployment secret injection and .env.example placeholders..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "Use a schema or small parser for CLI config, distinguish required values from defaults."
+      },
+      "id": "NodeJS/09/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Convert”?",
+      "options": [
+        "Environment",
+        "Parse",
+        "Validate",
+        "Start"
+      ],
+      "answerIndex": 1,
+      "explanation": "Parse: Convert. Process: Environment → Parse → Validate → Start.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Interactive diagram",
+        "evidence": "Parse | Convert"
+      },
+      "id": "NodeJS/09/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate port, allowed origins, mode and connection settings before starting.\nB. Use deployment secret injection and .env.example placeholders.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Validate port, allowed origins, mode and connection settings before starting.\nB — Use deployment secret injection and .env.example placeholders.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Fail fast",
+        "evidence": "Validate port, allowed origins, mode and connection settings before starting."
+      },
+      "secondarySource": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Use deployment secret injection and .env.example placeholders."
+      },
+      "id": "NodeJS/09/16"
+    },
+    {
+      "prompt": "Which Node property contains environment variables?",
+      "options": [
+        "process.pid",
+        "process.env",
+        "process.cwd()",
+        "process.argv"
+      ],
+      "answerIndex": 1,
+      "explanation": "process.env contains environment variables, whereas argv contains command-line arguments.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Applied practice",
+        "evidence": "process.env contains environment variables, whereas argv contains command-line arguments."
+      },
+      "id": "NodeJS/09/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use a schema or small parser for CLI config, distinguish required values from defaults.\nB. To avoid accidental cross-environment data access and distinguish policies.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use a schema or small parser for CLI config, distinguish required values from defaults.\nB — To avoid accidental cross-environment data access and distinguish policies.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "Use a schema or small parser for CLI config, distinguish required values from defaults."
+      },
+      "secondarySource": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Interview practice",
+        "evidence": "To avoid accidental cross-environment data access and distinguish policies."
+      },
+      "id": "NodeJS/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep DB URIs, tokens and private keys out of code, frontend bundles and logs.\nB. To avoid accidental cross-environment data access and distinguish policies.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep DB URIs, tokens and private keys out of code, frontend bundles and logs.\nB — To avoid accidental cross-environment data access and distinguish policies.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Keep DB URIs, tokens and private keys out of code, frontend bundles and logs."
+      },
+      "secondarySource": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Interview practice",
+        "evidence": "To avoid accidental cross-environment data access and distinguish policies."
+      },
+      "id": "NodeJS/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.\nB. Use deployment secret injection and .env.example placeholders.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments.\nB — Use deployment secret injection and .env.example placeholders.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Runtime config",
+        "evidence": "process.env values are strings or undefined; parse and validate them. process.argv supplies explicit positional/flag arguments."
+      },
+      "secondarySource": {
+        "path": "NodeJS/09-node-environment-config-argv.html",
+        "section": "Secret handling",
+        "evidence": "Use deployment secret injection and .env.example placeholders."
+      },
+      "id": "NodeJS/09/20"
+    }
+  ]
+}

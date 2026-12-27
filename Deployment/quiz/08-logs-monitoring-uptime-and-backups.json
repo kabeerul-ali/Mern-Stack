@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/08",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 8,
+  "title": "Logs, monitoring, uptime and backups",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/08-logs-monitoring-uptime-backups.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/08-logs-monitoring-uptime-backups.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAcceptable data loss/recovery ____ targets.",
+      "options": [
+        "duration",
+        "animation direction",
+        "delay",
+        "iteration count"
+      ],
+      "answerIndex": 0,
+      "explanation": "Acceptable data loss/recovery duration targets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Interview practice",
+        "evidence": "Acceptable data loss/recovery duration targets."
+      },
+      "id": "Deployment/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine thresholds/SLOs and accountable responder, avoid ____ noise; verify notification reaches intended on-call route.",
+      "options": [
+        "error tracking",
+        "trace",
+        "metric",
+        "alert"
+      ],
+      "answerIndex": 3,
+      "explanation": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Alerts",
+        "evidence": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route."
+      },
+      "id": "Deployment/08/02"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Only configured check; business correctness needs tests.",
+        "Uptime check does prove data recovery.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Only configured check; business correctness needs tests. The other choices reverse or contradict the lesson’s guidance: Uptime check does not prove data recovery.; Uptime probe checks meaningful public health endpoint; readiness is separate.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Interview practice",
+        "evidence": "Only configured check; business correctness needs tests."
+      },
+      "id": "Deployment/08/03"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Diagnose”?",
+      "options": [
+        "Alert",
+        "Probe",
+        "Metrics/logs",
+        "Backup/restore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Metrics/logs: Diagnose. Process: Probe → Metrics/logs → Alert → Backup/restore.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Interactive diagram",
+        "evidence": "Metrics/logs | Diagnose"
+      },
+      "id": "Deployment/08/04"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Observability”?",
+      "options": [
+        "Uptime probe checks meaningful public health endpoint; readiness is separate.",
+        "Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.",
+        "Uptime check does prove data recovery."
+      ],
+      "answerIndex": 0,
+      "explanation": "Uptime probe checks meaningful public health endpoint; readiness is separate. The other choices reverse or contradict the lesson’s guidance: Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.; Uptime check does not prove data recovery.; Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Observability",
+        "evidence": "Uptime probe checks meaningful public health endpoint; readiness is separate."
+      },
+      "id": "Deployment/08/05"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 6)",
+      "options": [
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Uptime check does prove data recovery.",
+        "Acceptable data loss/recovery duration targets.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      ],
+      "answerIndex": 2,
+      "explanation": "Acceptable data loss/recovery duration targets. The other choices reverse or contradict the lesson’s guidance: Uptime check does not prove data recovery.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.; Uptime probe checks meaningful public health endpoint; readiness is separate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Interview practice",
+        "evidence": "Acceptable data loss/recovery duration targets."
+      },
+      "id": "Deployment/08/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "release",
+        "migration",
+        "rollback",
+        "Backup"
+      ],
+      "answerIndex": 3,
+      "explanation": "Simulate local service outage and recovery, draft runbook and test synthetic backup restore. In the example the missing token is Backup.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Worked example",
+        "evidence": "Health probe: GET /health -> expect 200\nAlert: sustained failures/latency above agreed threshold\nBackup: scheduled snapshot with retained versions\nRestore test: isolated DB + count/data integrity + app smoke tests"
+      },
+      "code": "Health probe: GET /health -> expect 200\nAlert: sustained failures/latency above agreed threshold\n____: scheduled snapshot with retained versions\nRestore test: isolated DB + count/data integrity + app smoke tests",
+      "language": "text",
+      "id": "Deployment/08/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Alerts”?",
+      "options": [
+        "Uptime check does prove data recovery.",
+        "Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.",
+        "Redact secrets/personal data from logs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Redact secrets/personal data from logs. The other choices reverse or contradict the lesson’s guidance: Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.; Uptime check does not prove data recovery..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Alerts",
+        "evidence": "Redact secrets/personal data from logs."
+      },
+      "id": "Deployment/08/08"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Alerts”?",
+      "options": [
+        "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.",
+        "Uptime check does prove data recovery.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route. The other choices reverse or contradict the lesson’s guidance: Uptime probe checks meaningful public health endpoint; readiness is separate.; Uptime check does not prove data recovery.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Alerts",
+        "evidence": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route."
+      },
+      "id": "Deployment/08/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "status message",
+        "modal",
+        "Alert",
+        "toast"
+      ],
+      "answerIndex": 2,
+      "explanation": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route. In the example the missing token is Alert.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Worked example",
+        "evidence": "Health probe: GET /health -> expect 200\nAlert: sustained failures/latency above agreed threshold\nBackup: scheduled snapshot with retained versions\nRestore test: isolated DB + count/data integrity + app smoke tests"
+      },
+      "code": "Health probe: GET /health -> expect 200\n____: sustained failures/latency above agreed threshold\nBackup: scheduled snapshot with retained versions\nRestore test: isolated DB + count/data integrity + app smoke tests",
+      "language": "text",
+      "id": "Deployment/08/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Backup”?",
+      "options": [
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Uptime check does not prove data recovery.",
+        "Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route."
+      ],
+      "answerIndex": 2,
+      "explanation": "Uptime check does not prove data recovery. The other choices reverse or contradict the lesson’s guidance: Uptime probe checks meaningful public health endpoint; readiness is separate.; Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Backup",
+        "evidence": "Uptime check does not prove data recovery."
+      },
+      "id": "Deployment/08/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Availability”?",
+      "options": [
+        "Probe",
+        "Alert",
+        "Metrics/logs",
+        "Backup/restore"
+      ],
+      "answerIndex": 0,
+      "explanation": "Probe: Availability. Process: Probe → Metrics/logs → Alert → Backup/restore.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Interactive diagram",
+        "evidence": "Probe | Availability"
+      },
+      "id": "Deployment/08/12"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Backup”?",
+      "options": [
+        "Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route.",
+        "Define RPO/RTO, retention and access, automate appropriate backups, restore-test in separate env and verify actual application behavior.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Uptime check does prove data recovery."
+      ],
+      "answerIndex": 1,
+      "explanation": "Define RPO/RTO, retention and access, automate appropriate backups, restore-test in separate env and verify actual application behavior. The other choices reverse or contradict the lesson’s guidance: Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.; Uptime check does not prove data recovery.; Uptime probe checks meaningful public health endpoint; readiness is separate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Backup",
+        "evidence": "Define RPO/RTO, retention and access, automate appropriate backups, restore-test in separate env and verify actual application behavior."
+      },
+      "id": "Deployment/08/13"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Observability”?",
+      "options": [
+        "Uptime check does prove data recovery.",
+        "Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation. The other choices reverse or contradict the lesson’s guidance: Uptime probe checks meaningful public health endpoint; readiness is separate.; Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.; Uptime check does not prove data recovery..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Observability",
+        "evidence": "Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      },
+      "id": "Deployment/08/14"
+    },
+    {
+      "prompt": "For Logs, monitoring, uptime and backups:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Uptime check does prove data recovery.",
+        "Simulate local service outage and recovery, draft runbook and test synthetic backup restore.",
+        "Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+        "Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      ],
+      "answerIndex": 1,
+      "explanation": "Simulate local service outage and recovery, draft runbook and test synthetic backup restore. The other choices reverse or contradict the lesson’s guidance: Uptime check does not prove data recovery.; Uptime probe checks meaningful public health endpoint; readiness is separate.; Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/qa/08-logs-monitoring-uptime-backups.html",
+        "section": "Practical scenario",
+        "evidence": "Simulate local service outage and recovery, draft runbook and test synthetic backup restore."
+      },
+      "id": "Deployment/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.\nB. Uptime check does prove data recovery.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.\nB — Uptime check does not prove data recovery.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Alerts",
+        "evidence": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route."
+      },
+      "secondarySource": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Backup",
+        "evidence": "Uptime check does not prove data recovery."
+      },
+      "id": "Deployment/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Uptime check does not prove data recovery.\nB. Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Uptime check does not prove data recovery.\nB — Uptime probe checks meaningful public health endpoint; readiness is separate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Backup",
+        "evidence": "Uptime check does not prove data recovery."
+      },
+      "secondarySource": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Observability",
+        "evidence": "Uptime probe checks meaningful public health endpoint; readiness is separate."
+      },
+      "id": "Deployment/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.\nB. Uptime check does prove data recovery.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation.\nB — Uptime check does not prove data recovery.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Observability",
+        "evidence": "Use structured app/deploy logs, request IDs, error tracking and metrics for request rate, error rate, latency and DB saturation."
+      },
+      "secondarySource": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Backup",
+        "evidence": "Uptime check does not prove data recovery."
+      },
+      "id": "Deployment/08/18"
+    },
+    {
+      "prompt": "What should an uptime monitor do when a service becomes unreachable?",
+      "options": [
+        "Silently delete the service",
+        "Disable logging",
+        "Alert the responsible team using configured thresholds",
+        "Change all passwords automatically"
+      ],
+      "answerIndex": 2,
+      "explanation": "Monitoring detects availability problems and alerts operators for investigation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Applied practice",
+        "evidence": "Monitoring detects availability problems and alerts operators for investigation."
+      },
+      "id": "Deployment/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Define thresholds/SLOs and accountable responder, prefer alert noise; verify notification reaches intended on-call route.\nB. Uptime probe checks meaningful public health endpoint; readiness is not separate.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route.\nB — Uptime probe checks meaningful public health endpoint; readiness is separate.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Alerts",
+        "evidence": "Define thresholds/SLOs and accountable responder, avoid alert noise; verify notification reaches intended on-call route."
+      },
+      "secondarySource": {
+        "path": "Deployment/08-logs-monitoring-uptime-backups.html",
+        "section": "Observability",
+        "evidence": "Uptime probe checks meaningful public health endpoint; readiness is separate."
+      },
+      "id": "Deployment/08/20"
+    }
+  ]
+}

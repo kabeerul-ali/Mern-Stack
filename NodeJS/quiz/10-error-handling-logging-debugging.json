@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/10",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 10,
+  "title": "Error handling, logging, debugging",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/10-node-errors-logging-debugging.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/10-node-errors-logging-debugging.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse appropriate levels and centralized collection in ____.",
+      "options": [
+        "production",
+        "test",
+        "staging",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use appropriate levels and centralized collection in production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Logs",
+        "evidence": "Use appropriate levels and centralized collection in production."
+      },
+      "id": "NodeJS/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse appropriate levels and centralized ____ in production.",
+      "options": [
+        "query",
+        "document",
+        "collection",
+        "model"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use appropriate levels and centralized collection in production.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Logs",
+        "evidence": "Use appropriate levels and centralized collection in production."
+      },
+      "id": "NodeJS/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse Error, preserved cause and stable codes; ____ rejections need handling.",
+      "options": [
+        "stylesheet",
+        "async",
+        "defer",
+        "blocking"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use Error, preserved cause and stable codes; async rejections need handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Use Error, preserved cause and stable codes; async rejections need handling."
+      },
+      "id": "NodeJS/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not ____ normal service after an unrecoverable process state; use supervised graceful restart.",
+      "options": [
+        "else",
+        "return",
+        "switch",
+        "continue"
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not continue normal service after an unrecoverable process state; use supervised graceful restart.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Do not continue normal service after an unrecoverable process state; use supervised graceful restart."
+      },
+      "id": "NodeJS/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse node --inspect in a ____ trusted environment; never expose debugger publicly.",
+      "options": [
+        "derived",
+        "local",
+        "uncontrolled",
+        "controlled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use node --inspect in a local trusted environment; never expose debugger publicly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Use node --inspect in a local trusted environment; never expose debugger publicly."
+      },
+      "id": "NodeJS/10/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Errors”?",
+      "options": [
+        "Distinguish operational failures (missing file, timeout, bad input) from programming defects.",
+        "Use node --inspect in a local trusted environment; always expose debugger publicly.",
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Avoid Error, preserved cause and stable codes; async rejections need handling."
+      ],
+      "answerIndex": 0,
+      "explanation": "Distinguish operational failures (missing file, timeout, bad input) from programming defects. The other choices reverse or contradict the lesson’s guidance: Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use Error, preserved cause and stable codes; async rejections need handling.; Use node --inspect in a local trusted environment; never expose debugger publicly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Distinguish operational failures (missing file, timeout, bad input) from programming defects."
+      },
+      "id": "NodeJS/10/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Logs”?",
+      "options": [
+        "Avoid Error, preserved cause and stable codes; async rejections need handling.",
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Avoid appropriate levels and centralized collection in production.",
+        "Structured logs with timestamp, level, event and request ID help correlate behavior."
+      ],
+      "answerIndex": 3,
+      "explanation": "Structured logs with timestamp, level, event and request ID help correlate behavior. The other choices reverse or contradict the lesson’s guidance: Use appropriate levels and centralized collection in production.; Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use Error, preserved cause and stable codes; async rejections need handling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Logs",
+        "evidence": "Structured logs with timestamp, level, event and request ID help correlate behavior."
+      },
+      "id": "NodeJS/10/07"
+    },
+    {
+      "prompt": "For Error handling, logging, debugging:\nWhich statement matches the lesson’s guidance in “Logs”?",
+      "options": [
+        "Avoid appropriate levels and centralized collection in production.",
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Use node --inspect in a local trusted environment; always expose debugger publicly.",
+        "Redact credentials, authorization headers, personal data and full payloads."
+      ],
+      "answerIndex": 3,
+      "explanation": "Redact credentials, authorization headers, personal data and full payloads. The other choices reverse or contradict the lesson’s guidance: Use appropriate levels and centralized collection in production.; Use node --inspect in a local trusted environment; never expose debugger publicly.; Do not continue normal service after an unrecoverable process state; use supervised graceful restart..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Logs",
+        "evidence": "Redact credentials, authorization headers, personal data and full payloads."
+      },
+      "id": "NodeJS/10/08"
+    },
+    {
+      "prompt": "For Error handling, logging, debugging:\nWhich statement matches the lesson’s guidance in “Errors”?",
+      "options": [
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Use Error, preserved cause and stable codes; async rejections need handling.",
+        "Use node --inspect in a local trusted environment; always expose debugger publicly.",
+        "Avoid appropriate levels and centralized collection in production."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use Error, preserved cause and stable codes; async rejections need handling. The other choices reverse or contradict the lesson’s guidance: Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use appropriate levels and centralized collection in production.; Use node --inspect in a local trusted environment; never expose debugger publicly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Use Error, preserved cause and stable codes; async rejections need handling."
+      },
+      "id": "NodeJS/10/09"
+    },
+    {
+      "prompt": "For Error handling, logging, debugging:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid appropriate levels and centralized collection in production.",
+        "Avoid Error, preserved cause and stable codes; async rejections need handling.",
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "No; log safely, shut down appropriately and let a supervisor restart."
+      ],
+      "answerIndex": 3,
+      "explanation": "No; log safely, shut down appropriately and let a supervisor restart. The other choices reverse or contradict the lesson’s guidance: Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use Error, preserved cause and stable codes; async rejections need handling.; Use appropriate levels and centralized collection in production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Interview practice",
+        "evidence": "No; log safely, shut down appropriately and let a supervisor restart."
+      },
+      "id": "NodeJS/10/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Redacted context”?",
+      "options": [
+        "Log",
+        "Recover",
+        "Classify",
+        "Error"
+      ],
+      "answerIndex": 0,
+      "explanation": "Log: Redacted context. Process: Error → Classify → Log → Recover.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Interactive diagram",
+        "evidence": "Log | Redacted context"
+      },
+      "id": "NodeJS/10/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Debugger”?",
+      "options": [
+        "Use node --inspect in a local trusted environment; always expose debugger publicly.",
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Read stack traces, reproduce minimal examples, and add regression tests.",
+        "Avoid Error, preserved cause and stable codes; async rejections need handling."
+      ],
+      "answerIndex": 2,
+      "explanation": "Read stack traces, reproduce minimal examples, and add regression tests. The other choices reverse or contradict the lesson’s guidance: Use node --inspect in a local trusted environment; never expose debugger publicly.; Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use Error, preserved cause and stable codes; async rejections need handling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Read stack traces, reproduce minimal examples, and add regression tests."
+      },
+      "id": "NodeJS/10/12"
+    },
+    {
+      "prompt": "For Error handling, logging, debugging:\nWhich statement matches the lesson’s guidance in “Debugger”?",
+      "options": [
+        "Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+        "Use node --inspect in a local trusted environment; always expose debugger publicly.",
+        "Handle shutdown by stopping new requests and draining bounded work.",
+        "Avoid Error, preserved cause and stable codes; async rejections need handling."
+      ],
+      "answerIndex": 2,
+      "explanation": "Handle shutdown by stopping new requests and draining bounded work. The other choices reverse or contradict the lesson’s guidance: Use node --inspect in a local trusted environment; never expose debugger publicly.; Do not continue normal service after an unrecoverable process state; use supervised graceful restart.; Use Error, preserved cause and stable codes; async rejections need handling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Handle shutdown by stopping new requests and draining bounded work."
+      },
+      "id": "NodeJS/10/13"
+    },
+    {
+      "prompt": "For Error handling, logging, debugging:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Searchable consistent fields enable correlation and monitoring.",
+        "Avoid Error, preserved cause and stable codes; async rejections need handling.",
+        "Avoid appropriate levels and centralized collection in production.",
+        "Use node --inspect in a local trusted environment; always expose debugger publicly."
+      ],
+      "answerIndex": 0,
+      "explanation": "Searchable consistent fields enable correlation and monitoring. The other choices reverse or contradict the lesson’s guidance: Use Error, preserved cause and stable codes; async rejections need handling.; Use node --inspect in a local trusted environment; never expose debugger publicly.; Use appropriate levels and centralized collection in production..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Interview practice",
+        "evidence": "Searchable consistent fields enable correlation and monitoring."
+      },
+      "id": "NodeJS/10/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Capture cause”?",
+      "options": [
+        "Log",
+        "Classify",
+        "Recover",
+        "Error"
+      ],
+      "answerIndex": 3,
+      "explanation": "Error: Capture cause. Process: Error → Classify → Log → Recover.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Interactive diagram",
+        "evidence": "Error | Capture cause"
+      },
+      "id": "NodeJS/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use node --inspect in a local trusted environment; never expose debugger publicly.\nB. Use Error, preserved cause and stable codes; async rejections need handling.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use node --inspect in a local trusted environment; never expose debugger publicly.\nB — Use Error, preserved cause and stable codes; async rejections need handling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Use node --inspect in a local trusted environment; never expose debugger publicly."
+      },
+      "secondarySource": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Use Error, preserved cause and stable codes; async rejections need handling."
+      },
+      "id": "NodeJS/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use Error, preserved cause and stable codes; async rejections need handling.\nB. Do not continue normal service after an unrecoverable process state; use supervised graceful restart.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use Error, preserved cause and stable codes; async rejections need handling.\nB — Do not continue normal service after an unrecoverable process state; use supervised graceful restart.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Use Error, preserved cause and stable codes; async rejections need handling."
+      },
+      "secondarySource": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Do not continue normal service after an unrecoverable process state; use supervised graceful restart."
+      },
+      "id": "NodeJS/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use node --inspect in a local trusted environment; always expose debugger publicly.\nB. Avoid appropriate levels and centralized collection in production.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use node --inspect in a local trusted environment; never expose debugger publicly.\nB — Use appropriate levels and centralized collection in production.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Use node --inspect in a local trusted environment; never expose debugger publicly."
+      },
+      "secondarySource": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Logs",
+        "evidence": "Use appropriate levels and centralized collection in production."
+      },
+      "id": "NodeJS/10/18"
+    },
+    {
+      "prompt": "What is most useful when diagnosing a thrown error in production?",
+      "options": [
+        "A sanitized error log with stack and request context",
+        "Only returning raw stack traces to customers",
+        "Logging every password",
+        "Ignoring rejected promises"
+      ],
+      "answerIndex": 0,
+      "explanation": "Server-side diagnostics should preserve context without exposing sensitive data.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Applied practice",
+        "evidence": "Server-side diagnostics should preserve context without exposing sensitive data."
+      },
+      "id": "NodeJS/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use node --inspect in a local trusted environment; never expose debugger publicly.\nB. Do continue normal service after an unrecoverable process state; use supervised graceful restart.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use node --inspect in a local trusted environment; never expose debugger publicly.\nB — Do not continue normal service after an unrecoverable process state; use supervised graceful restart.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Debugger",
+        "evidence": "Use node --inspect in a local trusted environment; never expose debugger publicly."
+      },
+      "secondarySource": {
+        "path": "NodeJS/10-node-errors-logging-debugging.html",
+        "section": "Errors",
+        "evidence": "Do not continue normal service after an unrecoverable process state; use supervised graceful restart."
+      },
+      "id": "NodeJS/10/20"
+    }
+  ]
+}

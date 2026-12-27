@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/02",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 2,
+  "title": "HTML document structure: doctype, html, head, body",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/02-document-structure.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/02-document-structure.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAn HTML document is organised using a root ____, document metadata inside head, and page content inside body.",
+      "options": [
+        "head element",
+        "html element",
+        "body element",
+        "meta element"
+      ],
+      "answerIndex": 1,
+      "explanation": "An HTML document is organised using a root html element, document metadata inside head, and page content inside body.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Definition",
+        "evidence": "An HTML document is organised using a root html element, document metadata inside head, and page content inside body."
+      },
+      "id": "HTML/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe doctype ____ tells the browser to use modern HTML standards mode.",
+      "options": [
+        "temporal dead zone",
+        "hoisting",
+        "declaration",
+        "initialization"
+      ],
+      "answerIndex": 2,
+      "explanation": "The doctype declaration tells the browser to use modern HTML standards mode.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "<!DOCTYPE html>",
+        "evidence": "The doctype declaration tells the browser to use modern HTML standards mode."
+      },
+      "id": "HTML/02/02"
+    },
+    {
+      "prompt": "Why Is Document Structure Important?",
+      "options": [
+        "It declares the primary language of the document, helping assistive technologies and other tools interpret the content appropriately.",
+        "A well-formed document helps browsers interpret the page consistently, gives assistive technologies meaningful structure, and makes code easier to maintain.",
+        "It configures the layout viewport and initial scale for mobile browsers. It is important for responsive design but does not automatically make content responsive.",
+        "It gives the document language to screen readers, language tools and browsers."
+      ],
+      "answerIndex": 1,
+      "explanation": "A well-formed document helps browsers interpret the page consistently, gives assistive technologies meaningful structure, and makes code easier to maintain.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Why Is Document Structure Important?",
+        "evidence": "A well-formed document helps browsers interpret the page consistently, gives assistive technologies meaningful structure, and makes code easier to maintain."
+      },
+      "id": "HTML/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPut charset early to avoid incorrect ____; use lang on html so assistive technology can select the correct language.",
+      "options": [
+        "loading",
+        "sizes",
+        "srcset",
+        "decoding"
+      ],
+      "answerIndex": 3,
+      "explanation": "Put charset early to avoid incorrect decoding; use lang on html so assistive technology can select the correct language.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Head, body and metadata",
+        "evidence": "Put charset early to avoid incorrect decoding; use lang on html so assistive technology can select the correct language."
+      },
+      "id": "HTML/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA title is ____ in the browser tab, unlike the page h1.",
+      "options": [
+        "visible",
+        "hidden",
+        "scroll",
+        "clip"
+      ],
+      "answerIndex": 0,
+      "explanation": "A title is visible in the browser tab, unlike the page h1.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Head, body and metadata",
+        "evidence": "A title is visible in the browser tab, unlike the page h1."
+      },
+      "id": "HTML/02/05"
+    },
+    {
+      "prompt": "What is the root element of an HTML document?",
+      "options": [
+        "The head contains metadata and resource references; the body contains the page content.",
+        "It declares the root document element and identifies English as the primary language.",
+        "The <html> element is the root element containing the document's head and body.",
+        "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element."
+      ],
+      "answerIndex": 2,
+      "explanation": "The <html> element is the root element containing the document's head and body.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/02-document-structure.html",
+        "section": "What is the root element of an HTML document?",
+        "evidence": "The <html> element is the root element containing the document's head and body."
+      },
+      "id": "HTML/02/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA missing ____ can trigger quirks mode.",
+      "options": [
+        "head",
+        "doctype",
+        "script",
+        "meta"
+      ],
+      "answerIndex": 1,
+      "explanation": "A missing doctype can trigger quirks mode.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Standards mode and document readiness",
+        "evidence": "A missing doctype can trigger quirks mode."
+      },
+      "id": "HTML/02/07"
+    },
+    {
+      "prompt": "What is <!DOCTYPE html>?",
+      "options": [
+        "No. It defines the document title, commonly shown in the browser tab. A visible page heading is usually created with a heading element such as <h1>.",
+        "It triggers standards mode and avoids legacy quirks in layout.",
+        "The <html> element is the root element containing the document's head and body.",
+        "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element."
+      ],
+      "answerIndex": 3,
+      "explanation": "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/qa/02-document-structure.html",
+        "section": "What is <!DOCTYPE html>?",
+        "evidence": "It is a doctype declaration that tells the browser to use modern HTML standards mode. It is not an HTML element."
+      },
+      "id": "HTML/02/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Head, body and metadata”?",
+      "options": [
+        "Do not keep metadata in head and page content in body.",
+        "An HTML document is not organised using a root html element, document metadata inside head, and page content inside body.",
+        "A title is not visible in the browser tab, unlike the page h1.",
+        "Head describes the document: title, character encoding, stylesheet links and metadata."
+      ],
+      "answerIndex": 3,
+      "explanation": "Head describes the document: title, character encoding, stylesheet links and metadata. The other choices reverse or contradict the lesson’s guidance: An HTML document is organised using a root html element, document metadata inside head, and page content inside body.; A title is visible in the browser tab, unlike the page h1.; Keep metadata in head and page content in body..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Head, body and metadata",
+        "evidence": "Head describes the document: title, character encoding, stylesheet links and metadata."
+      },
+      "id": "HTML/02/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "h3",
+        "h1",
+        "span",
+        "h2"
+      ],
+      "answerIndex": 1,
+      "explanation": "A title is visible in the browser tab, unlike the page h1. In the example the missing token is h1.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Document Hierarchy",
+        "evidence": "DOCTYPE declaration\n└── html (root)\n    ├── head (metadata)\n    │   ├── meta\n    │   └── title\n    └── body (content)\n        ├── h1\n        └── p"
+      },
+      "code": "DOCTYPE declaration\n└── html (root)\n    ├── head (metadata)\n    │   ├── meta\n    │   └── title\n    └── body (content)\n        ├── ____\n        └── p",
+      "language": "text",
+      "id": "HTML/02/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "arrow function",
+        "expression",
+        "declaration",
+        "method"
+      ],
+      "answerIndex": 2,
+      "explanation": "The doctype declaration tells the browser to use modern HTML standards mode. In the example the missing token is declaration.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Document Hierarchy",
+        "evidence": "DOCTYPE declaration\n└── html (root)\n    ├── head (metadata)\n    │   ├── meta\n    │   └── title\n    └── body (content)\n        ├── h1\n        └── p"
+      },
+      "code": "DOCTYPE ____\n└── html (root)\n    ├── head (metadata)\n    │   ├── meta\n    │   └── title\n    └── body (content)\n        ├── h1\n        └── p",
+      "language": "text",
+      "id": "HTML/02/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Standards mode and document readiness”?",
+      "options": [
+        "The HTML parser may insert implied html, head or body nodes, but writing an explicit valid structure is clearer.",
+        "Do not keep metadata in head and page content in body.",
+        "An HTML document is not organised using a root html element, document metadata inside head, and page content inside body.",
+        "The <html> element is not the root element containing the document's head and body."
+      ],
+      "answerIndex": 0,
+      "explanation": "The HTML parser may insert implied html, head or body nodes, but writing an explicit valid structure is clearer. The other choices reverse or contradict the lesson’s guidance: The <html> element is the root element containing the document's head and body.; An HTML document is organised using a root html element, document metadata inside head, and page content inside body.; Keep metadata in head and page content in body..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Standards mode and document readiness",
+        "evidence": "The HTML parser may insert implied html, head or body nodes, but writing an explicit valid structure is clearer."
+      },
+      "id": "HTML/02/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Choose standards mode”?",
+      "options": [
+        "head",
+        "Document",
+        "DOCTYPE",
+        "body"
+      ],
+      "answerIndex": 2,
+      "explanation": "DOCTYPE: Choose standards mode. Process: DOCTYPE → head → body → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "DOCTYPE | Choose standards mode"
+      },
+      "id": "HTML/02/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Head vs Body”?",
+      "options": [
+        "The <html> element is not the root element containing the document's head and body.",
+        "Document title — Images, links, forms",
+        "The html element is not the document root.",
+        "A title is not visible in the browser tab, unlike the page h1."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document title — Images, links, forms The other choices reverse or contradict the lesson’s guidance: A title is visible in the browser tab, unlike the page h1.; The <html> element is the root element containing the document's head and body.; The html element is the document root..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Head vs Body",
+        "evidence": "Document title — Images, links, forms"
+      },
+      "id": "HTML/02/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Metadata and assets”?",
+      "options": [
+        "head",
+        "body",
+        "Document",
+        "DOCTYPE"
+      ],
+      "answerIndex": 0,
+      "explanation": "head: Metadata and assets. Process: DOCTYPE → head → body → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "head | Metadata and assets"
+      },
+      "id": "HTML/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not set an appropriate lang attribute.\nB. Put charset early to avoid incorrect decoding; use lang on html so assistive technology cannot select the correct language.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Set an appropriate lang attribute.\nB — Put charset early to avoid incorrect decoding; use lang on html so assistive technology can select the correct language.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Best Practices",
+        "evidence": "Set an appropriate lang attribute."
+      },
+      "secondarySource": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Head, body and metadata",
+        "evidence": "Put charset early to avoid incorrect decoding; use lang on html so assistive technology can select the correct language."
+      },
+      "id": "HTML/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Most head content is displayed as page content.\nB. The <html> element is the root element containing the document's head and body.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Most head content is not displayed as page content.\nB — The <html> element is the root element containing the document's head and body.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "<head>",
+        "evidence": "Most head content is not displayed as page content."
+      },
+      "secondarySource": {
+        "path": "HTML/qa/02-document-structure.html",
+        "section": "What is the root element of an HTML document?",
+        "evidence": "The <html> element is the root element containing the document's head and body."
+      },
+      "id": "HTML/02/17"
+    },
+    {
+      "prompt": "Which structure places page metadata and visible content correctly?",
+      "options": [
+        "<html><head><title>Notes</title></head><body><h1>Notes</h1></body></html>",
+        "<title><html>Notes</html></title>",
+        "<head><h1>Notes</h1></head><body><title>Notes</title></body>",
+        "<body><head><title>Notes</title></head></body>"
+      ],
+      "answerIndex": 0,
+      "explanation": "Metadata such as title belongs in head; visible page content belongs in body; both are children of html.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Applied practice",
+        "evidence": "Metadata such as title belongs in head; visible page content belongs in body; both are children of html."
+      },
+      "id": "HTML/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep metadata in head and page content in body.\nB. The html element is not the document root.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep metadata in head and page content in body.\nB — The html element is the document root.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Best Practices",
+        "evidence": "Keep metadata in head and page content in body."
+      },
+      "secondarySource": {
+        "path": "HTML/02-document-structure.html",
+        "section": "<html lang=\"en\">",
+        "evidence": "The html element is the document root."
+      },
+      "id": "HTML/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid the appropriate language code for your page.\nB. An HTML document is not organised using a root html element, document metadata inside head, and page content inside body.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use the appropriate language code for your page.\nB — An HTML document is organised using a root html element, document metadata inside head, and page content inside body.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/02-document-structure.html",
+        "section": "<html lang=\"en\">",
+        "evidence": "Use the appropriate language code for your page."
+      },
+      "secondarySource": {
+        "path": "HTML/02-document-structure.html",
+        "section": "Definition",
+        "evidence": "An HTML document is organised using a root html element, document metadata inside head, and page content inside body."
+      },
+      "id": "HTML/02/20"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/19",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 19,
+  "title": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/18-asynchronous-javascript.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/18-asynchronous-javascript.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ combinators? all/allSettled fulfill with []; any rejects; race stays pending.",
+      "options": [
+        "error",
+        "Empty",
+        "idle",
+        "success"
+      ],
+      "answerIndex": 1,
+      "explanation": "Empty combinators? all/allSettled fulfill with []; any rejects; race stays pending.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Empty combinators? all/allSettled fulfill with []; any rejects; race stays pending."
+      },
+      "id": "JavaScript/19/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIndependent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or ____ with map for concurrent work.",
+      "options": [
+        "Promise.all",
+        "Promise.allSettled",
+        "Promise.reject",
+        "Promise.any"
+      ],
+      "answerIndex": 0,
+      "explanation": "Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Static methods",
+        "evidence": "Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work."
+      },
+      "id": "JavaScript/19/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nOperations can remain ____ while other code executes.",
+      "options": [
+        "fulfilled",
+        "pending",
+        "rejected",
+        "settled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Operations can remain pending while other code executes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Operations can remain pending while other code executes."
+      },
+      "id": "JavaScript/19/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ reactions run at microtask checkpoints before the next task.",
+      "options": [
+        "Promise",
+        "AbortController",
+        "AbortSignal",
+        "setTimeout"
+      ],
+      "answerIndex": 0,
+      "explanation": "Promise reactions run at microtask checkpoints before the next task.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Promise reactions run at microtask checkpoints before the next task."
+      },
+      "id": "JavaScript/19/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAn object representing an eventual ____ or failure.",
+      "options": [
+        "result",
+        "architecture",
+        "decision",
+        "evidence"
+      ],
+      "answerIndex": 0,
+      "explanation": "An object representing an eventual result or failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "An object representing an eventual result or failure."
+      },
+      "id": "JavaScript/19/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?",
+      "options": [
+        "An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does block the whole thread.",
+        "Operations cannot remain pending while other code executes.",
+        "React effects cannot launch an inner async function, manage loading/error states, and abort fetch on cleanup using AbortController.",
+        "No, it suspends the surrounding async function."
+      ],
+      "answerIndex": 3,
+      "explanation": "No, it suspends the surrounding async function. The other choices reverse or contradict the lesson’s guidance: An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread.; React effects can launch an inner async function, manage loading/error states, and abort fetch on cleanup using AbortController.; Operations can remain pending while other code executes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "No, it suspends the surrounding async function."
+      },
+      "id": "JavaScript/19/06"
+    },
+    {
+      "prompt": "For Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods:\nWhich statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?",
+      "options": [
+        "All rejects early; allSettled waits for every outcome.",
+        "Operations cannot remain pending while other code executes.",
+        "Independent work can be initiated together and joined with Promise.all; dependent work must not await earlier results.",
+        "Independent operations can overlap; dependent operations should await sequentially. forEach does await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work."
+      ],
+      "answerIndex": 0,
+      "explanation": "All rejects early; allSettled waits for every outcome. The other choices reverse or contradict the lesson’s guidance: Operations can remain pending while other code executes.; Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work.; Independent work can be initiated together and joined with Promise.all; dependent work must await earlier results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "All rejects early; allSettled waits for every outcome."
+      },
+      "id": "JavaScript/19/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cleanup UI state”?",
+      "options": [
+        "Fulfill / reject",
+        "Await / then",
+        "Finally",
+        "Start jobs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Finally: Cleanup UI state. Process: Start jobs → Fulfill / reject → Await / then → Finally.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Interactive diagram",
+        "evidence": "Finally | Cleanup UI state"
+      },
+      "id": "JavaScript/19/08"
+    },
+    {
+      "prompt": "For Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods:\nWhich statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?\n(Review item 9)",
+      "options": [
+        "A promise is pending until fulfilled or rejected; once settled it can settle again.",
+        "Operations cannot remain pending while other code executes.",
+        "An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does block the whole thread.",
+        "Connecting promise reactions, each returning a new promise."
+      ],
+      "answerIndex": 3,
+      "explanation": "Connecting promise reactions, each returning a new promise. The other choices reverse or contradict the lesson’s guidance: Operations can remain pending while other code executes.; An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread.; A promise is pending until fulfilled or rejected; once settled it cannot settle again..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Connecting promise reactions, each returning a new promise."
+      },
+      "id": "JavaScript/19/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Promise.allSettled",
+        "Promise.all",
+        "Promise.resolve",
+        "Promise.race"
+      ],
+      "answerIndex": 2,
+      "explanation": "console.log(1); setTimeout(()=>console.log(2),0); Promise.resolve().then(()=>console.log(3)); console.log(4); => 1 4 3 2. In the example the missing token is Promise.resolve.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Promises",
+        "evidence": "Promise.resolve(10).then(n=>n*2).then(n=>n+5).then(console.log); // 25"
+      },
+      "code": "____(10).then(n=>n*2).then(n=>n+5).then(console.log); // 25",
+      "language": "js",
+      "id": "JavaScript/19/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Resume continuation”?",
+      "options": [
+        "Finally",
+        "Start jobs",
+        "Fulfill / reject",
+        "Await / then"
+      ],
+      "answerIndex": 3,
+      "explanation": "Await / then: Resume continuation. Process: Start jobs → Fulfill / reject → Await / then → Finally.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Interactive diagram",
+        "evidence": "Await / then | Resume continuation"
+      },
+      "id": "JavaScript/19/11"
+    },
+    {
+      "prompt": "For Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods:\nWhich statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?\n(Review item 12)",
+      "options": [
+        "No; cancel the underlying operation if supported.",
+        "Operations cannot remain pending while other code executes.",
+        "Combinators do cancel underlying operations.",
+        "Timeout does cancel the underlying operation."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; cancel the underlying operation if supported. The other choices reverse or contradict the lesson’s guidance: Timeout does not cancel the underlying operation.; Combinators do not cancel underlying operations.; Operations can remain pending while other code executes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "No; cancel the underlying operation if supported."
+      },
+      "id": "JavaScript/19/12"
+    },
+    {
+      "prompt": "For Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods:\nWhich statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?\n(Review item 13)",
+      "options": [
+        "Asynchronous I/O allows other work while results are pending; it does imply parallel JavaScript execution.",
+        "Overlapping progress versus simultaneous execution.",
+        "Operations cannot remain pending while other code executes.",
+        "Timers, network requests and database queries are not common examples."
+      ],
+      "answerIndex": 1,
+      "explanation": "Overlapping progress versus simultaneous execution. The other choices reverse or contradict the lesson’s guidance: Operations can remain pending while other code executes.; Asynchronous I/O allows other work while results are pending; it does not imply parallel JavaScript execution.; Timers, network requests and database queries are common examples..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Overlapping progress versus simultaneous execution."
+      },
+      "id": "JavaScript/19/13"
+    },
+    {
+      "prompt": "For Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods:\nWhich statement matches the lesson’s guidance in “Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods”?\n(Review item 14)",
+      "options": [
+        "Operations cannot remain pending while other code executes.",
+        "React effects cannot launch an inner async function, manage loading/error states, and abort fetch on cleanup using AbortController.",
+        "Cleanup after settlement; normally preserves outcome.",
+        "An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does block the whole thread."
+      ],
+      "answerIndex": 2,
+      "explanation": "Cleanup after settlement; normally preserves outcome. The other choices reverse or contradict the lesson’s guidance: Operations can remain pending while other code executes.; An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread.; React effects can launch an inner async function, manage loading/error states, and abort fetch on cleanup using AbortController..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Cleanup after settlement; normally preserves outcome."
+      },
+      "id": "JavaScript/19/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "crypto",
+        "path",
+        "process",
+        "HTTP"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fetch does not reject merely because HTTP status is 404 or 500. In the example the missing token is HTTP.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Async/await",
+        "evidence": "async function fetchJSON(url) {\n  const response = await fetch(url);\n  if (!response.ok) throw new Error(\"HTTP \" + response.status);\n  return response.json();\n}\nasync function main() {\n  try { console.log(await fetchJSON(\"/api/users\")); }\n  catch (error) { console.error(error.message); }\n  finally { console.log(\"Completed\"); }\n}"
+      },
+      "code": "async function fetchJSON(url) {\n  const response = await fetch(url);\n  if (!response.ok) throw new Error(\"____ \" + response.status);\n  return response.json();\n}\nasync function main() {\n  try { console.log(await fetchJSON(\"/api/users\")); }\n  catch (error) { console.error(error.message); }\n  finally { console.log(\"Completed\"); }\n}",
+      "language": "js",
+      "id": "JavaScript/19/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Operations cannot remain pending while other code executes.\nB. Async functions never return promises.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Operations can remain pending while other code executes.\nB — Async functions always return promises.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Operations can remain pending while other code executes."
+      },
+      "secondarySource": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Async/await",
+        "evidence": "Async functions always return promises."
+      },
+      "id": "JavaScript/19/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Top-level await is supported in ES modules.\nB. Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Top-level await is supported in ES modules.\nB — Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Async/await",
+        "evidence": "Top-level await is supported in ES modules."
+      },
+      "secondarySource": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Static methods",
+        "evidence": "Independent operations can overlap; dependent operations should await sequentially. forEach does not await async callbacks; use for...of for sequential work or Promise.all with map for concurrent work."
+      },
+      "id": "JavaScript/19/17"
+    },
+    {
+      "prompt": "What does await return here?",
+      "options": [
+        "undefined",
+        "[2, 5]",
+        "5",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "Promise.all resolves to an array of fulfillment values in input order.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Applied practice",
+        "evidence": "Promise.all resolves to an array of fulfillment values in input order."
+      },
+      "code": "await Promise.all([Promise.resolve(2), Promise.resolve(5)])",
+      "language": "javascript",
+      "id": "JavaScript/19/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Asynchronous I/O allows other work while results are pending; it does not imply parallel JavaScript execution.\nB. Operations cannot remain pending while other code executes.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Asynchronous I/O allows other work while results are pending; it does not imply parallel JavaScript execution.\nB — Operations can remain pending while other code executes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Fundamentals",
+        "evidence": "Asynchronous I/O allows other work while results are pending; it does not imply parallel JavaScript execution."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/18-asynchronous-javascript.html",
+        "section": "Asynchronous JavaScript: callbacks, Promises, async/await, Promise methods",
+        "evidence": "Operations can remain pending while other code executes."
+      },
+      "id": "JavaScript/19/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread.\nB. Independent work can be initiated together and joined with Promise.all; dependent work must await earlier results.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread.\nB — Independent work can be initiated together and joined with Promise.all; dependent work must await earlier results.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Async/await and concurrency",
+        "evidence": "An async function always returns a promise. await pauses that function until settlement and lets other work continue; it does not block the whole thread."
+      },
+      "secondarySource": {
+        "path": "JavaScript/18-asynchronous-javascript.html",
+        "section": "Async/await and concurrency",
+        "evidence": "Independent work can be initiated together and joined with Promise.all; dependent work must await earlier results."
+      },
+      "id": "JavaScript/19/20"
+    }
+  ]
+}

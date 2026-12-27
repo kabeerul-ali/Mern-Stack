@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/07",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 7,
+  "title": "Validation and sanitization with a schema validator",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/07-schema-validation-sanitization.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/07-schema-validation-sanitization.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nConsider payload limits before ____.",
+      "options": [
+        "request size limit",
+        "validation",
+        "CORS",
+        "Helmet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Consider payload limits before validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Error feedback",
+        "evidence": "Consider payload limits before validation."
+      },
+      "id": "ExpressJS/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.",
+      "options": [
+        "Return",
+        "next",
+        "next(error)",
+        "throw"
+      ],
+      "answerIndex": 0,
+      "explanation": "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Error feedback",
+        "evidence": "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative."
+      },
+      "id": "ExpressJS/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse context-appropriate output escaping (React/____) and parameterized/typed queries.",
+      "options": [
+        "textContent",
+        "innerHTML",
+        "document.write",
+        "insertAdjacentHTML"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Use context-appropriate output escaping (React/textContent) and parameterized/typed queries."
+      },
+      "id": "ExpressJS/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.",
+      "options": [
+        "slice",
+        "Trim",
+        "split",
+        "substring"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately."
+      },
+      "id": "ExpressJS/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse a vetted validator such as Zod/Joi in supported versions; schema validation is not ____.",
+      "options": [
+        "auditing",
+        "identification",
+        "authorization",
+        "authentication"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization."
+      },
+      "id": "ExpressJS/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Error feedback”?",
+      "options": [
+        "Return stable field errors, prefer echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.",
+        "Avoid context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+        "Consider payload limits before validation.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization."
+      ],
+      "answerIndex": 2,
+      "explanation": "Consider payload limits before validation. The other choices reverse or contradict the lesson’s guidance: Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.; Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.; Use context-appropriate output escaping (React/textContent) and parameterized/typed queries..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Error feedback",
+        "evidence": "Consider payload limits before validation."
+      },
+      "id": "ExpressJS/07/06"
+    },
+    {
+      "prompt": "For Validation and sanitization with a schema validator:\nWhich statement matches the lesson’s guidance in “Error feedback”?",
+      "options": [
+        "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization.",
+        "Always construct DB operators from unvalidated incoming objects.",
+        "Trim or canonicalize fields according to business semantics; do destroy legitimate strings indiscriminately."
+      ],
+      "answerIndex": 0,
+      "explanation": "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative. The other choices reverse or contradict the lesson’s guidance: Never construct DB operators from unvalidated incoming objects.; Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.; Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Error feedback",
+        "evidence": "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative."
+      },
+      "id": "ExpressJS/07/07"
+    },
+    {
+      "prompt": "For Validation and sanitization with a schema validator:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+        "No; validation checks constraints, normalization/sanitization transform data for intended contexts.",
+        "Do not validate shape, type, required fields, string length, enum and numeric ranges.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization."
+      ],
+      "answerIndex": 1,
+      "explanation": "No; validation checks constraints, normalization/sanitization transform data for intended contexts. The other choices reverse or contradict the lesson’s guidance: Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.; Validate shape, type, required fields, string length, enum and numeric ranges.; Use context-appropriate output escaping (React/textContent) and parameterized/typed queries..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Interview practice",
+        "evidence": "No; validation checks constraints, normalization/sanitization transform data for intended contexts."
+      },
+      "id": "ExpressJS/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Boundary schema”?",
+      "options": [
+        "Do not validate shape, type, required fields, string length, enum and numeric ranges.",
+        "Always construct DB operators from unvalidated incoming objects.",
+        "Reject or explicitly strip unknown properties.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization."
+      ],
+      "answerIndex": 2,
+      "explanation": "Reject or explicitly strip unknown properties. The other choices reverse or contradict the lesson’s guidance: Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.; Validate shape, type, required fields, string length, enum and numeric ranges.; Never construct DB operators from unvalidated incoming objects..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Reject or explicitly strip unknown properties."
+      },
+      "id": "ExpressJS/07/09"
+    },
+    {
+      "prompt": "For Validation and sanitization with a schema validator:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 10)",
+      "options": [
+        "Return stable field errors, prefer echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.",
+        "Rejects malformed/untrusted values before business logic and query construction.",
+        "Always construct DB operators from unvalidated incoming objects.",
+        "Trim or canonicalize fields according to business semantics; do destroy legitimate strings indiscriminately."
+      ],
+      "answerIndex": 1,
+      "explanation": "Rejects malformed/untrusted values before business logic and query construction. The other choices reverse or contradict the lesson’s guidance: Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.; Never construct DB operators from unvalidated incoming objects.; Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Interview practice",
+        "evidence": "Rejects malformed/untrusted values before business logic and query construction."
+      },
+      "id": "ExpressJS/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Normalization and sanitization”?",
+      "options": [
+        "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.",
+        "Avoid context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+        "Always construct DB operators from unvalidated incoming objects.",
+        "Do not validate shape, type, required fields, string length, enum and numeric ranges."
+      ],
+      "answerIndex": 0,
+      "explanation": "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately. The other choices reverse or contradict the lesson’s guidance: Never construct DB operators from unvalidated incoming objects.; Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.; Validate shape, type, required fields, string length, enum and numeric ranges..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately."
+      },
+      "id": "ExpressJS/07/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trust only validated contract”?",
+      "options": [
+        "Normalize",
+        "Schema",
+        "Untrusted body",
+        "Service"
+      ],
+      "answerIndex": 3,
+      "explanation": "Service: Trust only validated contract. Process: Untrusted body → Schema → Normalize → Service.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Interactive diagram",
+        "evidence": "Service | Trust only validated contract"
+      },
+      "id": "ExpressJS/07/12"
+    },
+    {
+      "prompt": "For Validation and sanitization with a schema validator:\nWhich statement matches the lesson’s guidance in “Boundary schema”?",
+      "options": [
+        "Trim or canonicalize fields according to business semantics; do destroy legitimate strings indiscriminately.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization.",
+        "Validate shape, type, required fields, string length, enum and numeric ranges.",
+        "Always construct DB operators from unvalidated incoming objects."
+      ],
+      "answerIndex": 2,
+      "explanation": "Validate shape, type, required fields, string length, enum and numeric ranges. The other choices reverse or contradict the lesson’s guidance: Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.; Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.; Never construct DB operators from unvalidated incoming objects..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Validate shape, type, required fields, string length, enum and numeric ranges."
+      },
+      "id": "ExpressJS/07/13"
+    },
+    {
+      "prompt": "For Validation and sanitization with a schema validator:\nWhich statement matches the lesson’s guidance in “Normalization and sanitization”?",
+      "options": [
+        "Trim or canonicalize fields according to business semantics; do destroy legitimate strings indiscriminately.",
+        "Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization.",
+        "Avoid context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+        "Never construct DB operators from unvalidated incoming objects."
+      ],
+      "answerIndex": 3,
+      "explanation": "Never construct DB operators from unvalidated incoming objects. The other choices reverse or contradict the lesson’s guidance: Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.; Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.; Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Never construct DB operators from unvalidated incoming objects."
+      },
+      "id": "ExpressJS/07/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Parse bounded input”?",
+      "options": [
+        "Schema",
+        "Untrusted body",
+        "Normalize",
+        "Service"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untrusted body: Parse bounded input. Process: Untrusted body → Schema → Normalize → Service.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Interactive diagram",
+        "evidence": "Untrusted body | Parse bounded input"
+      },
+      "id": "ExpressJS/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization.\nB. Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.\nB — Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Use context-appropriate output escaping (React/textContent) and parameterized/typed queries."
+      },
+      "id": "ExpressJS/07/16"
+    },
+    {
+      "prompt": "A JSON input contains an unknown field. What should a well-defined validation schema do according to its policy?",
+      "options": [
+        "Reject or strip the unexpected field",
+        "Ignore the schema completely",
+        "Use the client's visible form as the only check",
+        "Always save every field unchanged"
+      ],
+      "answerIndex": 0,
+      "explanation": "Schemas constrain accepted input shapes and help prevent unintended fields from reaching business logic.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Applied practice",
+        "evidence": "Schemas constrain accepted input shapes and help prevent unintended fields from reaching business logic."
+      },
+      "id": "ExpressJS/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.\nB. Use a vetted validator such as Zod/Joi in supported versions; schema validation is authorization.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately.\nB — Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Trim or canonicalize fields according to business semantics; do not destroy legitimate strings indiscriminately."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Use a vetted validator such as Zod/Joi in supported versions; schema validation is not authorization."
+      },
+      "id": "ExpressJS/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.\nB. Validate shape, type, required fields, string length, enum and numeric ranges.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative.\nB — Validate shape, type, required fields, string length, enum and numeric ranges.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Error feedback",
+        "evidence": "Return stable field errors, avoid echoing secrets, ensure frontend and server share understood contract but backend remains authoritative."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Boundary schema",
+        "evidence": "Validate shape, type, required fields, string length, enum and numeric ranges."
+      },
+      "id": "ExpressJS/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never construct DB operators from unvalidated incoming objects.\nB. Avoid context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Never construct DB operators from unvalidated incoming objects.\nB — Use context-appropriate output escaping (React/textContent) and parameterized/typed queries.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Never construct DB operators from unvalidated incoming objects."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/07-schema-validation-sanitization.html",
+        "section": "Normalization and sanitization",
+        "evidence": "Use context-appropriate output escaping (React/textContent) and parameterized/typed queries."
+      },
+      "id": "ExpressJS/07/20"
+    }
+  ]
+}

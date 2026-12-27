@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/07",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 7,
+  "title": "Big O basics, arrays, strings, hash maps, stacks, queues",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/07-big-o-data-structures.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/07-big-o-data-structures.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is LIFO?",
+      "options": [
+        "It replaces repeated scans with one pass and keyed counts at additional storage cost.",
+        "Last-in-first-out; linked list removes the newest item first.",
+        "Last-in-first-out; array removes the newest item first.",
+        "Last-in-first-out; stack removes the newest item first."
+      ],
+      "answerIndex": 3,
+      "explanation": "Last-in-first-out; stack removes the newest item first.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Interview practice",
+        "evidence": "Last-in-first-out; stack removes the newest item first."
+      },
+      "id": "Developer-Workflow/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid repeated Array.____ for huge queues; use a head index.",
+      "options": [
+        "shift",
+        "pop",
+        "splice",
+        "push"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid repeated Array.shift for huge queues; use a head index.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Avoid repeated Array.shift for huge queues; use a head index."
+      },
+      "id": "Developer-Workflow/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nArrays store ordered items; strings are immutable sequences; hash maps offer expected efficient ____, not guaranteed constant time on all implementations.",
+      "options": [
+        "FIFO",
+        "random access",
+        "key lookup",
+        "LIFO"
+      ],
+      "answerIndex": 2,
+      "explanation": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations."
+      },
+      "id": "Developer-Workflow/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDirect indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), ____ O(log n) on sorted random-access data.",
+      "options": [
+        "binary search",
+        "two pointers",
+        "hash map",
+        "brute force"
+      ],
+      "answerIndex": 0,
+      "explanation": "Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data."
+      },
+      "id": "Developer-Workflow/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStack LIFO supports undo, call stacks and bracket matching; ____ FIFO supports scheduling/BFS.",
+      "options": [
+        "set",
+        "queue",
+        "array",
+        "linked list"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stack LIFO supports undo, call stacks and bracket matching; queue FIFO supports scheduling/BFS.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Stack LIFO supports undo, call stacks and bracket matching; queue FIFO supports scheduling/BFS."
+      },
+      "id": "Developer-Workflow/07/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nArrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant ____ on all implementations.",
+      "options": [
+        "em",
+        "time",
+        "blockquote",
+        "abbr"
+      ],
+      "answerIndex": 1,
+      "explanation": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations."
+      },
+      "id": "Developer-Workflow/07/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Space complexity”?",
+      "options": [
+        "Arrays store ordered items; strings are not immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+        "Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+        "Explain time and space trade-offs before optimizing.",
+        "Prefer repeated Array.shift for huge queues; use a head index."
+      ],
+      "answerIndex": 2,
+      "explanation": "Explain time and space trade-offs before optimizing. The other choices reverse or contradict the lesson’s guidance: Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.; Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.; Avoid repeated Array.shift for huge queues; use a head index..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Space complexity",
+        "evidence": "Explain time and space trade-offs before optimizing."
+      },
+      "id": "Developer-Workflow/07/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Count operations”?",
+      "options": [
+        "Trade-off",
+        "Input size",
+        "Algorithm",
+        "Choose structure"
+      ],
+      "answerIndex": 2,
+      "explanation": "Algorithm: Count operations. Process: Input size → Choose structure → Algorithm → Trade-off.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Interactive diagram",
+        "evidence": "Algorithm | Count operations"
+      },
+      "id": "Developer-Workflow/07/08"
+    },
+    {
+      "prompt": "For Big O basics, arrays, strings, hash maps, stacks, queues:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Arrays store ordered items; strings are not immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+        "Prefer repeated Array.shift for huge queues; use a head index.",
+        "Last-in-first-out; stack removes the newest item first.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them."
+      ],
+      "answerIndex": 2,
+      "explanation": "Last-in-first-out; stack removes the newest item first. The other choices reverse or contradict the lesson’s guidance: Avoid repeated Array.shift for huge queues; use a head index.; Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.; Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Interview practice",
+        "evidence": "Last-in-first-out; stack removes the newest item first."
+      },
+      "id": "Developer-Workflow/07/09"
+    },
+    {
+      "prompt": "For Big O basics, arrays, strings, hash maps, stacks, queues:\nWhich statement matches the lesson’s guidance in “Space complexity”?",
+      "options": [
+        "Prefer repeated Array.shift for huge queues; use a head index.",
+        "Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them.",
+        "A frequency Map often adds O(k) distinct keys to save repeated scans."
+      ],
+      "answerIndex": 3,
+      "explanation": "A frequency Map often adds O(k) distinct keys to save repeated scans. The other choices reverse or contradict the lesson’s guidance: Avoid repeated Array.shift for huge queues; use a head index.; Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.; Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Space complexity",
+        "evidence": "A frequency Map often adds O(k) distinct keys to save repeated scans."
+      },
+      "id": "Developer-Workflow/07/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Structure choice”?",
+      "options": [
+        "Avoid repeated Array.shift for huge queues; use a head index.",
+        "Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+        "Arrays store ordered items; strings are not immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid repeated Array.shift for huge queues; use a head index. The other choices reverse or contradict the lesson’s guidance: Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.; Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.; Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Avoid repeated Array.shift for huge queues; use a head index."
+      },
+      "id": "Developer-Workflow/07/11"
+    },
+    {
+      "prompt": "For Big O basics, arrays, strings, hash maps, stacks, queues:\nWhich statement matches the lesson’s guidance in “Structure choice”?",
+      "options": [
+        "Prefer repeated Array.shift for huge queues; use a head index.",
+        "Stack LIFO supports undo, call stacks and bracket matching; queue FIFO supports scheduling/BFS.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them.",
+        "Arrays store ordered items; strings are not immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Stack LIFO supports undo, call stacks and bracket matching; queue FIFO supports scheduling/BFS. The other choices reverse or contradict the lesson’s guidance: Avoid repeated Array.shift for huge queues; use a head index.; Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.; Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Stack LIFO supports undo, call stacks and bracket matching; queue FIFO supports scheduling/BFS."
+      },
+      "id": "Developer-Workflow/07/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Growth rate”?",
+      "options": [
+        "Arrays store ordered items; strings are not immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+        "Prefer repeated Array.shift for huge queues; use a head index.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them.",
+        "Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them. The other choices reverse or contradict the lesson’s guidance: Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.; Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.; Avoid repeated Array.shift for huge queues; use a head index..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them."
+      },
+      "id": "Developer-Workflow/07/13"
+    },
+    {
+      "prompt": "For Big O basics, arrays, strings, hash maps, stacks, queues:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+        "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them.",
+        "Prefer repeated Array.shift for huge queues; use a head index.",
+        "Implement stack push/pop and queue with head index."
+      ],
+      "answerIndex": 3,
+      "explanation": "Implement stack push/pop and queue with head index. The other choices reverse or contradict the lesson’s guidance: Avoid repeated Array.shift for huge queues; use a head index.; Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.; Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/qa/07-big-o-data-structures.html",
+        "section": "Practical scenario",
+        "evidence": "Implement stack push/pop and queue with head index."
+      },
+      "id": "Developer-Workflow/07/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Time and memory”?",
+      "options": [
+        "Algorithm",
+        "Input size",
+        "Choose structure",
+        "Trade-off"
+      ],
+      "answerIndex": 3,
+      "explanation": "Trade-off: Time and memory. Process: Input size → Choose structure → Algorithm → Trade-off.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Interactive diagram",
+        "evidence": "Trade-off | Time and memory"
+      },
+      "id": "Developer-Workflow/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime cannot still depend on them.\nB. Prefer repeated Array.shift for huge queues; use a head index.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them.\nB — Avoid repeated Array.shift for huge queues; use a head index.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Avoid repeated Array.shift for huge queues; use a head index."
+      },
+      "id": "Developer-Workflow/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them.\nB. Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them.\nB — Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Big O describes an asymptotic upper bound on work as input size grows; it omits constant factors but practical runtime can still depend on them."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations."
+      },
+      "id": "Developer-Workflow/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer repeated Array.shift for huge queues; use a head index.\nB. Direct indexed array access is not normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid repeated Array.shift for huge queues; use a head index.\nB — Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Avoid repeated Array.shift for huge queues; use a head index."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data."
+      },
+      "id": "Developer-Workflow/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.\nB. Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations.\nB — Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Structure choice",
+        "evidence": "Arrays store ordered items; strings are immutable sequences; hash maps offer expected efficient key lookup, not guaranteed constant time on all implementations."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Growth rate",
+        "evidence": "Direct indexed array access is normally constant-time in the abstract model; full traversal O(n), nested full traversal O(n²), binary search O(log n) on sorted random-access data."
+      },
+      "id": "Developer-Workflow/07/19"
+    },
+    {
+      "prompt": "A stack must return the most recently inserted item first. Which ordering is this?",
+      "options": [
+        "LIFO",
+        "Random order",
+        "Sorted order",
+        "FIFO"
+      ],
+      "answerIndex": 0,
+      "explanation": "Last-in-first-out removes the most recently pushed item first.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/07-big-o-data-structures.html",
+        "section": "Applied practice",
+        "evidence": "Last-in-first-out removes the most recently pushed item first."
+      },
+      "id": "Developer-Workflow/07/20"
+    }
+  ]
+}

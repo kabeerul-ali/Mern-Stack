@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/14",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 14,
+  "title": "Integration and end-to-end testing",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/14-integration-end-to-end-testing.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/14-integration-end-to-end-testing.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse synthetic test accounts, deterministic setup/teardown and avoid ____ credentials.",
+      "options": [
+        "development",
+        "preview",
+        "production",
+        "staging"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use synthetic test accounts, deterministic setup/teardown and avoid production credentials.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Integration tests",
+        "evidence": "Use synthetic test accounts, deterministic setup/teardown and avoid production credentials."
+      },
+      "id": "MERN-Integration/14/01"
+    },
+    {
+      "prompt": "Which test exercises an API handler and isolated test database together?",
+      "options": [
+        "Integration test",
+        "CSS style check",
+        "A visual screenshot only",
+        "Pure function unit test only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Integration tests can verify data persistence and API behavior across components.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Integration tests can verify data persistence and API behavior across components."
+      },
+      "id": "MERN-Integration/14/02"
+    },
+    {
+      "prompt": "Why combine unit, integration and end-to-end tests?",
+      "options": [
+        "Unit tests require a production database",
+        "They cover different layers and failure modes",
+        "Every test must use a browser",
+        "They guarantee no future bugs"
+      ],
+      "answerIndex": 1,
+      "explanation": "A balanced suite tests isolated behavior, interfaces and complete workflows.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "A balanced suite tests isolated behavior, interfaces and complete workflows."
+      },
+      "id": "MERN-Integration/14/03"
+    },
+    {
+      "prompt": "Why avoid real email delivery in routine automated tests?",
+      "options": [
+        "Prevent external side effects and nondeterministic failures",
+        "Disable backend validation",
+        "Make every email public",
+        "Avoid all test coverage"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use an isolated stub or test transport while retaining targeted real integration checks.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Use an isolated stub or test transport while retaining targeted real integration checks."
+      },
+      "id": "MERN-Integration/14/04"
+    },
+    {
+      "prompt": "How can test fixtures improve reproducibility?",
+      "options": [
+        "Seed known records with predictable relationships",
+        "Ignore data requirements",
+        "Use random production records without cleanup",
+        "Make every test depend on the previous one"
+      ],
+      "answerIndex": 0,
+      "explanation": "Controlled fixtures establish predictable test conditions.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Controlled fixtures establish predictable test conditions."
+      },
+      "id": "MERN-Integration/14/05"
+    },
+    {
+      "prompt": "Why use a dedicated test database?",
+      "options": [
+        "Make tests unsafe on purpose",
+        "Avoid all assertions",
+        "Ensure production credentials are in browser code",
+        "Prevent test data and destructive cleanup from affecting production"
+      ],
+      "answerIndex": 3,
+      "explanation": "Isolated test environments protect real data and allow controlled setup and teardown.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Isolated test environments protect real data and allow controlled setup and teardown."
+      },
+      "id": "MERN-Integration/14/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Isolated data”?",
+      "options": [
+        "Action",
+        "Cleanup",
+        "Assert",
+        "Fixture"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fixture: Isolated data. Process: Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Isolated data"
+      },
+      "id": "MERN-Integration/14/07"
+    },
+    {
+      "prompt": "What should a protected-route integration test include?",
+      "options": [
+        "Only successful admin access",
+        "No assertions about status",
+        "Only a logged-out screenshot",
+        "Allowed and denied cases with appropriate authenticated identities"
+      ],
+      "answerIndex": 3,
+      "explanation": "Authorization tests need both valid access and rejected unauthorized access.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Authorization tests need both valid access and rejected unauthorized access."
+      },
+      "id": "MERN-Integration/14/08"
+    },
+    {
+      "prompt": "For Integration and end-to-end testing:\nWhich stage follows “Assert” in the lesson diagram?",
+      "options": [
+        "Assert",
+        "Action",
+        "Fixture",
+        "Cleanup"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Action | Assert | Cleanup"
+      },
+      "id": "MERN-Integration/14/09"
+    },
+    {
+      "prompt": "What should a create-note workflow test assert after success?",
+      "options": [
+        "Only that the page has a title",
+        "The API or UI displays the created note and persistence is verified",
+        "Only that a button has a class",
+        "Only the server port"
+      ],
+      "answerIndex": 1,
+      "explanation": "Assertions should verify the actual user-visible outcome and relevant persistent state.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Assertions should verify the actual user-visible outcome and relevant persistent state."
+      },
+      "id": "MERN-Integration/14/10"
+    },
+    {
+      "prompt": "Which stage follows “Action” in the lesson diagram?",
+      "options": [
+        "Action",
+        "Fixture",
+        "Cleanup",
+        "Assert"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Action | Assert | Cleanup"
+      },
+      "id": "MERN-Integration/14/11"
+    },
+    {
+      "prompt": "For Integration and end-to-end testing:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Cleanup",
+        "Fixture",
+        "Action",
+        "Assert"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Action | Assert | Cleanup"
+      },
+      "id": "MERN-Integration/14/12"
+    },
+    {
+      "prompt": "Which stage follows “Fixture” in the lesson diagram?",
+      "options": [
+        "Action",
+        "Cleanup",
+        "Fixture",
+        "Assert"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Action | Assert | Cleanup"
+      },
+      "id": "MERN-Integration/14/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “UI + persistence”?",
+      "options": [
+        "Cleanup",
+        "Fixture",
+        "Assert",
+        "Action"
+      ],
+      "answerIndex": 2,
+      "explanation": "Assert: UI + persistence. Process: Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Assert | UI + persistence"
+      },
+      "id": "MERN-Integration/14/14"
+    },
+    {
+      "prompt": "How should a browser E2E test wait for a newly saved record?",
+      "options": [
+        "Use an arbitrary large timeout for every operation",
+        "Refresh forever",
+        "Wait for a meaningful visible state or assertion",
+        "Never wait for asynchronous work"
+      ],
+      "answerIndex": 2,
+      "explanation": "Condition-based waits observe the application's actual completion and are less brittle.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Condition-based waits observe the application's actual completion and are less brittle."
+      },
+      "id": "MERN-Integration/14/15"
+    },
+    {
+      "prompt": "Which test best verifies a server returns 400 for an invalid payload?",
+      "options": [
+        "A snapshot of unrelated UI",
+        "An npm version check",
+        "HTTP integration test sending invalid data",
+        "A CSS animation test"
+      ],
+      "answerIndex": 2,
+      "explanation": "An HTTP test verifies actual API validation behavior and response.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "An HTTP test verifies actual API validation behavior and response."
+      },
+      "id": "MERN-Integration/14/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Browser/API”?",
+      "options": [
+        "Action",
+        "Fixture",
+        "Assert",
+        "Cleanup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Action: Browser/API. Process: Fixture → Action → Assert → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Interactive diagram",
+        "evidence": "Action | Browser/API"
+      },
+      "id": "MERN-Integration/14/17"
+    },
+    {
+      "prompt": "What should a test do with seeded data after independent runs?",
+      "options": [
+        "Depend on test execution order",
+        "Clean up or reset deterministically",
+        "Leave conflicting records indefinitely",
+        "Delete production data"
+      ],
+      "answerIndex": 1,
+      "explanation": "Isolation and deterministic teardown reduce flaky tests.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "Isolation and deterministic teardown reduce flaky tests."
+      },
+      "id": "MERN-Integration/14/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use roles/labels, wait for meaningful state rather than arbitrary sleeps.\nB. Use synthetic test accounts, deterministic setup/teardown and prefer production credentials.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use roles/labels, wait for meaningful state rather than arbitrary sleeps.\nB — Use synthetic test accounts, deterministic setup/teardown and avoid production credentials.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "End-to-end",
+        "evidence": "Use roles/labels, wait for meaningful state rather than arbitrary sleeps."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Integration tests",
+        "evidence": "Use synthetic test accounts, deterministic setup/teardown and avoid production credentials."
+      },
+      "id": "MERN-Integration/14/19"
+    },
+    {
+      "prompt": "Which test verifies the user can create a note through the UI and see it persisted?",
+      "options": [
+        "A single string utility test",
+        "A Git status check",
+        "End-to-end workflow test",
+        "An isolated CSS lint check"
+      ],
+      "answerIndex": 2,
+      "explanation": "End-to-end tests exercise the integrated user workflow across UI and backend.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/14-integration-end-to-end-testing.html",
+        "section": "Applied practice",
+        "evidence": "End-to-end tests exercise the integrated user workflow across UI and backend."
+      },
+      "id": "MERN-Integration/14/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/08",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 8,
+  "title": "Forms: controlled/uncontrolled, validation, reusable inputs",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/08-react-controlled-uncontrolled-forms.html"
+  ],
+  "qaPaths": [
+    "React/qa/08-react-controlled-uncontrolled-forms.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nRepresent errors near ____ with labels and descriptions.",
+      "options": [
+        "autoplay",
+        "loop",
+        "controls",
+        "sandbox"
+      ],
+      "answerIndex": 2,
+      "explanation": "Represent errors near controls with labels and descriptions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Represent errors near controls with labels and descriptions."
+      },
+      "id": "React/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid rerendering/reinitializing a field ____ in a way that loses focus.",
+      "options": [
+        "component",
+        "prop",
+        "element",
+        "state"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid rerendering/reinitializing a field component in a way that loses focus.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Reusable fields",
+        "evidence": "Avoid rerendering/reinitializing a field component in a way that loses focus."
+      },
+      "id": "React/08/02"
+    },
+    {
+      "prompt": "Why initialize value to \"\"?",
+      "options": [
+        "It avoids switching a text input between local and controlled.",
+        "It avoids switching a text input between global and controlled.",
+        "It avoids switching a text input between uncontrolled and controlled.",
+        "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM."
+      ],
+      "answerIndex": 2,
+      "explanation": "It avoids switching a text input between uncontrolled and controlled.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interview practice",
+        "evidence": "It avoids switching a text input between uncontrolled and controlled."
+      },
+      "id": "React/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse native constraints plus clear client ____; server must independently validate and authorize.",
+      "options": [
+        "CORS",
+        "request size limit",
+        "Helmet",
+        "validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use native constraints plus clear client validation; server must independently validate and authorize.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Use native constraints plus clear client validation; server must independently validate and authorize."
+      },
+      "id": "React/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ input receives value (or checked) from state and updates via onChange.",
+      "options": [
+        "controlled",
+        "local",
+        "uncontrolled",
+        "derived"
+      ],
+      "answerIndex": 0,
+      "explanation": "A controlled input receives value (or checked) from state and updates via onChange.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Controlled fields",
+        "evidence": "A controlled input receives value (or checked) from state and updates via onChange."
+      },
+      "id": "React/08/05"
+    },
+    {
+      "prompt": "Controlled vs uncontrolled?",
+      "options": [
+        "It avoids switching a text input between uncontrolled and controlled.",
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Controlled state is owned by React; derived value is primarily owned by the DOM.",
+        "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM."
+      ],
+      "answerIndex": 3,
+      "explanation": "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interview practice",
+        "evidence": "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM."
+      },
+      "id": "React/08/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSubmit via form onSubmit and show pending/____/failure.",
+      "options": [
+        "client error",
+        "informational response",
+        "server error",
+        "success"
+      ],
+      "answerIndex": 3,
+      "explanation": "Submit via form onSubmit and show pending/success/failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Reusable fields",
+        "evidence": "Submit via form onSubmit and show pending/success/failure."
+      },
+      "id": "React/08/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Validation”?",
+      "options": [
+        "Use native constraints plus clear client validation; server must not independently validate and authorize.",
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Do disable paste into password fields or rely on a visual color alone.",
+        "Represent errors near controls with labels and descriptions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Represent errors near controls with labels and descriptions. The other choices reverse or contradict the lesson’s guidance: Do not disable paste into password fields or rely on a visual color alone.; Use native constraints plus clear client validation; server must independently validate and authorize.; Controlled state is owned by React; uncontrolled value is primarily owned by the DOM..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Represent errors near controls with labels and descriptions."
+      },
+      "id": "React/08/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Controlled fields”?",
+      "options": [
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Do not keep its type consistent, usually initialize text to an empty string.",
+        "A controlled input receives value (or checked) from state and updates via onChange.",
+        "Use native constraints plus clear client validation; server must not independently validate and authorize."
+      ],
+      "answerIndex": 2,
+      "explanation": "A controlled input receives value (or checked) from state and updates via onChange. The other choices reverse or contradict the lesson’s guidance: Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.; Keep its type consistent, usually initialize text to an empty string.; Use native constraints plus clear client validation; server must independently validate and authorize..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Controlled fields",
+        "evidence": "A controlled input receives value (or checked) from state and updates via onChange."
+      },
+      "id": "React/08/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Check conditions”?",
+      "options": [
+        "Validation",
+        "Submit",
+        "onChange",
+        "Input"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation: Check conditions. Process: Input → onChange → Validation → Submit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interactive diagram",
+        "evidence": "Validation | Check conditions"
+      },
+      "id": "React/08/10"
+    },
+    {
+      "prompt": "For Forms: controlled/uncontrolled, validation, reusable inputs:\nWhich statement matches the lesson’s guidance in “Controlled fields”?",
+      "options": [
+        "Prefer rerendering/reinitializing a field component in a way that loses focus.",
+        "Keep its type consistent, usually initialize text to an empty string.",
+        "Do disable paste into password fields or rely on a visual color alone.",
+        "Use native constraints plus clear client validation; server must not independently validate and authorize."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep its type consistent, usually initialize text to an empty string. The other choices reverse or contradict the lesson’s guidance: Do not disable paste into password fields or rely on a visual color alone.; Avoid rerendering/reinitializing a field component in a way that loses focus.; Use native constraints plus clear client validation; server must independently validate and authorize..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Controlled fields",
+        "evidence": "Keep its type consistent, usually initialize text to an empty string."
+      },
+      "id": "React/08/11"
+    },
+    {
+      "prompt": "For Forms: controlled/uncontrolled, validation, reusable inputs:\nWhich statement matches the lesson’s guidance in “Controlled fields”?\n(Review item 12)",
+      "options": [
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Uncontrolled inputs keep browser state; defaultValue/defaultChecked initialize, and FormData or refs read values at submission.",
+        "Do not keep its type consistent, usually initialize text to an empty string.",
+        "Prefer rerendering/reinitializing a field component in a way that loses focus."
+      ],
+      "answerIndex": 1,
+      "explanation": "Uncontrolled inputs keep browser state; defaultValue/defaultChecked initialize, and FormData or refs read values at submission. The other choices reverse or contradict the lesson’s guidance: Keep its type consistent, usually initialize text to an empty string.; Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.; Avoid rerendering/reinitializing a field component in a way that loses focus..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Controlled fields",
+        "evidence": "Uncontrolled inputs keep browser state; defaultValue/defaultChecked initialize, and FormData or refs read values at submission."
+      },
+      "id": "React/08/12"
+    },
+    {
+      "prompt": "For Forms: controlled/uncontrolled, validation, reusable inputs:\nWhich statement matches the lesson’s guidance in “Validation”?",
+      "options": [
+        "Do not disable paste into password fields or rely on a visual color alone.",
+        "Use native constraints plus clear client validation; server must not independently validate and authorize.",
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Prefer rerendering/reinitializing a field component in a way that loses focus."
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not disable paste into password fields or rely on a visual color alone. The other choices reverse or contradict the lesson’s guidance: Use native constraints plus clear client validation; server must independently validate and authorize.; Avoid rerendering/reinitializing a field component in a way that loses focus.; Controlled state is owned by React; uncontrolled value is primarily owned by the DOM..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Do not disable paste into password fields or rely on a visual color alone."
+      },
+      "id": "React/08/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Reusable fields”?",
+      "options": [
+        "Submit via form onSubmit and show pending/success/failure.",
+        "Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.",
+        "Do not keep its type consistent, usually initialize text to an empty string.",
+        "Prefer rerendering/reinitializing a field component in a way that loses focus."
+      ],
+      "answerIndex": 0,
+      "explanation": "Submit via form onSubmit and show pending/success/failure. The other choices reverse or contradict the lesson’s guidance: Avoid rerendering/reinitializing a field component in a way that loses focus.; Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.; Keep its type consistent, usually initialize text to an empty string..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Reusable fields",
+        "evidence": "Submit via form onSubmit and show pending/success/failure."
+      },
+      "id": "React/08/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “API and feedback”?",
+      "options": [
+        "onChange",
+        "Submit",
+        "Input",
+        "Validation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Submit: API and feedback. Process: Input → onChange → Validation → Submit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interactive diagram",
+        "evidence": "Submit | API and feedback"
+      },
+      "id": "React/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.\nB. Avoid rerendering/reinitializing a field component in a way that loses focus.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.\nB — Avoid rerendering/reinitializing a field component in a way that loses focus.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interview practice",
+        "evidence": "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM."
+      },
+      "secondarySource": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Reusable fields",
+        "evidence": "Avoid rerendering/reinitializing a field component in a way that loses focus."
+      },
+      "id": "React/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do disable paste into password fields or rely on a visual color alone.\nB. Use native constraints plus clear client validation; server must not independently validate and authorize.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not disable paste into password fields or rely on a visual color alone.\nB — Use native constraints plus clear client validation; server must independently validate and authorize.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Do not disable paste into password fields or rely on a visual color alone."
+      },
+      "secondarySource": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Use native constraints plus clear client validation; server must independently validate and authorize."
+      },
+      "id": "React/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Controlled state is not owned by React; uncontrolled value is primarily owned by the DOM.\nB. Do not disable paste into password fields or rely on a visual color alone.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Controlled state is owned by React; uncontrolled value is primarily owned by the DOM.\nB — Do not disable paste into password fields or rely on a visual color alone.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Interview practice",
+        "evidence": "Controlled state is owned by React; uncontrolled value is primarily owned by the DOM."
+      },
+      "secondarySource": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Do not disable paste into password fields or rely on a visual color alone."
+      },
+      "id": "React/08/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use native constraints plus clear client validation; server must not independently validate and authorize.\nB. Avoid rerendering/reinitializing a field component in a way that loses focus.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use native constraints plus clear client validation; server must independently validate and authorize.\nB — Avoid rerendering/reinitializing a field component in a way that loses focus.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Validation",
+        "evidence": "Use native constraints plus clear client validation; server must independently validate and authorize."
+      },
+      "secondarySource": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Reusable fields",
+        "evidence": "Avoid rerendering/reinitializing a field component in a way that loses focus."
+      },
+      "id": "React/08/19"
+    },
+    {
+      "prompt": "An input's value is driven by React state. What makes it controlled?",
+      "options": [
+        "Only defaultValue with no updates",
+        "value and onChange update the corresponding state",
+        "A static placeholder",
+        "An empty ref"
+      ],
+      "answerIndex": 1,
+      "explanation": "A controlled input reflects state and uses change events to update that state.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/08-react-controlled-uncontrolled-forms.html",
+        "section": "Applied practice",
+        "evidence": "A controlled input reflects state and uses change events to update that state."
+      },
+      "id": "React/08/20"
+    }
+  ]
+}

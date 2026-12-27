@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/09",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 9,
+  "title": "CI/CD basics with GitHub Actions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/09-github-actions-ci-cd.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/09-github-actions-ci-cd.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nOn failure stop ____; avoid claiming success on skipped tests.",
+      "options": [
+        "release",
+        "rollback",
+        "backup",
+        "deployment"
+      ],
+      "answerIndex": 0,
+      "explanation": "On failure stop release; avoid claiming success on skipped tests.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "On failure stop release; avoid claiming success on skipped tests."
+      },
+      "id": "Deployment/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSeparate test and ____; only authorize intended branches.",
+      "options": [
+        "production",
+        "preview",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 0,
+      "explanation": "Separate test and production; only authorize intended branches.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Separate test and production; only authorize intended branches."
+      },
+      "id": "Deployment/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ takes verified artifact to environment after required approvals using scoped credentials.",
+      "options": [
+        "backup",
+        "release",
+        "Deployment",
+        "migration"
+      ],
+      "answerIndex": 2,
+      "explanation": "Deployment takes verified artifact to environment after required approvals using scoped credentials.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Deployment takes verified artifact to environment after required approvals using scoped credentials."
+      },
+      "id": "Deployment/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid deploying untrusted PR code with ____ secrets.",
+      "options": [
+        "development",
+        "production",
+        "staging",
+        "test"
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid deploying untrusted PR code with production secrets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Avoid deploying untrusted PR code with production secrets."
+      },
+      "id": "Deployment/09/04"
+    },
+    {
+      "prompt": "Why restrict workflow permissions?",
+      "options": [
+        "Limits impact of a compromised workflow/effect.",
+        "Limits impact of a compromised workflow/dispatch.",
+        "CI checks/integrates code; CD prepares/releases approved artifacts.",
+        "Limits impact of a compromised workflow/action."
+      ],
+      "answerIndex": 3,
+      "explanation": "Limits impact of a compromised workflow/action.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Interview practice",
+        "evidence": "Limits impact of a compromised workflow/action."
+      },
+      "id": "Deployment/09/05"
+    },
+    {
+      "prompt": "CI vs CD?",
+      "options": [
+        "CI checks/integrates code; CD prepares/releases approved artifacts.",
+        "job checks/integrates code; CD prepares/releases approved artifacts.",
+        "Limits impact of a compromised workflow/action.",
+        "step checks/integrates code; CD prepares/releases approved artifacts."
+      ],
+      "answerIndex": 0,
+      "explanation": "CI checks/integrates code; CD prepares/releases approved artifacts.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Interview practice",
+        "evidence": "CI checks/integrates code; CD prepares/releases approved artifacts."
+      },
+      "id": "Deployment/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRecord build commit and smoke ____.",
+      "options": [
+        "test",
+        "development",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record build commit and smoke test.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "Record build commit and smoke test."
+      },
+      "id": "Deployment/09/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CI”?",
+      "options": [
+        "On failure stop release; prefer claiming success on skipped tests.",
+        "Combine test and production; only authorize intended branches.",
+        "Workflow triggers on PR/push; jobs run in clean runner, checkout, install lockfile, test/lint/build.",
+        "Cache dependencies safely, retain useful artifacts/test reports, do cache secrets."
+      ],
+      "answerIndex": 2,
+      "explanation": "Workflow triggers on PR/push; jobs run in clean runner, checkout, install lockfile, test/lint/build. The other choices reverse or contradict the lesson’s guidance: Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets.; Separate test and production; only authorize intended branches.; On failure stop release; avoid claiming success on skipped tests..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CI",
+        "evidence": "Workflow triggers on PR/push; jobs run in clean runner, checkout, install lockfile, test/lint/build."
+      },
+      "id": "Deployment/09/08"
+    },
+    {
+      "prompt": "For CI/CD basics with GitHub Actions:\nWhich statement matches the lesson’s guidance in “CI”?",
+      "options": [
+        "Prefer deploying untrusted PR code with production secrets.",
+        "Combine test and production; only authorize intended branches.",
+        "On failure stop release; prefer claiming success on skipped tests.",
+        "Pin or vet actions and tool versions, least-privilege permissions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Pin or vet actions and tool versions, least-privilege permissions. The other choices reverse or contradict the lesson’s guidance: Separate test and production; only authorize intended branches.; On failure stop release; avoid claiming success on skipped tests.; Avoid deploying untrusted PR code with production secrets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CI",
+        "evidence": "Pin or vet actions and tool versions, least-privilege permissions."
+      },
+      "id": "Deployment/09/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "optimistic update",
+        "cache",
+        "invalidation",
+        "refetch"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets. In the example the missing token is cache.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Worked example",
+        "evidence": "      - uses: actions/setup-node@v4\n        with:\n          node-version: \"22\"\n          cache: npm\n      - run: npm ci\n      - run: npm test\n      - run: npm run build"
+      },
+      "code": "      - uses: actions/setup-node@v4\n        with:\n          node-version: \"22\"\n          ____: npm\n      - run: npm ci\n      - run: npm test\n      - run: npm run build",
+      "language": "yaml",
+      "id": "Deployment/09/10"
+    },
+    {
+      "prompt": "For CI/CD basics with GitHub Actions:\nIn the lesson’s process, which stage corresponds to “Trigger”?",
+      "options": [
+        "Release",
+        "Push/PR",
+        "Checks",
+        "Runner"
+      ],
+      "answerIndex": 1,
+      "explanation": "Push/PR: Trigger. Process: Push/PR → Runner → Checks → Release.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Interactive diagram",
+        "evidence": "Push/PR | Trigger"
+      },
+      "id": "Deployment/09/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Approve + smoke”?",
+      "options": [
+        "Push/PR",
+        "Runner",
+        "Checks",
+        "Release"
+      ],
+      "answerIndex": 3,
+      "explanation": "Release: Approve + smoke. Process: Push/PR → Runner → Checks → Release.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Interactive diagram",
+        "evidence": "Release | Approve + smoke"
+      },
+      "id": "Deployment/09/12"
+    },
+    {
+      "prompt": "For CI/CD basics with GitHub Actions:\nWhich statement matches the lesson’s guidance in “CI”?\n(Review item 13)",
+      "options": [
+        "Combine test and production; only authorize intended branches.",
+        "On failure stop release; prefer claiming success on skipped tests.",
+        "Prefer deploying untrusted PR code with production secrets.",
+        "Fail PR checks on regressions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Fail PR checks on regressions. The other choices reverse or contradict the lesson’s guidance: On failure stop release; avoid claiming success on skipped tests.; Avoid deploying untrusted PR code with production secrets.; Separate test and production; only authorize intended branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CI",
+        "evidence": "Fail PR checks on regressions."
+      },
+      "id": "Deployment/09/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Reliability”?",
+      "options": [
+        "On failure stop release; prefer claiming success on skipped tests.",
+        "Prefer deploying untrusted PR code with production secrets.",
+        "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets.",
+        "Combine test and production; only authorize intended branches."
+      ],
+      "answerIndex": 2,
+      "explanation": "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets. The other choices reverse or contradict the lesson’s guidance: On failure stop release; avoid claiming success on skipped tests.; Separate test and production; only authorize intended branches.; Avoid deploying untrusted PR code with production secrets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets."
+      },
+      "id": "Deployment/09/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "dispatch",
+        "action",
+        "initial state",
+        "reducer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Limits impact of a compromised workflow/action. In the example the missing token is action.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Worked example",
+        "evidence": "      - run: npm ci\n      - run: npm test\n      - run: npm run build\n# Choose reviewed action versions and compatible Node release."
+      },
+      "code": "      - run: npm ci\n      - run: npm test\n      - run: npm run build\n# Choose reviewed ____ versions and compatible Node release.",
+      "language": "yaml",
+      "id": "Deployment/09/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. On failure stop release; avoid claiming success on skipped tests.\nB. Avoid deploying untrusted PR code with production secrets.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — On failure stop release; avoid claiming success on skipped tests.\nB — Avoid deploying untrusted PR code with production secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "On failure stop release; avoid claiming success on skipped tests."
+      },
+      "secondarySource": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Avoid deploying untrusted PR code with production secrets."
+      },
+      "id": "Deployment/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Combine test and production; only authorize intended branches.\nB. On failure stop release; prefer claiming success on skipped tests.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Separate test and production; only authorize intended branches.\nB — On failure stop release; avoid claiming success on skipped tests.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Separate test and production; only authorize intended branches."
+      },
+      "secondarySource": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "On failure stop release; avoid claiming success on skipped tests."
+      },
+      "id": "Deployment/09/17"
+    },
+    {
+      "prompt": "Which GitHub Actions concept groups jobs and steps triggered by repository events?",
+      "options": [
+        "React hook",
+        "Workflow",
+        "CSS declaration",
+        "MongoDB collection"
+      ],
+      "answerIndex": 1,
+      "explanation": "A workflow defines automation with triggers, jobs and steps.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Applied practice",
+        "evidence": "A workflow defines automation with triggers, jobs and steps."
+      },
+      "id": "Deployment/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Combine test and production; only authorize intended branches.\nB. Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Separate test and production; only authorize intended branches.\nB — Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Separate test and production; only authorize intended branches."
+      },
+      "secondarySource": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets."
+      },
+      "id": "Deployment/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Cache dependencies safely, retain useful artifacts/test reports, do cache secrets.\nB. Prefer deploying untrusted PR code with production secrets.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets.\nB — Avoid deploying untrusted PR code with production secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "Reliability",
+        "evidence": "Cache dependencies safely, retain useful artifacts/test reports, do not cache secrets."
+      },
+      "secondarySource": {
+        "path": "Deployment/09-github-actions-ci-cd.html",
+        "section": "CD",
+        "evidence": "Avoid deploying untrusted PR code with production secrets."
+      },
+      "id": "Deployment/09/20"
+    }
+  ]
+}

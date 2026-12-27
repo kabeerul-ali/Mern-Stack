@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/10",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 10,
+  "title": "CORS, Helmet, rate limiting, request size limits",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/10-cors-helmet-rate-limit-size.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/10-cors-helmet-rate-limit-size.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nHTTPS and ____ security remain necessary.",
+      "options": [
+        "JWT",
+        "cookie",
+        "session",
+        "access token"
+      ],
+      "answerIndex": 1,
+      "explanation": "HTTPS and cookie security remain necessary.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Security headers",
+        "evidence": "HTTPS and cookie security remain necessary."
+      },
+      "id": "ExpressJS/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCombine with ____ and monitoring; rate limiting alone does not prevent all abuse.",
+      "options": [
+        "identification",
+        "auditing",
+        "authentication",
+        "authorization"
+      ],
+      "answerIndex": 2,
+      "explanation": "Combine with authentication and monitoring; rate limiting alone does not prevent all abuse.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Resource limits",
+        "evidence": "Combine with authentication and monitoring; rate limiting alone does not prevent all abuse."
+      },
+      "id": "ExpressJS/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nHelmet sets useful HTTP security ____ when configured appropriately; tune CSP for actual frontend/content.",
+      "options": [
+        "scope",
+        "headers",
+        "rowspan",
+        "colspan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Helmet sets useful HTTP security headers when configured appropriately; tune CSP for actual frontend/content.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Security headers",
+        "evidence": "Helmet sets useful HTTP security headers when configured appropriately; tune CSP for actual frontend/content."
+      },
+      "id": "ExpressJS/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConfirm API ____ still required.",
+      "options": [
+        "authentication",
+        "schema validation",
+        "authorization",
+        "sanitization"
+      ],
+      "answerIndex": 2,
+      "explanation": "Confirm API authorization still required.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/10-cors-helmet-rate-limit-size.html",
+        "section": "Practical scenario",
+        "evidence": "Confirm API authorization still required."
+      },
+      "id": "ExpressJS/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCORS allows ____ JS to read permitted origin responses; it is not authentication or authorization.",
+      "options": [
+        "V8",
+        "Node.js",
+        "npm",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Cross-origin access",
+        "evidence": "CORS allows browser JS to read permitted origin responses; it is not authentication or authorization."
+      },
+      "id": "ExpressJS/10/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Cross-origin access”?",
+      "options": [
+        "Do not combine wildcard origin with credentialed reads.",
+        "CORS allows browser JS to read permitted origin responses; it is authentication or authorization.",
+        "Incorrect trust cannot distort client IP and rate-limit/security behavior.",
+        "Combine with authentication and monitoring; rate limiting alone does prevent all abuse."
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not combine wildcard origin with credentialed reads. The other choices reverse or contradict the lesson’s guidance: CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.; Combine with authentication and monitoring; rate limiting alone does not prevent all abuse.; Incorrect trust can distort client IP and rate-limit/security behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Cross-origin access",
+        "evidence": "Do not combine wildcard origin with credentialed reads."
+      },
+      "id": "ExpressJS/10/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for",
+        "for...of",
+        "do-while",
+        "for...in"
+      ],
+      "answerIndex": 0,
+      "explanation": "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Worked example",
+        "evidence": "// npm install cors helmet express-rate-limit\nimport cors from \"cors\";import helmet from \"helmet\";import {rateLimit} from \"express-rate-limit\";\napp.use(helmet());app.use(cors({origin:\"http://localhost:5173\",credentials:true}));\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/api\",rateLimit({windowMs:60_000,limit:100}));\n// Tune allowlist, limits and proxy/store for deployment."
+      },
+      "code": "// npm install cors helmet express-rate-limit\nimport cors from \"cors\";import helmet from \"helmet\";import {rateLimit} from \"express-rate-limit\";\napp.use(helmet());app.use(cors({origin:\"http://localhost:5173\",credentials:true}));\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/api\",rateLimit({windowMs:60_000,limit:100}));\n// Tune allowlist, limits and proxy/store ____ deployment.",
+      "language": "express",
+      "id": "ExpressJS/10/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Authenticate and validate”?",
+      "options": [
+        "Route",
+        "Rate gate",
+        "Policies",
+        "Incoming"
+      ],
+      "answerIndex": 0,
+      "explanation": "Route: Authenticate and validate. Process: Incoming → Policies → Rate gate → Route.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Interactive diagram",
+        "evidence": "Route | Authenticate and validate"
+      },
+      "id": "ExpressJS/10/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "DNS resolver",
+        "proxy",
+        "router",
+        "database"
+      ],
+      "answerIndex": 1,
+      "explanation": "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully. In the example the missing token is proxy.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Worked example",
+        "evidence": "// npm install cors helmet express-rate-limit\nimport cors from \"cors\";import helmet from \"helmet\";import {rateLimit} from \"express-rate-limit\";\napp.use(helmet());app.use(cors({origin:\"http://localhost:5173\",credentials:true}));\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/api\",rateLimit({windowMs:60_000,limit:100}));\n// Tune allowlist, limits and proxy/store for deployment."
+      },
+      "code": "// npm install cors helmet express-rate-limit\nimport cors from \"cors\";import helmet from \"helmet\";import {rateLimit} from \"express-rate-limit\";\napp.use(helmet());app.use(cors({origin:\"http://localhost:5173\",credentials:true}));\napp.use(express.json({limit:\"16kb\"}));\napp.use(\"/api\",rateLimit({windowMs:60_000,limit:100}));\n// Tune allowlist, limits and ____/store for deployment.",
+      "language": "express",
+      "id": "ExpressJS/10/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bound traffic”?",
+      "options": [
+        "Incoming",
+        "Route",
+        "Policies",
+        "Rate gate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Rate gate: Bound traffic. Process: Incoming → Policies → Rate gate → Route.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Interactive diagram",
+        "evidence": "Rate gate | Bound traffic"
+      },
+      "id": "ExpressJS/10/10"
+    },
+    {
+      "prompt": "For CORS, Helmet, rate limiting, request size limits:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "CORS allows browser JS to read permitted origin responses; it is authentication or authorization.",
+        "Confirm API authorization still required.",
+        "Incorrect trust cannot distort client IP and rate-limit/security behavior.",
+        "Do not set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully."
+      ],
+      "answerIndex": 1,
+      "explanation": "Confirm API authorization still required. The other choices reverse or contradict the lesson’s guidance: CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.; Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully.; Incorrect trust can distort client IP and rate-limit/security behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/10-cors-helmet-rate-limit-size.html",
+        "section": "Practical scenario",
+        "evidence": "Confirm API authorization still required."
+      },
+      "id": "ExpressJS/10/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Security headers”?",
+      "options": [
+        "Prefer disabling headers globally solely to silence a symptom.",
+        "Incorrect trust cannot distort client IP and rate-limit/security behavior.",
+        "Do combine wildcard origin with credentialed reads.",
+        "Helmet sets useful HTTP security headers when configured appropriately; tune CSP for actual frontend/content."
+      ],
+      "answerIndex": 3,
+      "explanation": "Helmet sets useful HTTP security headers when configured appropriately; tune CSP for actual frontend/content. The other choices reverse or contradict the lesson’s guidance: Avoid disabling headers globally solely to silence a symptom.; Incorrect trust can distort client IP and rate-limit/security behavior.; Do not combine wildcard origin with credentialed reads..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Security headers",
+        "evidence": "Helmet sets useful HTTP security headers when configured appropriately; tune CSP for actual frontend/content."
+      },
+      "id": "ExpressJS/10/12"
+    },
+    {
+      "prompt": "For CORS, Helmet, rate limiting, request size limits:\nWhich statement matches the lesson’s guidance in “Cross-origin access”?",
+      "options": [
+        "Do combine wildcard origin with credentialed reads.",
+        "Prefer disabling headers globally solely to silence a symptom.",
+        "CORS allows browser JS to read permitted origin responses; it is authentication or authorization.",
+        "Configure exact trusted origins, necessary methods and headers, and credential policy."
+      ],
+      "answerIndex": 3,
+      "explanation": "Configure exact trusted origins, necessary methods and headers, and credential policy. The other choices reverse or contradict the lesson’s guidance: CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.; Do not combine wildcard origin with credentialed reads.; Avoid disabling headers globally solely to silence a symptom..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Cross-origin access",
+        "evidence": "Configure exact trusted origins, necessary methods and headers, and credential policy."
+      },
+      "id": "ExpressJS/10/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Resource limits”?",
+      "options": [
+        "CORS allows browser JS to read permitted origin responses; it is authentication or authorization.",
+        "Incorrect trust cannot distort client IP and rate-limit/security behavior.",
+        "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully.",
+        "Combine with authentication and monitoring; rate limiting alone does prevent all abuse."
+      ],
+      "answerIndex": 2,
+      "explanation": "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully. The other choices reverse or contradict the lesson’s guidance: Incorrect trust can distort client IP and rate-limit/security behavior.; Combine with authentication and monitoring; rate limiting alone does not prevent all abuse.; CORS allows browser JS to read permitted origin responses; it is not authentication or authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Resource limits",
+        "evidence": "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully."
+      },
+      "id": "ExpressJS/10/14"
+    },
+    {
+      "prompt": "For CORS, Helmet, rate limiting, request size limits:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "CORS allows browser JS to read permitted origin responses; it is authentication or authorization.",
+        "Combine with authentication and monitoring; rate limiting alone does prevent all abuse.",
+        "No; it governs browser response access, not all network sends.",
+        "Incorrect trust cannot distort client IP and rate-limit/security behavior."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; it governs browser response access, not all network sends. The other choices reverse or contradict the lesson’s guidance: Incorrect trust can distort client IP and rate-limit/security behavior.; CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.; Combine with authentication and monitoring; rate limiting alone does not prevent all abuse..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Interview practice",
+        "evidence": "No; it governs browser response access, not all network sends."
+      },
+      "id": "ExpressJS/10/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully.\nB. Combine with authentication and monitoring; rate limiting alone does not prevent all abuse.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully.\nB — Combine with authentication and monitoring; rate limiting alone does not prevent all abuse.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Resource limits",
+        "evidence": "Set JSON/multipart size limits, rate-limit sensitive endpoints using appropriate shared store for distributed systems, and configure reverse proxy trust carefully."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Resource limits",
+        "evidence": "Combine with authentication and monitoring; rate limiting alone does not prevent all abuse."
+      },
+      "id": "ExpressJS/10/16"
+    },
+    {
+      "prompt": "Which control reduces abusive repeated requests to a login endpoint?",
+      "options": [
+        "Rate limiting",
+        "HTML semantic headings",
+        "CSS modules",
+        "MongoDB projection only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rate limiting bounds request frequency and is one layer of defense.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Applied practice",
+        "evidence": "Rate limiting bounds request frequency and is one layer of defense."
+      },
+      "id": "ExpressJS/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not combine wildcard origin with credentialed reads.\nB. Incorrect trust can distort client IP and rate-limit/security behavior.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not combine wildcard origin with credentialed reads.\nB — Incorrect trust can distort client IP and rate-limit/security behavior.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Cross-origin access",
+        "evidence": "Do not combine wildcard origin with credentialed reads."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Interview practice",
+        "evidence": "Incorrect trust can distort client IP and rate-limit/security behavior."
+      },
+      "id": "ExpressJS/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Incorrect trust can distort client IP and rate-limit/security behavior.\nB. Prefer disabling headers globally solely to silence a symptom.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Incorrect trust can distort client IP and rate-limit/security behavior.\nB — Avoid disabling headers globally solely to silence a symptom.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Interview practice",
+        "evidence": "Incorrect trust can distort client IP and rate-limit/security behavior."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Security headers",
+        "evidence": "Avoid disabling headers globally solely to silence a symptom."
+      },
+      "id": "ExpressJS/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid disabling headers globally solely to silence a symptom.\nB. CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid disabling headers globally solely to silence a symptom.\nB — CORS allows browser JS to read permitted origin responses; it is not authentication or authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Security headers",
+        "evidence": "Avoid disabling headers globally solely to silence a symptom."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/10-cors-helmet-rate-limit-size.html",
+        "section": "Cross-origin access",
+        "evidence": "CORS allows browser JS to read permitted origin responses; it is not authentication or authorization."
+      },
+      "id": "ExpressJS/10/20"
+    }
+  ]
+}

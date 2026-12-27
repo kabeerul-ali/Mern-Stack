@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/13",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 13,
+  "title": "Forms and tables styling; accessible focus states",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/13-forms-tables-focus-states.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/13-forms-tables-focus-states.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why not remove focus outlines?",
+      "options": [
+        ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation.",
+        "They communicate keyboard focus; replace them only with another clearly visible indicator.",
+        "focus matches any focused element; focus-visible uses browser heuristics for when a visible indicator is appropriate.",
+        "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible."
+      ],
+      "answerIndex": 1,
+      "explanation": "They communicate keyboard focus; replace them only with another clearly visible indicator.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Interview practice",
+        "evidence": "They communicate keyboard focus; replace them only with another clearly visible indicator."
+      },
+      "id": "CSS/13/01"
+    },
+    {
+      "prompt": "focus vs focus-visible?",
+      "options": [
+        "A label identifies the field persistently, remains visible after typing and provides an accessible name when correctly associated with the control.",
+        "focus matches any focused element; focus-visible uses browser heuristics for when a visible indicator is appropriate.",
+        "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible.",
+        "They communicate keyboard focus; replace them only with another clearly visible indicator."
+      ],
+      "answerIndex": 1,
+      "explanation": "focus matches any focused element; focus-visible uses browser heuristics for when a visible indicator is appropriate.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Interview quick answers",
+        "evidence": "focus matches any focused element; focus-visible uses browser heuristics for when a visible indicator is appropriate."
+      },
+      "id": "CSS/13/02"
+    },
+    {
+      "prompt": "What is the difference between :focus and :focus-visible?",
+      "options": [
+        ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation.",
+        "They communicate keyboard focus; replace them only with another clearly visible indicator.",
+        "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible.",
+        "A label identifies the field persistently, remains visible after typing and provides an accessible name when correctly associated with the control."
+      ],
+      "answerIndex": 0,
+      "explanation": ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/13-forms-tables-focus-states.html",
+        "section": "What is the difference between :focus and :focus-visible?",
+        "evidence": ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation."
+      },
+      "id": "CSS/13/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n:focus-visible provides a keyboard-friendly focus indicator, ____ reflects actual disabled state, and :invalid reflects validation constraints.",
+      "options": [
+        ":checked",
+        ":nth-child",
+        ":disabled",
+        ":first-child"
+      ],
+      "answerIndex": 2,
+      "explanation": ":focus-visible provides a keyboard-friendly focus indicator, :disabled reflects actual disabled state, and :invalid reflects validation constraints.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Constraint states and accessibility",
+        "evidence": ":focus-visible provides a keyboard-friendly focus indicator, :disabled reflects actual disabled state, and :invalid reflects validation constraints."
+      },
+      "id": "CSS/13/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse labels, fieldsets, correct input types, obvious affordances and a clear focus ____.",
+      "options": [
+        "content",
+        "outline",
+        "margin",
+        "border"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use labels, fieldsets, correct input types, obvious affordances and a clear focus outline.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Form styling with native behavior",
+        "evidence": "Use labels, fieldsets, correct input types, obvious affordances and a clear focus outline."
+      },
+      "id": "CSS/13/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n:focus matches any focused ____.",
+      "options": [
+        "element",
+        "component",
+        "context",
+        "state"
+      ],
+      "answerIndex": 0,
+      "explanation": ":focus matches any focused element.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Focus states",
+        "evidence": ":focus matches any focused element."
+      },
+      "id": "CSS/13/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ uses browser heuristics to show focus indication when appropriate, commonly for keyboard navigation.",
+      "options": [
+        ":disabled",
+        ":focus",
+        ":focus-visible",
+        ":nth-child"
+      ],
+      "answerIndex": 2,
+      "explanation": ":focus-visible uses browser heuristics to show focus indication when appropriate, commonly for keyboard navigation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Focus states",
+        "evidence": ":focus-visible uses browser heuristics to show focus indication when appropriate, commonly for keyboard navigation."
+      },
+      "id": "CSS/13/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeyboard users navigate ____ using Tab and Shift+Tab.",
+      "options": [
+        "controls",
+        "loop",
+        "autoplay",
+        "sandbox"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keyboard users navigate controls using Tab and Shift+Tab.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Focus states",
+        "evidence": "Keyboard users navigate controls using Tab and Shift+Tab."
+      },
+      "id": "CSS/13/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Responsive overflow”?",
+      "options": [
+        "Feedback",
+        "Native control",
+        "CSS state",
+        "Table structure"
+      ],
+      "answerIndex": 3,
+      "explanation": "Table structure: Responsive overflow. Process: Native control → CSS state → Feedback → Table structure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Interactive diagram",
+        "evidence": "Table structure | Responsive overflow"
+      },
+      "id": "CSS/13/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "focus",
+        "pointer",
+        "keyboard",
+        "screen reader"
+      ],
+      "answerIndex": 0,
+      "explanation": ":focus-visible provides a keyboard-friendly focus indicator, :disabled reflects actual disabled state, and :invalid reflects validation constraints. In the example the missing token is focus.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Hover, disabled and invalid states",
+        "evidence": "input:hover { border-color: #777f9b; }\ninput:focus { border-color: #a78bdf; }\ninput:disabled { opacity: .55; cursor: not-allowed; }\ninput:invalid { border-color: #e36b78; }"
+      },
+      "code": "input:hover { border-color: #777f9b; }\ninput:____ { border-color: #a78bdf; }\ninput:disabled { opacity: .55; cursor: not-allowed; }\ninput:invalid { border-color: #e36b78; }",
+      "language": "css",
+      "id": "CSS/13/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "for...of",
+        "for",
+        "do-while",
+        "while"
+      ],
+      "answerIndex": 1,
+      "explanation": "for, matching the input id. In the example the missing token is for.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Accessible field errors",
+        "evidence": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" aria-describedby=\"email-help email-error\">\n<p id=\"email-help\">Use your work email address.</p>\n<p id=\"email-error\">Enter a valid email address.</p>"
+      },
+      "code": "<label ____=\"email\">Email</label>\n<input id=\"email\" type=\"email\" aria-describedby=\"email-help email-error\">\n<p id=\"email-help\">Use your work email address.</p>\n<p id=\"email-error\">Enter a valid email address.</p>",
+      "language": "html",
+      "id": "CSS/13/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Focus states”?",
+      "options": [
+        "Avoid labels, fieldsets, correct input types, obvious affordances and a clear focus outline.",
+        ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should not be shown, commonly during keyboard navigation.",
+        "Never remove outlines unless an equally clear focus indicator replaces them.",
+        "A visible focus indicator is not essential."
+      ],
+      "answerIndex": 2,
+      "explanation": "Never remove outlines unless an equally clear focus indicator replaces them. The other choices reverse or contradict the lesson’s guidance: A visible focus indicator is essential.; Use labels, fieldsets, correct input types, obvious affordances and a clear focus outline.; :focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Focus states",
+        "evidence": "Never remove outlines unless an equally clear focus indicator replaces them."
+      },
+      "id": "CSS/13/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Focus / invalid / disabled”?",
+      "options": [
+        "CSS state",
+        "Table structure",
+        "Feedback",
+        "Native control"
+      ],
+      "answerIndex": 0,
+      "explanation": "CSS state: Focus / invalid / disabled. Process: Native control → CSS state → Feedback → Table structure.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Interactive diagram",
+        "evidence": "CSS state | Focus / invalid / disabled"
+      },
+      "id": "CSS/13/13"
+    },
+    {
+      "prompt": "For Forms and tables styling; accessible focus states:\nWhich statement matches the lesson’s guidance in “Focus states”?",
+      "options": [
+        "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must not remain clearly visible.",
+        "Always remove outlines unless an equally clear focus indicator replaces them.",
+        ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should not be shown, commonly during keyboard navigation.",
+        "A visible focus indicator is essential."
+      ],
+      "answerIndex": 3,
+      "explanation": "A visible focus indicator is essential. The other choices reverse or contradict the lesson’s guidance: Never remove outlines unless an equally clear focus indicator replaces them.; :focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation.; Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Focus states",
+        "evidence": "A visible focus indicator is essential."
+      },
+      "id": "CSS/13/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Checkbox, radio, select and textarea”?",
+      "options": [
+        "Inputs vary across operating systems, so use inherit font and reasonable padding, but do remove native behavior blindly. accent-color can theme supported checkbox/radio controls without rebuilding them.",
+        "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must not remain clearly visible.",
+        "If building fully custom controls, preserve keyboard behavior, checked state, accessible name and focus visibility.",
+        ":focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should not be shown, commonly during keyboard navigation."
+      ],
+      "answerIndex": 2,
+      "explanation": "If building fully custom controls, preserve keyboard behavior, checked state, accessible name and focus visibility. The other choices reverse or contradict the lesson’s guidance: :focus matches a focused element. :focus-visible uses browser heuristics to determine when a visible focus indicator should be shown, commonly during keyboard navigation.; Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible.; Inputs vary across operating systems, so use inherit font and reasonable padding, but do not remove native behavior blindly. accent-color can theme supported checkbox/radio controls without rebuilding them..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Checkbox, radio, select and textarea",
+        "evidence": "If building fully custom controls, preserve keyboard behavior, checked state, accessible name and focus visibility."
+      },
+      "id": "CSS/13/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer changing table display roles unnecessarily because native table semantics and layout behavior matter.\nB. Inputs vary across operating systems, so use inherit font and reasonable padding, but do remove native behavior blindly. accent-color can theme supported checkbox/radio controls without rebuilding them.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid changing table display roles unnecessarily because native table semantics and layout behavior matter.\nB — Inputs vary across operating systems, so use inherit font and reasonable padding, but do not remove native behavior blindly. accent-color can theme supported checkbox/radio controls without rebuilding them.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Responsive tables",
+        "evidence": "Avoid changing table display roles unnecessarily because native table semantics and layout behavior matter."
+      },
+      "secondarySource": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Form styling with native behavior",
+        "evidence": "Inputs vary across operating systems, so use inherit font and reasonable padding, but do not remove native behavior blindly. accent-color can theme supported checkbox/radio controls without rebuilding them."
+      },
+      "id": "CSS/13/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Ensure mobile users cannot scroll wide tables.\nB. A wide table cannot overflow a phone viewport.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Ensure mobile users can scroll wide tables.\nB — A wide table can overflow a phone viewport.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Accessibility checklist",
+        "evidence": "Ensure mobile users can scroll wide tables."
+      },
+      "secondarySource": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Responsive tables",
+        "evidence": "A wide table can overflow a phone viewport."
+      },
+      "id": "CSS/13/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep placeholder contrast readable and retain a visible label.\nB. Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep placeholder contrast readable and retain a visible label.\nB — Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Consistent form-control styling",
+        "evidence": "Keep placeholder contrast readable and retain a visible label."
+      },
+      "secondarySource": {
+        "path": "CSS/qa/13-forms-tables-focus-states.html",
+        "section": "Why should outline not be removed?",
+        "evidence": "Keyboard users need to identify which control currently has focus. If the default outline is replaced, the replacement must remain clearly visible."
+      },
+      "id": "CSS/13/18"
+    },
+    {
+      "prompt": "Which change preserves accessible focus while customizing an input's appearance?",
+      "options": [
+        "Set all focused text transparent",
+        "Remove all outlines without replacement",
+        "Disable keyboard navigation",
+        "Provide a visible :focus-visible outline"
+      ],
+      "answerIndex": 3,
+      "explanation": "A visible focus indicator lets keyboard users understand the active control.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Applied practice",
+        "evidence": "A visible focus indicator lets keyboard users understand the active control."
+      },
+      "id": "CSS/13/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid showing every required empty field as an error before interaction; use submission/touched state as needed.\nB. Be aware that a required empty input cannot match :invalid before the user interacts.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid showing every required empty field as an error before interaction; use submission/touched state as needed.\nB — Be aware that a required empty input can match :invalid before the user interacts.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Constraint states and accessibility",
+        "evidence": "Avoid showing every required empty field as an error before interaction; use submission/touched state as needed."
+      },
+      "secondarySource": {
+        "path": "CSS/13-forms-tables-focus-states.html",
+        "section": "Hover, disabled and invalid states",
+        "evidence": "Be aware that a required empty input can match :invalid before the user interacts."
+      },
+      "id": "CSS/13/20"
+    }
+  ]
+}

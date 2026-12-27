@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/06",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 6,
+  "title": "File/image upload, email workflow and notifications where relevant.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/06-capstone-upload-email-notifications.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/06-capstone-upload-email-notifications.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why outbox after commit?",
+      "options": [
+        "Enforce ownership and prevent arbitrary object access.",
+        "DB state and reliable external delivery need coordination; email cannot roll back.",
+        "DB state and reliable external delivery need coordination; email can roll back.",
+        "DB state and reliable external delivery need coordination; submit cannot roll back."
+      ],
+      "answerIndex": 1,
+      "explanation": "DB state and reliable external delivery need coordination; email cannot roll back.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interview practice",
+        "evidence": "DB state and reliable external delivery need coordination; email cannot roll back."
+      },
+      "id": "Capstone/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement local upload with benign ____ image and fake mail adapter.",
+      "options": [
+        "production",
+        "test",
+        "staging",
+        "development"
+      ],
+      "answerIndex": 1,
+      "explanation": "Implement local upload with benign test image and fake mail adapter.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/qa/06-capstone-upload-email-notifications.html",
+        "section": "Practical scenario",
+        "evidence": "Implement local upload with benign test image and fake mail adapter."
+      },
+      "id": "Capstone/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse provider through backend ____/config only, template with safely escaped user data.",
+      "options": [
+        "build-time config",
+        "runtime config",
+        "secret",
+        "environment variable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use provider through backend secret/config only, template with safely escaped user data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Use provider through backend secret/config only, template with safely escaped user data."
+      },
+      "id": "Capstone/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement ____ upload with benign test image and fake mail adapter.",
+      "options": [
+        "local",
+        "derived",
+        "uncontrolled",
+        "global"
+      ],
+      "answerIndex": 0,
+      "explanation": "Implement local upload with benign test image and fake mail adapter.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/qa/06-capstone-upload-email-notifications.html",
+        "section": "Practical scenario",
+        "evidence": "Implement local upload with benign test image and fake mail adapter."
+      },
+      "id": "Capstone/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSimulate failed send after commit; verify no duplicate ____.",
+      "options": [
+        "order",
+        "gap",
+        "flex-shrink",
+        "flex-basis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Simulate failed send after commit; verify no duplicate order.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/qa/06-capstone-upload-email-notifications.html",
+        "section": "Practical scenario",
+        "evidence": "Simulate failed send after commit; verify no duplicate order."
+      },
+      "id": "Capstone/06/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____/outbox with idempotency and retries, avoid duplicate messages.",
+      "options": [
+        "Queue",
+        "hash map",
+        "stack",
+        "set"
+      ],
+      "answerIndex": 0,
+      "explanation": "Queue/outbox with idempotency and retries, avoid duplicate messages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Queue/outbox with idempotency and retries, avoid duplicate messages."
+      },
+      "id": "Capstone/06/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Uploads”?",
+      "options": [
+        "Product image selection shows local preview and validation hints; backend auth + limits + content checks, private/generated key, store metadata/owner; serve authorized signed access or public approved image only.",
+        "Show accessible pending/success/error in UI, record relevant notification state, do expose provider credentials.",
+        "Queue/outbox with idempotency and retries, prefer duplicate messages.",
+        "Avoid provider through backend secret/config only, template with safely escaped user data."
+      ],
+      "answerIndex": 0,
+      "explanation": "Product image selection shows local preview and validation hints; backend auth + limits + content checks, private/generated key, store metadata/owner; serve authorized signed access or public approved image only. The other choices reverse or contradict the lesson’s guidance: Use provider through backend secret/config only, template with safely escaped user data.; Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials.; Queue/outbox with idempotency and retries, avoid duplicate messages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Uploads",
+        "evidence": "Product image selection shows local preview and validation hints; backend auth + limits + content checks, private/generated key, store metadata/owner; serve authorized signed access or public approved image only."
+      },
+      "id": "Capstone/06/07"
+    },
+    {
+      "prompt": "For File/image upload, email workflow and notifications where relevant.:\nIn the lesson’s process, which stage corresponds to “Validate”?",
+      "options": [
+        "UI",
+        "Worker",
+        "Persist",
+        "Action"
+      ],
+      "answerIndex": 3,
+      "explanation": "Action: Validate. Process: Action → Persist → Worker → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interactive diagram",
+        "evidence": "Action | Validate"
+      },
+      "id": "Capstone/06/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "rejected",
+        "pending",
+        "fulfilled",
+        "settled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials. In the example the missing token is pending.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Worked example",
+        "evidence": "Order commit -> write notification/outbox event -> worker claims pending event -> send configured provider -> record sent/failed/retry.\nUpload -> authorize -> bounded parser -> validate bytes -> private object -> metadata -> controlled access.\nUse test provider stubs for automation."
+      },
+      "code": "Order commit -> write notification/outbox event -> worker claims ____ event -> send configured provider -> record sent/failed/retry.\nUpload -> authorize -> bounded parser -> validate bytes -> private object -> metadata -> controlled access.\nUse test provider stubs for automation.",
+      "language": "text",
+      "id": "Capstone/06/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "flex-basis",
+        "Order",
+        "flex-shrink",
+        "flex-grow"
+      ],
+      "answerIndex": 1,
+      "explanation": "Simulate failed send after commit; verify no duplicate order. In the example the missing token is Order.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Worked example",
+        "evidence": "Order commit -> write notification/outbox event -> worker claims pending event -> send configured provider -> record sent/failed/retry.\nUpload -> authorize -> bounded parser -> validate bytes -> private object -> metadata -> controlled access.\nUse test provider stubs for automation."
+      },
+      "code": "____ commit -> write notification/outbox event -> worker claims pending event -> send configured provider -> record sent/failed/retry.\nUpload -> authorize -> bounded parser -> validate bytes -> private object -> metadata -> controlled access.\nUse test provider stubs for automation.",
+      "language": "text",
+      "id": "Capstone/06/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Notifications”?",
+      "options": [
+        "Queue/outbox with idempotency and retries, prefer duplicate messages.",
+        "Avoid provider through backend secret/config only, template with safely escaped user data.",
+        "DB state and reliable external delivery need coordination; email can roll back.",
+        "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials."
+      ],
+      "answerIndex": 3,
+      "explanation": "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials. The other choices reverse or contradict the lesson’s guidance: Use provider through backend secret/config only, template with safely escaped user data.; DB state and reliable external delivery need coordination; email cannot roll back.; Queue/outbox with idempotency and retries, avoid duplicate messages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Notifications",
+        "evidence": "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials."
+      },
+      "id": "Capstone/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Email workflow”?",
+      "options": [
+        "Avoid provider through backend secret/config only, template with safely escaped user data.",
+        "Trigger email verification/order receipt after committed DB change, not during retryable transaction.",
+        "Queue/outbox with idempotency and retries, prefer duplicate messages.",
+        "DB state and reliable external delivery need coordination; email can roll back."
+      ],
+      "answerIndex": 1,
+      "explanation": "Trigger email verification/order receipt after committed DB change, not during retryable transaction. The other choices reverse or contradict the lesson’s guidance: Use provider through backend secret/config only, template with safely escaped user data.; Queue/outbox with idempotency and retries, avoid duplicate messages.; DB state and reliable external delivery need coordination; email cannot roll back..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Trigger email verification/order receipt after committed DB change, not during retryable transaction."
+      },
+      "id": "Capstone/06/12"
+    },
+    {
+      "prompt": "For File/image upload, email workflow and notifications where relevant.:\nWhich statement matches the lesson’s guidance in “Uploads”?",
+      "options": [
+        "Queue/outbox with idempotency and retries, prefer duplicate messages.",
+        "Show accessible pending/success/error in UI, record relevant notification state, do expose provider credentials.",
+        "Clean orphan objects on failures/replacements.",
+        "Avoid provider through backend secret/config only, template with safely escaped user data."
+      ],
+      "answerIndex": 2,
+      "explanation": "Clean orphan objects on failures/replacements. The other choices reverse or contradict the lesson’s guidance: Use provider through backend secret/config only, template with safely escaped user data.; Queue/outbox with idempotency and retries, avoid duplicate messages.; Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Uploads",
+        "evidence": "Clean orphan objects on failures/replacements."
+      },
+      "id": "Capstone/06/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Status/retry”?",
+      "options": [
+        "UI",
+        "Worker",
+        "Action",
+        "Persist"
+      ],
+      "answerIndex": 0,
+      "explanation": "UI: Status/retry. Process: Action → Persist → Worker → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interactive diagram",
+        "evidence": "UI | Status/retry"
+      },
+      "id": "Capstone/06/14"
+    },
+    {
+      "prompt": "For File/image upload, email workflow and notifications where relevant.:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Queue/outbox with idempotency and retries, prefer duplicate messages.",
+        "Avoid provider through backend secret/config only, template with safely escaped user data.",
+        "Enforce ownership and prevent arbitrary object access.",
+        "DB state and reliable external delivery need coordination; email can roll back."
+      ],
+      "answerIndex": 2,
+      "explanation": "Enforce ownership and prevent arbitrary object access. The other choices reverse or contradict the lesson’s guidance: DB state and reliable external delivery need coordination; email cannot roll back.; Use provider through backend secret/config only, template with safely escaped user data.; Queue/outbox with idempotency and retries, avoid duplicate messages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interview practice",
+        "evidence": "Enforce ownership and prevent arbitrary object access."
+      },
+      "id": "Capstone/06/15"
+    },
+    {
+      "prompt": "What should happen if an uploaded file is too large?",
+      "options": [
+        "Accept it without checking",
+        "Write it to an arbitrary path",
+        "Reject it with a suitable error before expensive processing",
+        "Send it to every user by email"
+      ],
+      "answerIndex": 2,
+      "explanation": "Size limits protect resources and clear errors help users correct submissions.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Applied practice",
+        "evidence": "Size limits protect resources and clear errors help users correct submissions."
+      },
+      "id": "Capstone/06/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Show accessible pending/success/error in UI, record relevant notification state, do expose provider credentials.\nB. Queue/outbox with idempotency and retries, prefer duplicate messages.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials.\nB — Queue/outbox with idempotency and retries, avoid duplicate messages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Notifications",
+        "evidence": "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials."
+      },
+      "secondarySource": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Queue/outbox with idempotency and retries, avoid duplicate messages."
+      },
+      "id": "Capstone/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid provider through backend secret/config only, template with safely escaped user data.\nB. Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use provider through backend secret/config only, template with safely escaped user data.\nB — Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Use provider through backend secret/config only, template with safely escaped user data."
+      },
+      "secondarySource": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Notifications",
+        "evidence": "Show accessible pending/success/error in UI, record relevant notification state, do not expose provider credentials."
+      },
+      "id": "Capstone/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. DB state and reliable external delivery need coordination; email cannot roll back.\nB. Avoid provider through backend secret/config only, template with safely escaped user data.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — DB state and reliable external delivery need coordination; email cannot roll back.\nB — Use provider through backend secret/config only, template with safely escaped user data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interview practice",
+        "evidence": "DB state and reliable external delivery need coordination; email cannot roll back."
+      },
+      "secondarySource": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Use provider through backend secret/config only, template with safely escaped user data."
+      },
+      "id": "Capstone/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. DB state and reliable external delivery need coordination; email can roll back.\nB. Queue/outbox with idempotency and retries, avoid duplicate messages.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — DB state and reliable external delivery need coordination; email cannot roll back.\nB — Queue/outbox with idempotency and retries, avoid duplicate messages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Interview practice",
+        "evidence": "DB state and reliable external delivery need coordination; email cannot roll back."
+      },
+      "secondarySource": {
+        "path": "Capstone/06-capstone-upload-email-notifications.html",
+        "section": "Email workflow",
+        "evidence": "Queue/outbox with idempotency and retries, avoid duplicate messages."
+      },
+      "id": "Capstone/06/20"
+    }
+  ]
+}

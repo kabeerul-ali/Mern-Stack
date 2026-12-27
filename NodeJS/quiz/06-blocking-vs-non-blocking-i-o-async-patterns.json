@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/06",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 6,
+  "title": "Blocking vs non-blocking I/O; async patterns",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/06-blocking-nonblocking-io.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/06-blocking-nonblocking-io.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAsynchronous I/O lets ____ handle other callbacks while operation completes.",
+      "options": [
+        "task queue",
+        "event loop",
+        "microtask queue",
+        "web API"
+      ],
+      "answerIndex": 1,
+      "explanation": "Asynchronous I/O lets event loop handle other callbacks while operation completes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Asynchronous I/O lets event loop handle other callbacks while operation completes."
+      },
+      "id": "NodeJS/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse promises/____ with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+      "options": [
+        "await",
+        "async",
+        "then",
+        "finally"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation."
+      },
+      "id": "NodeJS/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ syntax alone does not make CPU work non-blocking; a long loop still blocks.",
+      "options": [
+        "Async",
+        "defer",
+        "blocking",
+        "stylesheet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Async syntax alone does not make CPU work non-blocking; a long loop still blocks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Async syntax alone does not make CPU work non-blocking; a long loop still blocks."
+      },
+      "id": "NodeJS/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSynchronous ____ I/O blocks the executing JS thread until complete.",
+      "options": [
+        "radio",
+        "number",
+        "file",
+        "button"
+      ],
+      "answerIndex": 2,
+      "explanation": "Synchronous file I/O blocks the executing JS thread until complete.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Synchronous file I/O blocks the executing JS thread until complete."
+      },
+      "id": "NodeJS/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ does not automatically limit concurrency.",
+      "options": [
+        "Promise.reject",
+        "Promise.allSettled",
+        "Promise.all",
+        "Promise.resolve"
+      ],
+      "answerIndex": 2,
+      "explanation": "Promise.all does not automatically limit concurrency.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Promise.all does not automatically limit concurrency."
+      },
+      "id": "NodeJS/06/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Worker pool and concurrency”?",
+      "options": [
+        "Excessive concurrency cannot exhaust resources.",
+        "Limit concurrent work, use backpressure and offload CPU-intensive work intentionally.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Unbounded concurrent work cannot exhaust memory, connections or worker resources."
+      ],
+      "answerIndex": 1,
+      "explanation": "Limit concurrent work, use backpressure and offload CPU-intensive work intentionally. The other choices reverse or contradict the lesson’s guidance: Unbounded concurrent work can exhaust memory, connections or worker resources.; Excessive concurrency can exhaust resources.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Worker pool and concurrency",
+        "evidence": "Limit concurrent work, use backpressure and offload CPU-intensive work intentionally."
+      },
+      "id": "NodeJS/06/06"
+    },
+    {
+      "prompt": "For Blocking vs non-blocking I/O; async patterns:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "No; synchronous operations inside it still occupy the JS thread.",
+        "Excessive concurrency cannot exhaust resources.",
+        "Unbounded concurrent work cannot exhaust memory, connections or worker resources.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; synchronous operations inside it still occupy the JS thread. The other choices reverse or contradict the lesson’s guidance: Unbounded concurrent work can exhaust memory, connections or worker resources.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks.; Excessive concurrency can exhaust resources..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Interview practice",
+        "evidence": "No; synchronous operations inside it still occupy the JS thread."
+      },
+      "id": "NodeJS/06/07"
+    },
+    {
+      "prompt": "For Blocking vs non-blocking I/O; async patterns:\nWhich statement matches the lesson’s guidance in “Worker pool and concurrency”?",
+      "options": [
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Some filesystem, DNS and crypto operations use a limited worker pool; network I/O may use OS readiness.",
+        "Unbounded concurrent work cannot exhaust memory, connections or worker resources.",
+        "Excessive concurrency cannot exhaust resources."
+      ],
+      "answerIndex": 1,
+      "explanation": "Some filesystem, DNS and crypto operations use a limited worker pool; network I/O may use OS readiness. The other choices reverse or contradict the lesson’s guidance: Excessive concurrency can exhaust resources.; Unbounded concurrent work can exhaust memory, connections or worker resources.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Worker pool and concurrency",
+        "evidence": "Some filesystem, DNS and crypto operations use a limited worker pool; network I/O may use OS readiness."
+      },
+      "id": "NodeJS/06/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Blocking vs non-blocking”?",
+      "options": [
+        "Use promises/await with try/catch, prefer sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Excessive concurrency cannot exhaust resources.",
+        "Synchronous file I/O blocks the executing JS thread until complete."
+      ],
+      "answerIndex": 3,
+      "explanation": "Synchronous file I/O blocks the executing JS thread until complete. The other choices reverse or contradict the lesson’s guidance: Async syntax alone does not make CPU work non-blocking; a long loop still blocks.; Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.; Excessive concurrency can exhaust resources..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Synchronous file I/O blocks the executing JS thread until complete."
+      },
+      "id": "NodeJS/06/09"
+    },
+    {
+      "prompt": "For Blocking vs non-blocking I/O; async patterns:\nWhich statement matches the lesson’s guidance in “Blocking vs non-blocking”?",
+      "options": [
+        "Asynchronous I/O lets event loop handle other callbacks while operation completes.",
+        "Unbounded concurrent work cannot exhaust memory, connections or worker resources.",
+        "Use promises/await with try/catch, prefer sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks."
+      ],
+      "answerIndex": 0,
+      "explanation": "Asynchronous I/O lets event loop handle other callbacks while operation completes. The other choices reverse or contradict the lesson’s guidance: Async syntax alone does not make CPU work non-blocking; a long loop still blocks.; Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.; Unbounded concurrent work can exhaust memory, connections or worker resources..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Asynchronous I/O lets event loop handle other callbacks while operation completes."
+      },
+      "id": "NodeJS/06/10"
+    },
+    {
+      "prompt": "For Blocking vs non-blocking I/O; async patterns:\nWhich statement matches the lesson’s guidance in “Worker pool and concurrency”?\n(Review item 11)",
+      "options": [
+        "Excessive concurrency can exhaust resources.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Unbounded concurrent work cannot exhaust memory, connections or worker resources.",
+        "Promise.all does automatically limit concurrency."
+      ],
+      "answerIndex": 0,
+      "explanation": "Excessive concurrency can exhaust resources. The other choices reverse or contradict the lesson’s guidance: Unbounded concurrent work can exhaust memory, connections or worker resources.; Promise.all does not automatically limit concurrency.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Worker pool and concurrency",
+        "evidence": "Excessive concurrency can exhaust resources."
+      },
+      "id": "NodeJS/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Patterns”?",
+      "options": [
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Measure event-loop latency and throughput under realistic loads.",
+        "Use promises/await with try/catch, prefer sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+        "Promise.all does automatically limit concurrency."
+      ],
+      "answerIndex": 1,
+      "explanation": "Measure event-loop latency and throughput under realistic loads. The other choices reverse or contradict the lesson’s guidance: Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.; Promise.all does not automatically limit concurrency.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Measure event-loop latency and throughput under realistic loads."
+      },
+      "id": "NodeJS/06/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Completes in host”?",
+      "options": [
+        "Continuation",
+        "Runtime",
+        "Operation",
+        "Request"
+      ],
+      "answerIndex": 2,
+      "explanation": "Operation: Completes in host. Process: Request → Runtime → Operation → Continuation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Interactive diagram",
+        "evidence": "Operation | Completes in host"
+      },
+      "id": "NodeJS/06/13"
+    },
+    {
+      "prompt": "For Blocking vs non-blocking I/O; async patterns:\nWhich statement matches the lesson’s guidance in “Patterns”?",
+      "options": [
+        "Excessive concurrency cannot exhaust resources.",
+        "Async syntax alone does make CPU work non-blocking; a long loop still blocks.",
+        "Promise.all does automatically limit concurrency.",
+        "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation. The other choices reverse or contradict the lesson’s guidance: Promise.all does not automatically limit concurrency.; Async syntax alone does not make CPU work non-blocking; a long loop still blocks.; Excessive concurrency can exhaust resources..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation."
+      },
+      "id": "NodeJS/06/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Await result”?",
+      "options": [
+        "Operation",
+        "Runtime",
+        "Continuation",
+        "Request"
+      ],
+      "answerIndex": 2,
+      "explanation": "Continuation: Await result. Process: Request → Runtime → Operation → Continuation.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Interactive diagram",
+        "evidence": "Continuation | Await result"
+      },
+      "id": "NodeJS/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Async syntax alone does not make CPU work non-blocking; a long loop still blocks.\nB. Promise.all does automatically limit concurrency.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Async syntax alone does not make CPU work non-blocking; a long loop still blocks.\nB — Promise.all does not automatically limit concurrency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Async syntax alone does not make CPU work non-blocking; a long loop still blocks."
+      },
+      "secondarySource": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Promise.all does not automatically limit concurrency."
+      },
+      "id": "NodeJS/06/16"
+    },
+    {
+      "prompt": "Why should a busy server avoid readFileSync inside request handlers?",
+      "options": [
+        "It always deletes the file",
+        "It returns an Express Router",
+        "It performs parallel HTTP requests",
+        "It blocks the event loop while the operation completes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Synchronous file I/O blocks JavaScript execution and delays handling other requests.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Applied practice",
+        "evidence": "Synchronous file I/O blocks JavaScript execution and delays handling other requests."
+      },
+      "id": "NodeJS/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Unbounded concurrent work cannot exhaust memory, connections or worker resources.\nB. Excessive concurrency cannot exhaust resources.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Unbounded concurrent work can exhaust memory, connections or worker resources.\nB — Excessive concurrency can exhaust resources.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Interview practice",
+        "evidence": "Unbounded concurrent work can exhaust memory, connections or worker resources."
+      },
+      "secondarySource": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Worker pool and concurrency",
+        "evidence": "Excessive concurrency can exhaust resources."
+      },
+      "id": "NodeJS/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Promise.all does not automatically limit concurrency.\nB. Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Promise.all does not automatically limit concurrency.\nB — Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Promise.all does not automatically limit concurrency."
+      },
+      "secondarySource": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Patterns",
+        "evidence": "Use promises/await with try/catch, avoid sync I/O in hot request paths, keep callbacks bounded, and handle timeouts/cancellation."
+      },
+      "id": "NodeJS/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Async syntax alone does not make CPU work non-blocking; a long loop still blocks.\nB. Unbounded concurrent work can exhaust memory, connections or worker resources.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Async syntax alone does not make CPU work non-blocking; a long loop still blocks.\nB — Unbounded concurrent work can exhaust memory, connections or worker resources.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Blocking vs non-blocking",
+        "evidence": "Async syntax alone does not make CPU work non-blocking; a long loop still blocks."
+      },
+      "secondarySource": {
+        "path": "NodeJS/06-blocking-nonblocking-io.html",
+        "section": "Interview practice",
+        "evidence": "Unbounded concurrent work can exhaust memory, connections or worker resources."
+      },
+      "id": "NodeJS/06/20"
+    }
+  ]
+}

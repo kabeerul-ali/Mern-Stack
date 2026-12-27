@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/08",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 8,
+  "title": "Image/file uploads",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/08-image-file-upload-integration.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/08-image-file-upload-integration.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ carries multipart data; let browser set boundary when using fetch.",
+      "options": [
+        "Blob",
+        "URLSearchParams",
+        "FormData",
+        "JSON.stringify"
+      ],
+      "answerIndex": 2,
+      "explanation": "FormData carries multipart data; let browser set boundary when using fetch.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "FormData carries multipart data; let browser set boundary when using fetch."
+      },
+      "id": "MERN-Integration/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse benign local PNG, verify progress/state and server ____; test oversized/unauthenticated and orphan cleanup.",
+      "options": [
+        "Helmet",
+        "request size limit",
+        "validation",
+        "rate limiting"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/qa/08-image-file-upload-integration.html",
+        "section": "Practical scenario",
+        "evidence": "Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup."
+      },
+      "id": "MERN-Integration/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse input type=____, preview selected image using object URL and revoke when unused.",
+      "options": [
+        "number",
+        "file",
+        "button",
+        "checkbox"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use input type=file, preview selected image using object URL and revoke when unused.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "Use input type=file, preview selected image using object URL and revoke when unused."
+      },
+      "id": "MERN-Integration/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ generates boundary for FormData.",
+      "options": [
+        "proxy",
+        "router",
+        "Browser",
+        "DNS resolver"
+      ],
+      "answerIndex": 2,
+      "explanation": "Browser generates boundary for FormData.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interview practice",
+        "evidence": "Browser generates boundary for FormData."
+      },
+      "id": "MERN-Integration/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ retained local blob resources.",
+      "options": [
+        "migration",
+        "backup",
+        "Release",
+        "rollback"
+      ],
+      "answerIndex": 2,
+      "explanation": "Release retained local blob resources.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interview practice",
+        "evidence": "Release retained local blob resources."
+      },
+      "id": "MERN-Integration/08/05"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "FormData",
+        "URLSearchParams",
+        "Blob",
+        "JSON.stringify"
+      ],
+      "answerIndex": 0,
+      "explanation": "FormData carries multipart data; let browser set boundary when using fetch. In the example the missing token is FormData.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Worked example",
+        "evidence": "async function uploadImage(file,signal){const body=new FormData();body.append(\"image\",file);const r=await fetch(\"/api/uploads\",{method:\"POST\",body,signal,credentials:\"same-origin\"});if(!r.ok)throw Error(\"Upload failed: \"+r.status);return r.json()}\n// Include CSRF defense as required by server."
+      },
+      "code": "async function uploadImage(file,signal){const body=new ____();body.append(\"image\",file);const r=await fetch(\"/api/uploads\",{method:\"POST\",body,signal,credentials:\"same-origin\"});if(!r.ok)throw Error(\"Upload failed: \"+r.status);return r.json()}\n// Include CSRF defense as required by server.",
+      "language": "javascript",
+      "id": "MERN-Integration/08/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Server/storage”?",
+      "options": [
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "Validate likely size/type for UX, do trust client result.",
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+        "Authenticate before bounded upload where feasible; validate actual content/size, generate private storage object key, persist metadata/owner."
+      ],
+      "answerIndex": 3,
+      "explanation": "Authenticate before bounded upload where feasible; validate actual content/size, generate private storage object key, persist metadata/owner. The other choices reverse or contradict the lesson’s guidance: Validate likely size/type for UX, do not trust client result.; Use input type=file, preview selected image using object URL and revoke when unused.; Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Server/storage",
+        "evidence": "Authenticate before bounded upload where feasible; validate actual content/size, generate private storage object key, persist metadata/owner."
+      },
+      "id": "MERN-Integration/08/07"
+    },
+    {
+      "prompt": "For Image/file uploads:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "Validate likely size/type for UX, do trust client result.",
+        "Release retained local blob resources."
+      ],
+      "answerIndex": 3,
+      "explanation": "Release retained local blob resources. The other choices reverse or contradict the lesson’s guidance: Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.; Use input type=file, preview selected image using object URL and revoke when unused.; Validate likely size/type for UX, do not trust client result..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interview practice",
+        "evidence": "Release retained local blob resources."
+      },
+      "id": "MERN-Integration/08/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Multipart”?",
+      "options": [
+        "Select",
+        "Backend",
+        "FormData",
+        "UI"
+      ],
+      "answerIndex": 2,
+      "explanation": "FormData: Multipart. Process: Select → FormData → Backend → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interactive diagram",
+        "evidence": "FormData | Multipart"
+      },
+      "id": "MERN-Integration/08/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “UI and cleanup”?",
+      "options": [
+        "Show progress where supported, cancellation, pending validation and success/failure.",
+        "Validate likely size/type for UX, do trust client result.",
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup."
+      ],
+      "answerIndex": 0,
+      "explanation": "Show progress where supported, cancellation, pending validation and success/failure. The other choices reverse or contradict the lesson’s guidance: Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.; Validate likely size/type for UX, do not trust client result.; Use input type=file, preview selected image using object URL and revoke when unused..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "UI and cleanup",
+        "evidence": "Show progress where supported, cancellation, pending validation and success/failure."
+      },
+      "id": "MERN-Integration/08/10"
+    },
+    {
+      "prompt": "For Image/file uploads:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 11)",
+      "options": [
+        "Browser generates boundary for FormData.",
+        "Validate likely size/type for UX, do trust client result.",
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+        "Avoid input type=file, preview selected image using object URL and revoke when unused."
+      ],
+      "answerIndex": 0,
+      "explanation": "Browser generates boundary for FormData. The other choices reverse or contradict the lesson’s guidance: Validate likely size/type for UX, do not trust client result.; Use input type=file, preview selected image using object URL and revoke when unused.; Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interview practice",
+        "evidence": "Browser generates boundary for FormData."
+      },
+      "id": "MERN-Integration/08/11"
+    },
+    {
+      "prompt": "For Image/file uploads:\nWhich statement matches the lesson’s guidance in “UI and cleanup”?",
+      "options": [
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+        "Clean temporary object URLs, files and orphaned objects; handle replacement/deletion and permissions.",
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "Validate likely size/type for UX, do trust client result."
+      ],
+      "answerIndex": 1,
+      "explanation": "Clean temporary object URLs, files and orphaned objects; handle replacement/deletion and permissions. The other choices reverse or contradict the lesson’s guidance: Use input type=file, preview selected image using object URL and revoke when unused.; Validate likely size/type for UX, do not trust client result.; Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "UI and cleanup",
+        "evidence": "Clean temporary object URLs, files and orphaned objects; handle replacement/deletion and permissions."
+      },
+      "id": "MERN-Integration/08/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "WebSocket",
+        "EventSource",
+        "XMLHttpRequest",
+        "fetch"
+      ],
+      "answerIndex": 3,
+      "explanation": "FormData carries multipart data; let browser set boundary when using fetch. In the example the missing token is fetch.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Worked example",
+        "evidence": "async function uploadImage(file,signal){const body=new FormData();body.append(\"image\",file);const r=await fetch(\"/api/uploads\",{method:\"POST\",body,signal,credentials:\"same-origin\"});if(!r.ok)throw Error(\"Upload failed: \"+r.status);return r.json()}\n// Include CSRF defense as required by server."
+      },
+      "code": "async function uploadImage(file,signal){const body=new FormData();body.append(\"image\",file);const r=await ____(\"/api/uploads\",{method:\"POST\",body,signal,credentials:\"same-origin\"});if(!r.ok)throw Error(\"Upload failed: \"+r.status);return r.json()}\n// Include CSRF defense as required by server.",
+      "language": "javascript",
+      "id": "MERN-Integration/08/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validate/store”?",
+      "options": [
+        "UI",
+        "FormData",
+        "Select",
+        "Backend"
+      ],
+      "answerIndex": 3,
+      "explanation": "Backend: Validate/store. Process: Select → FormData → Backend → UI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Interactive diagram",
+        "evidence": "Backend | Validate/store"
+      },
+      "id": "MERN-Integration/08/14"
+    },
+    {
+      "prompt": "For Image/file uploads:\nWhich statement matches the lesson’s guidance in “Server/storage”?",
+      "options": [
+        "Cloud uploads may use scoped signed URLs; verify stored object and ownership before publishing.",
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "Validate likely size/type for UX, do trust client result.",
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup."
+      ],
+      "answerIndex": 0,
+      "explanation": "Cloud uploads may use scoped signed URLs; verify stored object and ownership before publishing. The other choices reverse or contradict the lesson’s guidance: Use input type=file, preview selected image using object URL and revoke when unused.; Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.; Validate likely size/type for UX, do not trust client result..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Server/storage",
+        "evidence": "Cloud uploads may use scoped signed URLs; verify stored object and ownership before publishing."
+      },
+      "id": "MERN-Integration/08/15"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Client”?",
+      "options": [
+        "Avoid input type=file, preview selected image using object URL and revoke when unused.",
+        "FormData carries multipart data; let browser set boundary when using fetch.",
+        "Avoid benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+        "Validate likely size/type for UX, do trust client result."
+      ],
+      "answerIndex": 1,
+      "explanation": "FormData carries multipart data; let browser set boundary when using fetch. The other choices reverse or contradict the lesson’s guidance: Use input type=file, preview selected image using object URL and revoke when unused.; Validate likely size/type for UX, do not trust client result.; Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "FormData carries multipart data; let browser set boundary when using fetch."
+      },
+      "id": "MERN-Integration/08/16"
+    },
+    {
+      "prompt": "Which frontend body type is appropriate for sending a file and accompanying fields to a multipart endpoint?",
+      "options": [
+        "FormData",
+        "A CSS stylesheet",
+        "A plain number",
+        "An HTML heading"
+      ],
+      "answerIndex": 0,
+      "explanation": "FormData builds multipart fields and file parts for HTTP upload.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Applied practice",
+        "evidence": "FormData builds multipart fields and file parts for HTTP upload."
+      },
+      "id": "MERN-Integration/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Validate likely size/type for UX, do trust client result.\nB. Use input type=file, preview selected image using object URL and revoke when unused.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Validate likely size/type for UX, do not trust client result.\nB — Use input type=file, preview selected image using object URL and revoke when unused.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "Validate likely size/type for UX, do not trust client result."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "Use input type=file, preview selected image using object URL and revoke when unused."
+      },
+      "id": "MERN-Integration/08/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Validate likely size/type for UX, do not trust client result.\nB. Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Validate likely size/type for UX, do not trust client result.\nB — Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "Validate likely size/type for UX, do not trust client result."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/qa/08-image-file-upload-integration.html",
+        "section": "Practical scenario",
+        "evidence": "Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup."
+      },
+      "id": "MERN-Integration/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid input type=file, preview selected image using object URL and revoke when unused.\nB. Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use input type=file, preview selected image using object URL and revoke when unused.\nB — Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/08-image-file-upload-integration.html",
+        "section": "Client",
+        "evidence": "Use input type=file, preview selected image using object URL and revoke when unused."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/qa/08-image-file-upload-integration.html",
+        "section": "Practical scenario",
+        "evidence": "Use benign local PNG, verify progress/state and server validation; test oversized/unauthenticated and orphan cleanup."
+      },
+      "id": "MERN-Integration/08/20"
+    }
+  ]
+}

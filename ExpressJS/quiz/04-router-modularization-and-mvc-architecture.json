@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/04",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 4,
+  "title": "Router modularization and MVC architecture",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/04-router-mvc-architecture.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/04-router-mvc-architecture.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nFeature modules may organize related handlers and ____.",
+      "options": [
+        "rate limiting",
+        "validation",
+        "Helmet",
+        "request size limit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Feature modules may organize related handlers and validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "Feature modules may organize related handlers and validation."
+      },
+      "id": "ExpressJS/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep ____ methods/paths in route definitions and avoid scattering app-level middleware.",
+      "options": [
+        "DNS",
+        "HTTPS",
+        "HTTP",
+        "TCP"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware."
+      },
+      "id": "ExpressJS/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not put database queries and response formatting inside every ____.",
+      "options": [
+        "service",
+        "middleware",
+        "repository",
+        "route handler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not put database queries and response formatting inside every middleware.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "Do not put database queries and response formatting inside every middleware."
+      },
+      "id": "ExpressJS/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nView is client presentation in a MERN API ____.",
+      "options": [
+        "problem",
+        "trade-off",
+        "decision",
+        "architecture"
+      ],
+      "answerIndex": 3,
+      "explanation": "View is client presentation in a MERN API architecture.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "View is client presentation in a MERN API architecture."
+      },
+      "id": "ExpressJS/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ creates modular route groups mounted under a prefix.",
+      "options": [
+        "express.Router",
+        "app.get",
+        "app.use",
+        "express.json"
+      ],
+      "answerIndex": 0,
+      "explanation": "express.Router creates modular route groups mounted under a prefix.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "express.Router creates modular route groups mounted under a prefix."
+      },
+      "id": "ExpressJS/04/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Business rules”?",
+      "options": [
+        "Router",
+        "Controller",
+        "Service",
+        "Repository"
+      ],
+      "answerIndex": 2,
+      "explanation": "Service: Business rules. Process: Router → Controller → Service → Repository.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Interactive diagram",
+        "evidence": "Service | Business rules"
+      },
+      "id": "ExpressJS/04/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Match request”?",
+      "options": [
+        "Router",
+        "Service",
+        "Repository",
+        "Controller"
+      ],
+      "answerIndex": 0,
+      "explanation": "Router: Match request. Process: Router → Controller → Service → Repository.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Interactive diagram",
+        "evidence": "Router | Match request"
+      },
+      "id": "ExpressJS/04/07"
+    },
+    {
+      "prompt": "For Router modularization and MVC architecture:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do put database queries and response formatting inside every middleware.",
+        "Tests can exercise request handling without binding a production port.",
+        "Do not return domain result or typed error; HTTP layer maps status.",
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware."
+      ],
+      "answerIndex": 1,
+      "explanation": "Tests can exercise request handling without binding a production port. The other choices reverse or contradict the lesson’s guidance: Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.; Do not put database queries and response formatting inside every middleware.; Return domain result or typed error; HTTP layer maps status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Interview practice",
+        "evidence": "Tests can exercise request handling without binding a production port."
+      },
+      "id": "ExpressJS/04/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Router boundaries”?",
+      "options": [
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware.",
+        "Do not return domain result or typed error; HTTP layer maps status.",
+        "Feature modules may organize related handlers and validation.",
+        "Tests cannot exercise request handling without binding a production port."
+      ],
+      "answerIndex": 2,
+      "explanation": "Feature modules may organize related handlers and validation. The other choices reverse or contradict the lesson’s guidance: Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.; Tests can exercise request handling without binding a production port.; Return domain result or typed error; HTTP layer maps status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "Feature modules may organize related handlers and validation."
+      },
+      "id": "ExpressJS/04/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Dependency direction”?",
+      "options": [
+        "Pass validated values and authenticated actor into services.",
+        "Combine app construction from listen to support Supertest.",
+        "Tests cannot exercise request handling without binding a production port.",
+        "Do not return domain result or typed error; HTTP layer maps status."
+      ],
+      "answerIndex": 0,
+      "explanation": "Pass validated values and authenticated actor into services. The other choices reverse or contradict the lesson’s guidance: Return domain result or typed error; HTTP layer maps status.; Separate app construction from listen to support Supertest.; Tests can exercise request handling without binding a production port..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Dependency direction",
+        "evidence": "Pass validated values and authenticated actor into services."
+      },
+      "id": "ExpressJS/04/10"
+    },
+    {
+      "prompt": "For Router modularization and MVC architecture:\nWhich statement matches the lesson’s guidance in “Router boundaries”?",
+      "options": [
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware.",
+        "Do put database queries and response formatting inside every middleware.",
+        "Tests cannot exercise request handling without binding a production port.",
+        "express.Router creates modular route groups mounted under a prefix."
+      ],
+      "answerIndex": 3,
+      "explanation": "express.Router creates modular route groups mounted under a prefix. The other choices reverse or contradict the lesson’s guidance: Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.; Do not put database queries and response formatting inside every middleware.; Tests can exercise request handling without binding a production port..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "express.Router creates modular route groups mounted under a prefix."
+      },
+      "id": "ExpressJS/04/11"
+    },
+    {
+      "prompt": "For Router modularization and MVC architecture:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "View is not client presentation in a MERN API architecture.",
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware.",
+        "Do put database queries and response formatting inside every middleware.",
+        "Move list logic from controller to a pure service and test with fake repository."
+      ],
+      "answerIndex": 3,
+      "explanation": "Move list logic from controller to a pure service and test with fake repository. The other choices reverse or contradict the lesson’s guidance: Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.; View is client presentation in a MERN API architecture.; Do not put database queries and response formatting inside every middleware..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/04-router-mvc-architecture.html",
+        "section": "Practical scenario",
+        "evidence": "Move list logic from controller to a pure service and test with fake repository."
+      },
+      "id": "ExpressJS/04/12"
+    },
+    {
+      "prompt": "For Router modularization and MVC architecture:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 13)",
+      "options": [
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware.",
+        "No; architectural responsibilities matter more than folder names.",
+        "Tests cannot exercise request handling without binding a production port.",
+        "Do put database queries and response formatting inside every middleware."
+      ],
+      "answerIndex": 1,
+      "explanation": "No; architectural responsibilities matter more than folder names. The other choices reverse or contradict the lesson’s guidance: Tests can exercise request handling without binding a production port.; Do not put database queries and response formatting inside every middleware.; Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Interview practice",
+        "evidence": "No; architectural responsibilities matter more than folder names."
+      },
+      "id": "ExpressJS/04/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “MVC and service layer”?",
+      "options": [
+        "Keep HTTP methods/paths in route definitions and prefer scattering app-level middleware.",
+        "Controller adapts req/res to use case; service owns business rules; repository/model handles persistence.",
+        "View is not client presentation in a MERN API architecture.",
+        "Do put database queries and response formatting inside every middleware."
+      ],
+      "answerIndex": 1,
+      "explanation": "Controller adapts req/res to use case; service owns business rules; repository/model handles persistence. The other choices reverse or contradict the lesson’s guidance: View is client presentation in a MERN API architecture.; Do not put database queries and response formatting inside every middleware.; Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "Controller adapts req/res to use case; service owns business rules; repository/model handles persistence."
+      },
+      "id": "ExpressJS/04/14"
+    },
+    {
+      "prompt": "For Router modularization and MVC architecture:\nWhich statement matches the lesson’s guidance in “MVC and service layer”?",
+      "options": [
+        "Tests cannot exercise request handling without binding a production port.",
+        "Do put database queries and response formatting inside every middleware.",
+        "Do not return domain result or typed error; HTTP layer maps status.",
+        "View is client presentation in a MERN API architecture."
+      ],
+      "answerIndex": 3,
+      "explanation": "View is client presentation in a MERN API architecture. The other choices reverse or contradict the lesson’s guidance: Do not put database queries and response formatting inside every middleware.; Return domain result or typed error; HTTP layer maps status.; Tests can exercise request handling without binding a production port..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "View is client presentation in a MERN API architecture."
+      },
+      "id": "ExpressJS/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Combine app construction from listen to support Supertest.\nB. View is not client presentation in a MERN API architecture.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Separate app construction from listen to support Supertest.\nB — View is client presentation in a MERN API architecture.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Dependency direction",
+        "evidence": "Separate app construction from listen to support Supertest."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "View is client presentation in a MERN API architecture."
+      },
+      "id": "ExpressJS/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Tests can exercise request handling without binding a production port.\nB. Do not return domain result or typed error; HTTP layer maps status.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Tests can exercise request handling without binding a production port.\nB — Return domain result or typed error; HTTP layer maps status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Interview practice",
+        "evidence": "Tests can exercise request handling without binding a production port."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Dependency direction",
+        "evidence": "Return domain result or typed error; HTTP layer maps status."
+      },
+      "id": "ExpressJS/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Separate app construction from listen to support Supertest.\nB. Return domain result or typed error; HTTP layer maps status.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Separate app construction from listen to support Supertest.\nB — Return domain result or typed error; HTTP layer maps status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Dependency direction",
+        "evidence": "Separate app construction from listen to support Supertest."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Dependency direction",
+        "evidence": "Return domain result or typed error; HTTP layer maps status."
+      },
+      "id": "ExpressJS/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not put database queries and response formatting inside every middleware.\nB. Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not put database queries and response formatting inside every middleware.\nB — Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "MVC and service layer",
+        "evidence": "Do not put database queries and response formatting inside every middleware."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Router boundaries",
+        "evidence": "Keep HTTP methods/paths in route definitions and avoid scattering app-level middleware."
+      },
+      "id": "ExpressJS/04/19"
+    },
+    {
+      "prompt": "Where should reusable business rules usually live in a modular Express app?",
+      "options": [
+        "Service layer",
+        "Every route definition duplicated",
+        "The database connection string",
+        "Inline CSS stylesheet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Services separate business logic from HTTP routing and controllers.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/04-router-mvc-architecture.html",
+        "section": "Applied practice",
+        "evidence": "Services separate business logic from HTTP routing and controllers."
+      },
+      "id": "ExpressJS/04/20"
+    }
+  ]
+}

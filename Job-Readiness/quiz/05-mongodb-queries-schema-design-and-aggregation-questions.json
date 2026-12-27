@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "Job-Readiness/05",
+  "subject": "Job-Readiness",
+  "phase": 14,
+  "topicNumber": 5,
+  "title": "MongoDB queries, schema design and aggregation questions",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Job-Readiness/05-mongodb-interview-queries-modeling.html"
+  ],
+  "qaPaths": [
+    "Job-Readiness/qa/05-mongodb-interview-queries-modeling.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nReduce ____ scans for suitable predicates at storage/write cost.",
+      "options": [
+        "query",
+        "model",
+        "document",
+        "collection"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reduce query scans for suitable predicates at storage/write cost.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interview practice",
+        "evidence": "Reduce query scans for suitable predicates at storage/write cost."
+      },
+      "id": "Job-Readiness/05/01"
+    },
+    {
+      "prompt": "Which design favors retrieving small tightly related data in one read?",
+      "options": [
+        "Always referencing every scalar",
+        "Deleting related fields",
+        "Embedding",
+        "Storing only CSS"
+      ],
+      "answerIndex": 2,
+      "explanation": "Embedding can optimize reads for bounded data usually accessed together.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "Embedding can optimize reads for bounded data usually accessed together."
+      },
+      "id": "Job-Readiness/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ query scans for suitable predicates at storage/write cost.",
+      "options": [
+        "every",
+        "Reduce",
+        "map",
+        "filter"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reduce query scans for suitable predicates at storage/write cost.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interview practice",
+        "evidence": "Reduce query scans for suitable predicates at storage/write cost."
+      },
+      "id": "Job-Readiness/05/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExplain match/project/group/sort/lookup/unwind; inspect executionStats with actual ____ rather than guessing.",
+      "options": [
+        "setAttribute",
+        "classList",
+        "removeAttribute",
+        "dataset"
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain match/project/group/sort/lookup/unwind; inspect executionStats with actual dataset rather than guessing.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Indexes and aggregation",
+        "evidence": "Explain match/project/group/sort/lookup/unwind; inspect executionStats with actual dataset rather than guessing."
+      },
+      "id": "Job-Readiness/05/04"
+    },
+    {
+      "prompt": "Which MongoDB method returns matching documents?",
+      "options": [
+        "drop()",
+        "insertOne()",
+        "deleteMany()",
+        "find()"
+      ],
+      "answerIndex": 3,
+      "explanation": "find constructs a query for documents satisfying a filter.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "find constructs a query for documents satisfying a filter."
+      },
+      "id": "Job-Readiness/05/05"
+    },
+    {
+      "prompt": "Which Mongoose feature resolves documents referenced by an ObjectId field?",
+      "options": [
+        "required: true",
+        "populate()",
+        "schema.virtual only",
+        "process.env"
+      ],
+      "answerIndex": 1,
+      "explanation": "populate loads referenced documents and replaces the selected reference values in the query result.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "populate loads referenced documents and replaces the selected reference values in the query result."
+      },
+      "id": "Job-Readiness/05/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Data access”?",
+      "options": [
+        "Model",
+        "Index",
+        "Aggregate",
+        "Query"
+      ],
+      "answerIndex": 0,
+      "explanation": "Model: Data access. Process: Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Model | Data access"
+      },
+      "id": "Job-Readiness/05/07"
+    },
+    {
+      "prompt": "For MongoDB queries, schema design and aggregation questions:\nIn the lesson’s process, which stage corresponds to “Report”?",
+      "options": [
+        "Model",
+        "Index",
+        "Aggregate",
+        "Query"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aggregate: Report. Process: Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Aggregate | Report"
+      },
+      "id": "Job-Readiness/05/08"
+    },
+    {
+      "prompt": "Which stage follows “Model” in the lesson diagram?",
+      "options": [
+        "Aggregate",
+        "Model",
+        "Query",
+        "Index"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Model | Query | Index | Aggregate"
+      },
+      "id": "Job-Readiness/05/09"
+    },
+    {
+      "prompt": "Why use a transaction for a transfer involving two account documents?",
+      "options": [
+        "Avoid authentication",
+        "Guarantee infinite throughput",
+        "Turn MongoDB into a frontend router",
+        "Ensure related changes commit or abort together"
+      ],
+      "answerIndex": 3,
+      "explanation": "Multi-document transactions provide atomicity for related writes where appropriate.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "Multi-document transactions provide atomicity for related writes where appropriate."
+      },
+      "id": "Job-Readiness/05/10"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Indexes and aggregation” section?",
+      "options": [
+        "Choose by access pattern, growth, lifecycle and consistency.",
+        "Compound index prefixes/filter/sort, unique indexes and write overhead.",
+        "Explain embedding/reference based on workload, not claim NoSQL is always faster.",
+        "MongoDB documents/BSON, collections, ObjectId, CRUD, projection and query types."
+      ],
+      "answerIndex": 1,
+      "explanation": "Compound index prefixes/filter/sort, unique indexes and write overhead.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Indexes and aggregation",
+        "evidence": "Compound index prefixes/filter/sort, unique indexes and write overhead."
+      },
+      "id": "Job-Readiness/05/11"
+    },
+    {
+      "prompt": "Which stage follows “Index” in the lesson diagram?",
+      "options": [
+        "Model",
+        "Index",
+        "Query",
+        "Aggregate"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Model | Query | Index | Aggregate"
+      },
+      "id": "Job-Readiness/05/12"
+    },
+    {
+      "prompt": "Which stage joins documents from another collection?",
+      "options": [
+        "$lookup",
+        "$match",
+        "$limit",
+        "$unwind"
+      ],
+      "answerIndex": 0,
+      "explanation": "$lookup performs a left outer join to a collection within the supported database context.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "$lookup performs a left outer join to a collection within the supported database context."
+      },
+      "id": "Job-Readiness/05/13"
+    },
+    {
+      "prompt": "Which stage follows “Query” in the lesson diagram?",
+      "options": [
+        "Aggregate",
+        "Model",
+        "Index",
+        "Query"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Model | Query | Index | Aggregate"
+      },
+      "id": "Job-Readiness/05/14"
+    },
+    {
+      "prompt": "Which technique helps diagnose a poorly performing query?",
+      "options": [
+        "Increase the page font size",
+        "Drop every index blindly",
+        "Expose database credentials",
+        "Review its explain plan and indexes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Explain reveals query plan behavior and helps guide index design.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "Explain reveals query plan behavior and helps guide index design."
+      },
+      "id": "Job-Readiness/05/15"
+    },
+    {
+      "prompt": "Which update operator changes selected field values?",
+      "options": [
+        "$match",
+        "$set",
+        "$sort",
+        "$lookup"
+      ],
+      "answerIndex": 1,
+      "explanation": "$set updates specified field values without replacing unrelated fields.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "$set updates specified field values without replacing unrelated fields."
+      },
+      "id": "Job-Readiness/05/16"
+    },
+    {
+      "prompt": "For MongoDB queries, schema design and aggregation questions:\nWhich statement belongs to the lesson’s “Practical scenario” section?",
+      "options": [
+        "Design products/orders schema, choose index for owner/date, explain aggregation result and query scope.",
+        "Single-document atomicity vs cross-document transaction, ownership predicates and backup/restore.",
+        "Reduce query scans for suitable predicates at storage/write cost.",
+        "Explain match/project/group/sort/lookup/unwind; inspect executionStats with actual dataset rather than guessing."
+      ],
+      "answerIndex": 0,
+      "explanation": "Design products/orders schema, choose index for owner/date, explain aggregation result and query scope.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Job-Readiness/qa/05-mongodb-interview-queries-modeling.html",
+        "section": "Practical scenario",
+        "evidence": "Design products/orders schema, choose index for owner/date, explain aggregation result and query scope."
+      },
+      "id": "Job-Readiness/05/17"
+    },
+    {
+      "prompt": "For MongoDB queries, schema design and aggregation questions:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Index",
+        "Query",
+        "Model",
+        "Aggregate"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Model | Query | Index | Aggregate"
+      },
+      "id": "Job-Readiness/05/18"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Filter/project”?",
+      "options": [
+        "Aggregate",
+        "Query",
+        "Model",
+        "Index"
+      ],
+      "answerIndex": 1,
+      "explanation": "Query: Filter/project. Process: Model → Query → Index → Aggregate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Query | Filter/project"
+      },
+      "id": "Job-Readiness/05/19"
+    },
+    {
+      "prompt": "Which aggregation stage groups orders by customer and computes their total amount?",
+      "options": [
+        "$group",
+        "$project",
+        "$match",
+        "$unwind"
+      ],
+      "answerIndex": 0,
+      "explanation": "$group groups documents by an expression and computes accumulator values such as $sum.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Job-Readiness/05-mongodb-interview-queries-modeling.html",
+        "section": "Applied practice",
+        "evidence": "$group groups documents by an expression and computes accumulator values such as $sum."
+      },
+      "id": "Job-Readiness/05/20"
+    }
+  ]
+}

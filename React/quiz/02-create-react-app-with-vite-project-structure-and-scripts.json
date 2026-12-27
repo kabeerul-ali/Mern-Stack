@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "React/02",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 2,
+  "title": "Create React app with Vite; project structure and scripts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/02-vite-react-project-structure.html"
+  ],
+  "qaPaths": [
+    "React/qa/02-vite-react-project-structure.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA React/Vite app typically contains ____, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container.",
+      "options": [
+        "package-lock.json",
+        ".gitignore",
+        "index.html",
+        "README"
+      ],
+      "answerIndex": 2,
+      "explanation": "A React/Vite app typically contains index.html, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Setup",
+        "evidence": "A React/Vite app typically contains index.html, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container."
+      },
+      "id": "React/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nnpm run dev starts a development server; npm run build creates deployable assets; ____ serves them locally.",
+      "options": [
+        "npm install",
+        "npm run preview",
+        "npm ci",
+        "npx"
+      ],
+      "answerIndex": 1,
+      "explanation": "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally."
+      },
+      "id": "React/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUsually ____ calls createRoot and renders the root component into index.html.",
+      "options": [
+        "src/App.jsx",
+        "dist",
+        "package.json",
+        "src/main.jsx"
+      ],
+      "answerIndex": 3,
+      "explanation": "Usually src/main.jsx calls createRoot and renders the root component into index.html.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Interview practice",
+        "evidence": "Usually src/main.jsx calls createRoot and renders the root component into index.html."
+      },
+      "id": "React/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse an officially supported Node release and lockfile; do not edit generated ____ files.",
+      "options": [
+        "src/main.jsx",
+        "index.html",
+        "src/App.jsx",
+        "dist"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use an officially supported Node release and lockfile; do not edit generated dist files.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "Use an officially supported Node release and lockfile; do not edit generated dist files."
+      },
+      "id": "React/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep ____ assets and source imports intentional.",
+      "options": [
+        "super",
+        "constructor",
+        "static",
+        "class"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep static assets and source imports intentional.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Setup",
+        "evidence": "Keep static assets and source imports intentional."
+      },
+      "id": "React/02/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Scripts”?",
+      "options": [
+        "Do not keep static assets and source imports intentional.",
+        "Avoid public environment variables only for public configuration.",
+        "Use an officially supported Node release and lockfile; do not edit generated dist files.",
+        "Prefer creating folders with no purpose."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use an officially supported Node release and lockfile; do not edit generated dist files. The other choices reverse or contradict the lesson’s guidance: Avoid creating folders with no purpose.; Keep static assets and source imports intentional.; Use public environment variables only for public configuration..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "Use an officially supported Node release and lockfile; do not edit generated dist files."
+      },
+      "id": "React/02/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Organization”?",
+      "options": [
+        "Prefer creating folders with no purpose.",
+        "Use public environment variables only for public configuration.",
+        "Use an officially supported Node release and lockfile; do edit generated dist files.",
+        "Do not keep static assets and source imports intentional."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use public environment variables only for public configuration. The other choices reverse or contradict the lesson’s guidance: Avoid creating folders with no purpose.; Keep static assets and source imports intentional.; Use an officially supported Node release and lockfile; do not edit generated dist files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Use public environment variables only for public configuration."
+      },
+      "id": "React/02/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "staging",
+        "development",
+        "production",
+        "preview"
+      ],
+      "answerIndex": 3,
+      "explanation": "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally. In the example the missing token is preview.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Worked example",
+        "evidence": "npm create vite@latest react-learning -- --template react\ncd react-learning\nnpm install\nnpm run dev\nnpm run build\nnpm run preview"
+      },
+      "code": "npm create vite@latest react-learning -- --template react\ncd react-learning\nnpm install\nnpm run dev\nnpm run build\nnpm run ____",
+      "language": "bash",
+      "id": "React/02/08"
+    },
+    {
+      "prompt": "For Create React app with Vite; project structure and scripts:\nWhich statement matches the lesson’s guidance in “Organization”?",
+      "options": [
+        "Avoid public environment variables only for public configuration.",
+        "Use an officially supported Node release and lockfile; do edit generated dist files.",
+        "Prefer creating folders with no purpose.",
+        "Group components, pages, hooks, services and styles by concern/features."
+      ],
+      "answerIndex": 3,
+      "explanation": "Group components, pages, hooks, services and styles by concern/features. The other choices reverse or contradict the lesson’s guidance: Use public environment variables only for public configuration.; Avoid creating folders with no purpose.; Use an officially supported Node release and lockfile; do not edit generated dist files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Group components, pages, hooks, services and styles by concern/features."
+      },
+      "id": "React/02/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Setup”?",
+      "options": [
+        "Prefer creating folders with no purpose.",
+        "A React/Vite app typically contains index.html, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container.",
+        "Do not keep static assets and source imports intentional.",
+        "Avoid public environment variables only for public configuration."
+      ],
+      "answerIndex": 1,
+      "explanation": "A React/Vite app typically contains index.html, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container. The other choices reverse or contradict the lesson’s guidance: Keep static assets and source imports intentional.; Use public environment variables only for public configuration.; Avoid creating folders with no purpose..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Setup",
+        "evidence": "A React/Vite app typically contains index.html, src/main.jsx (entry), src/App.jsx (root component), package.json and configuration. main creates the React root and renders the app into the corresponding HTML container."
+      },
+      "id": "React/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Root container”?",
+      "options": [
+        "main.jsx",
+        "App.jsx",
+        "index.html",
+        "Build"
+      ],
+      "answerIndex": 2,
+      "explanation": "index.html: Root container. Process: index.html → main.jsx → App.jsx → Build.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "index.html | Root container"
+      },
+      "id": "React/02/11"
+    },
+    {
+      "prompt": "For Create React app with Vite; project structure and scripts:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid public environment variables only for public configuration.",
+        "Usually src/main.jsx calls createRoot and renders the root component into index.html.",
+        "Prefer creating folders with no purpose.",
+        "Do not keep static assets and source imports intentional."
+      ],
+      "answerIndex": 1,
+      "explanation": "Usually src/main.jsx calls createRoot and renders the root component into index.html. The other choices reverse or contradict the lesson’s guidance: Use public environment variables only for public configuration.; Keep static assets and source imports intentional.; Avoid creating folders with no purpose..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Interview practice",
+        "evidence": "Usually src/main.jsx calls createRoot and renders the root component into index.html."
+      },
+      "id": "React/02/12"
+    },
+    {
+      "prompt": "For Create React app with Vite; project structure and scripts:\nWhich statement matches the lesson’s guidance in “Scripts”?",
+      "options": [
+        "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally.",
+        "Use an officially supported Node release and lockfile; do edit generated dist files.",
+        "Do not keep static assets and source imports intentional.",
+        "Prefer creating folders with no purpose."
+      ],
+      "answerIndex": 0,
+      "explanation": "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally. The other choices reverse or contradict the lesson’s guidance: Use an officially supported Node release and lockfile; do not edit generated dist files.; Keep static assets and source imports intentional.; Avoid creating folders with no purpose..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "npm run dev starts a development server; npm run build creates deployable assets; npm run preview serves them locally."
+      },
+      "id": "React/02/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Component tree”?",
+      "options": [
+        "App.jsx",
+        "main.jsx",
+        "index.html",
+        "Build"
+      ],
+      "answerIndex": 0,
+      "explanation": "App.jsx: Component tree. Process: index.html → main.jsx → App.jsx → Build.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Interactive diagram",
+        "evidence": "App.jsx | Component tree"
+      },
+      "id": "React/02/14"
+    },
+    {
+      "prompt": "For Create React app with Vite; project structure and scripts:\nWhich statement matches the lesson’s guidance in “Organization”?\n(Review item 15)",
+      "options": [
+        "Avoid creating folders with no purpose.",
+        "Avoid public environment variables only for public configuration.",
+        "Do not keep static assets and source imports intentional.",
+        "Use an officially supported Node release and lockfile; do edit generated dist files."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid creating folders with no purpose. The other choices reverse or contradict the lesson’s guidance: Use public environment variables only for public configuration.; Keep static assets and source imports intentional.; Use an officially supported Node release and lockfile; do not edit generated dist files..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Avoid creating folders with no purpose."
+      },
+      "id": "React/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use public environment variables only for public configuration.\nB. Prefer creating folders with no purpose.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use public environment variables only for public configuration.\nB — Avoid creating folders with no purpose.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Use public environment variables only for public configuration."
+      },
+      "secondarySource": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Avoid creating folders with no purpose."
+      },
+      "id": "React/02/16"
+    },
+    {
+      "prompt": "Which file is commonly the Vite React app entry where createRoot is called?",
+      "options": [
+        "package-lock.json",
+        "src/main.jsx",
+        ".gitignore",
+        "README.md"
+      ],
+      "answerIndex": 1,
+      "explanation": "The React entry module renders the root component into a DOM container.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Applied practice",
+        "evidence": "The React entry module renders the root component into a DOM container."
+      },
+      "id": "React/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use an officially supported Node release and lockfile; do not edit generated dist files.\nB. Do not keep static assets and source imports intentional.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use an officially supported Node release and lockfile; do not edit generated dist files.\nB — Keep static assets and source imports intentional.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "Use an officially supported Node release and lockfile; do not edit generated dist files."
+      },
+      "secondarySource": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Setup",
+        "evidence": "Keep static assets and source imports intentional."
+      },
+      "id": "React/02/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid creating folders with no purpose.\nB. Keep static assets and source imports intentional.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid creating folders with no purpose.\nB — Keep static assets and source imports intentional.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Avoid creating folders with no purpose."
+      },
+      "secondarySource": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Setup",
+        "evidence": "Keep static assets and source imports intentional."
+      },
+      "id": "React/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use an officially supported Node release and lockfile; do edit generated dist files.\nB. Use public environment variables only for public configuration.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use an officially supported Node release and lockfile; do not edit generated dist files.\nB — Use public environment variables only for public configuration.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Scripts",
+        "evidence": "Use an officially supported Node release and lockfile; do not edit generated dist files."
+      },
+      "secondarySource": {
+        "path": "React/02-vite-react-project-structure.html",
+        "section": "Organization",
+        "evidence": "Use public environment variables only for public configuration."
+      },
+      "id": "React/02/20"
+    }
+  ]
+}

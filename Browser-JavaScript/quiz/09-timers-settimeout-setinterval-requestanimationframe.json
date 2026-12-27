@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/09",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 9,
+  "title": "Timers: setTimeout, setInterval, requestAnimationFrame",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/09-timers-animation-frame.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/09-timers-animation-frame.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nsetTimeout queues a callback after at least the requested delay when the ____ permits. setInterval repeats requests but may drift or overlap async work.",
+      "options": [
+        "microtask queue",
+        "event loop",
+        "task queue",
+        "web API"
+      ],
+      "answerIndex": 1,
+      "explanation": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work."
+      },
+      "id": "Browser-JavaScript/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work.",
+      "options": [
+        "setTimeout",
+        "AbortController",
+        "Promise",
+        "AbortSignal"
+      ],
+      "answerIndex": 0,
+      "explanation": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work."
+      },
+      "id": "Browser-JavaScript/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPause or stop animations in hidden/reduced-motion contexts and keep work ____.",
+      "options": [
+        "code",
+        "abbr",
+        "mark",
+        "small"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pause or stop animations in hidden/reduced-motion contexts and keep work small.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Pause or stop animations in hidden/reduced-motion contexts and keep work small."
+      },
+      "id": "Browser-JavaScript/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep timer handles local and remove them when an associated ____ is destroyed.",
+      "options": [
+        "element",
+        "prop",
+        "component",
+        "hook"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keep timer handles local and remove them when an associated component is destroyed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Keep timer handles local and remove them when an associated component is destroyed."
+      },
+      "id": "Browser-JavaScript/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPause or stop animations in ____/reduced-motion contexts and keep work small.",
+      "options": [
+        "hidden",
+        "scroll",
+        "visible",
+        "auto"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pause or stop animations in hidden/reduced-motion contexts and keep work small.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Pause or stop animations in hidden/reduced-motion contexts and keep work small."
+      },
+      "id": "Browser-JavaScript/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse elapsed time for ____ progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "options": [
+        "opacity",
+        "transition",
+        "animation",
+        "transform"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Animation and monotonic time",
+        "evidence": "Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment."
+      },
+      "id": "Browser-JavaScript/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA recursive timeout can schedule the ____ iteration after work completes.",
+      "options": [
+        "return",
+        "next",
+        "next(error)",
+        "throw"
+      ],
+      "answerIndex": 1,
+      "explanation": "A recursive timeout can schedule the next iteration after work completes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "A recursive timeout can schedule the next iteration after work completes."
+      },
+      "id": "Browser-JavaScript/09/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ schedules a callback around a rendering opportunity and supplies a timestamp.",
+      "options": [
+        "clearTimeout",
+        "clearInterval",
+        "setInterval",
+        "requestAnimationFrame"
+      ],
+      "answerIndex": 3,
+      "explanation": "requestAnimationFrame schedules a callback around a rendering opportunity and supplies a timestamp.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Animation and monotonic time",
+        "evidence": "requestAnimationFrame schedules a callback around a rendering opportunity and supplies a timestamp."
+      },
+      "id": "Browser-JavaScript/09/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nsetTimeout queues a callback after at least the requested delay when the event loop permits. ____ repeats requests but may drift or overlap async work.",
+      "options": [
+        "clearTimeout",
+        "requestAnimationFrame",
+        "clearInterval",
+        "setInterval"
+      ],
+      "answerIndex": 3,
+      "explanation": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work."
+      },
+      "id": "Browser-JavaScript/09/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Timers and requestAnimationFrame”?",
+      "options": [
+        "Avoid elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "Do not keep timer handles local and remove them when an associated component is destroyed.",
+        "A recursive timeout cannot schedule the next iteration after work completes."
+      ],
+      "answerIndex": 1,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.; A recursive timeout can schedule the next iteration after work completes.; Keep timer handles local and remove them when an associated component is destroyed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Timers and requestAnimationFrame",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/09/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “User experience and cleanup”?",
+      "options": [
+        "Do not keep timer handles local and remove them when an associated component is destroyed.",
+        "A recursive timeout cannot schedule the next iteration after work completes.",
+        "Avoid elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+        "Pause or stop animations in hidden/reduced-motion contexts and keep work small."
+      ],
+      "answerIndex": 3,
+      "explanation": "Pause or stop animations in hidden/reduced-motion contexts and keep work small. The other choices reverse or contradict the lesson’s guidance: Keep timer handles local and remove them when an associated component is destroyed.; A recursive timeout can schedule the next iteration after work completes.; Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Pause or stop animations in hidden/reduced-motion contexts and keep work small."
+      },
+      "id": "Browser-JavaScript/09/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Current work finishes”?",
+      "options": [
+        "Callback",
+        "Wait",
+        "Schedule",
+        "Cleanup"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wait: Current work finishes. Process: Schedule → Wait → Callback → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Interactive diagram",
+        "evidence": "Wait | Current work finishes"
+      },
+      "id": "Browser-JavaScript/09/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Scheduling time”?",
+      "options": [
+        "A recursive timeout cannot schedule the next iteration after work completes.",
+        "Avoid elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+        "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work.",
+        "Do not keep timer handles local and remove them when an associated component is destroyed."
+      ],
+      "answerIndex": 2,
+      "explanation": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work. The other choices reverse or contradict the lesson’s guidance: A recursive timeout can schedule the next iteration after work completes.; Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.; Keep timer handles local and remove them when an associated component is destroyed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "setTimeout queues a callback after at least the requested delay when the event loop permits. setInterval repeats requests but may drift or overlap async work."
+      },
+      "id": "Browser-JavaScript/09/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Animation and monotonic time”?",
+      "options": [
+        "A recursive timeout cannot schedule the next iteration after work completes.",
+        "Do not keep timer handles local and remove them when an associated component is destroyed.",
+        "Avoid elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+        "requestAnimationFrame schedules a callback around a rendering opportunity and supplies a timestamp."
+      ],
+      "answerIndex": 3,
+      "explanation": "requestAnimationFrame schedules a callback around a rendering opportunity and supplies a timestamp. The other choices reverse or contradict the lesson’s guidance: Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.; Keep timer handles local and remove them when an associated component is destroyed.; A recursive timeout can schedule the next iteration after work completes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Animation and monotonic time",
+        "evidence": "requestAnimationFrame schedules a callback around a rendering opportunity and supplies a timestamp."
+      },
+      "id": "Browser-JavaScript/09/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Timer or RAF”?",
+      "options": [
+        "Schedule",
+        "Callback",
+        "Wait",
+        "Cleanup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Schedule: Timer or RAF. Process: Schedule → Wait → Callback → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Interactive diagram",
+        "evidence": "Schedule | Timer or RAF"
+      },
+      "id": "Browser-JavaScript/09/15"
+    },
+    {
+      "prompt": "For Timers: setTimeout, setInterval, requestAnimationFrame:\nWhich statement matches the lesson’s guidance in “User experience and cleanup”?",
+      "options": [
+        "A recursive timeout cannot schedule the next iteration after work completes.",
+        "Debounce bursts to wait for quiet time; throttle limits rate over time.",
+        "Avoid elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+        "Do not keep timer handles local and remove them when an associated component is destroyed."
+      ],
+      "answerIndex": 1,
+      "explanation": "Debounce bursts to wait for quiet time; throttle limits rate over time. The other choices reverse or contradict the lesson’s guidance: Keep timer handles local and remove them when an associated component is destroyed.; Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.; A recursive timeout can schedule the next iteration after work completes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Debounce bursts to wait for quiet time; throttle limits rate over time."
+      },
+      "id": "Browser-JavaScript/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep timer handles local and remove them when an associated component is destroyed.\nB. Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep timer handles local and remove them when an associated component is destroyed.\nB — Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Keep timer handles local and remove them when an associated component is destroyed."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Animation and monotonic time",
+        "evidence": "Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment."
+      },
+      "id": "Browser-JavaScript/09/17"
+    },
+    {
+      "prompt": "Which scheduling API is intended to synchronize visual updates with upcoming browser repaints?",
+      "options": [
+        "JSON.parse",
+        "setInterval",
+        "requestAnimationFrame",
+        "localStorage.setItem"
+      ],
+      "answerIndex": 2,
+      "explanation": "Animation frame callbacks run before a repaint and are suitable for visual animation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Applied practice",
+        "evidence": "Animation frame callbacks run before a repaint and are suitable for visual animation."
+      },
+      "id": "Browser-JavaScript/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A recursive timeout can schedule the next iteration after work completes.\nB. Do not keep timer handles local and remove them when an associated component is destroyed.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A recursive timeout can schedule the next iteration after work completes.\nB — Keep timer handles local and remove them when an associated component is destroyed.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "A recursive timeout can schedule the next iteration after work completes."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "User experience and cleanup",
+        "evidence": "Keep timer handles local and remove them when an associated component is destroyed."
+      },
+      "id": "Browser-JavaScript/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A recursive timeout cannot schedule the next iteration after work completes.\nB. Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A recursive timeout can schedule the next iteration after work completes.\nB — Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Scheduling time",
+        "evidence": "A recursive timeout can schedule the next iteration after work completes."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/09-timers-animation-frame.html",
+        "section": "Animation and monotonic time",
+        "evidence": "Use elapsed time for animation progress rather than assuming 60 fps. cancelAnimationFrame stops a scheduled frame. performance.now provides a monotonic elapsed-time clock; Date.now is wall clock time subject to adjustment."
+      },
+      "id": "Browser-JavaScript/09/20"
+    }
+  ]
+}

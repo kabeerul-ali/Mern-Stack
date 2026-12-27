@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/11",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 11,
+  "title": "File uploads with Multer and cloud storage concepts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/11-multer-cloud-storage-upload.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/11-multer-cloud-storage-upload.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nReceipt is not yet proof that content passed ____ or was stored.",
+      "options": [
+        "validation",
+        "rate limiting",
+        "request size limit",
+        "Helmet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Receipt is not yet proof that content passed validation or was stored.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Interview practice",
+        "evidence": "Receipt is not yet proof that content passed validation or was stored."
+      },
+      "id": "ExpressJS/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse server-generated names, check declared and actual ____ type, size/count, scan when needed, and avoid executable/public path exposure.",
+      "options": [
+        "email",
+        "file",
+        "checkbox",
+        "number"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Validation/storage",
+        "evidence": "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure."
+      },
+      "id": "ExpressJS/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign a private storage/metadata ownership ____.",
+      "options": [
+        "CD",
+        "workflow",
+        "artifact",
+        "CI"
+      ],
+      "answerIndex": 1,
+      "explanation": "Design a private storage/metadata ownership workflow.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/11-multer-cloud-storage-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Design a private storage/metadata ownership workflow."
+      },
+      "id": "ExpressJS/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMulter processes multipart/form-data with limits and file field configuration; ____ does not parse binary multipart.",
+      "options": [
+        "express.Router",
+        "app.post",
+        "app.use",
+        "express.json"
+      ],
+      "answerIndex": 3,
+      "explanation": "Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Multipart parsing",
+        "evidence": "Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart."
+      },
+      "id": "ExpressJS/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse a small benign sample in authorized local testing; ____ too-large and missing file.",
+      "options": [
+        "development",
+        "staging",
+        "production",
+        "test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use a small benign sample in authorized local testing; test too-large and missing file.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/11-multer-cloud-storage-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Use a small benign sample in authorized local testing; test too-large and missing file."
+      },
+      "id": "ExpressJS/11/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Multipart parsing”?",
+      "options": [
+        "Authenticate and authorize before upload where possible.",
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.",
+        "Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+        "Receipt is yet proof that content passed validation or was stored."
+      ],
+      "answerIndex": 0,
+      "explanation": "Authenticate and authorize before upload where possible. The other choices reverse or contradict the lesson’s guidance: Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.; Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.; Receipt is not yet proof that content passed validation or was stored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Multipart parsing",
+        "evidence": "Authenticate and authorize before upload where possible."
+      },
+      "id": "ExpressJS/11/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Owner and cleanup”?",
+      "options": [
+        "Multipart",
+        "Validate",
+        "Metadata",
+        "Storage"
+      ],
+      "answerIndex": 2,
+      "explanation": "Metadata: Owner and cleanup. Process: Multipart → Validate → Storage → Metadata.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Interactive diagram",
+        "evidence": "Metadata | Owner and cleanup"
+      },
+      "id": "ExpressJS/11/07"
+    },
+    {
+      "prompt": "For File uploads with Multer and cloud storage concepts:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Design a private storage/metadata ownership workflow.",
+        "Always trust client-provided storage path.",
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.",
+        "Avoid a small benign sample in authorized local testing; test too-large and missing file."
+      ],
+      "answerIndex": 0,
+      "explanation": "Design a private storage/metadata ownership workflow. The other choices reverse or contradict the lesson’s guidance: Use a small benign sample in authorized local testing; test too-large and missing file.; Never trust client-provided storage path.; Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/11-multer-cloud-storage-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Design a private storage/metadata ownership workflow."
+      },
+      "id": "ExpressJS/11/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bound parser”?",
+      "options": [
+        "Validate",
+        "Metadata",
+        "Storage",
+        "Multipart"
+      ],
+      "answerIndex": 3,
+      "explanation": "Multipart: Bound parser. Process: Multipart → Validate → Storage → Metadata.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Interactive diagram",
+        "evidence": "Multipart | Bound parser"
+      },
+      "id": "ExpressJS/11/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Validation/storage”?",
+      "options": [
+        "Avoid a small benign sample in authorized local testing; test too-large and missing file.",
+        "Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+        "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.",
+        "Always trust client-provided storage path."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure. The other choices reverse or contradict the lesson’s guidance: Never trust client-provided storage path.; Use a small benign sample in authorized local testing; test too-large and missing file.; Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Validation/storage",
+        "evidence": "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure."
+      },
+      "id": "ExpressJS/11/10"
+    },
+    {
+      "prompt": "For File uploads with Multer and cloud storage concepts:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Always trust client-provided storage path.",
+        "Receipt is yet proof that content passed validation or was stored.",
+        "Use server-generated names, check declared and actual file type, size/count, scan when needed, and prefer executable/public path exposure.",
+        "Client-provided MIME may be incorrect; inspect actual content when feasible."
+      ],
+      "answerIndex": 3,
+      "explanation": "Client-provided MIME may be incorrect; inspect actual content when feasible. The other choices reverse or contradict the lesson’s guidance: Receipt is not yet proof that content passed validation or was stored.; Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.; Never trust client-provided storage path..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Interview practice",
+        "evidence": "Client-provided MIME may be incorrect; inspect actual content when feasible."
+      },
+      "id": "ExpressJS/11/11"
+    },
+    {
+      "prompt": "For File uploads with Multer and cloud storage concepts:\nWhich statement matches the lesson’s guidance in “Practical scenario”?\n(Review item 12)",
+      "options": [
+        "Use server-generated names, check declared and actual file type, size/count, scan when needed, and prefer executable/public path exposure.",
+        "Use a small benign sample in authorized local testing; test too-large and missing file.",
+        "Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use a small benign sample in authorized local testing; test too-large and missing file. The other choices reverse or contradict the lesson’s guidance: Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.; Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.; Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/11-multer-cloud-storage-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Use a small benign sample in authorized local testing; test too-large and missing file."
+      },
+      "id": "ExpressJS/11/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Failure cleanup”?",
+      "options": [
+        "Receipt is yet proof that content passed validation or was stored.",
+        "Use server-generated names, check declared and actual file type, size/count, scan when needed, and prefer executable/public path exposure.",
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.",
+        "Never trust client-provided storage path."
+      ],
+      "answerIndex": 3,
+      "explanation": "Never trust client-provided storage path. The other choices reverse or contradict the lesson’s guidance: Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.; Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.; Receipt is not yet proof that content passed validation or was stored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Failure cleanup",
+        "evidence": "Never trust client-provided storage path."
+      },
+      "id": "ExpressJS/11/13"
+    },
+    {
+      "prompt": "For File uploads with Multer and cloud storage concepts:\nWhich statement matches the lesson’s guidance in “Validation/storage”?",
+      "options": [
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.",
+        "Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+        "Upload to private object storage with controlled access, or signed upload scoped to expected key and limits; verify upload before persistence.",
+        "Use server-generated names, check declared and actual file type, size/count, scan when needed, and prefer executable/public path exposure."
+      ],
+      "answerIndex": 2,
+      "explanation": "Upload to private object storage with controlled access, or signed upload scoped to expected key and limits; verify upload before persistence. The other choices reverse or contradict the lesson’s guidance: Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.; Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.; Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Validation/storage",
+        "evidence": "Upload to private object storage with controlled access, or signed upload scoped to expected key and limits; verify upload before persistence."
+      },
+      "id": "ExpressJS/11/14"
+    },
+    {
+      "prompt": "For File uploads with Multer and cloud storage concepts:\nWhich statement matches the lesson’s guidance in “Failure cleanup”?",
+      "options": [
+        "Always trust client-provided storage path.",
+        "Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+        "Serve only permitted records, not arbitrary file URLs.",
+        "Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously."
+      ],
+      "answerIndex": 2,
+      "explanation": "Serve only permitted records, not arbitrary file URLs. The other choices reverse or contradict the lesson’s guidance: Never trust client-provided storage path.; Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.; Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Failure cleanup",
+        "evidence": "Serve only permitted records, not arbitrary file URLs."
+      },
+      "id": "ExpressJS/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.\nB. Always trust client-provided storage path.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.\nB — Never trust client-provided storage path.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Failure cleanup",
+        "evidence": "Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Failure cleanup",
+        "evidence": "Never trust client-provided storage path."
+      },
+      "id": "ExpressJS/11/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Receipt is not yet proof that content passed validation or was stored.\nB. Multer processes multipart/form-data with limits and file field configuration; express.json does parse binary multipart.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Receipt is not yet proof that content passed validation or was stored.\nB — Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Interview practice",
+        "evidence": "Receipt is not yet proof that content passed validation or was stored."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Multipart parsing",
+        "evidence": "Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart."
+      },
+      "id": "ExpressJS/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.\nB. Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously.\nB — Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Failure cleanup",
+        "evidence": "Store metadata separately, use stable owner and object key, delete incomplete/orphaned objects or process asynchronously."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Multipart parsing",
+        "evidence": "Multer processes multipart/form-data with limits and file field configuration; express.json does not parse binary multipart."
+      },
+      "id": "ExpressJS/11/18"
+    },
+    {
+      "prompt": "Which format normally carries a file plus form metadata in an HTTP request?",
+      "options": [
+        "multipart/form-data",
+        "image/png for the entire multi-field form",
+        "text/css",
+        "application/javascript"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multipart requests carry files and form fields as separate parts; server validation remains essential.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Applied practice",
+        "evidence": "Multipart requests carry files and form fields as separate parts; server validation remains essential."
+      },
+      "id": "ExpressJS/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.\nB. Use a small benign sample in authorized local testing; test too-large and missing file.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure.\nB — Use a small benign sample in authorized local testing; test too-large and missing file.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/11-multer-cloud-storage-upload.html",
+        "section": "Validation/storage",
+        "evidence": "Use server-generated names, check declared and actual file type, size/count, scan when needed, and avoid executable/public path exposure."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/qa/11-multer-cloud-storage-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Use a small benign sample in authorized local testing; test too-large and missing file."
+      },
+      "id": "ExpressJS/11/20"
+    }
+  ]
+}

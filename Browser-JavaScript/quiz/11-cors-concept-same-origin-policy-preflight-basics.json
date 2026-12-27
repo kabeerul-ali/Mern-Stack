@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/11",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 11,
+  "title": "CORS concept, same-origin policy, preflight basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/11-cors-same-origin-preflight.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/11-cors-same-origin-preflight.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ request checking whether the server permits a proposed cross-origin method and headers.",
+      "options": [
+        "browser",
+        "Node.js",
+        "V8",
+        "libuv"
+      ],
+      "answerIndex": 0,
+      "explanation": "A browser request checking whether the server permits a proposed cross-origin method and headers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Interview practice",
+        "evidence": "A browser request checking whether the server permits a proposed cross-origin method and headers."
+      },
+      "id": "Browser-JavaScript/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe ____ limits script access to resources from different origins.",
+      "options": [
+        "CORS",
+        "XSS",
+        "same-origin policy",
+        "CSRF"
+      ],
+      "answerIndex": 2,
+      "explanation": "The same-origin policy limits script access to resources from different origins.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "The same-origin policy limits script access to resources from different origins."
+      },
+      "id": "Browser-JavaScript/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCross-origin images may ____ while script access to their pixels is restricted without appropriate policy.",
+      "options": [
+        "display",
+        "position",
+        "opacity",
+        "z-index"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cross-origin images may display while script access to their pixels is restricted without appropriate policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "Cross-origin images may display while script access to their pixels is restricted without appropriate policy."
+      },
+      "id": "Browser-JavaScript/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRequests that do not meet CORS-safelisted conditions generally trigger an OPTIONS ____ with proposed method/headers; the server responds with permitted methods/headers.",
+      "options": [
+        "XSS",
+        "CSRF",
+        "preflight",
+        "same-origin policy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS and preflight",
+        "evidence": "Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers."
+      },
+      "id": "Browser-JavaScript/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCORS is enforced by browsers and is not server ____, authorization or CSRF prevention.",
+      "options": [
+        "role-based access",
+        "authentication",
+        "resource-level access",
+        "ownership check"
+      ],
+      "answerIndex": 1,
+      "explanation": "CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Debugging and security",
+        "evidence": "CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention."
+      },
+      "id": "Browser-JavaScript/11/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Debugging and security”?",
+      "options": [
+        "CORS is enforced by browsers and is server authentication, authorization or CSRF prevention.",
+        "Requests that do meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.",
+        "Check exact frontend origin, server headers, preflight status and credentials policy.",
+        "A wildcard origin can authorize credentialed reads; use a permitted exact origin and appropriate credentials settings."
+      ],
+      "answerIndex": 2,
+      "explanation": "Check exact frontend origin, server headers, preflight status and credentials policy. The other choices reverse or contradict the lesson’s guidance: A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.; Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.; CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Debugging and security",
+        "evidence": "Check exact frontend origin, server headers, preflight status and credentials policy."
+      },
+      "id": "Browser-JavaScript/11/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Origin and browser isolation”?",
+      "options": [
+        "Sending a request and reading its response are not different permissions.",
+        "Explain why localhost:5173 and localhost:3000 are not different origins.",
+        "Cross-origin images may display while script access to their pixels is not restricted without appropriate policy.",
+        "The same-origin policy limits script access to resources from different origins."
+      ],
+      "answerIndex": 3,
+      "explanation": "The same-origin policy limits script access to resources from different origins. The other choices reverse or contradict the lesson’s guidance: Cross-origin images may display while script access to their pixels is restricted without appropriate policy.; Sending a request and reading its response are different permissions.; Explain why localhost:5173 and localhost:3000 are different origins..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "The same-origin policy limits script access to resources from different origins."
+      },
+      "id": "Browser-JavaScript/11/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Allow origin/method”?",
+      "options": [
+        "Frontend origin",
+        "Browser",
+        "OPTIONS if needed",
+        "Server response"
+      ],
+      "answerIndex": 3,
+      "explanation": "Server response: Allow origin/method. Process: Frontend origin → OPTIONS if needed → Server response → Browser.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Interactive diagram",
+        "evidence": "Server response | Allow origin/method"
+      },
+      "id": "Browser-JavaScript/11/08"
+    },
+    {
+      "prompt": "For CORS concept, same-origin policy, preflight basics:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Requests that do meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.",
+        "Configure only intended frontend origins on a local server.",
+        "Explain why localhost:5173 and localhost:3000 are not different origins.",
+        "Do not check exact frontend origin, server headers, preflight status and credentials policy."
+      ],
+      "answerIndex": 1,
+      "explanation": "Configure only intended frontend origins on a local server. The other choices reverse or contradict the lesson’s guidance: Explain why localhost:5173 and localhost:3000 are different origins.; Check exact frontend origin, server headers, preflight status and credentials policy.; Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/11-cors-same-origin-preflight.html",
+        "section": "Practical scenario",
+        "evidence": "Configure only intended frontend origins on a local server."
+      },
+      "id": "Browser-JavaScript/11/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CORS and preflight”?",
+      "options": [
+        "Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.",
+        "CORS is enforced by browsers and is server authentication, authorization or CSRF prevention.",
+        "Do not check exact frontend origin, server headers, preflight status and credentials policy.",
+        "A wildcard origin can authorize credentialed reads; use a permitted exact origin and appropriate credentials settings."
+      ],
+      "answerIndex": 0,
+      "explanation": "Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers. The other choices reverse or contradict the lesson’s guidance: Check exact frontend origin, server headers, preflight status and credentials policy.; A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.; CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS and preflight",
+        "evidence": "Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers."
+      },
+      "id": "Browser-JavaScript/11/10"
+    },
+    {
+      "prompt": "For CORS concept, same-origin policy, preflight basics:\nWhich statement matches the lesson’s guidance in “Origin and browser isolation”?",
+      "options": [
+        "Sending a request and reading its response are not different permissions.",
+        "Cross-origin images may display while script access to their pixels is restricted without appropriate policy.",
+        "Do not check exact frontend origin, server headers, preflight status and credentials policy.",
+        "An origin is not scheme, host and port."
+      ],
+      "answerIndex": 1,
+      "explanation": "Cross-origin images may display while script access to their pixels is restricted without appropriate policy. The other choices reverse or contradict the lesson’s guidance: Sending a request and reading its response are different permissions.; An origin is scheme, host and port.; Check exact frontend origin, server headers, preflight status and credentials policy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "Cross-origin images may display while script access to their pixels is restricted without appropriate policy."
+      },
+      "id": "Browser-JavaScript/11/11"
+    },
+    {
+      "prompt": "For CORS concept, same-origin policy, preflight basics:\nWhich statement matches the lesson’s guidance in “CORS and preflight”?",
+      "options": [
+        "An origin is not scheme, host and port.",
+        "A wildcard origin can authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.",
+        "Servers opt in using Access-Control-Allow-Origin.",
+        "Requests that do meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers."
+      ],
+      "answerIndex": 2,
+      "explanation": "Servers opt in using Access-Control-Allow-Origin. The other choices reverse or contradict the lesson’s guidance: A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.; Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.; An origin is scheme, host and port..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS and preflight",
+        "evidence": "Servers opt in using Access-Control-Allow-Origin."
+      },
+      "id": "Browser-JavaScript/11/12"
+    },
+    {
+      "prompt": "For CORS concept, same-origin policy, preflight basics:\nWhich statement matches the lesson’s guidance in “CORS and preflight”?\n(Review item 13)",
+      "options": [
+        "Do not check exact frontend origin, server headers, preflight status and credentials policy.",
+        "Requests that do meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.",
+        "Cross-origin images may display while script access to their pixels is not restricted without appropriate policy.",
+        "A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings."
+      ],
+      "answerIndex": 3,
+      "explanation": "A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings. The other choices reverse or contradict the lesson’s guidance: Check exact frontend origin, server headers, preflight status and credentials policy.; Requests that do not meet CORS-safelisted conditions generally trigger an OPTIONS preflight with proposed method/headers; the server responds with permitted methods/headers.; Cross-origin images may display while script access to their pixels is restricted without appropriate policy..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS and preflight",
+        "evidence": "A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings."
+      },
+      "id": "Browser-JavaScript/11/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Request conditions”?",
+      "options": [
+        "Browser",
+        "Server response",
+        "Frontend origin",
+        "OPTIONS if needed"
+      ],
+      "answerIndex": 2,
+      "explanation": "Frontend origin: Request conditions. Process: Frontend origin → OPTIONS if needed → Server response → Browser.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Interactive diagram",
+        "evidence": "Frontend origin | Request conditions"
+      },
+      "id": "Browser-JavaScript/11/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CORS, same-origin policy and preflight”?",
+      "options": [
+        "A wildcard origin can authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.",
+        "An origin is not scheme, host and port.",
+        "Explain why localhost:5173 and localhost:3000 are not different origins.",
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Explain why localhost:5173 and localhost:3000 are different origins.; A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.; An origin is scheme, host and port..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS, same-origin policy and preflight",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. CORS is enforced by browsers and is server authentication, authorization or CSRF prevention.\nB. Explain why localhost:5173 and localhost:3000 are different origins.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention.\nB — Explain why localhost:5173 and localhost:3000 are different origins.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Debugging and security",
+        "evidence": "CORS is enforced by browsers and is not server authentication, authorization or CSRF prevention."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/11-cors-same-origin-preflight.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why localhost:5173 and localhost:3000 are different origins."
+      },
+      "id": "Browser-JavaScript/11/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A wildcard origin can authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.\nB. An origin is not scheme, host and port.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings.\nB — An origin is scheme, host and port.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "CORS and preflight",
+        "evidence": "A wildcard origin cannot authorize credentialed reads; use a permitted exact origin and appropriate credentials settings."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "An origin is scheme, host and port."
+      },
+      "id": "Browser-JavaScript/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do attempt to fix a blocked response by switching to no-cors; that yields an unreadable opaque response.\nB. Sending a request and reading its response are different permissions.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Do not attempt to fix a blocked response by switching to no-cors; that yields an unreadable opaque response.\nB — Sending a request and reading its response are different permissions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Debugging and security",
+        "evidence": "Do not attempt to fix a blocked response by switching to no-cors; that yields an unreadable opaque response."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Origin and browser isolation",
+        "evidence": "Sending a request and reading its response are different permissions."
+      },
+      "id": "Browser-JavaScript/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain why localhost:5173 and localhost:3000 are different origins.\nB. Do not check exact frontend origin, server headers, preflight status and credentials policy.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Explain why localhost:5173 and localhost:3000 are different origins.\nB — Check exact frontend origin, server headers, preflight status and credentials policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/qa/11-cors-same-origin-preflight.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why localhost:5173 and localhost:3000 are different origins."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Debugging and security",
+        "evidence": "Check exact frontend origin, server headers, preflight status and credentials policy."
+      },
+      "id": "Browser-JavaScript/11/19"
+    },
+    {
+      "prompt": "Which HTTP method is normally used for a CORS preflight request?",
+      "options": [
+        "GET",
+        "OPTIONS",
+        "DELETE",
+        "POST"
+      ],
+      "answerIndex": 1,
+      "explanation": "A browser sends an OPTIONS preflight when required to check whether the actual cross-origin request is permitted.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/11-cors-same-origin-preflight.html",
+        "section": "Applied practice",
+        "evidence": "A browser sends an OPTIONS preflight when required to check whether the actual cross-origin request is permitted."
+      },
+      "id": "Browser-JavaScript/11/20"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/07",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 7,
+  "title": "Logging, monitoring, error tracking",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/07-logging-monitoring-error-tracking.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/07-logging-monitoring-error-tracking.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nVerify alerts in ____ and prevent noise/fatigue.",
+      "options": [
+        "staging",
+        "production",
+        "test",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verify alerts in staging and prevent noise/fatigue.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Actionability",
+        "evidence": "Verify alerts in staging and prevent noise/fatigue."
+      },
+      "id": "Quality-Testing/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMonitoring and alerting detect service problems; ____ groups exceptions.",
+      "options": [
+        "error tracking",
+        "alert",
+        "metric",
+        "trace"
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitoring and alerting detect service problems; error tracking groups exceptions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Signals",
+        "evidence": "Monitoring and alerting detect service problems; error tracking groups exceptions."
+      },
+      "id": "Quality-Testing/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ retention/access; use safe error details and environment tags.",
+      "options": [
+        "search",
+        "Limit",
+        "cursor",
+        "page"
+      ],
+      "answerIndex": 1,
+      "explanation": "Limit retention/access; use safe error details and environment tags.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Privacy",
+        "evidence": "Limit retention/access; use safe error details and environment tags."
+      },
+      "id": "Quality-Testing/07/03"
+    },
+    {
+      "prompt": "Which signal records a sequence of spans for one distributed request?",
+      "options": [
+        "Database schema",
+        "Trace",
+        "CSS selector",
+        "Git commit message"
+      ],
+      "answerIndex": 1,
+      "explanation": "Distributed traces connect timed operations along a request path.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Applied practice",
+        "evidence": "Distributed traces connect timed operations along a request path."
+      },
+      "id": "Quality-Testing/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign minimal metrics for /api/notes and simulate 500 in ____ env; correlate logs and document recovery.",
+      "options": [
+        "development",
+        "production",
+        "test",
+        "staging"
+      ],
+      "answerIndex": 2,
+      "explanation": "Design minimal metrics for /api/notes and simulate 500 in test env; correlate logs and document recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/qa/07-logging-monitoring-error-tracking.html",
+        "section": "Practical scenario",
+        "evidence": "Design minimal metrics for /api/notes and simulate 500 in test env; correlate logs and document recovery."
+      },
+      "id": "Quality-Testing/07/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign minimal metrics for /api/notes and simulate ____ in test env; correlate logs and document recovery.",
+      "options": [
+        "201",
+        "403",
+        "500",
+        "422"
+      ],
+      "answerIndex": 2,
+      "explanation": "Design minimal metrics for /api/notes and simulate 500 in test env; correlate logs and document recovery.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/qa/07-logging-monitoring-error-tracking.html",
+        "section": "Practical scenario",
+        "evidence": "Design minimal metrics for /api/notes and simulate 500 in test env; correlate logs and document recovery."
+      },
+      "id": "Quality-Testing/07/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMetrics aggregate values; logs describe ____.",
+      "options": [
+        "os",
+        "process",
+        "fs",
+        "events"
+      ],
+      "answerIndex": 3,
+      "explanation": "Metrics aggregate values; logs describe events.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interview practice",
+        "evidence": "Metrics aggregate values; logs describe events."
+      },
+      "id": "Quality-Testing/07/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Events”?",
+      "options": [
+        "Logs",
+        "Request",
+        "Alert",
+        "Metrics"
+      ],
+      "answerIndex": 0,
+      "explanation": "Logs: Events. Process: Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Logs | Events"
+      },
+      "id": "Quality-Testing/07/08"
+    },
+    {
+      "prompt": "Which stage follows “Metrics” in the lesson diagram?",
+      "options": [
+        "Logs",
+        "Alert",
+        "Request",
+        "Metrics"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Logs | Metrics | Alert"
+      },
+      "id": "Quality-Testing/07/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Correlation ID”?",
+      "options": [
+        "Metrics",
+        "Logs",
+        "Alert",
+        "Request"
+      ],
+      "answerIndex": 3,
+      "explanation": "Request: Correlation ID. Process: Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Correlation ID"
+      },
+      "id": "Quality-Testing/07/10"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Privacy” section?",
+      "options": [
+        "Monitoring and alerting detect service problems; error tracking groups exceptions.",
+        "Define service objectives and alerts for error rate, latency, saturation and availability.",
+        "Limit retention/access; use safe error details and environment tags.",
+        "Metrics aggregate values; logs describe events."
+      ],
+      "answerIndex": 2,
+      "explanation": "Limit retention/access; use safe error details and environment tags.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Privacy",
+        "evidence": "Limit retention/access; use safe error details and environment tags."
+      },
+      "id": "Quality-Testing/07/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trends”?",
+      "options": [
+        "Request",
+        "Alert",
+        "Logs",
+        "Metrics"
+      ],
+      "answerIndex": 3,
+      "explanation": "Metrics: Trends. Process: Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Metrics | Trends"
+      },
+      "id": "Quality-Testing/07/12"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Actionability” section?",
+      "options": [
+        "Limit retention/access; use safe error details and environment tags.",
+        "Monitoring and alerting detect service problems; error tracking groups exceptions.",
+        "Design minimal metrics for /api/notes and simulate 500 in test env; correlate logs and document recovery.",
+        "Define service objectives and alerts for error rate, latency, saturation and availability."
+      ],
+      "answerIndex": 3,
+      "explanation": "Define service objectives and alerts for error rate, latency, saturation and availability.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Actionability",
+        "evidence": "Define service objectives and alerts for error rate, latency, saturation and availability."
+      },
+      "id": "Quality-Testing/07/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Action/runbook”?",
+      "options": [
+        "Metrics",
+        "Logs",
+        "Request",
+        "Alert"
+      ],
+      "answerIndex": 3,
+      "explanation": "Alert: Action/runbook. Process: Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Alert | Action/runbook"
+      },
+      "id": "Quality-Testing/07/14"
+    },
+    {
+      "prompt": "Which stage follows “Logs” in the lesson diagram?",
+      "options": [
+        "Logs",
+        "Metrics",
+        "Request",
+        "Alert"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Logs | Metrics | Alert"
+      },
+      "id": "Quality-Testing/07/15"
+    },
+    {
+      "prompt": "For Logging, monitoring, error tracking:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Request",
+        "Logs",
+        "Alert",
+        "Metrics"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Logs | Metrics | Alert"
+      },
+      "id": "Quality-Testing/07/16"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Signals” section?",
+      "options": [
+        "They can increase storage/query cost and reduce usefulness.",
+        "Monitoring and alerting detect service problems; error tracking groups exceptions.",
+        "Avoid collecting irrelevant data or excessive high-cardinality dimensions.",
+        "Verify alerts in staging and prevent noise/fatigue."
+      ],
+      "answerIndex": 1,
+      "explanation": "Monitoring and alerting detect service problems; error tracking groups exceptions.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Signals",
+        "evidence": "Monitoring and alerting detect service problems; error tracking groups exceptions."
+      },
+      "id": "Quality-Testing/07/17"
+    },
+    {
+      "prompt": "Which stage follows “Request” in the lesson diagram?",
+      "options": [
+        "Metrics",
+        "Request",
+        "Logs",
+        "Alert"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Request → Logs → Metrics → Alert.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Interactive diagram",
+        "evidence": "Request | Logs | Metrics | Alert"
+      },
+      "id": "Quality-Testing/07/18"
+    },
+    {
+      "prompt": "Which observability signal measures request latency as a numeric time series?",
+      "options": [
+        "A CSS class",
+        "A single code comment",
+        "Metric",
+        "A database schema"
+      ],
+      "answerIndex": 2,
+      "explanation": "Metrics summarize measurable behavior over time and can support alerting.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Applied practice",
+        "evidence": "Metrics summarize measurable behavior over time and can support alerting."
+      },
+      "id": "Quality-Testing/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer collecting irrelevant data or excessive high-cardinality dimensions.\nB. Use correlation IDs and relevant context.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid collecting irrelevant data or excessive high-cardinality dimensions.\nB — Use correlation IDs and relevant context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Privacy",
+        "evidence": "Avoid collecting irrelevant data or excessive high-cardinality dimensions."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/07-logging-monitoring-error-tracking.html",
+        "section": "Signals",
+        "evidence": "Use correlation IDs and relevant context."
+      },
+      "id": "Quality-Testing/07/20"
+    }
+  ]
+}

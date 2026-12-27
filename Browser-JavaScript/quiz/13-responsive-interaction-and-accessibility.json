@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/13",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 13,
+  "title": "Responsive interaction and accessibility",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/13-responsive-interaction-accessibility.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/13-responsive-interaction-accessibility.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nSupport keyboard, pointer and touch by using semantic ____ and native event behavior; avoid relying on hover alone.",
+      "options": [
+        "controls",
+        "sandbox",
+        "loop",
+        "preload"
+      ],
+      "answerIndex": 0,
+      "explanation": "Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Input-independent interactions",
+        "evidence": "Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone."
+      },
+      "id": "Browser-JavaScript/13/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nClean up media ____ listeners.",
+      "options": [
+        "model",
+        "schema",
+        "query",
+        "document"
+      ],
+      "answerIndex": 2,
+      "explanation": "Clean up media query listeners.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "Clean up media query listeners."
+      },
+      "id": "Browser-JavaScript/13/02"
+    },
+    {
+      "prompt": "Why prefer a native button?",
+      "options": [
+        "It provides focus, keyboard activation and accessible legend semantics automatically.",
+        "It provides focus, keyboard activation and accessible label semantics automatically.",
+        "It provides focus, keyboard activation and accessible button semantics automatically.",
+        "Observing element size changes without relying solely on window resize events."
+      ],
+      "answerIndex": 2,
+      "explanation": "It provides focus, keyboard activation and accessible button semantics automatically.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Interview practice",
+        "evidence": "It provides focus, keyboard activation and accessible button semantics automatically."
+      },
+      "id": "Browser-JavaScript/13/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nResizeObserver observes element size changes; avoid repeated synchronous layout measurement and ____ that cause feedback loops.",
+      "options": [
+        "shallow copy",
+        "reference",
+        "deep copy",
+        "mutation"
+      ],
+      "answerIndex": 3,
+      "explanation": "ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops."
+      },
+      "id": "Browser-JavaScript/13/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPointer ____ unify common pointer types, but click on buttons also supports keyboard activation.",
+      "options": [
+        "fs",
+        "os",
+        "process",
+        "events"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pointer events unify common pointer types, but click on buttons also supports keyboard activation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Input-independent interactions",
+        "evidence": "Pointer events unify common pointer types, but click on buttons also supports keyboard activation."
+      },
+      "id": "Browser-JavaScript/13/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs.",
+      "options": [
+        "Markdown",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "answerIndex": 3,
+      "explanation": "CSS media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "CSS media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs."
+      },
+      "id": "Browser-JavaScript/13/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Accessible components and status”?",
+      "options": [
+        "ResizeObserver observes element size changes; prefer repeated synchronous layout measurement and mutation that cause feedback loops.",
+        "Reduced motion should not alter motion, not remove essential information.",
+        "Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears.",
+        "Native details/summary cannot handle many disclosure patterns."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears. The other choices reverse or contradict the lesson’s guidance: Native details/summary can handle many disclosure patterns.; Reduced motion should alter motion, not remove essential information.; ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears."
+      },
+      "id": "Browser-JavaScript/13/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsive state and media queries”?",
+      "options": [
+        "Clean up media query listeners.",
+        "ResizeObserver observes element size changes; prefer repeated synchronous layout measurement and mutation that cause feedback loops.",
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone.",
+        "Avoid aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears."
+      ],
+      "answerIndex": 0,
+      "explanation": "Clean up media query listeners. The other choices reverse or contradict the lesson’s guidance: ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.; Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.; Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "Clean up media query listeners."
+      },
+      "id": "Browser-JavaScript/13/08"
+    },
+    {
+      "prompt": "For Responsive interaction and accessibility:\nWhich statement matches the lesson’s guidance in “Responsive state and media queries”?",
+      "options": [
+        "ResizeObserver observes element size changes; prefer repeated synchronous layout measurement and mutation that cause feedback loops.",
+        "CSS media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs.",
+        "Native details/summary cannot handle many disclosure patterns.",
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone."
+      ],
+      "answerIndex": 1,
+      "explanation": "CSS media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs. The other choices reverse or contradict the lesson’s guidance: ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.; Native details/summary can handle many disclosure patterns.; Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "CSS media/container queries manage layout; matchMedia lets scripts respond to environmental conditions when logic truly differs."
+      },
+      "id": "Browser-JavaScript/13/09"
+    },
+    {
+      "prompt": "For Responsive interaction and accessibility:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone.",
+        "Observing element size changes without relying solely on window resize events.",
+        "Reduced motion should not alter motion, not remove essential information.",
+        "ResizeObserver observes element size changes; prefer repeated synchronous layout measurement and mutation that cause feedback loops."
+      ],
+      "answerIndex": 1,
+      "explanation": "Observing element size changes without relying solely on window resize events. The other choices reverse or contradict the lesson’s guidance: ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.; Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.; Reduced motion should alter motion, not remove essential information..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Interview practice",
+        "evidence": "Observing element size changes without relying solely on window resize events."
+      },
+      "id": "Browser-JavaScript/13/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Expanded / collapsed”?",
+      "options": [
+        "State",
+        "User input",
+        "Semantic control",
+        "Feedback"
+      ],
+      "answerIndex": 0,
+      "explanation": "State: Expanded / collapsed. Process: User input → Semantic control → State → Feedback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Interactive diagram",
+        "evidence": "State | Expanded / collapsed"
+      },
+      "id": "Browser-JavaScript/13/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Input-independent interactions”?",
+      "options": [
+        "Avoid aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears.",
+        "Provide large targets, visible focus and logical order.",
+        "Reduced motion should not alter motion, not remove essential information.",
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone."
+      ],
+      "answerIndex": 1,
+      "explanation": "Provide large targets, visible focus and logical order. The other choices reverse or contradict the lesson’s guidance: Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.; Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears.; Reduced motion should alter motion, not remove essential information..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Input-independent interactions",
+        "evidence": "Provide large targets, visible focus and logical order."
+      },
+      "id": "Browser-JavaScript/13/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Responsive interaction and accessibility”?",
+      "options": [
+        "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs.",
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone.",
+        "Native details/summary cannot handle many disclosure patterns.",
+        "Reduced motion should not alter motion, not remove essential information."
+      ],
+      "answerIndex": 0,
+      "explanation": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs. The other choices reverse or contradict the lesson’s guidance: Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.; Native details/summary can handle many disclosure patterns.; Reduced motion should alter motion, not remove essential information..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive interaction and accessibility",
+        "evidence": "Study the concepts, trace the browser or runtime behavior, then test and explain the example using your own inputs."
+      },
+      "id": "Browser-JavaScript/13/13"
+    },
+    {
+      "prompt": "For Responsive interaction and accessibility:\nWhich statement matches the lesson’s guidance in “Input-independent interactions”?",
+      "options": [
+        "Reduced motion should not alter motion, not remove essential information.",
+        "Pointer events unify common pointer types, but click on buttons also supports keyboard activation.",
+        "Native details/summary cannot handle many disclosure patterns.",
+        "Support keyboard, pointer and touch by using semantic controls and native event behavior; prefer relying on hover alone."
+      ],
+      "answerIndex": 1,
+      "explanation": "Pointer events unify common pointer types, but click on buttons also supports keyboard activation. The other choices reverse or contradict the lesson’s guidance: Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.; Reduced motion should alter motion, not remove essential information.; Native details/summary can handle many disclosure patterns..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Input-independent interactions",
+        "evidence": "Pointer events unify common pointer types, but click on buttons also supports keyboard activation."
+      },
+      "id": "Browser-JavaScript/13/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Accessible indication”?",
+      "options": [
+        "User input",
+        "State",
+        "Semantic control",
+        "Feedback"
+      ],
+      "answerIndex": 3,
+      "explanation": "Feedback: Accessible indication. Process: User input → Semantic control → State → Feedback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Interactive diagram",
+        "evidence": "Feedback | Accessible indication"
+      },
+      "id": "Browser-JavaScript/13/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Native details/summary can handle many disclosure patterns.\nB. Reduced motion should not alter motion, not remove essential information.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Native details/summary can handle many disclosure patterns.\nB — Reduced motion should alter motion, not remove essential information.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Native details/summary can handle many disclosure patterns."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Reduced motion should alter motion, not remove essential information."
+      },
+      "id": "Browser-JavaScript/13/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Native details/summary cannot handle many disclosure patterns.\nB. ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Native details/summary can handle many disclosure patterns.\nB — ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Native details/summary can handle many disclosure patterns."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops."
+      },
+      "id": "Browser-JavaScript/13/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears.\nB. Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears.\nB — Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Use aria-expanded for disclosure state, update labels/state consistently and preserve focus when content appears/disappears."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Input-independent interactions",
+        "evidence": "Support keyboard, pointer and touch by using semantic controls and native event behavior; avoid relying on hover alone."
+      },
+      "id": "Browser-JavaScript/13/18"
+    },
+    {
+      "prompt": "A custom control only responds to mouse clicks. What is the best first improvement?",
+      "options": [
+        "Hide it from screen readers",
+        "Disable tab navigation",
+        "Use a native button with keyboard activation",
+        "Add a decorative animation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Native buttons receive keyboard focus and activation behavior by default.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Applied practice",
+        "evidence": "Native buttons receive keyboard focus and activation behavior by default."
+      },
+      "id": "Browser-JavaScript/13/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Reduced motion should alter motion, not remove essential information.\nB. ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Reduced motion should alter motion, not remove essential information.\nB — ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Accessible components and status",
+        "evidence": "Reduced motion should alter motion, not remove essential information."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/13-responsive-interaction-accessibility.html",
+        "section": "Responsive state and media queries",
+        "evidence": "ResizeObserver observes element size changes; avoid repeated synchronous layout measurement and mutation that cause feedback loops."
+      },
+      "id": "Browser-JavaScript/13/20"
+    }
+  ]
+}

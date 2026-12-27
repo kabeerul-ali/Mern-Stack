@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "Capstone/10",
+  "subject": "Capstone",
+  "phase": "capstone",
+  "topicNumber": 10,
+  "title": "Strong README, screenshots, architecture diagram and live demo.",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Capstone/10-capstone-readme-architecture-demo.html"
+  ],
+  "qaPaths": [
+    "Capstone/qa/10-capstone-readme-architecture-demo.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not publish secrets or ____ records.",
+      "options": [
+        "production",
+        "development",
+        "preview",
+        "staging"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not publish secrets or production records.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Documentation",
+        "evidence": "Do not publish secrets or production records."
+      },
+      "id": "Capstone/10/01"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Diagram",
+        "Setup",
+        "Evidence",
+        "Problem"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Problem → Diagram → Setup → Evidence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interactive diagram",
+        "evidence": "Problem | Diagram | Setup | Evidence"
+      },
+      "id": "Capstone/10/02"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Architecture diagram”?",
+      "options": [
+        "Show browser -> API middleware/controller/service/repository -> MongoDB, plus private object storage/mail/outbox and observability; indicate auth/tenant boundary, important failure paths and data flow.",
+        "Avoid diagrams that reflect implemented design.",
+        "Do publish secrets or production records.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links."
+      ],
+      "answerIndex": 0,
+      "explanation": "Show browser -> API middleware/controller/service/repository -> MongoDB, plus private object storage/mail/outbox and observability; indicate auth/tenant boundary, important failure paths and data flow. The other choices reverse or contradict the lesson’s guidance: Use diagrams that reflect implemented design.; Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Do not publish secrets or production records..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Architecture diagram",
+        "evidence": "Show browser -> API middleware/controller/service/repository -> MongoDB, plus private object storage/mail/outbox and observability; indicate auth/tenant boundary, important failure paths and data flow."
+      },
+      "id": "Capstone/10/03"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "migration",
+        "backup",
+        "rollback",
+        "Deployment"
+      ],
+      "answerIndex": 3,
+      "explanation": "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment. In the example the missing token is Deployment.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Worked example",
+        "evidence": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics"
+      },
+      "code": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | ____ | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics",
+      "language": "text",
+      "id": "Capstone/10/04"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich statement matches the lesson’s guidance in “Evidence”?",
+      "options": [
+        "Prepare short honest walkthrough and reproducible fresh clone.",
+        "Do publish secrets or production records.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links.",
+        "Avoid diagrams that reflect implemented design."
+      ],
+      "answerIndex": 0,
+      "explanation": "Prepare short honest walkthrough and reproducible fresh clone. The other choices reverse or contradict the lesson’s guidance: Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Do not publish secrets or production records.; Use diagrams that reflect implemented design..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Evidence",
+        "evidence": "Prepare short honest walkthrough and reproducible fresh clone."
+      },
+      "id": "Capstone/10/05"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "package-lock.json",
+        "README",
+        ".gitignore",
+        "package.json"
+      ],
+      "answerIndex": 1,
+      "explanation": "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment. In the example the missing token is README.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Worked example",
+        "evidence": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics"
+      },
+      "code": "____:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics",
+      "language": "text",
+      "id": "Capstone/10/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Documentation”?",
+      "options": [
+        "Avoid diagrams that reflect implemented design.",
+        "Do publish secrets or production records.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links.",
+        "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment."
+      ],
+      "answerIndex": 3,
+      "explanation": "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment. The other choices reverse or contradict the lesson’s guidance: Do not publish secrets or production records.; Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Use diagrams that reflect implemented design..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Documentation",
+        "evidence": "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment."
+      },
+      "id": "Capstone/10/07"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Avoid diagrams that reflect implemented design.",
+        "Ask a reviewer to follow fresh-clone steps and report missing steps.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links.",
+        "Do publish secrets or production records."
+      ],
+      "answerIndex": 1,
+      "explanation": "Ask a reviewer to follow fresh-clone steps and report missing steps. The other choices reverse or contradict the lesson’s guidance: Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Use diagrams that reflect implemented design.; Do not publish secrets or production records..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/qa/10-capstone-readme-architecture-demo.html",
+        "section": "Practical scenario",
+        "evidence": "Ask a reviewer to follow fresh-clone steps and report missing steps."
+      },
+      "id": "Capstone/10/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Architecture",
+        "result",
+        "trade-off",
+        "decision"
+      ],
+      "answerIndex": 0,
+      "explanation": "README explains problem/user roles/features, actual stack/version, architecture, prerequisites, setup for frontend/backend, environment variable names, test commands, sample data and deployment. In the example the missing token is Architecture.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Worked example",
+        "evidence": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics"
+      },
+      "code": "README:\nOverview | Roles/features | ____ | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics",
+      "language": "text",
+      "id": "Capstone/10/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verified demo”?",
+      "options": [
+        "Diagram",
+        "Evidence",
+        "Setup",
+        "Problem"
+      ],
+      "answerIndex": 1,
+      "explanation": "Evidence: Verified demo. Process: Problem → Diagram → Setup → Evidence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interactive diagram",
+        "evidence": "Evidence | Verified demo"
+      },
+      "id": "Capstone/10/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Data flow”?",
+      "options": [
+        "Diagram",
+        "Setup",
+        "Problem",
+        "Evidence"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diagram: Data flow. Process: Problem → Diagram → Setup → Evidence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interactive diagram",
+        "evidence": "Diagram | Data flow"
+      },
+      "id": "Capstone/10/11"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich statement matches the lesson’s guidance in “Evidence”?\n(Review item 12)",
+      "options": [
+        "Avoid diagrams that reflect implemented design.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links.",
+        "Record measured test/build results, known limitations, decisions and tradeoffs.",
+        "Do publish secrets or production records."
+      ],
+      "answerIndex": 2,
+      "explanation": "Record measured test/build results, known limitations, decisions and tradeoffs. The other choices reverse or contradict the lesson’s guidance: Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Use diagrams that reflect implemented design.; Do not publish secrets or production records..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Evidence",
+        "evidence": "Record measured test/build results, known limitations, decisions and tradeoffs."
+      },
+      "id": "Capstone/10/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Node.js",
+        "V8",
+        "Browser",
+        "libuv"
+      ],
+      "answerIndex": 2,
+      "explanation": "Show browser -> API middleware/controller/service/repository -> MongoDB, plus private object storage/mail/outbox and observability; indicate auth/tenant boundary, important failure paths and data flow. In the example the missing token is Browser.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Worked example",
+        "evidence": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\nBrowser -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics"
+      },
+      "code": "README:\nOverview | Roles/features | Architecture | Setup | Env names | API contract | Testing | Deployment | Screenshots/demo | Limitations | Security decisions\n\n____ -> Express routes/auth -> service -> MongoDB\n                              -> object storage / mail\n                              -> logs/metrics",
+      "language": "text",
+      "id": "Capstone/10/13"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Avoid diagrams that reflect implemented design.",
+        "Do publish secrets or production records.",
+        "Verified source, screenshots, actual test outcomes and working demo links.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links."
+      ],
+      "answerIndex": 2,
+      "explanation": "Verified source, screenshots, actual test outcomes and working demo links. The other choices reverse or contradict the lesson’s guidance: Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Use diagrams that reflect implemented design.; Do not publish secrets or production records..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interview practice",
+        "evidence": "Verified source, screenshots, actual test outcomes and working demo links."
+      },
+      "id": "Capstone/10/14"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Avoid diagrams that reflect implemented design.",
+        "Omit actual screenshots from project, accessible alt and verified live/demo/repo links.",
+        "Do publish secrets or production records.",
+        "Clearly distinguish verified functionality from future work."
+      ],
+      "answerIndex": 3,
+      "explanation": "Clearly distinguish verified functionality from future work. The other choices reverse or contradict the lesson’s guidance: Include actual screenshots from project, accessible alt and verified live/demo/repo links.; Use diagrams that reflect implemented design.; Do not publish secrets or production records..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interview practice",
+        "evidence": "Clearly distinguish verified functionality from future work."
+      },
+      "id": "Capstone/10/15"
+    },
+    {
+      "prompt": "For Strong README, screenshots, architecture diagram and live demo.:\nIn the lesson’s process, which stage corresponds to “Reproduce”?",
+      "options": [
+        "Diagram",
+        "Setup",
+        "Problem",
+        "Evidence"
+      ],
+      "answerIndex": 1,
+      "explanation": "Setup: Reproduce. Process: Problem → Diagram → Setup → Evidence.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Interactive diagram",
+        "evidence": "Setup | Reproduce"
+      },
+      "id": "Capstone/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid diagrams that reflect implemented design.\nB. Include actual screenshots from project, accessible alt and verified live/demo/repo links.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use diagrams that reflect implemented design.\nB — Include actual screenshots from project, accessible alt and verified live/demo/repo links.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Architecture diagram",
+        "evidence": "Use diagrams that reflect implemented design."
+      },
+      "secondarySource": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Evidence",
+        "evidence": "Include actual screenshots from project, accessible alt and verified live/demo/repo links."
+      },
+      "id": "Capstone/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Omit actual screenshots from project, accessible alt and verified live/demo/repo links.\nB. Do not publish secrets or production records.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Include actual screenshots from project, accessible alt and verified live/demo/repo links.\nB — Do not publish secrets or production records.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Evidence",
+        "evidence": "Include actual screenshots from project, accessible alt and verified live/demo/repo links."
+      },
+      "secondarySource": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Documentation",
+        "evidence": "Do not publish secrets or production records."
+      },
+      "id": "Capstone/10/18"
+    },
+    {
+      "prompt": "What should a strong capstone README let a reviewer do?",
+      "options": [
+        "Guess setup commands",
+        "Discover private keys",
+        "Understand architecture, run the project and access a working demo",
+        "Understand only the project name"
+      ],
+      "answerIndex": 2,
+      "explanation": "README should include project purpose, setup, architecture, examples and demo links.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Applied practice",
+        "evidence": "README should include project purpose, setup, architecture, examples and demo links."
+      },
+      "id": "Capstone/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do publish secrets or production records.\nB. Avoid diagrams that reflect implemented design.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not publish secrets or production records.\nB — Use diagrams that reflect implemented design.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Documentation",
+        "evidence": "Do not publish secrets or production records."
+      },
+      "secondarySource": {
+        "path": "Capstone/10-capstone-readme-architecture-demo.html",
+        "section": "Architecture diagram",
+        "evidence": "Use diagrams that reflect implemented design."
+      },
+      "id": "Capstone/10/20"
+    }
+  ]
+}

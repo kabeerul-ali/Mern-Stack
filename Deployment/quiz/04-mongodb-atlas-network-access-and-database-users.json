@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/04",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 4,
+  "title": "MongoDB Atlas network access and database users",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/04-atlas-network-database-users.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/04-atlas-network-database-users.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAtlas account/project access and ____ users serve different purposes.",
+      "options": [
+        "database",
+        "index",
+        "field",
+        "collection"
+      ],
+      "answerIndex": 0,
+      "explanation": "Atlas account/project access and database users serve different purposes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Database identity",
+        "evidence": "Atlas account/project access and database users serve different purposes."
+      },
+      "id": "Deployment/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse authorized ____ cluster, verify app user can perform intended operations but not admin operations, record no secrets.",
+      "options": [
+        "development",
+        "staging",
+        "test",
+        "production"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/qa/04-atlas-network-database-users.html",
+        "section": "Practical scenario",
+        "evidence": "Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets."
+      },
+      "id": "Deployment/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ and authentication still required.",
+      "options": [
+        "TLS",
+        "CSP",
+        "HSTS",
+        "CORS"
+      ],
+      "answerIndex": 0,
+      "explanation": "TLS and authentication still required.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Network access",
+        "evidence": "TLS and authentication still required."
+      },
+      "id": "Deployment/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse correct SRV URI/database and encoded credentials, check ____, network, user permissions and cluster status.",
+      "options": [
+        "FTP",
+        "WebSocket",
+        "HTTP",
+        "DNS"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Connection diagnostics",
+        "evidence": "Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      },
+      "id": "Deployment/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStore password/URI in backend secret store and ____ if exposed.",
+      "options": [
+        "scale",
+        "translate",
+        "skew",
+        "rotate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Store password/URI in backend secret store and rotate if exposed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Database identity",
+        "evidence": "Store password/URI in backend secret store and rotate if exposed."
+      },
+      "id": "Deployment/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Database identity”?",
+      "options": [
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+        "Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+        "Atlas account/project access and database users serve different purposes.",
+        "Do not store password/URI in backend secret store and rotate if exposed."
+      ],
+      "answerIndex": 2,
+      "explanation": "Atlas account/project access and database users serve different purposes. The other choices reverse or contradict the lesson’s guidance: Store password/URI in backend secret store and rotate if exposed.; Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default.; Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Database identity",
+        "evidence": "Atlas account/project access and database users serve different purposes."
+      },
+      "id": "Deployment/04/06"
+    },
+    {
+      "prompt": "For MongoDB Atlas network access and database users:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+        "Restricts possible connecting sources, complements auth.",
+        "Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets.",
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      ],
+      "answerIndex": 1,
+      "explanation": "Restricts possible connecting sources, complements auth. The other choices reverse or contradict the lesson’s guidance: Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.; Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.; Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Interview practice",
+        "evidence": "Restricts possible connecting sources, complements auth."
+      },
+      "id": "Deployment/04/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Network access”?",
+      "options": [
+        "Provider plans/network behavior vary, verify authorized configuration.",
+        "Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+        "Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets.",
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      ],
+      "answerIndex": 0,
+      "explanation": "Provider plans/network behavior vary, verify authorized configuration. The other choices reverse or contradict the lesson’s guidance: Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default.; Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.; Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Network access",
+        "evidence": "Provider plans/network behavior vary, verify authorized configuration."
+      },
+      "id": "Deployment/04/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "runtime config",
+        "build-time config",
+        "secret",
+        "environment variable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Store password/URI in backend secret store and rotate if exposed. In the example the missing token is secret.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Worked example",
+        "evidence": "Deployment checklist:\n- Restricted database user for target database\n- Approved network access for backend host\n- TLS connection string in backend secret manager\n- Test ping/read and readiness\n- Backup/rotation policy"
+      },
+      "code": "Deployment checklist:\n- Restricted database user for target database\n- Approved network access for backend host\n- TLS connection string in backend ____ manager\n- Test ping/read and readiness\n- Backup/rotation policy",
+      "language": "text",
+      "id": "Deployment/04/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Verify DB”?",
+      "options": [
+        "User",
+        "Host",
+        "Atlas",
+        "App"
+      ],
+      "answerIndex": 3,
+      "explanation": "App: Verify DB. Process: Host → Atlas → User → App.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Interactive diagram",
+        "evidence": "App | Verify DB"
+      },
+      "id": "Deployment/04/10"
+    },
+    {
+      "prompt": "For MongoDB Atlas network access and database users:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 11)",
+      "options": [
+        "Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets.",
+        "Do not store password/URI in backend secret store and rotate if exposed.",
+        "App user accesses DB according to role; account accesses management console.",
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      ],
+      "answerIndex": 2,
+      "explanation": "App user accesses DB according to role; account accesses management console. The other choices reverse or contradict the lesson’s guidance: Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.; Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.; Store password/URI in backend secret store and rotate if exposed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Interview practice",
+        "evidence": "App user accesses DB according to role; account accesses management console."
+      },
+      "id": "Deployment/04/11"
+    },
+    {
+      "prompt": "For MongoDB Atlas network access and database users:\nWhich statement matches the lesson’s guidance in “Network access”?",
+      "options": [
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+        "Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default.",
+        "Do not store password/URI in backend secret store and rotate if exposed.",
+        "Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets."
+      ],
+      "answerIndex": 1,
+      "explanation": "Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default. The other choices reverse or contradict the lesson’s guidance: Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.; Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.; Store password/URI in backend secret store and rotate if exposed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Network access",
+        "evidence": "Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default."
+      },
+      "id": "Deployment/04/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "response",
+        "connection",
+        "request",
+        "cache entry"
+      ],
+      "answerIndex": 1,
+      "explanation": "Log only error category, not connection URI. In the example the missing token is connection.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Worked example",
+        "evidence": "Deployment checklist:\n- Restricted database user for target database\n- Approved network access for backend host\n- TLS connection string in backend secret manager\n- Test ping/read and readiness\n- Backup/rotation policy"
+      },
+      "code": "Deployment checklist:\n- Restricted database user for target database\n- Approved network access for backend host\n- TLS ____ string in backend secret manager\n- Test ping/read and readiness\n- Backup/rotation policy",
+      "language": "text",
+      "id": "Deployment/04/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Connection diagnostics”?",
+      "options": [
+        "Do not store password/URI in backend secret store and rotate if exposed.",
+        "Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+        "Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+        "Log only error category, not connection URI."
+      ],
+      "answerIndex": 3,
+      "explanation": "Log only error category, not connection URI. The other choices reverse or contradict the lesson’s guidance: Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.; Store password/URI in backend secret store and rotate if exposed.; Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Connection diagnostics",
+        "evidence": "Log only error category, not connection URI."
+      },
+      "id": "Deployment/04/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Role/auth”?",
+      "options": [
+        "Host",
+        "App",
+        "Atlas",
+        "User"
+      ],
+      "answerIndex": 3,
+      "explanation": "User: Role/auth. Process: Host → Atlas → User → App.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Interactive diagram",
+        "evidence": "User | Role/auth"
+      },
+      "id": "Deployment/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.\nB. Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.\nB — Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Connection diagnostics",
+        "evidence": "Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      },
+      "secondarySource": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Network access",
+        "evidence": "Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default."
+      },
+      "id": "Deployment/04/16"
+    },
+    {
+      "prompt": "What is a safer database access configuration for a deployed API?",
+      "options": [
+        "A password embedded in React",
+        "A limited database user and restricted network access",
+        "No authentication on the database",
+        "Publicly shared admin credentials"
+      ],
+      "answerIndex": 1,
+      "explanation": "Restrict both network access and database privileges according to deployment needs.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Applied practice",
+        "evidence": "Restrict both network access and database privileges according to deployment needs."
+      },
+      "id": "Deployment/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Store password/URI in backend secret store and rotate if exposed.\nB. Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Store password/URI in backend secret store and rotate if exposed.\nB — Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Database identity",
+        "evidence": "Store password/URI in backend secret store and rotate if exposed."
+      },
+      "secondarySource": {
+        "path": "Deployment/qa/04-atlas-network-database-users.html",
+        "section": "Practical scenario",
+        "evidence": "Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets."
+      },
+      "id": "Deployment/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use authorized test cluster, verify app user cannot perform intended operations but not admin operations, record no secrets.\nB. Avoid correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets.\nB — Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/qa/04-atlas-network-database-users.html",
+        "section": "Practical scenario",
+        "evidence": "Use authorized test cluster, verify app user can perform intended operations but not admin operations, record no secrets."
+      },
+      "secondarySource": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Connection diagnostics",
+        "evidence": "Use correct SRV URI/database and encoded credentials, check DNS, network, user permissions and cluster status."
+      },
+      "id": "Deployment/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not store password/URI in backend secret store and rotate if exposed.\nB. Configure IP/network restrictions appropriate to hosting egress or private connectivity; prefer broad access as default.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Store password/URI in backend secret store and rotate if exposed.\nB — Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Database identity",
+        "evidence": "Store password/URI in backend secret store and rotate if exposed."
+      },
+      "secondarySource": {
+        "path": "Deployment/04-atlas-network-database-users.html",
+        "section": "Network access",
+        "evidence": "Configure IP/network restrictions appropriate to hosting egress or private connectivity; avoid broad access as default."
+      },
+      "id": "Deployment/04/20"
+    }
+  ]
+}

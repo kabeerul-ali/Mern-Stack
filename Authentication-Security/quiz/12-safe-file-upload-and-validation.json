@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/12",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 12,
+  "title": "Safe file upload and validation",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/12-safe-file-upload.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/12-safe-file-upload.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement defensive validation against local benign test files and verify cleanup and unauthorized ____ rejection.",
+      "options": [
+        "download",
+        "rel",
+        "lang",
+        "title"
+      ],
+      "answerIndex": 0,
+      "explanation": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/qa/12-safe-file-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection."
+      },
+      "id": "Authentication-Security/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement defensive validation against local benign ____ files and verify cleanup and unauthorized download rejection.",
+      "options": [
+        "development",
+        "test",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 1,
+      "explanation": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/qa/12-safe-file-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection."
+      },
+      "id": "Authentication-Security/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nImplement defensive ____ against local benign test files and verify cleanup and unauthorized download rejection.",
+      "options": [
+        "rate limiting",
+        "request size limit",
+        "validation",
+        "Helmet"
+      ],
+      "answerIndex": 2,
+      "explanation": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/qa/12-safe-file-upload.html",
+        "section": "Practical scenario",
+        "evidence": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection."
+      },
+      "id": "Authentication-Security/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPrevents unintended direct access or execution before ____.",
+      "options": [
+        "auditing",
+        "identification",
+        "authentication",
+        "authorization"
+      ],
+      "answerIndex": 3,
+      "explanation": "Prevents unintended direct access or execution before authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Interview practice",
+        "evidence": "Prevents unintended direct access or execution before authorization."
+      },
+      "id": "Authentication-Security/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ data and filenames are untrusted.",
+      "options": [
+        "File",
+        "reset",
+        "email",
+        "radio"
+      ],
+      "answerIndex": 0,
+      "explanation": "File data and filenames are untrusted.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "File data and filenames are untrusted."
+      },
+      "id": "Authentication-Security/12/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Private + policy”?",
+      "options": [
+        "Authenticate",
+        "Store/serve",
+        "Validate",
+        "Limit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Store/serve: Private + policy. Process: Authenticate → Limit → Validate → Store/serve.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Interactive diagram",
+        "evidence": "Store/serve | Private + policy"
+      },
+      "id": "Authentication-Security/12/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "title",
+        "lang",
+        "download",
+        "rel"
+      ],
+      "answerIndex": 2,
+      "explanation": "Implement defensive validation against local benign test files and verify cleanup and unauthorized download rejection. In the example the missing token is download.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Worked example",
+        "evidence": "Upload decision:\nactor authorized? -> bytes/count within limits? -> type/content valid? -> safe generated key -> private storage -> save owner metadata -> authorized download.\nOn failure: reject + remove temporary data."
+      },
+      "code": "Upload decision:\nactor authorized? -> bytes/count within limits? -> type/content valid? -> safe generated key -> private storage -> save owner metadata -> authorized ____.\nOn failure: reject + remove temporary data.",
+      "language": "text",
+      "id": "Authentication-Security/12/07"
+    },
+    {
+      "prompt": "For Safe file upload and validation:\nWhich statement matches the lesson’s guidance in “Isolation”?",
+      "options": [
+        "Prefer path traversal, decompression bombs and unsafe parsing.",
+        "File data and filenames are not untrusted.",
+        "Do not validate file signatures/decoded content, not extension/MIME alone.",
+        "Serve via scoped authorized API/signed URL, content-disposition as needed."
+      ],
+      "answerIndex": 3,
+      "explanation": "Serve via scoped authorized API/signed URL, content-disposition as needed. The other choices reverse or contradict the lesson’s guidance: Avoid path traversal, decompression bombs and unsafe parsing.; Validate file signatures/decoded content, not extension/MIME alone.; File data and filenames are untrusted..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Isolation",
+        "evidence": "Serve via scoped authorized API/signed URL, content-disposition as needed."
+      },
+      "id": "Authentication-Security/12/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Threat boundary”?",
+      "options": [
+        "Validate file signatures/decoded content, not extension/MIME alone.",
+        "File data and filenames are not untrusted.",
+        "Prefer path traversal, decompression bombs and unsafe parsing.",
+        "Do permanently store content until required checks pass."
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate file signatures/decoded content, not extension/MIME alone. The other choices reverse or contradict the lesson’s guidance: File data and filenames are untrusted.; Do not permanently store content until required checks pass.; Avoid path traversal, decompression bombs and unsafe parsing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "Validate file signatures/decoded content, not extension/MIME alone."
+      },
+      "id": "Authentication-Security/12/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Content”?",
+      "options": [
+        "Validate",
+        "Authenticate",
+        "Limit",
+        "Store/serve"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate: Content. Process: Authenticate → Limit → Validate → Store/serve.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Interactive diagram",
+        "evidence": "Validate | Content"
+      },
+      "id": "Authentication-Security/12/10"
+    },
+    {
+      "prompt": "For Safe file upload and validation:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prefer path traversal, decompression bombs and unsafe parsing.",
+        "File data and filenames are not untrusted.",
+        "Prevents unintended direct access or execution before authorization.",
+        "Do permanently store content until required checks pass."
+      ],
+      "answerIndex": 2,
+      "explanation": "Prevents unintended direct access or execution before authorization. The other choices reverse or contradict the lesson’s guidance: Avoid path traversal, decompression bombs and unsafe parsing.; Do not permanently store content until required checks pass.; File data and filenames are untrusted..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Interview practice",
+        "evidence": "Prevents unintended direct access or execution before authorization."
+      },
+      "id": "Authentication-Security/12/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "onClick",
+        "className",
+        "children",
+        "key"
+      ],
+      "answerIndex": 3,
+      "explanation": "Generate safe storage key, private non-executable storage, scan/quarantine where appropriate. In the example the missing token is key.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Worked example",
+        "evidence": "Upload decision:\nactor authorized? -> bytes/count within limits? -> type/content valid? -> safe generated key -> private storage -> save owner metadata -> authorized download.\nOn failure: reject + remove temporary data."
+      },
+      "code": "Upload decision:\nactor authorized? -> bytes/count within limits? -> type/content valid? -> safe generated ____ -> private storage -> save owner metadata -> authorized download.\nOn failure: reject + remove temporary data.",
+      "language": "text",
+      "id": "Authentication-Security/12/12"
+    },
+    {
+      "prompt": "For Safe file upload and validation:\nWhich statement matches the lesson’s guidance in “Isolation”?\n(Review item 13)",
+      "options": [
+        "File data and filenames are not untrusted.",
+        "Do not validate file signatures/decoded content, not extension/MIME alone.",
+        "Prefer path traversal, decompression bombs and unsafe parsing.",
+        "Generate safe storage key, private non-executable storage, scan/quarantine where appropriate."
+      ],
+      "answerIndex": 3,
+      "explanation": "Generate safe storage key, private non-executable storage, scan/quarantine where appropriate. The other choices reverse or contradict the lesson’s guidance: Avoid path traversal, decompression bombs and unsafe parsing.; Validate file signatures/decoded content, not extension/MIME alone.; File data and filenames are untrusted..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Isolation",
+        "evidence": "Generate safe storage key, private non-executable storage, scan/quarantine where appropriate."
+      },
+      "id": "Authentication-Security/12/13"
+    },
+    {
+      "prompt": "For Safe file upload and validation:\nWhich statement matches the lesson’s guidance in “Lifecycle”?",
+      "options": [
+        "File data and filenames are not untrusted.",
+        "Do permanently store content until required checks pass.",
+        "Clean failed/temp and replaced uploads, enforce quota and ownership, log only safe metadata.",
+        "Do not validate file signatures/decoded content, not extension/MIME alone."
+      ],
+      "answerIndex": 2,
+      "explanation": "Clean failed/temp and replaced uploads, enforce quota and ownership, log only safe metadata. The other choices reverse or contradict the lesson’s guidance: Do not permanently store content until required checks pass.; File data and filenames are untrusted.; Validate file signatures/decoded content, not extension/MIME alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Lifecycle",
+        "evidence": "Clean failed/temp and replaced uploads, enforce quota and ownership, log only safe metadata."
+      },
+      "id": "Authentication-Security/12/14"
+    },
+    {
+      "prompt": "For Safe file upload and validation:\nWhich statement matches the lesson’s guidance in “Threat boundary”?",
+      "options": [
+        "File data and filenames are not untrusted.",
+        "Authenticate/authorize uploader; enforce size/count and format allowlist before costly processing.",
+        "Prefer path traversal, decompression bombs and unsafe parsing.",
+        "Do not validate file signatures/decoded content, not extension/MIME alone."
+      ],
+      "answerIndex": 1,
+      "explanation": "Authenticate/authorize uploader; enforce size/count and format allowlist before costly processing. The other choices reverse or contradict the lesson’s guidance: File data and filenames are untrusted.; Validate file signatures/decoded content, not extension/MIME alone.; Avoid path traversal, decompression bombs and unsafe parsing..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "Authenticate/authorize uploader; enforce size/count and format allowlist before costly processing."
+      },
+      "id": "Authentication-Security/12/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer path traversal, decompression bombs and unsafe parsing.\nB. Do not permanently store content until required checks pass.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid path traversal, decompression bombs and unsafe parsing.\nB — Do not permanently store content until required checks pass.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Isolation",
+        "evidence": "Avoid path traversal, decompression bombs and unsafe parsing."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Lifecycle",
+        "evidence": "Do not permanently store content until required checks pass."
+      },
+      "id": "Authentication-Security/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. File data and filenames are untrusted.\nB. Do not validate file signatures/decoded content, not extension/MIME alone.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — File data and filenames are untrusted.\nB — Validate file signatures/decoded content, not extension/MIME alone.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "File data and filenames are untrusted."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "Validate file signatures/decoded content, not extension/MIME alone."
+      },
+      "id": "Authentication-Security/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid path traversal, decompression bombs and unsafe parsing.\nB. File data and filenames are not untrusted.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid path traversal, decompression bombs and unsafe parsing.\nB — File data and filenames are untrusted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Isolation",
+        "evidence": "Avoid path traversal, decompression bombs and unsafe parsing."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "File data and filenames are untrusted."
+      },
+      "id": "Authentication-Security/12/18"
+    },
+    {
+      "prompt": "Why is a client-supplied file extension insufficient for upload validation?",
+      "options": [
+        "It can be renamed and may not reflect actual content",
+        "Extensions guarantee safe processing",
+        "Extensions enforce file size",
+        "Extensions cryptographically prove content type"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation must consider actual content, allowed formats, size and safe storage, not merely names.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Applied practice",
+        "evidence": "Validation must consider actual content, allowed formats, size and safe storage, not merely names."
+      },
+      "id": "Authentication-Security/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not permanently store content until required checks pass.\nB. Validate file signatures/decoded content, not extension/MIME alone.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Do not permanently store content until required checks pass.\nB — Validate file signatures/decoded content, not extension/MIME alone.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Lifecycle",
+        "evidence": "Do not permanently store content until required checks pass."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/12-safe-file-upload.html",
+        "section": "Threat boundary",
+        "evidence": "Validate file signatures/decoded content, not extension/MIME alone."
+      },
+      "id": "Authentication-Security/12/20"
+    }
+  ]
+}

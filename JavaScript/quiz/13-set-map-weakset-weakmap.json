@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/13",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 13,
+  "title": "Set, Map, WeakSet, WeakMap",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/12-set-map-weakset-weakmap.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/12-set-map-weakset-weakmap.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nWeakMap keys and ____ values are garbage-collectable identities (objects and, in modern implementations, eligible non-registered symbols).",
+      "options": [
+        "Array",
+        "Object",
+        "Map",
+        "WeakSet"
+      ],
+      "answerIndex": 3,
+      "explanation": "WeakMap keys and WeakSet values are garbage-collectable identities (objects and, in modern implementations, eligible non-registered symbols).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Weak collections and lifetime",
+        "evidence": "WeakMap keys and WeakSet values are garbage-collectable identities (objects and, in modern implementations, eligible non-registered symbols)."
+      },
+      "id": "JavaScript/13/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nConvert ____ entries intentionally for JSON because Map/Set do not serialize as ordinary key-value records automatically.",
+      "options": [
+        "collection",
+        "model",
+        "document",
+        "schema"
+      ],
+      "answerIndex": 0,
+      "explanation": "Convert collection entries intentionally for JSON because Map/Set do not serialize as ordinary key-value records automatically.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Frequency tables and caches",
+        "evidence": "Convert collection entries intentionally for JSON because Map/Set do not serialize as ordinary key-value records automatically."
+      },
+      "id": "JavaScript/13/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ associates values with object keys through weak references. It supports set/get/has/delete and cannot be enumerated.",
+      "options": [
+        "WeakMap",
+        "Array",
+        "WeakSet",
+        "Map"
+      ],
+      "answerIndex": 0,
+      "explanation": "WeakMap associates values with object keys through weak references. It supports set/get/has/delete and cannot be enumerated.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "What is WeakMap?",
+        "evidence": "WeakMap associates values with object keys through weak references. It supports set/get/has/delete and cannot be enumerated."
+      },
+      "id": "JavaScript/13/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse Set for membership/____ IDs, Map for counts or lookup tables, and WeakMap for metadata tied to object lifetime.",
+      "options": [
+        "required",
+        "enum",
+        "default",
+        "unique"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use Set for membership/unique IDs, Map for counts or lookup tables, and WeakMap for metadata tied to object lifetime.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Frequency tables and caches",
+        "evidence": "Use Set for membership/unique IDs, Map for counts or lookup tables, and WeakMap for metadata tied to object lifetime."
+      },
+      "id": "JavaScript/13/04"
+    },
+    {
+      "prompt": "Why are WeakMap and WeakSet not iterable?",
+      "options": [
+        "No; enumerating weak keys would expose nondeterministic garbage collection behavior.",
+        "Map is a key-value collection that supports keys of any type, preserves insertion order, is iterable and exposes its size.",
+        "Their entries can disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.",
+        "Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property. Objects are convenient for structured records and use string/symbol property keys."
+      ],
+      "answerIndex": 2,
+      "explanation": "Their entries can disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "Why are WeakMap and WeakSet not iterable?",
+        "evidence": "Their entries can disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size."
+      },
+      "id": "JavaScript/13/05"
+    },
+    {
+      "prompt": "What is Set?",
+      "options": [
+        "No; enumerating weak keys would expose nondeterministic garbage collection behavior.",
+        "WeakMap associates values with object keys through weak references. It supports set/get/has/delete and cannot be enumerated.",
+        "Set is a collection of unique values. It ignores duplicate primitive values and preserves insertion order.",
+        "Map is a key-value collection that supports keys of any type, preserves insertion order, is iterable and exposes its size."
+      ],
+      "answerIndex": 2,
+      "explanation": "Set is a collection of unique values. It ignores duplicate primitive values and preserves insertion order.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "What is Set?",
+        "evidence": "Set is a collection of unique values. It ignores duplicate primitive values and preserves insertion order."
+      },
+      "id": "JavaScript/13/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDuplicate ____ values are ignored and insertion order is preserved.",
+      "options": [
+        "primitive",
+        "object",
+        "reference",
+        "function"
+      ],
+      "answerIndex": 0,
+      "explanation": "Duplicate primitive values are ignored and insertion order is preserved.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Set",
+        "evidence": "Duplicate primitive values are ignored and insertion order is preserved."
+      },
+      "id": "JavaScript/13/07"
+    },
+    {
+      "prompt": "What happens if Map.set is called with an existing key?",
+      "options": [
+        "Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property. Objects are convenient for structured records and use string/symbol property keys.",
+        "Map is a key-value collection that supports keys of any type, preserves insertion order, is iterable and exposes its size.",
+        "The value associated with that key is updated; the key is not duplicated.",
+        "Set is a collection of unique values. It ignores duplicate primitive values and preserves insertion order."
+      ],
+      "answerIndex": 2,
+      "explanation": "The value associated with that key is updated; the key is not duplicated.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "What happens if Map.set is called with an existing key?",
+        "evidence": "The value associated with that key is updated; the key is not duplicated."
+      },
+      "id": "JavaScript/13/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Lifetime-bound metadata”?",
+      "options": [
+        "Set",
+        "Input values",
+        "WeakMap",
+        "Map"
+      ],
+      "answerIndex": 2,
+      "explanation": "WeakMap: Lifetime-bound metadata. Process: Input values → Set → Map → WeakMap.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Interactive diagram",
+        "evidence": "WeakMap | Lifetime-bound metadata"
+      },
+      "id": "JavaScript/13/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “What does Map.size return?”?",
+      "options": [
+        "The number of entries currently in the Map. WeakMap does not have no size property.",
+        "Map allows arbitrary key types and does not have dedicated collection methods, direct iteration and a size property.",
+        "WeakMap has no size property.",
+        "Methods: add(value), does not have(value), delete(value), clear(); property: size."
+      ],
+      "answerIndex": 2,
+      "explanation": "WeakMap has no size property. The other choices reverse or contradict the lesson’s guidance: The number of entries currently in the Map. WeakMap has no size property.; Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property.; Methods: add(value), has(value), delete(value), clear(); property: size..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "What does Map.size return?",
+        "evidence": "WeakMap has no size property."
+      },
+      "id": "JavaScript/13/10"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "WeakSet",
+        "Set",
+        "Map",
+        "WeakMap"
+      ],
+      "answerIndex": 0,
+      "explanation": "WeakSet stores objects only through weak references. It has add/has/delete, but is neither iterable nor sized. In the example the missing token is WeakSet.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "WeakSet",
+        "evidence": "const processed = new WeakSet();\nconst record = { id: 1 };\nprocessed.add(record);\nprocessed.has(record); // true"
+      },
+      "code": "const processed = new ____();\nconst record = { id: 1 };\nprocessed.add(record);\nprocessed.has(record); // true",
+      "language": "js",
+      "id": "JavaScript/13/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Why are WeakMap and WeakSet not iterable?”?",
+      "options": [
+        "Two distinct object literals remain separate entries even if their contents are not identical.",
+        "Their entries can disappear when keys/members become unreachable and are garbage-collected.",
+        "Their entries cannot disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.",
+        "WeakMap keys and WeakSet members must not be objects (functions are objects too)."
+      ],
+      "answerIndex": 1,
+      "explanation": "Their entries can disappear when keys/members become unreachable and are garbage-collected. The other choices reverse or contradict the lesson’s guidance: Their entries can disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.; Two distinct object literals remain separate entries even if their contents are identical.; WeakMap keys and WeakSet members must be objects (functions are objects too)..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "Why are WeakMap and WeakSet not iterable?",
+        "evidence": "Their entries can disappear when keys/members become unreachable and are garbage-collected."
+      },
+      "id": "JavaScript/13/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Weak vs regular collections”?",
+      "options": [
+        "WeakMap and WeakSet are not iterable and do expose size.",
+        "WeakMap keys and WeakSet members must be objects (functions are objects too).",
+        "WeakMap keys and WeakSet values are not garbage-collectable identities (objects and, in modern implementations, eligible non-registered symbols).",
+        "Map keys cannot be objects and functions; object keys are compared by identity."
+      ],
+      "answerIndex": 1,
+      "explanation": "WeakMap keys and WeakSet members must be objects (functions are objects too). The other choices reverse or contradict the lesson’s guidance: WeakMap keys and WeakSet values are garbage-collectable identities (objects and, in modern implementations, eligible non-registered symbols).; WeakMap and WeakSet are not iterable and do not expose size.; Map keys can be objects and functions; object keys are compared by identity..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Weak vs regular collections",
+        "evidence": "WeakMap keys and WeakSet members must be objects (functions are objects too)."
+      },
+      "id": "JavaScript/13/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Identity comparison”?",
+      "options": [
+        "WeakMap",
+        "Input values",
+        "Map",
+        "Set"
+      ],
+      "answerIndex": 1,
+      "explanation": "Input values: Identity comparison. Process: Input values → Set → Map → WeakMap.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Interactive diagram",
+        "evidence": "Input values | Identity comparison"
+      },
+      "id": "JavaScript/13/14"
+    },
+    {
+      "prompt": "For Set, Map, WeakSet, WeakMap:\nWhich statement matches the lesson’s guidance in “Why are WeakMap and WeakSet not iterable?”?",
+      "options": [
+        "Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.",
+        "Weak collections do keep entries alive solely through the weak key and cannot be enumerated or inspected for size because collection timing is nondeterministic.",
+        "Convert collection entries intentionally for JSON because Map/Set do serialize as ordinary key-value records automatically.",
+        "Their entries cannot disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size."
+      ],
+      "answerIndex": 0,
+      "explanation": "Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size. The other choices reverse or contradict the lesson’s guidance: Their entries can disappear when keys/members become unreachable and are garbage-collected. Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size.; Weak collections do not keep entries alive solely through the weak key and cannot be enumerated or inspected for size because collection timing is nondeterministic.; Convert collection entries intentionally for JSON because Map/Set do not serialize as ordinary key-value records automatically..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "Why are WeakMap and WeakSet not iterable?",
+        "evidence": "Enumeration would expose a changing, nondeterministic collection; the API intentionally provides no iterator or size."
+      },
+      "id": "JavaScript/13/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Not reliably. Each process does not have its own Set, it resets on restart, and concurrent instances don't share it. Use durable database constraints/atomic operations and idempotency handling.\nB. Avoid durable database constraints/atomic operations and idempotency handling.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Not reliably. Each process has its own Set, it resets on restart, and concurrent instances don't share it. Use durable database constraints/atomic operations and idempotency handling.\nB — Use durable database constraints/atomic operations and idempotency handling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "Can an in-memory Set prevent duplicate orders in a horizontally scaled backend?",
+        "evidence": "Not reliably. Each process has its own Set, it resets on restart, and concurrent instances don't share it. Use durable database constraints/atomic operations and idempotency handling."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "Can an in-memory Set prevent duplicate orders in a horizontally scaled backend?",
+        "evidence": "Use durable database constraints/atomic operations and idempotency handling."
+      },
+      "id": "JavaScript/13/16"
+    },
+    {
+      "prompt": "What is printed?",
+      "options": [
+        "2",
+        "undefined",
+        "5",
+        "3"
+      ],
+      "answerIndex": 3,
+      "explanation": "A Set stores unique values, so its size is three.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Applied practice",
+        "evidence": "A Set stores unique values, so its size is three."
+      },
+      "code": "console.log(new Set([1, 1, 2, 2, 3]).size);",
+      "language": "javascript",
+      "id": "JavaScript/13/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property.\nB. Methods: set(key,value), get(key), has(key), delete(key), clear(); property: size.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property.\nB — Methods: set(key,value), get(key), has(key), delete(key), clear(); property: size.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "How is Map different from a plain object?",
+        "evidence": "Map allows arbitrary key types and has dedicated collection methods, direct iteration and a size property."
+      },
+      "secondarySource": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Map",
+        "evidence": "Methods: set(key,value), get(key), has(key), delete(key), clear(); property: size."
+      },
+      "id": "JavaScript/13/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid an object for a user/product record; Map for dynamic lookups and keyed collections.\nB. Map and Set are not iterable and expose size.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use an object for a user/product record; Map for dynamic lookups and keyed collections.\nB — Map and Set are iterable and expose size.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Object vs Map",
+        "evidence": "Use an object for a user/product record; Map for dynamic lookups and keyed collections."
+      },
+      "secondarySource": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Weak vs regular collections",
+        "evidence": "Map and Set are iterable and expose size."
+      },
+      "id": "JavaScript/13/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. The number of entries currently in the Map. WeakMap does not have no size property.\nB. WeakMap and WeakSet are not iterable and do expose size.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — The number of entries currently in the Map. WeakMap has no size property.\nB — WeakMap and WeakSet are not iterable and do not expose size.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/qa/12-set-map-weakset-weakmap.html",
+        "section": "What does Map.size return?",
+        "evidence": "The number of entries currently in the Map. WeakMap has no size property."
+      },
+      "secondarySource": {
+        "path": "JavaScript/12-set-map-weakset-weakmap.html",
+        "section": "Weak vs regular collections",
+        "evidence": "WeakMap and WeakSet are not iterable and do not expose size."
+      },
+      "id": "JavaScript/13/20"
+    }
+  ]
+}

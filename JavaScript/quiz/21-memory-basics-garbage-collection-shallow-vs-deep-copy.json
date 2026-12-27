@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/21",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 21,
+  "title": "Memory basics, garbage collection, shallow vs deep copy",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/20-memory-management.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/20-memory-management.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ copies values; object values are references.",
+      "options": [
+        "temporal dead zone",
+        "hoisting",
+        "initialization",
+        "Assignment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Assignment copies values; object values are references.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Assignment copies values; object values are references."
+      },
+      "id": "JavaScript/21/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ reachable objects and reclaim unreachable ones.",
+      "options": [
+        "request ID",
+        "Trace",
+        "health check",
+        "metric"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trace reachable objects and reclaim unreachable ones.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Trace reachable objects and reclaim unreachable ones."
+      },
+      "id": "JavaScript/21/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThe ____ manages execution frames (LIFO); the heap generally holds dynamically allocated objects.",
+      "options": [
+        "call stack",
+        "microtask queue",
+        "web API",
+        "event loop"
+      ],
+      "answerIndex": 0,
+      "explanation": "The call stack manages execution frames (LIFO); the heap generally holds dynamically allocated objects.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "The call stack manages execution frames (LIFO); the heap generally holds dynamically allocated objects."
+      },
+      "id": "JavaScript/21/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMutating a shared object affects aliases; reassigning a ____ does not change the caller's binding.",
+      "options": [
+        "rest parameter",
+        "argument",
+        "spread syntax",
+        "parameter"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding."
+      },
+      "id": "JavaScript/21/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ versus weak retention of eligible keys.",
+      "options": [
+        "code",
+        "abbr",
+        "Strong",
+        "pre"
+      ],
+      "answerIndex": 2,
+      "explanation": "Strong versus weak retention of eligible keys.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Strong versus weak retention of eligible keys."
+      },
+      "id": "JavaScript/21/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?",
+      "options": [
+        "Arguments are not passed by value, including reference values.",
+        "Accessibility through references from GC roots.",
+        "Assignment copies values; object values are not references.",
+        "GC cannot reclaim objects no longer reachable through live roots."
+      ],
+      "answerIndex": 1,
+      "explanation": "Accessibility through references from GC roots. The other choices reverse or contradict the lesson’s guidance: Assignment copies values; object values are references.; GC can reclaim objects no longer reachable through live roots.; Arguments are passed by value, including reference values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Accessibility through references from GC roots."
+      },
+      "id": "JavaScript/21/06"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?",
+      "options": [
+        "Mutating a shared object affects aliases; reassigning a parameter does change the caller's binding.",
+        "Captured bindings may remain reachable.",
+        "Binding can be reassigned; object may mutate.",
+        "Exact collection moment is not nondeterministic, and memory retained by closures, listeners, timers or caches may remain reachable."
+      ],
+      "answerIndex": 1,
+      "explanation": "Captured bindings may remain reachable. The other choices reverse or contradict the lesson’s guidance: Exact collection moment is nondeterministic, and memory retained by closures, listeners, timers or caches may remain reachable.; Binding cannot be reassigned; object may mutate.; Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Captured bindings may remain reachable."
+      },
+      "id": "JavaScript/21/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Release listeners/cache”?",
+      "options": [
+        "Cleanup",
+        "Unreachable",
+        "Graph traversal",
+        "Root references"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cleanup: Release listeners/cache. Process: Root references → Graph traversal → Unreachable → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Interactive diagram",
+        "evidence": "Cleanup | Release listeners/cache"
+      },
+      "id": "JavaScript/21/08"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 9)",
+      "options": [
+        "New outer object with shared nested references.",
+        "Binding can be reassigned; object may mutate.",
+        "Mutating a shared object affects aliases; reassigning a parameter does change the caller's binding.",
+        "Assignment copies values; object values are not references."
+      ],
+      "answerIndex": 0,
+      "explanation": "New outer object with shared nested references. The other choices reverse or contradict the lesson’s guidance: Assignment copies values; object values are references.; Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.; Binding cannot be reassigned; object may mutate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "New outer object with shared nested references."
+      },
+      "id": "JavaScript/21/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Reachable objects”?",
+      "options": [
+        "Root references",
+        "Unreachable",
+        "Graph traversal",
+        "Cleanup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Root references: Reachable objects. Process: Root references → Graph traversal → Unreachable → Cleanup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Interactive diagram",
+        "evidence": "Root references | Reachable objects"
+      },
+      "id": "JavaScript/21/10"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 11)",
+      "options": [
+        "New identities help detect updates and preserve snapshots.",
+        "Assignment copies values; object values are not references.",
+        "Binding can be reassigned; object may mutate.",
+        "Arguments are not passed by value, including reference values."
+      ],
+      "answerIndex": 0,
+      "explanation": "New identities help detect updates and preserve snapshots. The other choices reverse or contradict the lesson’s guidance: Binding cannot be reassigned; object may mutate.; Arguments are passed by value, including reference values.; Assignment copies values; object values are references..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "New identities help detect updates and preserve snapshots."
+      },
+      "id": "JavaScript/21/11"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 12)",
+      "options": [
+        "Mutating a shared object affects aliases; reassigning a parameter does change the caller's binding.",
+        "Stack overflow is not excessive call depth; heap exhaustion is excessive memory allocation.",
+        "Assignment copies values; object values are not references.",
+        "Allocation, usage and reclamation of memory."
+      ],
+      "answerIndex": 3,
+      "explanation": "Allocation, usage and reclamation of memory. The other choices reverse or contradict the lesson’s guidance: Stack overflow is excessive call depth; heap exhaustion is excessive memory allocation.; Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.; Assignment copies values; object values are references..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Allocation, usage and reclamation of memory."
+      },
+      "id": "JavaScript/21/12"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 13)",
+      "options": [
+        "Spread, slice and Object.assign are shallow. structuredClone supports many built-in structured-cloneable values including circular graphs and can transfer appropriate objects; it can clone functions or DOM nodes.",
+        "Assignment copies values; object values are not references.",
+        "Binding cannot be reassigned; object may mutate.",
+        "Mutating a shared object affects aliases; reassigning a parameter does change the caller's binding."
+      ],
+      "answerIndex": 2,
+      "explanation": "Binding cannot be reassigned; object may mutate. The other choices reverse or contradict the lesson’s guidance: Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.; Assignment copies values; object values are references.; Spread, slice and Object.assign are shallow. structuredClone supports many built-in structured-cloneable values including circular graphs and can transfer appropriate objects; it cannot clone functions or DOM nodes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Binding cannot be reassigned; object may mutate."
+      },
+      "id": "JavaScript/21/13"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 14)",
+      "options": [
+        "Binding can be reassigned; object may mutate.",
+        "Execution frames versus dynamically allocated objects, conceptually.",
+        "Arguments are not passed by value, including reference values.",
+        "Mutating a shared object affects aliases; reassigning a parameter does change the caller's binding."
+      ],
+      "answerIndex": 1,
+      "explanation": "Execution frames versus dynamically allocated objects, conceptually. The other choices reverse or contradict the lesson’s guidance: Arguments are passed by value, including reference values.; Binding cannot be reassigned; object may mutate.; Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Execution frames versus dynamically allocated objects, conceptually."
+      },
+      "id": "JavaScript/21/14"
+    },
+    {
+      "prompt": "For Memory basics, garbage collection, shallow vs deep copy:\nWhich statement matches the lesson’s guidance in “Memory basics, garbage collection, shallow vs deep copy”?\n(Review item 15)",
+      "options": [
+        "Assignment copies values; object values are not references.",
+        "Arguments are not passed by value, including reference values.",
+        "By value, including object reference values.",
+        "Spread, slice and Object.assign are shallow. structuredClone supports many built-in structured-cloneable values including circular graphs and can transfer appropriate objects; it can clone functions or DOM nodes."
+      ],
+      "answerIndex": 2,
+      "explanation": "By value, including object reference values. The other choices reverse or contradict the lesson’s guidance: Arguments are passed by value, including reference values.; Assignment copies values; object values are references.; Spread, slice and Object.assign are shallow. structuredClone supports many built-in structured-cloneable values including circular graphs and can transfer appropriate objects; it cannot clone functions or DOM nodes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "By value, including object reference values."
+      },
+      "id": "JavaScript/21/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Bound application caches, remove listeners and clear timers on disposal, cancel abandoned requests, prefer storing huge detached DOM trees.\nB. Leaks are unnecessary retained data: unbounded caches, global collections, forgotten timers/listeners, captured data and detached DOM nodes.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Bound application caches, remove listeners and clear timers on disposal, cancel abandoned requests, avoid storing huge detached DOM trees.\nB — Leaks are unnecessary retained data: unbounded caches, global collections, forgotten timers/listeners, captured data and detached DOM nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "MERN memory investigation",
+        "evidence": "Bound application caches, remove listeners and clear timers on disposal, cancel abandoned requests, avoid storing huge detached DOM trees."
+      },
+      "secondarySource": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Garbage collection",
+        "evidence": "Leaks are unnecessary retained data: unbounded caches, global collections, forgotten timers/listeners, captured data and detached DOM nodes."
+      },
+      "id": "JavaScript/21/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Stack overflow is not excessive call depth; heap exhaustion is excessive memory allocation.\nB. Referring to the same object from multiple variables is a copy.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Stack overflow is excessive call depth; heap exhaustion is excessive memory allocation.\nB — Referring to the same object from multiple variables is not a copy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Garbage collection",
+        "evidence": "Stack overflow is excessive call depth; heap exhaustion is excessive memory allocation."
+      },
+      "secondarySource": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Reachability and garbage collection",
+        "evidence": "Referring to the same object from multiple variables is not a copy."
+      },
+      "id": "JavaScript/21/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Arguments are passed by value, including reference values.\nB. Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Arguments are passed by value, including reference values.\nB — Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Arguments are passed by value, including reference values."
+      },
+      "secondarySource": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Mutating a shared object affects aliases; reassigning a parameter does not change the caller's binding."
+      },
+      "id": "JavaScript/21/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Assignment copies values; object values are references.\nB. Arguments are not passed by value, including reference values.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Assignment copies values; object values are references.\nB — Arguments are passed by value, including reference values.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Assignment copies values; object values are references."
+      },
+      "secondarySource": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Memory basics, garbage collection, shallow vs deep copy",
+        "evidence": "Arguments are passed by value, including reference values."
+      },
+      "id": "JavaScript/21/19"
+    },
+    {
+      "prompt": "What does this print?",
+      "options": [
+        "undefined",
+        "5",
+        "1",
+        "TypeError"
+      ],
+      "answerIndex": 2,
+      "explanation": "structuredClone creates an independent deep clone of this plain nested object.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/20-memory-management.html",
+        "section": "Applied practice",
+        "evidence": "structuredClone creates an independent deep clone of this plain nested object."
+      },
+      "code": "const a = {nested:{n:1}};\nconst b = structuredClone(a);\nb.nested.n = 5;\nconsole.log(a.nested.n);",
+      "language": "javascript",
+      "id": "JavaScript/21/20"
+    }
+  ]
+}

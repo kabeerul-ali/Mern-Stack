@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/12",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 12,
+  "title": "Transactions and atomicity basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/12-transactions-atomicity.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/12-transactions-atomicity.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nOne-document writes are atomic; conditional updates can enforce ____ invariants.",
+      "options": [
+        "controlled",
+        "local",
+        "derived",
+        "global"
+      ],
+      "answerIndex": 1,
+      "explanation": "One-document writes are atomic; conditional updates can enforce local invariants.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "One-document writes are atomic; conditional updates can enforce local invariants."
+      },
+      "id": "MongoDB-Mongoose/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAll intended DB changes take ____ together or none.",
+      "options": [
+        "dispatch",
+        "effect",
+        "reducer",
+        "initial state"
+      ],
+      "answerIndex": 1,
+      "explanation": "All intended DB changes take effect together or none.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Interview practice",
+        "evidence": "All intended DB changes take effect together or none."
+      },
+      "id": "MongoDB-Mongoose/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAttach same ____ to all participating operations and commit/abort together.",
+      "options": [
+        "request",
+        "redirect",
+        "session",
+        "connection"
+      ],
+      "answerIndex": 2,
+      "explanation": "Attach same session to all participating operations and commit/abort together.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Session transaction",
+        "evidence": "Attach same session to all participating operations and commit/abort together."
+      },
+      "id": "MongoDB-Mongoose/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDB transaction cannot undo external ____/payment; use outbox/idempotency.",
+      "options": [
+        "button",
+        "radio",
+        "email",
+        "reset"
+      ],
+      "answerIndex": 2,
+      "explanation": "DB transaction cannot undo external email/payment; use outbox/idempotency.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "DB transaction cannot undo external email/payment; use outbox/idempotency."
+      },
+      "id": "MongoDB-Mongoose/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCross-document invariants may require ____ in supported deployment.",
+      "options": [
+        "commit",
+        "atomicity",
+        "transaction",
+        "session"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cross-document invariants may require transaction in supported deployment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "Cross-document invariants may require transaction in supported deployment."
+      },
+      "id": "MongoDB-Mongoose/12/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCross-document invariants may require transaction in supported ____.",
+      "options": [
+        "deployment",
+        "rollback",
+        "release",
+        "backup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cross-document invariants may require transaction in supported deployment.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "Cross-document invariants may require transaction in supported deployment."
+      },
+      "id": "MongoDB-Mongoose/12/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Atomicity”?",
+      "options": [
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "DB transaction can undo external email/payment; use outbox/idempotency.",
+        "One-document writes are atomic; conditional updates can enforce local invariants."
+      ],
+      "answerIndex": 3,
+      "explanation": "One-document writes are atomic; conditional updates can enforce local invariants. The other choices reverse or contradict the lesson’s guidance: DB transaction cannot undo external email/payment; use outbox/idempotency.; Keep work bounded; handle insufficient stock, duplicate keys and transient errors.; Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "One-document writes are atomic; conditional updates can enforce local invariants."
+      },
+      "id": "MongoDB-Mongoose/12/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Same session”?",
+      "options": [
+        "Commit/abort",
+        "Session",
+        "Order",
+        "Update"
+      ],
+      "answerIndex": 2,
+      "explanation": "Order: Same session. Process: Session → Update → Order → Commit/abort.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Interactive diagram",
+        "evidence": "Order | Same session"
+      },
+      "id": "MongoDB-Mongoose/12/08"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Consistency”?",
+      "options": [
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "Keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "DB transaction can undo external email/payment; use outbox/idempotency.",
+        "One-document writes are atomic; conditional updates cannot enforce local invariants."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep work bounded; handle insufficient stock, duplicate keys and transient errors. The other choices reverse or contradict the lesson’s guidance: DB transaction cannot undo external email/payment; use outbox/idempotency.; Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks.; One-document writes are atomic; conditional updates can enforce local invariants..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "Keep work bounded; handle insufficient stock, duplicate keys and transient errors."
+      },
+      "id": "MongoDB-Mongoose/12/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Session transaction”?",
+      "options": [
+        "One-document writes are atomic; conditional updates cannot enforce local invariants.",
+        "Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks.",
+        "DB transaction can undo external email/payment; use outbox/idempotency."
+      ],
+      "answerIndex": 2,
+      "explanation": "Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks. The other choices reverse or contradict the lesson’s guidance: DB transaction cannot undo external email/payment; use outbox/idempotency.; Keep work bounded; handle insufficient stock, duplicate keys and transient errors.; One-document writes are atomic; conditional updates can enforce local invariants..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Session transaction",
+        "evidence": "Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks."
+      },
+      "id": "MongoDB-Mongoose/12/10"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Atomicity”?",
+      "options": [
+        "Cross-document invariants may require transaction in supported deployment.",
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "One-document writes are atomic; conditional updates cannot enforce local invariants.",
+        "DB transaction can undo external email/payment; use outbox/idempotency."
+      ],
+      "answerIndex": 0,
+      "explanation": "Cross-document invariants may require transaction in supported deployment. The other choices reverse or contradict the lesson’s guidance: One-document writes are atomic; conditional updates can enforce local invariants.; DB transaction cannot undo external email/payment; use outbox/idempotency.; Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "Cross-document invariants may require transaction in supported deployment."
+      },
+      "id": "MongoDB-Mongoose/12/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Atomic result”?",
+      "options": [
+        "Commit/abort",
+        "Session",
+        "Order",
+        "Update"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commit/abort: Atomic result. Process: Session → Update → Order → Commit/abort.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Interactive diagram",
+        "evidence": "Commit/abort | Atomic result"
+      },
+      "id": "MongoDB-Mongoose/12/12"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "One-document writes are atomic; conditional updates cannot enforce local invariants.",
+        "All intended DB changes take effect together or none.",
+        "DB transaction can undo external email/payment; use outbox/idempotency.",
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks."
+      ],
+      "answerIndex": 1,
+      "explanation": "All intended DB changes take effect together or none. The other choices reverse or contradict the lesson’s guidance: One-document writes are atomic; conditional updates can enforce local invariants.; DB transaction cannot undo external email/payment; use outbox/idempotency.; Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Interview practice",
+        "evidence": "All intended DB changes take effect together or none."
+      },
+      "id": "MongoDB-Mongoose/12/13"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Consistency”?\n(Review item 14)",
+      "options": [
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "One-document writes are atomic; conditional updates cannot enforce local invariants.",
+        "Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "DB transaction cannot undo external email/payment; use outbox/idempotency."
+      ],
+      "answerIndex": 3,
+      "explanation": "DB transaction cannot undo external email/payment; use outbox/idempotency. The other choices reverse or contradict the lesson’s guidance: Keep work bounded; handle insufficient stock, duplicate keys and transient errors.; Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks.; One-document writes are atomic; conditional updates can enforce local invariants..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "DB transaction cannot undo external email/payment; use outbox/idempotency."
+      },
+      "id": "MongoDB-Mongoose/12/14"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "DB transaction can undo external email/payment; use outbox/idempotency.",
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "No; external effects need separate patterns."
+      ],
+      "answerIndex": 3,
+      "explanation": "No; external effects need separate patterns. The other choices reverse or contradict the lesson’s guidance: Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks.; DB transaction cannot undo external email/payment; use outbox/idempotency.; Keep work bounded; handle insufficient stock, duplicate keys and transient errors..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Interview practice",
+        "evidence": "No; external effects need separate patterns."
+      },
+      "id": "MongoDB-Mongoose/12/15"
+    },
+    {
+      "prompt": "For Transactions and atomicity basics:\nWhich statement matches the lesson’s guidance in “Session transaction”?",
+      "options": [
+        "Drivers may retry some transient failures; prefer non-idempotent external effects inside retryable callbacks.",
+        "Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+        "DB transaction can undo external email/payment; use outbox/idempotency.",
+        "Attach same session to all participating operations and commit/abort together."
+      ],
+      "answerIndex": 3,
+      "explanation": "Attach same session to all participating operations and commit/abort together. The other choices reverse or contradict the lesson’s guidance: Drivers may retry some transient failures; avoid non-idempotent external effects inside retryable callbacks.; DB transaction cannot undo external email/payment; use outbox/idempotency.; Keep work bounded; handle insufficient stock, duplicate keys and transient errors..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Session transaction",
+        "evidence": "Attach same session to all participating operations and commit/abort together."
+      },
+      "id": "MongoDB-Mongoose/12/16"
+    },
+    {
+      "prompt": "Two related writes across documents must either both succeed or both fail. What mechanism is suitable?",
+      "options": [
+        "A transaction",
+        "A CSS transition",
+        "A client-side cache only",
+        "Two unrelated unawaited writes"
+      ],
+      "answerIndex": 0,
+      "explanation": "Transactions provide all-or-nothing behavior for supported multi-document operations.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Applied practice",
+        "evidence": "Transactions provide all-or-nothing behavior for supported multi-document operations."
+      },
+      "id": "MongoDB-Mongoose/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.\nB. DB transaction can undo external email/payment; use outbox/idempotency.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep work bounded; handle insufficient stock, duplicate keys and transient errors.\nB — DB transaction cannot undo external email/payment; use outbox/idempotency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "Keep work bounded; handle insufficient stock, duplicate keys and transient errors."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "DB transaction cannot undo external email/payment; use outbox/idempotency."
+      },
+      "id": "MongoDB-Mongoose/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. One-document writes are atomic; conditional updates cannot enforce local invariants.\nB. DB transaction cannot undo external email/payment; use outbox/idempotency.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — One-document writes are atomic; conditional updates can enforce local invariants.\nB — DB transaction cannot undo external email/payment; use outbox/idempotency.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "One-document writes are atomic; conditional updates can enforce local invariants."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "DB transaction cannot undo external email/payment; use outbox/idempotency."
+      },
+      "id": "MongoDB-Mongoose/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. One-document writes are atomic; conditional updates can enforce local invariants.\nB. Do not keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — One-document writes are atomic; conditional updates can enforce local invariants.\nB — Keep work bounded; handle insufficient stock, duplicate keys and transient errors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Atomicity",
+        "evidence": "One-document writes are atomic; conditional updates can enforce local invariants."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/12-transactions-atomicity.html",
+        "section": "Consistency",
+        "evidence": "Keep work bounded; handle insufficient stock, duplicate keys and transient errors."
+      },
+      "id": "MongoDB-Mongoose/12/20"
+    }
+  ]
+}

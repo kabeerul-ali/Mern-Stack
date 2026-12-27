@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "React/10",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 10,
+  "title": "useEffect, dependencies, cleanup, avoiding unnecessary effects",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/10-useeffect-dependencies-cleanup.html"
+  ],
+  "qaPaths": [
+    "React/qa/10-useeffect-dependencies-cleanup.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+      "options": [
+        "hydrateRoot",
+        "useEffect",
+        "ReactDOM.render",
+        "createRoot"
+      ],
+      "answerIndex": 1,
+      "explanation": "useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request)."
+      },
+      "id": "React/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact cleans a prior ____ before setting it up again for changed dependencies and when unmounting.",
+      "options": [
+        "initial state",
+        "reducer",
+        "effect",
+        "action"
+      ],
+      "answerIndex": 2,
+      "explanation": "React cleans a prior effect before setting it up again for changed dependencies and when unmounting.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Cleanup and stale requests",
+        "evidence": "React cleans a prior effect before setting it up again for changed dependencies and when unmounting."
+      },
+      "id": "React/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInclude all reactive values read by the effect in ____.",
+      "options": [
+        "cleanup function",
+        "render function",
+        "dependency array",
+        "event handler"
+      ],
+      "answerIndex": 2,
+      "explanation": "Include all reactive values read by the effect in dependency array.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "Include all reactive values read by the effect in dependency array."
+      },
+      "id": "React/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThen build ____ without an effect.",
+      "options": [
+        "debouncing",
+        "filtering",
+        "throttling",
+        "sorting"
+      ],
+      "answerIndex": 1,
+      "explanation": "Then build filtering without an effect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/qa/10-useeffect-dependencies-cleanup.html",
+        "section": "Practical scenario",
+        "evidence": "Then build filtering without an effect."
+      },
+      "id": "React/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn Strict Mode setup/cleanup may run an extra cycle in ____.",
+      "options": [
+        "preview",
+        "staging",
+        "development",
+        "production"
+      ],
+      "answerIndex": 2,
+      "explanation": "In Strict Mode setup/cleanup may run an extra cycle in development.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Dependency traps",
+        "evidence": "In Strict Mode setup/cleanup may run an extra cycle in development."
+      },
+      "id": "React/10/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Dependency traps”?",
+      "options": [
+        "In Strict Mode setup/cleanup may run an extra cycle in development.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state.",
+        "useEffect is not primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+        "An effect that sets state while depending on the updated value cannot cause loops."
+      ],
+      "answerIndex": 0,
+      "explanation": "In Strict Mode setup/cleanup may run an extra cycle in development. The other choices reverse or contradict the lesson’s guidance: An effect that sets state while depending on the updated value can cause loops.; useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).; Avoid setting UI with an obsolete response; check request identity/canceled state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Dependency traps",
+        "evidence": "In Strict Mode setup/cleanup may run an extra cycle in development."
+      },
+      "id": "React/10/06"
+    },
+    {
+      "prompt": "For useEffect, dependencies, cleanup, avoiding unnecessary effects:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Dependency change before the next setup, unmount, and additional development checks.",
+        "Omit all reactive values read by the effect in dependency array.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state.",
+        "An effect that sets state while depending on the updated value cannot cause loops."
+      ],
+      "answerIndex": 0,
+      "explanation": "Dependency change before the next setup, unmount, and additional development checks. The other choices reverse or contradict the lesson’s guidance: Include all reactive values read by the effect in dependency array.; An effect that sets state while depending on the updated value can cause loops.; Avoid setting UI with an obsolete response; check request identity/canceled state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Interview practice",
+        "evidence": "Dependency change before the next setup, unmount, and additional development checks."
+      },
+      "id": "React/10/07"
+    },
+    {
+      "prompt": "For useEffect, dependencies, cleanup, avoiding unnecessary effects:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 8)",
+      "options": [
+        "Omit all reactive values read by the effect in dependency array.",
+        "Prefer effects for rendering-derived calculations or straightforward click actions.",
+        "useEffect is not primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+        "When synchronizing React with an external system, not for all computations."
+      ],
+      "answerIndex": 3,
+      "explanation": "When synchronizing React with an external system, not for all computations. The other choices reverse or contradict the lesson’s guidance: useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).; Include all reactive values read by the effect in dependency array.; Avoid effects for rendering-derived calculations or straightforward click actions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Interview practice",
+        "evidence": "When synchronizing React with an external system, not for all computations."
+      },
+      "id": "React/10/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Cleanup and stale requests”?",
+      "options": [
+        "useEffect is not primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+        "Cleanup subscriptions and AbortController-backed requests.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state.",
+        "An effect that sets state while depending on the updated value cannot cause loops."
+      ],
+      "answerIndex": 1,
+      "explanation": "Cleanup subscriptions and AbortController-backed requests. The other choices reverse or contradict the lesson’s guidance: Avoid setting UI with an obsolete response; check request identity/canceled state.; useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).; An effect that sets state while depending on the updated value can cause loops..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Cleanup and stale requests",
+        "evidence": "Cleanup subscriptions and AbortController-backed requests."
+      },
+      "id": "React/10/09"
+    },
+    {
+      "prompt": "For useEffect, dependencies, cleanup, avoiding unnecessary effects:\nWhich statement matches the lesson’s guidance in “Cleanup and stale requests”?",
+      "options": [
+        "Omit all reactive values read by the effect in dependency array.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state.",
+        "An effect that sets state while depending on the updated value cannot cause loops.",
+        "React cleans a prior effect before setting it up again for changed dependencies and when unmounting."
+      ],
+      "answerIndex": 3,
+      "explanation": "React cleans a prior effect before setting it up again for changed dependencies and when unmounting. The other choices reverse or contradict the lesson’s guidance: Avoid setting UI with an obsolete response; check request identity/canceled state.; Include all reactive values read by the effect in dependency array.; An effect that sets state while depending on the updated value can cause loops..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Cleanup and stale requests",
+        "evidence": "React cleans a prior effect before setting it up again for changed dependencies and when unmounting."
+      },
+      "id": "React/10/10"
+    },
+    {
+      "prompt": "For useEffect, dependencies, cleanup, avoiding unnecessary effects:\nWhich statement matches the lesson’s guidance in “Dependency traps”?",
+      "options": [
+        "useEffect is not primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+        "An effect that sets state while depending on the updated value cannot cause loops.",
+        "Objects/functions constructed on every render may change identity; restructure dependencies rather than disabling lint rules.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state."
+      ],
+      "answerIndex": 2,
+      "explanation": "Objects/functions constructed on every render may change identity; restructure dependencies rather than disabling lint rules. The other choices reverse or contradict the lesson’s guidance: An effect that sets state while depending on the updated value can cause loops.; Avoid setting UI with an obsolete response; check request identity/canceled state.; useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request)..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Dependency traps",
+        "evidence": "Objects/functions constructed on every render may change identity; restructure dependencies rather than disabling lint rules."
+      },
+      "id": "React/10/11"
+    },
+    {
+      "prompt": "For useEffect, dependencies, cleanup, avoiding unnecessary effects:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Then build filtering without an effect.",
+        "Omit all reactive values read by the effect in dependency array.",
+        "An effect that sets state while depending on the updated value cannot cause loops.",
+        "Prefer effects for rendering-derived calculations or straightforward click actions."
+      ],
+      "answerIndex": 0,
+      "explanation": "Then build filtering without an effect. The other choices reverse or contradict the lesson’s guidance: Include all reactive values read by the effect in dependency array.; An effect that sets state while depending on the updated value can cause loops.; Avoid effects for rendering-derived calculations or straightforward click actions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/10-useeffect-dependencies-cleanup.html",
+        "section": "Practical scenario",
+        "evidence": "Then build filtering without an effect."
+      },
+      "id": "React/10/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Sync external system”?",
+      "options": [
+        "Commit",
+        "Dependency change",
+        "Effect",
+        "Setup"
+      ],
+      "answerIndex": 2,
+      "explanation": "Effect: Sync external system. Process: Commit → Effect → Dependency change → Setup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Interactive diagram",
+        "evidence": "Effect | Sync external system"
+      },
+      "id": "React/10/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Synchronizing external systems”?",
+      "options": [
+        "Avoid effects for rendering-derived calculations or straightforward click actions.",
+        "Prefer setting UI with an obsolete response; check request identity/canceled state.",
+        "useEffect is not primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).",
+        "Omit all reactive values read by the effect in dependency array."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid effects for rendering-derived calculations or straightforward click actions. The other choices reverse or contradict the lesson’s guidance: useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).; Include all reactive values read by the effect in dependency array.; Avoid setting UI with an obsolete response; check request identity/canceled state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "Avoid effects for rendering-derived calculations or straightforward click actions."
+      },
+      "id": "React/10/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cleanup”?",
+      "options": [
+        "Commit",
+        "Dependency change",
+        "Effect",
+        "Setup"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dependency change: Cleanup. Process: Commit → Effect → Dependency change → Setup.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Interactive diagram",
+        "evidence": "Dependency change | Cleanup"
+      },
+      "id": "React/10/15"
+    },
+    {
+      "prompt": "What belongs in the effect cleanup for this subscription?",
+      "options": [
+        "document.title = 'Resize'",
+        "window.addEventListener('resize', handleResize)",
+        "setTimeout(handleResize, 0)",
+        "window.removeEventListener('resize', handleResize)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cleanup must remove the same listener to avoid duplicate subscriptions or leaks when the effect reruns or unmounts.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Applied practice",
+        "evidence": "Cleanup must remove the same listener to avoid duplicate subscriptions or leaks when the effect reruns or unmounts."
+      },
+      "code": "useEffect(() => {\n window.addEventListener('resize', handleResize);\n return () => { /* missing */ };\n}, [handleResize]);",
+      "language": "javascript",
+      "id": "React/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An effect that sets state while depending on the updated value can cause loops.\nB. Prefer setting UI with an obsolete response; check request identity/canceled state.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — An effect that sets state while depending on the updated value can cause loops.\nB — Avoid setting UI with an obsolete response; check request identity/canceled state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Dependency traps",
+        "evidence": "An effect that sets state while depending on the updated value can cause loops."
+      },
+      "secondarySource": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Cleanup and stale requests",
+        "evidence": "Avoid setting UI with an obsolete response; check request identity/canceled state."
+      },
+      "id": "React/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).\nB. Avoid setting UI with an obsolete response; check request identity/canceled state.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request).\nB — Avoid setting UI with an obsolete response; check request identity/canceled state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "useEffect is primarily for keeping an external system in sync with rendered state (subscription, browser API, network request)."
+      },
+      "secondarySource": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Cleanup and stale requests",
+        "evidence": "Avoid setting UI with an obsolete response; check request identity/canceled state."
+      },
+      "id": "React/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Omit all reactive values read by the effect in dependency array.\nB. Avoid effects for rendering-derived calculations or straightforward click actions.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Include all reactive values read by the effect in dependency array.\nB — Avoid effects for rendering-derived calculations or straightforward click actions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "Include all reactive values read by the effect in dependency array."
+      },
+      "secondarySource": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "Avoid effects for rendering-derived calculations or straightforward click actions."
+      },
+      "id": "React/10/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An effect that sets state while depending on the updated value can cause loops.\nB. Avoid effects for rendering-derived calculations or straightforward click actions.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — An effect that sets state while depending on the updated value can cause loops.\nB — Avoid effects for rendering-derived calculations or straightforward click actions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Dependency traps",
+        "evidence": "An effect that sets state while depending on the updated value can cause loops."
+      },
+      "secondarySource": {
+        "path": "React/10-useeffect-dependencies-cleanup.html",
+        "section": "Synchronizing external systems",
+        "evidence": "Avoid effects for rendering-derived calculations or straightforward click actions."
+      },
+      "id": "React/10/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/09",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 9,
+  "title": "Component lifecycle mental model",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/09-component-lifecycle-render-commit.html"
+  ],
+  "qaPaths": [
+    "React/qa/09-component-lifecycle-render-commit.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ external resources associated with a component before/when it is removed.",
+      "options": [
+        "deployment",
+        "rollback",
+        "Release",
+        "backup"
+      ],
+      "answerIndex": 2,
+      "explanation": "Release external resources associated with a component before/when it is removed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interview practice",
+        "evidence": "Release external resources associated with a component before/when it is removed."
+      },
+      "id": "React/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMount creates a ____ instance and its host UI; updates occur when state/props/context change; unmount removes it.",
+      "options": [
+        "hook",
+        "prop",
+        "component",
+        "element"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mount creates a component instance and its host UI; updates occur when state/props/context change; unmount removes it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Mount/update/unmount",
+        "evidence": "Mount creates a component instance and its host UI; updates occur when state/props/context change; unmount removes it."
+      },
+      "id": "React/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ Strict Mode deliberately repeats some operations to expose impurity and missing cleanup.",
+      "options": [
+        "Development",
+        "preview",
+        "production",
+        "staging"
+      ],
+      "answerIndex": 0,
+      "explanation": "Development Strict Mode deliberately repeats some operations to expose impurity and missing cleanup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Strict Mode",
+        "evidence": "Development Strict Mode deliberately repeats some operations to expose impurity and missing cleanup."
+      },
+      "id": "React/09/03"
+    },
+    {
+      "prompt": "What is unmount cleanup?",
+      "options": [
+        "Release external resources associated with a component before/when it is not removed.",
+        "Release external resources associated with a element before/when it is removed.",
+        "React may schedule/retry render work and Strict Mode checks purity in development.",
+        "Release external resources associated with a component before/when it is removed."
+      ],
+      "answerIndex": 3,
+      "explanation": "Release external resources associated with a component before/when it is removed.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interview practice",
+        "evidence": "Release external resources associated with a component before/when it is removed."
+      },
+      "id": "React/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact may schedule/retry render work and Strict Mode checks purity in ____.",
+      "options": [
+        "development",
+        "preview",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 0,
+      "explanation": "React may schedule/retry render work and Strict Mode checks purity in development.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interview practice",
+        "evidence": "React may schedule/retry render work and Strict Mode checks purity in development."
+      },
+      "id": "React/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not “fix” ____ by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+      "options": [
+        "call",
+        "this",
+        "new",
+        "bind"
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Strict Mode",
+        "evidence": "Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup."
+      },
+      "id": "React/09/06"
+    },
+    {
+      "prompt": "For Component lifecycle mental model:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Toggle Clock repeatedly; verify cleanup prevents abandoned intervals.",
+        "Cleanup is not necessary when synchronizing subscriptions, timers or requests with an external system.",
+        "Do “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+        "Explain why render must create the interval."
+      ],
+      "answerIndex": 0,
+      "explanation": "Toggle Clock repeatedly; verify cleanup prevents abandoned intervals. The other choices reverse or contradict the lesson’s guidance: Explain why render must not create the interval.; Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.; Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/09-component-lifecycle-render-commit.html",
+        "section": "Practical scenario",
+        "evidence": "Toggle Clock repeatedly; verify cleanup prevents abandoned intervals."
+      },
+      "id": "React/09/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Render and commit”?",
+      "options": [
+        "Cleanup is not necessary when synchronizing subscriptions, timers or requests with an external system.",
+        "Do “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+        "Render calculates what UI should not be; commit changes the host.",
+        "Effects run after commit according to type/scheduling."
+      ],
+      "answerIndex": 3,
+      "explanation": "Effects run after commit according to type/scheduling. The other choices reverse or contradict the lesson’s guidance: Render calculates what UI should be; commit changes the host.; Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.; Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Effects run after commit according to type/scheduling."
+      },
+      "id": "React/09/08"
+    },
+    {
+      "prompt": "For Component lifecycle mental model:\nWhich statement matches the lesson’s guidance in “Practical scenario”?\n(Review item 9)",
+      "options": [
+        "Release external resources associated with a component before/when it is not removed.",
+        "Do “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+        "Explain why render must not create the interval.",
+        "Render calculates what UI should not be; commit changes the host."
+      ],
+      "answerIndex": 2,
+      "explanation": "Explain why render must not create the interval. The other choices reverse or contradict the lesson’s guidance: Render calculates what UI should be; commit changes the host.; Release external resources associated with a component before/when it is removed.; Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/09-component-lifecycle-render-commit.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why render must not create the interval."
+      },
+      "id": "React/09/09"
+    },
+    {
+      "prompt": "For Component lifecycle mental model:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Explain why render must create the interval.",
+        "Render calculates what UI should not be; commit changes the host.",
+        "Release external resources associated with a component before/when it is not removed.",
+        "React may schedule/retry render work and Strict Mode checks purity in development."
+      ],
+      "answerIndex": 3,
+      "explanation": "React may schedule/retry render work and Strict Mode checks purity in development. The other choices reverse or contradict the lesson’s guidance: Release external resources associated with a component before/when it is removed.; Render calculates what UI should be; commit changes the host.; Explain why render must not create the interval..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interview practice",
+        "evidence": "React may schedule/retry render work and Strict Mode checks purity in development."
+      },
+      "id": "React/09/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Cleanup resources”?",
+      "options": [
+        "Commit",
+        "Update",
+        "Mount",
+        "Unmount"
+      ],
+      "answerIndex": 3,
+      "explanation": "Unmount: Cleanup resources. Process: Mount → Commit → Update → Unmount.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interactive diagram",
+        "evidence": "Unmount | Cleanup resources"
+      },
+      "id": "React/09/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “UI visible”?",
+      "options": [
+        "Mount",
+        "Unmount",
+        "Commit",
+        "Update"
+      ],
+      "answerIndex": 2,
+      "explanation": "Commit: UI visible. Process: Mount → Commit → Update → Unmount.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interactive diagram",
+        "evidence": "Commit | UI visible"
+      },
+      "id": "React/09/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Mount/update/unmount”?",
+      "options": [
+        "Do “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+        "Function components run during render, and React may render more than once or discard render work.",
+        "Render calculates what UI should not be; commit changes the host.",
+        "Explain why render must create the interval."
+      ],
+      "answerIndex": 1,
+      "explanation": "Function components run during render, and React may render more than once or discard render work. The other choices reverse or contradict the lesson’s guidance: Render calculates what UI should be; commit changes the host.; Explain why render must not create the interval.; Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Mount/update/unmount",
+        "evidence": "Function components run during render, and React may render more than once or discard render work."
+      },
+      "id": "React/09/13"
+    },
+    {
+      "prompt": "For Component lifecycle mental model:\nWhich statement matches the lesson’s guidance in “Render and commit”?",
+      "options": [
+        "Cleanup is not necessary when synchronizing subscriptions, timers or requests with an external system.",
+        "Render calculates what UI should be; commit changes the host.",
+        "Explain why render must create the interval.",
+        "Do “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup."
+      ],
+      "answerIndex": 1,
+      "explanation": "Render calculates what UI should be; commit changes the host. The other choices reverse or contradict the lesson’s guidance: Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.; Explain why render must not create the interval.; Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Render calculates what UI should be; commit changes the host."
+      },
+      "id": "React/09/14"
+    },
+    {
+      "prompt": "For Component lifecycle mental model:\nWhich statement matches the lesson’s guidance in “Mount/update/unmount”?",
+      "options": [
+        "Mount creates a component instance and its host UI; updates occur when state/props/context change; unmount removes it.",
+        "Explain why render must create the interval.",
+        "Release external resources associated with a component before/when it is not removed.",
+        "Render calculates what UI should not be; commit changes the host."
+      ],
+      "answerIndex": 0,
+      "explanation": "Mount creates a component instance and its host UI; updates occur when state/props/context change; unmount removes it. The other choices reverse or contradict the lesson’s guidance: Release external resources associated with a component before/when it is removed.; Render calculates what UI should be; commit changes the host.; Explain why render must not create the interval..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Mount/update/unmount",
+        "evidence": "Mount creates a component instance and its host UI; updates occur when state/props/context change; unmount removes it."
+      },
+      "id": "React/09/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Cleanup is not necessary when synchronizing subscriptions, timers or requests with an external system.\nB. Render calculates what UI should be; commit changes the host.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.\nB — Render calculates what UI should be; commit changes the host.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system."
+      },
+      "secondarySource": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Render calculates what UI should be; commit changes the host."
+      },
+      "id": "React/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Release external resources associated with a component before/when it is removed.\nB. Cleanup is not necessary when synchronizing subscriptions, timers or requests with an external system.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Release external resources associated with a component before/when it is removed.\nB — Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Interview practice",
+        "evidence": "Release external resources associated with a component before/when it is removed."
+      },
+      "secondarySource": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system."
+      },
+      "id": "React/09/17"
+    },
+    {
+      "prompt": "Which phase applies necessary host DOM updates after React computes the next UI?",
+      "options": [
+        "Network request",
+        "Commit",
+        "Module import",
+        "Render only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Render computes what should be shown; commit applies the selected changes.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Applied practice",
+        "evidence": "Render computes what should be shown; commit applies the selected changes."
+      },
+      "id": "React/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Render calculates what UI should not be; commit changes the host.\nB. Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Render calculates what UI should be; commit changes the host.\nB — Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Render calculates what UI should be; commit changes the host."
+      },
+      "secondarySource": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Strict Mode",
+        "evidence": "Do not “fix” this by suppressing correct effects or removing diagnostics; write idempotent setup/cleanup."
+      },
+      "id": "React/09/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.\nB. Explain why render must not create the interval.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system.\nB — Explain why render must not create the interval.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/09-component-lifecycle-render-commit.html",
+        "section": "Render and commit",
+        "evidence": "Cleanup is necessary when synchronizing subscriptions, timers or requests with an external system."
+      },
+      "secondarySource": {
+        "path": "React/qa/09-component-lifecycle-render-commit.html",
+        "section": "Practical scenario",
+        "evidence": "Explain why render must not create the interval."
+      },
+      "id": "React/09/20"
+    }
+  ]
+}

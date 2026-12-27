@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/03",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 3,
+  "title": "Middleware, order, custom middleware, error middleware",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/03-middleware-order-next-errors.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/03-middleware-order-next-errors.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress 4 requires explicit forwarding/wrapper for ____ errors.",
+      "options": [
+        "finally",
+        "then",
+        "catch",
+        "async"
+      ],
+      "answerIndex": 3,
+      "explanation": "Express 4 requires explicit forwarding/wrapper for async errors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Express 4 requires explicit forwarding/wrapper for async errors."
+      },
+      "id": "ExpressJS/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMiddleware runs in ____ order for matching requests.",
+      "options": [
+        "login",
+        "registration",
+        "logout",
+        "email verification"
+      ],
+      "answerIndex": 1,
+      "explanation": "Middleware runs in registration order for matching requests.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Middleware chain",
+        "evidence": "Middleware runs in registration order for matching requests."
+      },
+      "id": "ExpressJS/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nThrow a ____ error and verify 500 without secret stack.",
+      "options": [
+        "local",
+        "uncontrolled",
+        "global",
+        "derived"
+      ],
+      "answerIndex": 0,
+      "explanation": "Throw a local error and verify 500 without secret stack.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/03-middleware-order-next-errors.html",
+        "section": "Practical scenario",
+        "evidence": "Throw a local error and verify 500 without secret stack."
+      },
+      "id": "ExpressJS/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFour-argument error ____ signature matters.",
+      "options": [
+        "controller",
+        "middleware",
+        "service",
+        "repository"
+      ],
+      "answerIndex": 1,
+      "explanation": "Four-argument error middleware signature matters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Four-argument error middleware signature matters."
+      },
+      "id": "ExpressJS/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress 5 forwards ____ promises from returned async handlers.",
+      "options": [
+        "settled",
+        "pending",
+        "fulfilled",
+        "rejected"
+      ],
+      "answerIndex": 3,
+      "explanation": "Express 5 forwards rejected promises from returned async handlers.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Express 5 forwards rejected promises from returned async handlers."
+      },
+      "id": "ExpressJS/03/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Avoid hangs and duplicates”?",
+      "options": [
+        "If headers already sent in error middleware, delegate to default handler rather than writing again.",
+        "Every path must not send or delegate.",
+        "Do not keep authentication and validation separate responsibilities.",
+        "Do call next after sending a response."
+      ],
+      "answerIndex": 0,
+      "explanation": "If headers already sent in error middleware, delegate to default handler rather than writing again. The other choices reverse or contradict the lesson’s guidance: Every path must send or delegate.; Keep authentication and validation separate responsibilities.; Do not call next after sending a response..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "If headers already sent in error middleware, delegate to default handler rather than writing again."
+      },
+      "id": "ExpressJS/03/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Middleware chain”?",
+      "options": [
+        "Each handler sees changes from previous matching handlers and cannot terminate chain.",
+        "Every path must not send or delegate.",
+        "Place request IDs/logging, necessary parsing/security/authorization before relevant routes; 404 and error handlers near end.",
+        "Do call next after sending a response."
+      ],
+      "answerIndex": 2,
+      "explanation": "Place request IDs/logging, necessary parsing/security/authorization before relevant routes; 404 and error handlers near end. The other choices reverse or contradict the lesson’s guidance: Each handler sees changes from previous matching handlers and can terminate chain.; Do not call next after sending a response.; Every path must send or delegate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Middleware chain",
+        "evidence": "Place request IDs/logging, necessary parsing/security/authorization before relevant routes; 404 and error handlers near end."
+      },
+      "id": "ExpressJS/03/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "404",
+        "500",
+        "200",
+        "401"
+      ],
+      "answerIndex": 1,
+      "explanation": "Throw a local error and verify 500 without secret stack. In the example the missing token is 500.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Worked example",
+        "evidence": "app.use((req,res,next)=>{req.startedAt=Date.now();next()});\napp.get(\"/demo\",(req,res)=>res.json({elapsed:Date.now()-req.startedAt}));\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);res.status(500).json({error:\"Internal error\"})});"
+      },
+      "code": "app.use((req,res,next)=>{req.startedAt=Date.now();next()});\napp.get(\"/demo\",(req,res)=>res.json({elapsed:Date.now()-req.startedAt}));\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);res.status(____).json({error:\"Internal error\"})});",
+      "language": "express",
+      "id": "ExpressJS/03/08"
+    },
+    {
+      "prompt": "For Middleware, order, custom middleware, error middleware:\nWhich statement matches the lesson’s guidance in “Middleware chain”?",
+      "options": [
+        "Do not keep authentication and validation separate responsibilities.",
+        "Middleware runs in registration order for matching requests.",
+        "Each handler sees changes from previous matching handlers and cannot terminate chain.",
+        "Do call next after sending a response."
+      ],
+      "answerIndex": 1,
+      "explanation": "Middleware runs in registration order for matching requests. The other choices reverse or contradict the lesson’s guidance: Each handler sees changes from previous matching handlers and can terminate chain.; Keep authentication and validation separate responsibilities.; Do not call next after sending a response..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Middleware chain",
+        "evidence": "Middleware runs in registration order for matching requests."
+      },
+      "id": "ExpressJS/03/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Error routing”?",
+      "options": [
+        "Express 4 requires explicit forwarding/wrapper for async errors.",
+        "Each handler sees changes from previous matching handlers and cannot terminate chain.",
+        "Do call next after sending a response.",
+        "Every path must not send or delegate."
+      ],
+      "answerIndex": 0,
+      "explanation": "Express 4 requires explicit forwarding/wrapper for async errors. The other choices reverse or contradict the lesson’s guidance: Each handler sees changes from previous matching handlers and can terminate chain.; Do not call next after sending a response.; Every path must send or delegate..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Express 4 requires explicit forwarding/wrapper for async errors."
+      },
+      "id": "ExpressJS/03/10"
+    },
+    {
+      "prompt": "For Middleware, order, custom middleware, error middleware:\nWhich statement matches the lesson’s guidance in “Error routing”?",
+      "options": [
+        "Every path must not send or delegate.",
+        "Do call next after sending a response.",
+        "Each handler sees changes from previous matching handlers and cannot terminate chain.",
+        "Four-argument error middleware signature matters."
+      ],
+      "answerIndex": 3,
+      "explanation": "Four-argument error middleware signature matters. The other choices reverse or contradict the lesson’s guidance: Do not call next after sending a response.; Every path must send or delegate.; Each handler sees changes from previous matching handlers and can terminate chain..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Four-argument error middleware signature matters."
+      },
+      "id": "ExpressJS/03/11"
+    },
+    {
+      "prompt": "For Middleware, order, custom middleware, error middleware:\nWhich statement matches the lesson’s guidance in “Error routing”?\n(Review item 12)",
+      "options": [
+        "Do not keep authentication and validation separate responsibilities.",
+        "Each handler sees changes from previous matching handlers and cannot terminate chain.",
+        "Do call next after sending a response.",
+        "next(err) skips ordinary handlers and reaches error handling."
+      ],
+      "answerIndex": 3,
+      "explanation": "next(err) skips ordinary handlers and reaches error handling. The other choices reverse or contradict the lesson’s guidance: Each handler sees changes from previous matching handlers and can terminate chain.; Do not call next after sending a response.; Keep authentication and validation separate responsibilities..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "next(err) skips ordinary handlers and reaches error handling."
+      },
+      "id": "ExpressJS/03/12"
+    },
+    {
+      "prompt": "For Middleware, order, custom middleware, error middleware:\nWhich statement matches the lesson’s guidance in “Error routing”?\n(Review item 13)",
+      "options": [
+        "Express 5 forwards rejected promises from returned async handlers.",
+        "Do not keep authentication and validation separate responsibilities.",
+        "Do call next after sending a response.",
+        "Each handler sees changes from previous matching handlers and cannot terminate chain."
+      ],
+      "answerIndex": 0,
+      "explanation": "Express 5 forwards rejected promises from returned async handlers. The other choices reverse or contradict the lesson’s guidance: Each handler sees changes from previous matching handlers and can terminate chain.; Keep authentication and validation separate responsibilities.; Do not call next after sending a response..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Error routing",
+        "evidence": "Express 5 forwards rejected promises from returned async handlers."
+      },
+      "id": "ExpressJS/03/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Validation/auth”?",
+      "options": [
+        "Middleware 1",
+        "Request",
+        "Middleware 2",
+        "Handler or error"
+      ],
+      "answerIndex": 2,
+      "explanation": "Middleware 2: Validation/auth. Process: Request → Middleware 1 → Middleware 2 → Handler or error.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Interactive diagram",
+        "evidence": "Middleware 2 | Validation/auth"
+      },
+      "id": "ExpressJS/03/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Finish response”?",
+      "options": [
+        "Handler or error",
+        "Middleware 1",
+        "Middleware 2",
+        "Request"
+      ],
+      "answerIndex": 0,
+      "explanation": "Handler or error: Finish response. Process: Request → Middleware 1 → Middleware 2 → Handler or error.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Interactive diagram",
+        "evidence": "Handler or error | Finish response"
+      },
+      "id": "ExpressJS/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Every path must send or delegate.\nB. Keep authentication and validation separate responsibilities.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Every path must send or delegate.\nB — Keep authentication and validation separate responsibilities.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Every path must send or delegate."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Keep authentication and validation separate responsibilities."
+      },
+      "id": "ExpressJS/03/16"
+    },
+    {
+      "prompt": "A middleware has completed its check and should pass control onward without sending a response. What should it call?",
+      "options": [
+        "res.end()",
+        "req.url()",
+        "next()",
+        "app.listen()"
+      ],
+      "answerIndex": 2,
+      "explanation": "next transfers control to the next matching middleware or handler.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Applied practice",
+        "evidence": "next transfers control to the next matching middleware or handler."
+      },
+      "id": "ExpressJS/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep authentication and validation separate responsibilities.\nB. Do call next after sending a response.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep authentication and validation separate responsibilities.\nB — Do not call next after sending a response.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Keep authentication and validation separate responsibilities."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Do not call next after sending a response."
+      },
+      "id": "ExpressJS/03/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Each handler sees changes from previous matching handlers and can terminate chain.\nB. Do call next after sending a response.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Each handler sees changes from previous matching handlers and can terminate chain.\nB — Do not call next after sending a response.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Interview practice",
+        "evidence": "Each handler sees changes from previous matching handlers and can terminate chain."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Do not call next after sending a response."
+      },
+      "id": "ExpressJS/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Every path must send or delegate.\nB. Each handler sees changes from previous matching handlers and cannot terminate chain.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Every path must send or delegate.\nB — Each handler sees changes from previous matching handlers and can terminate chain.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Avoid hangs and duplicates",
+        "evidence": "Every path must send or delegate."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/03-middleware-order-next-errors.html",
+        "section": "Interview practice",
+        "evidence": "Each handler sees changes from previous matching handlers and can terminate chain."
+      },
+      "id": "ExpressJS/03/20"
+    }
+  ]
+}

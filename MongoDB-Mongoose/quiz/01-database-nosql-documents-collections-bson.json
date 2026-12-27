@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/01",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 1,
+  "title": "Database, NoSQL, documents, collections, BSON",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/01-database-nosql-documents-bson.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/01-database-nosql-documents-bson.html"
+  ],
+  "questions": [
+    {
+      "prompt": "BSON vs JSON?",
+      "options": [
+        "BSON supports binary representation and additional types.",
+        "No; application and database constraints can enforce shape.",
+        "Date supports binary representation and additional types.",
+        "ObjectId supports binary representation and additional types."
+      ],
+      "answerIndex": 0,
+      "explanation": "BSON supports binary representation and additional types.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interview practice",
+        "evidence": "BSON supports binary representation and additional types."
+      },
+      "id": "MongoDB-Mongoose/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFlexible schema does not imply no ____: choose structure based on access patterns, enforce shape and consider growth.",
+      "options": [
+        "request size limit",
+        "Helmet",
+        "CORS",
+        "validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Document design",
+        "evidence": "Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth."
+      },
+      "id": "MongoDB-Mongoose/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; application and ____ constraints can enforce shape.",
+      "options": [
+        "database",
+        "document",
+        "index",
+        "collection"
+      ],
+      "answerIndex": 0,
+      "explanation": "No; application and database constraints can enforce shape.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interview practice",
+        "evidence": "No; application and database constraints can enforce shape."
+      },
+      "id": "MongoDB-Mongoose/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMulti-document invariants may need transactions or redesigned ____.",
+      "options": [
+        "schema",
+        "collection",
+        "model",
+        "query"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-document invariants may need transactions or redesigned schema.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Query and atomicity",
+        "evidence": "Multi-document invariants may need transactions or redesigned schema."
+      },
+      "id": "MongoDB-Mongoose/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nFind selects documents by predicates; ____ chooses returned fields.",
+      "options": [
+        "sorting",
+        "projection",
+        "aggregation",
+        "pagination"
+      ],
+      "answerIndex": 1,
+      "explanation": "Find selects documents by predicates; projection chooses returned fields.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Query and atomicity",
+        "evidence": "Find selects documents by predicates; projection chooses returned fields."
+      },
+      "id": "MongoDB-Mongoose/01/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMongoDB stores ____ documents within collections and databases.",
+      "options": [
+        "Number",
+        "ObjectId",
+        "BSON",
+        "Date"
+      ],
+      "answerIndex": 2,
+      "explanation": "MongoDB stores BSON documents within collections and databases.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Database model",
+        "evidence": "MongoDB stores BSON documents within collections and databases."
+      },
+      "id": "MongoDB-Mongoose/01/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Database model”?",
+      "options": [
+        "No; application and database constraints cannot enforce shape.",
+        "MongoDB stores BSON documents within collections and databases.",
+        "Flexible schema does imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+        "A document does not have fields, nested arrays/objects and usually a unique _id."
+      ],
+      "answerIndex": 1,
+      "explanation": "MongoDB stores BSON documents within collections and databases. The other choices reverse or contradict the lesson’s guidance: A document has fields, nested arrays/objects and usually a unique _id.; Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.; No; application and database constraints can enforce shape..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Database model",
+        "evidence": "MongoDB stores BSON documents within collections and databases."
+      },
+      "id": "MongoDB-Mongoose/01/07"
+    },
+    {
+      "prompt": "For Database, NoSQL, documents, collections, BSON:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Related data cannot be embedded or referenced by ID.",
+        "Flexible schema does imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+        "BSON supports binary representation and additional types.",
+        "No; application and database constraints cannot enforce shape."
+      ],
+      "answerIndex": 2,
+      "explanation": "BSON supports binary representation and additional types. The other choices reverse or contradict the lesson’s guidance: No; application and database constraints can enforce shape.; Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.; Related data can be embedded or referenced by ID..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interview practice",
+        "evidence": "BSON supports binary representation and additional types."
+      },
+      "id": "MongoDB-Mongoose/01/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Namespace”?",
+      "options": [
+        "Query",
+        "Collection",
+        "Database",
+        "BSON"
+      ],
+      "answerIndex": 2,
+      "explanation": "Database: Namespace. Process: Database → Collection → BSON → Query.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interactive diagram",
+        "evidence": "Database | Namespace"
+      },
+      "id": "MongoDB-Mongoose/01/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Documents”?",
+      "options": [
+        "Collection",
+        "Database",
+        "BSON",
+        "Query"
+      ],
+      "answerIndex": 0,
+      "explanation": "Collection: Documents. Process: Database → Collection → BSON → Query.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interactive diagram",
+        "evidence": "Collection | Documents"
+      },
+      "id": "MongoDB-Mongoose/01/10"
+    },
+    {
+      "prompt": "For Database, NoSQL, documents, collections, BSON:\nWhich statement matches the lesson’s guidance in “Database model”?",
+      "options": [
+        "No; application and database constraints cannot enforce shape.",
+        "A document does not have fields, nested arrays/objects and usually a unique _id.",
+        "BSON extends JSON-like values with ObjectId, Date, binary and numeric types.",
+        "A single-document write is not atomic."
+      ],
+      "answerIndex": 2,
+      "explanation": "BSON extends JSON-like values with ObjectId, Date, binary and numeric types. The other choices reverse or contradict the lesson’s guidance: A document has fields, nested arrays/objects and usually a unique _id.; No; application and database constraints can enforce shape.; A single-document write is atomic..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Database model",
+        "evidence": "BSON extends JSON-like values with ObjectId, Date, binary and numeric types."
+      },
+      "id": "MongoDB-Mongoose/01/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Query and atomicity”?",
+      "options": [
+        "Related data cannot be embedded or referenced by ID.",
+        "Find selects documents by predicates; projection chooses returned fields.",
+        "A document does not have fields, nested arrays/objects and usually a unique _id.",
+        "A single-document write is not atomic."
+      ],
+      "answerIndex": 1,
+      "explanation": "Find selects documents by predicates; projection chooses returned fields. The other choices reverse or contradict the lesson’s guidance: A single-document write is atomic.; A document has fields, nested arrays/objects and usually a unique _id.; Related data can be embedded or referenced by ID..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Query and atomicity",
+        "evidence": "Find selects documents by predicates; projection chooses returned fields."
+      },
+      "id": "MongoDB-Mongoose/01/12"
+    },
+    {
+      "prompt": "For Database, NoSQL, documents, collections, BSON:\nWhich statement matches the lesson’s guidance in “Database model”?\n(Review item 13)",
+      "options": [
+        "Flexible schema does imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+        "A single-document write is not atomic.",
+        "A document has fields, nested arrays/objects and usually a unique _id.",
+        "Related data cannot be embedded or referenced by ID."
+      ],
+      "answerIndex": 2,
+      "explanation": "A document has fields, nested arrays/objects and usually a unique _id. The other choices reverse or contradict the lesson’s guidance: Related data can be embedded or referenced by ID.; Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.; A single-document write is atomic..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Database model",
+        "evidence": "A document has fields, nested arrays/objects and usually a unique _id."
+      },
+      "id": "MongoDB-Mongoose/01/13"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "ObjectId",
+        "BSON",
+        "Number",
+        "Date"
+      ],
+      "answerIndex": 3,
+      "explanation": "BSON extends JSON-like values with ObjectId, Date, binary and numeric types. In the example the missing token is Date.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Worked example",
+        "evidence": "use mern_training\ndb.notes.insertOne({title:\"CSS\",done:false,tags:[\"frontend\"],createdAt:new Date()})\ndb.notes.find({done:false})"
+      },
+      "code": "use mern_training\ndb.notes.insertOne({title:\"CSS\",done:false,tags:[\"frontend\"],createdAt:new ____()})\ndb.notes.find({done:false})",
+      "language": "mongo",
+      "id": "MongoDB-Mongoose/01/14"
+    },
+    {
+      "prompt": "For Database, NoSQL, documents, collections, BSON:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Insert two test documents, inspect ObjectId and Date types, compare BSON with JSON returned by an API.",
+        "A document does not have fields, nested arrays/objects and usually a unique _id.",
+        "No; application and database constraints cannot enforce shape.",
+        "Related data cannot be embedded or referenced by ID."
+      ],
+      "answerIndex": 0,
+      "explanation": "Insert two test documents, inspect ObjectId and Date types, compare BSON with JSON returned by an API. The other choices reverse or contradict the lesson’s guidance: Related data can be embedded or referenced by ID.; A document has fields, nested arrays/objects and usually a unique _id.; No; application and database constraints can enforce shape..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/01-database-nosql-documents-bson.html",
+        "section": "Practical scenario",
+        "evidence": "Insert two test documents, inspect ObjectId and Date types, compare BSON with JSON returned by an API."
+      },
+      "id": "MongoDB-Mongoose/01/15"
+    },
+    {
+      "prompt": "What is the closest MongoDB equivalent of a group of related records?",
+      "options": [
+        "Git branch",
+        "Collection",
+        "HTTP request",
+        "CSS module"
+      ],
+      "answerIndex": 1,
+      "explanation": "A collection contains BSON documents.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Applied practice",
+        "evidence": "A collection contains BSON documents."
+      },
+      "id": "MongoDB-Mongoose/01/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Related data can be embedded or referenced by ID.\nB. No; application and database constraints can enforce shape.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Related data can be embedded or referenced by ID.\nB — No; application and database constraints can enforce shape.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Document design",
+        "evidence": "Related data can be embedded or referenced by ID."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interview practice",
+        "evidence": "No; application and database constraints can enforce shape."
+      },
+      "id": "MongoDB-Mongoose/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Flexible schema does imply no validation: choose structure based on access patterns, enforce shape and consider growth.\nB. No; application and database constraints cannot enforce shape.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.\nB — No; application and database constraints can enforce shape.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Document design",
+        "evidence": "Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Interview practice",
+        "evidence": "No; application and database constraints can enforce shape."
+      },
+      "id": "MongoDB-Mongoose/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Related data cannot be embedded or referenced by ID.\nB. A single-document write is not atomic.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Related data can be embedded or referenced by ID.\nB — A single-document write is atomic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Document design",
+        "evidence": "Related data can be embedded or referenced by ID."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Query and atomicity",
+        "evidence": "A single-document write is atomic."
+      },
+      "id": "MongoDB-Mongoose/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A single-document write is not atomic.\nB. Flexible schema does imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — A single-document write is atomic.\nB — Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Query and atomicity",
+        "evidence": "A single-document write is atomic."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/01-database-nosql-documents-bson.html",
+        "section": "Document design",
+        "evidence": "Flexible schema does not imply no validation: choose structure based on access patterns, enforce shape and consider growth."
+      },
+      "id": "MongoDB-Mongoose/01/20"
+    }
+  ]
+}

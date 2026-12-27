@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/09",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 9,
+  "title": "CSRF, XSS, injection, NoSQL injection, brute-force risks",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/09-csrf-xss-injection-bruteforce.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/09-csrf-xss-injection-bruteforce.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nXSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich ____ and CSP defense-in-depth.",
+      "options": [
+        "doctype",
+        "link",
+        "head",
+        "HTML"
+      ],
+      "answerIndex": 3,
+      "explanation": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth."
+      },
+      "id": "Authentication-Security/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSRF sends unintended authenticated ____; XSS executes unintended content in page context.",
+      "options": [
+        "reducer",
+        "effect",
+        "action",
+        "dispatch"
+      ],
+      "answerIndex": 2,
+      "explanation": "CSRF sends unintended authenticated action; XSS executes unintended content in page context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interview practice",
+        "evidence": "CSRF sends unintended authenticated action; XSS executes unintended content in page context."
+      },
+      "id": "Authentication-Security/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ sends unintended authenticated action; XSS executes unintended content in page context.",
+      "options": [
+        "CORS",
+        "preflight",
+        "CSRF",
+        "same-origin policy"
+      ],
+      "answerIndex": 2,
+      "explanation": "CSRF sends unintended authenticated action; XSS executes unintended content in page context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interview practice",
+        "evidence": "CSRF sends unintended authenticated action; XSS executes unintended content in page context."
+      },
+      "id": "Authentication-Security/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSRF abuses automatically sent credentials for an unwanted ____; defend with suitable CSRF token/origin checks and SameSite layer.",
+      "options": [
+        "deep copy",
+        "shallow copy",
+        "mutation",
+        "reference"
+      ],
+      "answerIndex": 2,
+      "explanation": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer."
+      },
+      "id": "Authentication-Security/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate ____ types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "options": [
+        "array",
+        "primitive",
+        "function",
+        "reference"
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Injection",
+        "evidence": "Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands."
+      },
+      "id": "Authentication-Security/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/____ checks and SameSite layer.",
+      "options": [
+        "hostname",
+        "port",
+        "origin",
+        "path"
+      ],
+      "answerIndex": 2,
+      "explanation": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer."
+      },
+      "id": "Authentication-Security/09/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nValidate primitive types and allowlisted fields, use parameterized ____ queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "options": [
+        "field",
+        "index",
+        "document",
+        "database"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Injection",
+        "evidence": "Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands."
+      },
+      "id": "Authentication-Security/09/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRate-limit login/____/verification attempts, use secure password hashing, generic errors and monitoring.",
+      "options": [
+        "button",
+        "radio",
+        "reset",
+        "file"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rate-limit login/reset/verification attempts, use secure password hashing, generic errors and monitoring.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Brute-force defense",
+        "evidence": "Rate-limit login/reset/verification attempts, use secure password hashing, generic errors and monitoring."
+      },
+      "id": "Authentication-Security/09/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nXSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and ____ defense-in-depth.",
+      "options": [
+        "HSTS",
+        "CSP",
+        "HTTPS",
+        "CORS"
+      ],
+      "answerIndex": 1,
+      "explanation": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth."
+      },
+      "id": "Authentication-Security/09/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNo; enforce identity and ____ independently.",
+      "options": [
+        "authorization",
+        "auditing",
+        "authentication",
+        "identification"
+      ],
+      "answerIndex": 0,
+      "explanation": "No; enforce identity and authorization independently.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interview practice",
+        "evidence": "No; enforce identity and authorization independently."
+      },
+      "id": "Authentication-Security/09/10"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nXSS occurs when untrusted data becomes executable content; use context-safe output, trusted ____ for rich HTML and CSP defense-in-depth.",
+      "options": [
+        "schema validation",
+        "sanitization",
+        "authentication",
+        "authorization"
+      ],
+      "answerIndex": 1,
+      "explanation": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "XSS occurs when untrusted data becomes executable content; use context-safe output, trusted sanitization for rich HTML and CSP defense-in-depth."
+      },
+      "id": "Authentication-Security/09/11"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRate-limit ____/reset/verification attempts, use secure password hashing, generic errors and monitoring.",
+      "options": [
+        "login",
+        "logout",
+        "email verification",
+        "password reset"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rate-limit login/reset/verification attempts, use secure password hashing, generic errors and monitoring.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Brute-force defense",
+        "evidence": "Rate-limit login/reset/verification attempts, use secure password hashing, generic errors and monitoring."
+      },
+      "id": "Authentication-Security/09/12"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInput ____ and output encoding solve different problems.",
+      "options": [
+        "validation",
+        "rate limiting",
+        "request size limit",
+        "CORS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Input validation and output encoding solve different problems.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Injection",
+        "evidence": "Input validation and output encoding solve different problems."
+      },
+      "id": "Authentication-Security/09/13"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep resource/network limits and ____; test defensively in authorized synthetic environment only.",
+      "options": [
+        "key rotation",
+        "least privilege",
+        "environment variable",
+        "secret manager"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep resource/network limits and least privilege; test defensively in authorized synthetic environment only.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Brute-force defense",
+        "evidence": "Keep resource/network limits and least privilege; test defensively in authorized synthetic environment only."
+      },
+      "id": "Authentication-Security/09/14"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and ____ layer.",
+      "options": [
+        "HttpOnly",
+        "Domain",
+        "Secure",
+        "SameSite"
+      ],
+      "answerIndex": 3,
+      "explanation": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "CSRF/XSS",
+        "evidence": "CSRF abuses automatically sent credentials for an unwanted mutation; defend with suitable CSRF token/origin checks and SameSite layer."
+      },
+      "id": "Authentication-Security/09/15"
+    },
+    {
+      "prompt": "CSRF vs XSS?",
+      "options": [
+        "CSRF sends unintended authenticated action; XSS executes unintended content in page context.",
+        "preflight sends unintended authenticated action; XSS executes unintended content in page context.",
+        "same-origin policy sends unintended authenticated action; XSS executes unintended content in page context.",
+        "No; enforce identity and authorization independently."
+      ],
+      "answerIndex": 0,
+      "explanation": "CSRF sends unintended authenticated action; XSS executes unintended content in page context.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interview practice",
+        "evidence": "CSRF sends unintended authenticated action; XSS executes unintended content in page context."
+      },
+      "id": "Authentication-Security/09/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Type/allowed shape”?",
+      "options": [
+        "Input",
+        "Validate",
+        "Monitor",
+        "Protect"
+      ],
+      "answerIndex": 1,
+      "explanation": "Validate: Type/allowed shape. Process: Input → Validate → Protect → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interactive diagram",
+        "evidence": "Validate | Type/allowed shape"
+      },
+      "id": "Authentication-Security/09/17"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “CSRF/auth/output”?",
+      "options": [
+        "Validate",
+        "Monitor",
+        "Input",
+        "Protect"
+      ],
+      "answerIndex": 3,
+      "explanation": "Protect: CSRF/auth/output. Process: Input → Validate → Protect → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Interactive diagram",
+        "evidence": "Protect | CSRF/auth/output"
+      },
+      "id": "Authentication-Security/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep resource/network limits and least privilege; test defensively in authorized synthetic environment only.\nB. Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; always pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep resource/network limits and least privilege; test defensively in authorized synthetic environment only.\nB — Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Brute-force defense",
+        "evidence": "Keep resource/network limits and least privilege; test defensively in authorized synthetic environment only."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Injection",
+        "evidence": "Validate primitive types and allowlisted fields, use parameterized database queries/typed predicates; never pass untrusted object directly as selector, evaluate strings or interpolate shell commands."
+      },
+      "id": "Authentication-Security/09/19"
+    },
+    {
+      "prompt": "How should an API prevent untrusted query inputs from changing the intended MongoDB filter structure?",
+      "options": [
+        "Trust a browser-side hidden field",
+        "Pass arbitrary request objects directly to queries",
+        "Turn off all authentication",
+        "Validate expected types and construct an allowlisted query"
+      ],
+      "answerIndex": 3,
+      "explanation": "Server-side type validation and explicit query construction prevent unexpected operators and fields from being interpreted.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/09-csrf-xss-injection-bruteforce.html",
+        "section": "Applied practice",
+        "evidence": "Server-side type validation and explicit query construction prevent unexpected operators and fields from being interpreted."
+      },
+      "id": "Authentication-Security/09/20"
+    }
+  ]
+}

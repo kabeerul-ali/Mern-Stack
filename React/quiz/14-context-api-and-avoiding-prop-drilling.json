@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/14",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 14,
+  "title": "Context API and avoiding prop drilling",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/14-context-api-prop-drilling.html"
+  ],
+  "qaPaths": [
+    "React/qa/14-context-api-prop-drilling.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExplain when plain ____ are simpler.",
+      "options": [
+        "state",
+        "context",
+        "props",
+        "ref"
+      ],
+      "answerIndex": 2,
+      "explanation": "Explain when plain props are simpler.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/qa/14-context-api-prop-drilling.html",
+        "section": "Practical scenario",
+        "evidence": "Explain when plain props are simpler."
+      },
+      "id": "React/14/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not ____ changed context.",
+      "options": [
+        "block",
+        "inline-block",
+        "flex",
+        "inline"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Propagation and cost",
+        "evidence": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context."
+      },
+      "id": "React/14/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nContext lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, ____ reads the nearest provider.",
+      "options": [
+        "useCallback",
+        "useRef",
+        "useEffect",
+        "useContext"
+      ],
+      "answerIndex": 3,
+      "explanation": "Context lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, useContext reads the nearest provider.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Context purpose",
+        "evidence": "Context lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, useContext reads the nearest provider."
+      },
+      "id": "React/14/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA missing provider may fall back to created default; for required contexts ____ and fail clearly.",
+      "options": [
+        "type",
+        "unique",
+        "enum",
+        "validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "A missing provider may fall back to created default; for required contexts validate and fail clearly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "A missing provider may fall back to created default; for required contexts validate and fail clearly."
+      },
+      "id": "React/14/04"
+    },
+    {
+      "prompt": "Why use context?",
+      "options": [
+        "Consumers using that context receive the updated value and can render.",
+        "To provide a common value across descendants without manual hook chains.",
+        "To provide a common value across descendants without manual element chains.",
+        "To provide a common value across descendants without manual prop chains."
+      ],
+      "answerIndex": 3,
+      "explanation": "To provide a common value across descendants without manual prop chains.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interview practice",
+        "evidence": "To provide a common value across descendants without manual prop chains."
+      },
+      "id": "React/14/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nContext is not inherently a state-management library; pair with state/____ or a dedicated store when needed.",
+      "options": [
+        "dispatch",
+        "initial state",
+        "effect",
+        "reducer"
+      ],
+      "answerIndex": 3,
+      "explanation": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed."
+      },
+      "id": "React/14/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Provider design”?",
+      "options": [
+        "Explain when plain props are not simpler.",
+        "A missing provider may fall back to created default; for required contexts validate and fail clearly.",
+        "Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+        "Consumers using that context receive the updated value and cannot render."
+      ],
+      "answerIndex": 1,
+      "explanation": "A missing provider may fall back to created default; for required contexts validate and fail clearly. The other choices reverse or contradict the lesson’s guidance: Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.; Consumers using that context receive the updated value and can render.; Explain when plain props are simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "A missing provider may fall back to created default; for required contexts validate and fail clearly."
+      },
+      "id": "React/14/07"
+    },
+    {
+      "prompt": "For Context API and avoiding prop drilling:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Consumers using that context receive the updated value and cannot render.",
+        "To provide a common value across descendants without manual prop chains.",
+        "Explain when plain props are not simpler.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does block changed context."
+      ],
+      "answerIndex": 1,
+      "explanation": "To provide a common value across descendants without manual prop chains. The other choices reverse or contradict the lesson’s guidance: Consumers using that context receive the updated value and can render.; Explain when plain props are simpler.; Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interview practice",
+        "evidence": "To provide a common value across descendants without manual prop chains."
+      },
+      "id": "React/14/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Propagation and cost”?",
+      "options": [
+        "Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.",
+        "Explain when plain props are not simpler.",
+        "Consumers using that context receive the updated value and cannot render."
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context. The other choices reverse or contradict the lesson’s guidance: Consumers using that context receive the updated value and can render.; Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.; Explain when plain props are simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Propagation and cost",
+        "evidence": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context."
+      },
+      "id": "React/14/09"
+    },
+    {
+      "prompt": "For Context API and avoiding prop drilling:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 10)",
+      "options": [
+        "Explain when plain props are not simpler.",
+        "Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+        "Consumers using that context receive the updated value and can render.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does block changed context."
+      ],
+      "answerIndex": 2,
+      "explanation": "Consumers using that context receive the updated value and can render. The other choices reverse or contradict the lesson’s guidance: Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.; Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.; Explain when plain props are simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interview practice",
+        "evidence": "Consumers using that context receive the updated value and can render."
+      },
+      "id": "React/14/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Expose value”?",
+      "options": [
+        "Provider",
+        "Consumer",
+        "Update",
+        "Tree"
+      ],
+      "answerIndex": 0,
+      "explanation": "Provider: Expose value. Process: Provider → Tree → Consumer → Update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interactive diagram",
+        "evidence": "Provider | Expose value"
+      },
+      "id": "React/14/11"
+    },
+    {
+      "prompt": "For Context API and avoiding prop drilling:\nWhich statement matches the lesson’s guidance in “Propagation and cost”?",
+      "options": [
+        "Explain when plain props are not simpler.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does block changed context.",
+        "Consumers update when provider value changes identity.",
+        "Consumers using that context receive the updated value and cannot render."
+      ],
+      "answerIndex": 2,
+      "explanation": "Consumers update when provider value changes identity. The other choices reverse or contradict the lesson’s guidance: Consumers using that context receive the updated value and can render.; Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.; Explain when plain props are simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Propagation and cost",
+        "evidence": "Consumers update when provider value changes identity."
+      },
+      "id": "React/14/12"
+    },
+    {
+      "prompt": "For Context API and avoiding prop drilling:\nWhich statement matches the lesson’s guidance in “Provider design”?",
+      "options": [
+        "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+        "Explain when plain props are not simpler.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does block changed context.",
+        "Consumers using that context receive the updated value and cannot render."
+      ],
+      "answerIndex": 0,
+      "explanation": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed. The other choices reverse or contradict the lesson’s guidance: Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.; Consumers using that context receive the updated value and can render.; Explain when plain props are simpler..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed."
+      },
+      "id": "React/14/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “useContext”?",
+      "options": [
+        "Tree",
+        "Consumer",
+        "Provider",
+        "Update"
+      ],
+      "answerIndex": 1,
+      "explanation": "Consumer: useContext. Process: Provider → Tree → Consumer → Update.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interactive diagram",
+        "evidence": "Consumer | useContext"
+      },
+      "id": "React/14/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Context purpose”?",
+      "options": [
+        "Consumers using that context receive the updated value and cannot render.",
+        "Context lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, useContext reads the nearest provider.",
+        "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does block changed context.",
+        "Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed."
+      ],
+      "answerIndex": 1,
+      "explanation": "Context lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, useContext reads the nearest provider. The other choices reverse or contradict the lesson’s guidance: Consumers using that context receive the updated value and can render.; Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.; Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Context purpose",
+        "evidence": "Context lets descendants read a value provided by an ancestor without manually passing it through intermediate components. createContext establishes the context object, provider supplies value, useContext reads the nearest provider."
+      },
+      "id": "React/14/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Explain when plain props are simpler.\nB. Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Explain when plain props are simpler.\nB — Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/qa/14-context-api-prop-drilling.html",
+        "section": "Practical scenario",
+        "evidence": "Explain when plain props are simpler."
+      },
+      "secondarySource": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed."
+      },
+      "id": "React/14/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Context is inherently a state-management library; pair with state/reducer or a dedicated store when needed.\nB. Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed.\nB — Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Provider design",
+        "evidence": "Context is not inherently a state-management library; pair with state/reducer or a dedicated store when needed."
+      },
+      "secondarySource": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Propagation and cost",
+        "evidence": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context."
+      },
+      "id": "React/14/17"
+    },
+    {
+      "prompt": "A deeply nested component needs the current theme from an ancestor. Which React feature avoids passing the same prop through every layer?",
+      "options": [
+        "A portal alone",
+        "React.memo alone",
+        "Context",
+        "An array key"
+      ],
+      "answerIndex": 2,
+      "explanation": "Context lets descendants read a provider's value without intermediate prop passing.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Applied practice",
+        "evidence": "Context lets descendants read a provider's value without intermediate prop passing."
+      },
+      "id": "React/14/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Consumers using that context receive the updated value and can render.\nB. Explain when plain props are simpler.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Consumers using that context receive the updated value and can render.\nB — Explain when plain props are simpler.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interview practice",
+        "evidence": "Consumers using that context receive the updated value and can render."
+      },
+      "secondarySource": {
+        "path": "React/qa/14-context-api-prop-drilling.html",
+        "section": "Practical scenario",
+        "evidence": "Explain when plain props are simpler."
+      },
+      "id": "React/14/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.\nB. Consumers using that context receive the updated value and can render.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context.\nB — Consumers using that context receive the updated value and can render.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Propagation and cost",
+        "evidence": "Avoid one giant ever-changing context; split by concern and keep values stable when justified. memo on a consumer does not block changed context."
+      },
+      "secondarySource": {
+        "path": "React/14-context-api-prop-drilling.html",
+        "section": "Interview practice",
+        "evidence": "Consumers using that context receive the updated value and can render."
+      },
+      "id": "React/14/20"
+    }
+  ]
+}

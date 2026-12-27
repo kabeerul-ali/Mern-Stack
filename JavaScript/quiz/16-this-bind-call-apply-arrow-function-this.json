@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/16",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 16,
+  "title": "this, bind, call, apply; arrow-function this",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/15-this-call-apply-bind.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/15-this-call-apply-bind.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What happens with new on a bound constructor?",
+      "options": [
+        "Rebinding generally does not replace its already bound this.",
+        "Returns a new function with bound this and optionally preset leading arguments.",
+        "No; it returns a bound function.",
+        "Construction uses the new instance; bound this is ignored for construction."
+      ],
+      "answerIndex": 3,
+      "explanation": "Construction uses the new instance; bound this is ignored for construction.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Construction uses the new instance; bound this is ignored for construction."
+      },
+      "id": "JavaScript/16/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\ncall invokes immediately with separate arguments, apply invokes with an array-like ____ list, bind returns a callable with preset this and optional leading arguments.",
+      "options": [
+        "rest parameter",
+        "argument",
+        "spread syntax",
+        "parameter"
+      ],
+      "answerIndex": 1,
+      "explanation": "call invokes immediately with separate arguments, apply invokes with an array-like argument list, bind returns a callable with preset this and optional leading arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Explicit binding",
+        "evidence": "call invokes immediately with separate arguments, apply invokes with an array-like argument list, bind returns a callable with preset this and optional leading arguments."
+      },
+      "id": "JavaScript/16/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\ncall/apply: explicit thisArg; ____ boxing/ignored nullish behavior can vary by strictness.",
+      "options": [
+        "reference",
+        "array",
+        "function",
+        "primitive"
+      ],
+      "answerIndex": 3,
+      "explanation": "call/apply: explicit thisArg; primitive boxing/ignored nullish behavior can vary by strictness.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "this: call-site rules",
+        "evidence": "call/apply: explicit thisArg; primitive boxing/ignored nullish behavior can vary by strictness."
+      },
+      "id": "JavaScript/16/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____(obj.method, ...) can lose method receiver; bind or wrapper may be required.",
+      "options": [
+        "setInterval",
+        "setTimeout",
+        "clearTimeout",
+        "clearInterval"
+      ],
+      "answerIndex": 1,
+      "explanation": "setTimeout(obj.method, ...) can lose method receiver; bind or wrapper may be required.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Common traps",
+        "evidence": "setTimeout(obj.method, ...) can lose method receiver; bind or wrapper may be required."
+      },
+      "id": "JavaScript/16/04"
+    },
+    {
+      "prompt": "What determines this in a normal function?",
+      "options": [
+        "No; arrows use lexical this captured from their surrounding scope.",
+        "Invocation/call-site rules.",
+        "No; it returns a bound function.",
+        "The receiver is lost; standalone this follows strict/non-strict rules."
+      ],
+      "answerIndex": 1,
+      "explanation": "Invocation/call-site rules.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Invocation/call-site rules."
+      },
+      "id": "JavaScript/16/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRebinding generally does not ____ its already bound this.",
+      "options": [
+        "trim",
+        "slice",
+        "replace",
+        "split"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rebinding generally does not replace its already bound this.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Rebinding generally does not replace its already bound this."
+      },
+      "id": "JavaScript/16/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReturns a new function with bound ____ and optionally preset leading arguments.",
+      "options": [
+        "call",
+        "apply",
+        "bind",
+        "this"
+      ],
+      "answerIndex": 3,
+      "explanation": "Returns a new function with bound this and optionally preset leading arguments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Returns a new function with bound this and optionally preset leading arguments."
+      },
+      "id": "JavaScript/16/07"
+    },
+    {
+      "prompt": "What does call do?",
+      "options": [
+        "No; it returns a bound function.",
+        "Invokes immediately with explicit thisArg and separate arguments.",
+        "No; arrows use lexical this captured from their surrounding scope.",
+        "Returns a new function with bound this and optionally preset leading arguments."
+      ],
+      "answerIndex": 1,
+      "explanation": "Invokes immediately with explicit thisArg and separate arguments.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Invokes immediately with explicit thisArg and separate arguments."
+      },
+      "id": "JavaScript/16/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “this, bind, call, apply; arrow-function this”?",
+      "options": [
+        "Construction uses the new instance; bound this is not ignored for construction.",
+        "Avoid ordinary functions for methods that need a dynamic receiver.",
+        "The receiver is lost; standalone this follows strict/non-strict rules.",
+        "Rebinding generally does replace its already bound this."
+      ],
+      "answerIndex": 2,
+      "explanation": "The receiver is lost; standalone this follows strict/non-strict rules. The other choices reverse or contradict the lesson’s guidance: Rebinding generally does not replace its already bound this.; Construction uses the new instance; bound this is ignored for construction.; Use ordinary functions for methods that need a dynamic receiver..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "The receiver is lost; standalone this follows strict/non-strict rules."
+      },
+      "id": "JavaScript/16/09"
+    },
+    {
+      "prompt": "For this, bind, call, apply; arrow-function this:\nWhich statement matches the lesson’s guidance in “this, bind, call, apply; arrow-function this”?",
+      "options": [
+        "Construction uses the new instance; bound this is not ignored for construction.",
+        "The receiver is not lost; standalone this follows strict/non-strict rules.",
+        "To preserve intended receiver when passed/detached.",
+        "Rebinding generally does replace its already bound this."
+      ],
+      "answerIndex": 2,
+      "explanation": "To preserve intended receiver when passed/detached. The other choices reverse or contradict the lesson’s guidance: The receiver is lost; standalone this follows strict/non-strict rules.; Construction uses the new instance; bound this is ignored for construction.; Rebinding generally does not replace its already bound this..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "To preserve intended receiver when passed/detached."
+      },
+      "id": "JavaScript/16/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “this: call-site rules”?",
+      "options": [
+        "setTimeout(obj.method, ...) cannot lose method receiver; bind or wrapper may be required.",
+        "Detaching a method loses its receiver unless you bind it or call it with a receiver.",
+        "For obj.method(), the receiver is not obj; extracting the method and calling it loses that receiver.",
+        "call/apply: explicit thisArg; primitive boxing/ignored nullish behavior cannot vary by strictness."
+      ],
+      "answerIndex": 1,
+      "explanation": "Detaching a method loses its receiver unless you bind it or call it with a receiver. The other choices reverse or contradict the lesson’s guidance: setTimeout(obj.method, ...) can lose method receiver; bind or wrapper may be required.; For obj.method(), the receiver is obj; extracting the method and calling it loses that receiver.; call/apply: explicit thisArg; primitive boxing/ignored nullish behavior can vary by strictness..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "this: call-site rules",
+        "evidence": "Detaching a method loses its receiver unless you bind it or call it with a receiver."
+      },
+      "id": "JavaScript/16/11"
+    },
+    {
+      "prompt": "For this, bind, call, apply; arrow-function this:\nWhich statement matches the lesson’s guidance in “this, bind, call, apply; arrow-function this”?\n(Review item 12)",
+      "options": [
+        "Invokes immediately with explicit thisArg and array-like arguments.",
+        "The receiver is not lost; standalone this follows strict/non-strict rules.",
+        "Construction uses the new instance; bound this is not ignored for construction.",
+        "call/apply: explicit thisArg; primitive boxing/ignored nullish behavior cannot vary by strictness."
+      ],
+      "answerIndex": 0,
+      "explanation": "Invokes immediately with explicit thisArg and array-like arguments. The other choices reverse or contradict the lesson’s guidance: call/apply: explicit thisArg; primitive boxing/ignored nullish behavior can vary by strictness.; The receiver is lost; standalone this follows strict/non-strict rules.; Construction uses the new instance; bound this is ignored for construction..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Invokes immediately with explicit thisArg and array-like arguments."
+      },
+      "id": "JavaScript/16/12"
+    },
+    {
+      "prompt": "For this, bind, call, apply; arrow-function this:\nWhich statement matches the lesson’s guidance in “this, bind, call, apply; arrow-function this”?\n(Review item 13)",
+      "options": [
+        "For obj.method(), the receiver is not obj; extracting the method and calling it loses that receiver.",
+        "The receiver is not lost; standalone this follows strict/non-strict rules.",
+        "setTimeout(obj.method, ...) cannot lose method receiver; bind or wrapper may be required.",
+        "Calling as obj.method(), making obj the receiver."
+      ],
+      "answerIndex": 3,
+      "explanation": "Calling as obj.method(), making obj the receiver. The other choices reverse or contradict the lesson’s guidance: For obj.method(), the receiver is obj; extracting the method and calling it loses that receiver.; setTimeout(obj.method, ...) can lose method receiver; bind or wrapper may be required.; The receiver is lost; standalone this follows strict/non-strict rules..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Calling as obj.method(), making obj the receiver."
+      },
+      "id": "JavaScript/16/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Determine call-site”?",
+      "options": [
+        "Call expression",
+        "Function body",
+        "Receiver",
+        "Result"
+      ],
+      "answerIndex": 0,
+      "explanation": "Call expression: Determine call-site. Process: Call expression → Receiver → Function body → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Interactive diagram",
+        "evidence": "Call expression | Determine call-site"
+      },
+      "id": "JavaScript/16/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bind this”?",
+      "options": [
+        "Function body",
+        "Result",
+        "Call expression",
+        "Receiver"
+      ],
+      "answerIndex": 3,
+      "explanation": "Receiver: Bind this. Process: Call expression → Receiver → Function body → Result.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Interactive diagram",
+        "evidence": "Receiver | Bind this"
+      },
+      "id": "JavaScript/16/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Arrow functions do not own this; call/apply/bind cannot change their lexical this.\nB. Arrows capture surrounding lexical this and can be rebound by call/apply/bind; they are not constructors.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Arrow functions do not own this; call/apply/bind cannot change their lexical this.\nB — Arrows capture surrounding lexical this and cannot be rebound by call/apply/bind; they are not constructors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Common traps",
+        "evidence": "Arrow functions do not own this; call/apply/bind cannot change their lexical this."
+      },
+      "secondarySource": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Arrow and method pitfalls",
+        "evidence": "Arrows capture surrounding lexical this and cannot be rebound by call/apply/bind; they are not constructors."
+      },
+      "id": "JavaScript/16/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. When a bound function is not used with new, constructor semantics take precedence over the bound this.\nB. Arrows capture surrounding lexical this and cannot be rebound by call/apply/bind; they are not constructors.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — When a bound function is used with new, constructor semantics take precedence over the bound this.\nB — Arrows capture surrounding lexical this and cannot be rebound by call/apply/bind; they are not constructors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "bind",
+        "evidence": "When a bound function is used with new, constructor semantics take precedence over the bound this."
+      },
+      "secondarySource": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Arrow and method pitfalls",
+        "evidence": "Arrows capture surrounding lexical this and cannot be rebound by call/apply/bind; they are not constructors."
+      },
+      "id": "JavaScript/16/17"
+    },
+    {
+      "prompt": "What does bound() return?",
+      "options": [
+        "7",
+        "TypeError",
+        "The object itself",
+        "undefined"
+      ],
+      "answerIndex": 0,
+      "explanation": "bind returns a function with its this value fixed to the supplied object.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Applied practice",
+        "evidence": "bind returns a function with its this value fixed to the supplied object."
+      },
+      "code": "function get() { return this.x; }\nconst bound = get.bind({x: 7});",
+      "language": "javascript",
+      "id": "JavaScript/16/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Returns a new function; does invoke immediately:\nB. Construction uses the new instance; bound this is ignored for construction.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Returns a new function; does not invoke immediately:\nB — Construction uses the new instance; bound this is ignored for construction.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "bind",
+        "evidence": "Returns a new function; does not invoke immediately:"
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "Construction uses the new instance; bound this is ignored for construction."
+      },
+      "id": "JavaScript/16/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. For callbacks, use an arrow wrapper or bind intentionally. this is not distinct from lexical variable lookup.\nB. The receiver is lost; standalone this follows strict/non-strict rules.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — For callbacks, use an arrow wrapper or bind intentionally. this is distinct from lexical variable lookup.\nB — The receiver is lost; standalone this follows strict/non-strict rules.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/15-this-call-apply-bind.html",
+        "section": "Arrow and method pitfalls",
+        "evidence": "For callbacks, use an arrow wrapper or bind intentionally. this is distinct from lexical variable lookup."
+      },
+      "secondarySource": {
+        "path": "JavaScript/qa/15-this-call-apply-bind.html",
+        "section": "this, bind, call, apply; arrow-function this",
+        "evidence": "The receiver is lost; standalone this follows strict/non-strict rules."
+      },
+      "id": "JavaScript/16/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/15",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 15,
+  "title": "useReducer and state modeling",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/15-usereducer-state-modeling.html"
+  ],
+  "qaPaths": [
+    "React/qa/15-usereducer-state-modeling.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ is simpler for independent small values.",
+      "options": [
+        "useCallback",
+        "useContext",
+        "useMemo",
+        "useState"
+      ],
+      "answerIndex": 3,
+      "explanation": "useState is simpler for independent small values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "useState is simpler for independent small values."
+      },
+      "id": "React/15/01"
+    },
+    {
+      "prompt": "What does dispatch do?",
+      "options": [
+        "Queues an action that React processes using the Consumer.",
+        "Queues an action that React processes using the context.",
+        "Queues an action that React processes using the reducer.",
+        "Predictable transitions support replay/testing and React may call render-related logic more than once."
+      ],
+      "answerIndex": 2,
+      "explanation": "Queues an action that React processes using the reducer.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Interview practice",
+        "evidence": "Queues an action that React processes using the reducer."
+      },
+      "id": "React/15/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.",
+      "options": [
+        "useMemo",
+        "useReducer",
+        "useContext",
+        "useState"
+      ],
+      "answerIndex": 1,
+      "explanation": "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "State transition function",
+        "evidence": "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects."
+      },
+      "id": "React/15/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ for related transitions, e.g. request started/succeeded/failed or cart actions.",
+      "options": [
+        "action",
+        "dispatch",
+        "reducer",
+        "effect"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions."
+      },
+      "id": "React/15/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nuseState is simpler for independent ____ values.",
+      "options": [
+        "small",
+        "time",
+        "strong",
+        "blockquote"
+      ],
+      "answerIndex": 0,
+      "explanation": "useState is simpler for independent small values.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "useState is simpler for independent small values."
+      },
+      "id": "React/15/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep network calls in handlers/effects and ____ their results.",
+      "options": [
+        "effect",
+        "dispatch",
+        "reducer",
+        "action"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep network calls in handlers/effects and dispatch their results.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "Keep network calls in handlers/effects and dispatch their results."
+      },
+      "id": "React/15/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “State transition function”?",
+      "options": [
+        "Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+        "useState is not simpler for independent small values.",
+        "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should mutate state or perform effects.",
+        "Actions describe what happened, not UI DOM commands."
+      ],
+      "answerIndex": 3,
+      "explanation": "Actions describe what happened, not UI DOM commands. The other choices reverse or contradict the lesson’s guidance: useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.; Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.; useState is simpler for independent small values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "State transition function",
+        "evidence": "Actions describe what happened, not UI DOM commands."
+      },
+      "id": "React/15/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pure transition”?",
+      "options": [
+        "Action",
+        "Render",
+        "State",
+        "Reducer"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reducer: Pure transition. Process: Action → Reducer → State → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Reducer | Pure transition"
+      },
+      "id": "React/15/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Model constraints”?",
+      "options": [
+        "Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously.",
+        "Do not keep network calls in handlers/effects and dispatch their results.",
+        "useState is not simpler for independent small values.",
+        "Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions."
+      ],
+      "answerIndex": 0,
+      "explanation": "Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously. The other choices reverse or contradict the lesson’s guidance: Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.; useState is simpler for independent small values.; Keep network calls in handlers/effects and dispatch their results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously."
+      },
+      "id": "React/15/09"
+    },
+    {
+      "prompt": "For useReducer and state modeling:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should mutate state or perform effects.",
+        "Queues an action that React processes using the reducer.",
+        "Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+        "useState is not simpler for independent small values."
+      ],
+      "answerIndex": 1,
+      "explanation": "Queues an action that React processes using the reducer. The other choices reverse or contradict the lesson’s guidance: useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.; Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.; useState is simpler for independent small values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Interview practice",
+        "evidence": "Queues an action that React processes using the reducer."
+      },
+      "id": "React/15/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Display UI”?",
+      "options": [
+        "Render",
+        "State",
+        "Action",
+        "Reducer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Render: Display UI. Process: Action → Reducer → State → Render.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Interactive diagram",
+        "evidence": "Render | Display UI"
+      },
+      "id": "React/15/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “When choose state”?",
+      "options": [
+        "Do not keep network calls in handlers/effects and dispatch their results.",
+        "Reducers make transitions testable and cannot be combined with context for shared access.",
+        "useState is simpler for independent small values.",
+        "Keep states exhaustive, derive display values, and prefer impossible combinations such as loading and completed simultaneously."
+      ],
+      "answerIndex": 2,
+      "explanation": "useState is simpler for independent small values. The other choices reverse or contradict the lesson’s guidance: Keep network calls in handlers/effects and dispatch their results.; Reducers make transitions testable and can be combined with context for shared access.; Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "useState is simpler for independent small values."
+      },
+      "id": "React/15/12"
+    },
+    {
+      "prompt": "For useReducer and state modeling:\nWhich statement matches the lesson’s guidance in “Model constraints”?",
+      "options": [
+        "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should mutate state or perform effects.",
+        "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+        "Reducers make transitions testable and cannot be combined with context for shared access.",
+        "Keep states exhaustive, derive display values, and prefer impossible combinations such as loading and completed simultaneously."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions. The other choices reverse or contradict the lesson’s guidance: Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously.; useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.; Reducers make transitions testable and can be combined with context for shared access..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions."
+      },
+      "id": "React/15/13"
+    },
+    {
+      "prompt": "For useReducer and state modeling:\nWhich statement matches the lesson’s guidance in “When choose state”?",
+      "options": [
+        "Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+        "useState is not simpler for independent small values.",
+        "Reducers make transitions testable and can be combined with context for shared access.",
+        "Do not keep network calls in handlers/effects and dispatch their results."
+      ],
+      "answerIndex": 2,
+      "explanation": "Reducers make transitions testable and can be combined with context for shared access. The other choices reverse or contradict the lesson’s guidance: Keep network calls in handlers/effects and dispatch their results.; useState is simpler for independent small values.; Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "Reducers make transitions testable and can be combined with context for shared access."
+      },
+      "id": "React/15/14"
+    },
+    {
+      "prompt": "For useReducer and state modeling:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Predictable transitions support replay/testing and React may call render-related logic more than once.",
+        "Do not keep network calls in handlers/effects and dispatch their results.",
+        "Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+        "Reducers make transitions testable and cannot be combined with context for shared access."
+      ],
+      "answerIndex": 0,
+      "explanation": "Predictable transitions support replay/testing and React may call render-related logic more than once. The other choices reverse or contradict the lesson’s guidance: Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.; Reducers make transitions testable and can be combined with context for shared access.; Keep network calls in handlers/effects and dispatch their results..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Interview practice",
+        "evidence": "Predictable transitions support replay/testing and React may call render-related logic more than once."
+      },
+      "id": "React/15/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep states exhaustive, derive display values, and prefer impossible combinations such as loading and completed simultaneously.\nB. useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously.\nB — useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously."
+      },
+      "secondarySource": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "State transition function",
+        "evidence": "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects."
+      },
+      "id": "React/15/16"
+    },
+    {
+      "prompt": "Which function distributes an action to the reducer returned by useReducer?",
+      "options": [
+        "useMemo",
+        "setTimeout",
+        "render",
+        "dispatch"
+      ],
+      "answerIndex": 3,
+      "explanation": "dispatch sends an action; the reducer computes the next state.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Applied practice",
+        "evidence": "dispatch sends an action; the reducer computes the next state."
+      },
+      "id": "React/15/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep states exhaustive, derive display values, and prefer impossible combinations such as loading and completed simultaneously.\nB. Do not keep network calls in handlers/effects and dispatch their results.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously.\nB — Keep network calls in handlers/effects and dispatch their results.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Keep states exhaustive, derive display values, and avoid impossible combinations such as loading and completed simultaneously."
+      },
+      "secondarySource": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "Keep network calls in handlers/effects and dispatch their results."
+      },
+      "id": "React/15/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep network calls in handlers/effects and dispatch their results.\nB. Reducers make transitions testable and cannot be combined with context for shared access.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep network calls in handlers/effects and dispatch their results.\nB — Reducers make transitions testable and can be combined with context for shared access.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "Keep network calls in handlers/effects and dispatch their results."
+      },
+      "secondarySource": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "When choose state",
+        "evidence": "Reducers make transitions testable and can be combined with context for shared access."
+      },
+      "id": "React/15/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should mutate state or perform effects.\nB. Avoid reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects.\nB — Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "State transition function",
+        "evidence": "useReducer manages state via a pure reducer (state, action) => nextState. dispatch schedules an action; reducer should not mutate state or perform effects."
+      },
+      "secondarySource": {
+        "path": "React/15-usereducer-state-modeling.html",
+        "section": "Model constraints",
+        "evidence": "Use reducer for related transitions, e.g. request started/succeeded/failed or cart actions."
+      },
+      "id": "React/15/20"
+    }
+  ]
+}

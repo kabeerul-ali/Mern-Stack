@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/01",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 1,
+  "title": "Authentication vs authorization",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/01-authentication-vs-authorization.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/01-authentication-vs-authorization.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAuthentication verifies claimed identity using credentials/session/token; authorization decides whether ____ authenticated actor may perform a particular action on a resource.",
+      "options": [
+        "new",
+        "this",
+        "apply",
+        "bind"
+      ],
+      "answerIndex": 1,
+      "explanation": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Identity",
+        "evidence": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource."
+      },
+      "id": "Authentication-Security/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ and audit denied/sensitive actions with safe metadata.",
+      "options": [
+        "environment variable",
+        "least privilege",
+        "key rotation",
+        "secret manager"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use least privilege and audit denied/sensitive actions with safe metadata.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Examples",
+        "evidence": "Use least privilege and audit denied/sensitive actions with safe metadata."
+      },
+      "id": "Authentication-Security/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAuthentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular ____ on a resource.",
+      "options": [
+        "initial state",
+        "effect",
+        "action",
+        "dispatch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Identity",
+        "evidence": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource."
+      },
+      "id": "Authentication-Security/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "options": [
+        "Authentication",
+        "resource-level access",
+        "role-based access",
+        "ownership check"
+      ],
+      "answerIndex": 0,
+      "explanation": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Identity",
+        "evidence": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource."
+      },
+      "id": "Authentication-Security/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAuthenticate before protected route, use validated server ____ to establish actor, then evaluate action and ownership/role.",
+      "options": [
+        "cache entry",
+        "session",
+        "request",
+        "connection"
+      ],
+      "answerIndex": 1,
+      "explanation": "Authenticate before protected route, use validated server session to establish actor, then evaluate action and ownership/role.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Server boundary",
+        "evidence": "Authenticate before protected route, use validated server session to establish actor, then evaluate action and ownership/role."
+      },
+      "id": "Authentication-Security/01/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAuthentication verifies claimed identity using credentials/____/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "options": [
+        "session",
+        "commit",
+        "atomicity",
+        "transaction"
+      ],
+      "answerIndex": 0,
+      "explanation": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Identity",
+        "evidence": "Authentication verifies claimed identity using credentials/session/token; authorization decides whether this authenticated actor may perform a particular action on a resource."
+      },
+      "id": "Authentication-Security/01/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAuthenticate before protected route, use validated server session to establish actor, then evaluate ____ and ownership/role.",
+      "options": [
+        "initial state",
+        "reducer",
+        "action",
+        "dispatch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Authenticate before protected route, use validated server session to establish actor, then evaluate action and ownership/role.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Server boundary",
+        "evidence": "Authenticate before protected route, use validated server session to establish actor, then evaluate action and ownership/role."
+      },
+      "id": "Authentication-Security/01/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIdentity verification vs permission ____.",
+      "options": [
+        "trade-off",
+        "evidence",
+        "decision",
+        "result"
+      ],
+      "answerIndex": 2,
+      "explanation": "Identity verification vs permission decision.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interview practice",
+        "evidence": "Identity verification vs permission decision."
+      },
+      "id": "Authentication-Security/01/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBackend for each protected ____/resource.",
+      "options": [
+        "dispatch",
+        "reducer",
+        "initial state",
+        "action"
+      ],
+      "answerIndex": 3,
+      "explanation": "Backend for each protected action/resource.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interview practice",
+        "evidence": "Backend for each protected action/resource."
+      },
+      "id": "Authentication-Security/01/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNeither client-supplied ID nor ____ role alone proves either.",
+      "options": [
+        "load balancer",
+        "router",
+        "DNS resolver",
+        "browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Neither client-supplied ID nor browser role alone proves either.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Identity",
+        "evidence": "Neither client-supplied ID nor browser role alone proves either."
+      },
+      "id": "Authentication-Security/01/10"
+    },
+    {
+      "prompt": "Which stage follows “Policy” in the lesson diagram?",
+      "options": [
+        "Policy",
+        "Actor",
+        "Decision",
+        "Credentials"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Credentials | Actor | Policy | Decision"
+      },
+      "id": "Authentication-Security/01/11"
+    },
+    {
+      "prompt": "Which stage follows “Actor” in the lesson diagram?",
+      "options": [
+        "Actor",
+        "Decision",
+        "Policy",
+        "Credentials"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Credentials | Actor | Policy | Decision"
+      },
+      "id": "Authentication-Security/01/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trusted session”?",
+      "options": [
+        "Credentials",
+        "Policy",
+        "Decision",
+        "Actor"
+      ],
+      "answerIndex": 3,
+      "explanation": "Actor: Trusted session. Process: Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Actor | Trusted session"
+      },
+      "id": "Authentication-Security/01/13"
+    },
+    {
+      "prompt": "For Authentication vs authorization:\nWhich statement belongs to the lesson’s “Interview practice” section?",
+      "options": [
+        "Backend for each protected action/resource.",
+        "Use least privilege and audit denied/sensitive actions with safe metadata.",
+        "Neither client-supplied ID nor browser role alone proves either.",
+        "Default deny, return appropriate 401/403/404, and recheck for every operation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Backend for each protected action/resource.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interview practice",
+        "evidence": "Backend for each protected action/resource."
+      },
+      "id": "Authentication-Security/01/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Allow/deny”?",
+      "options": [
+        "Credentials",
+        "Decision",
+        "Policy",
+        "Actor"
+      ],
+      "answerIndex": 1,
+      "explanation": "Decision: Allow/deny. Process: Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Decision | Allow/deny"
+      },
+      "id": "Authentication-Security/01/15"
+    },
+    {
+      "prompt": "For Authentication vs authorization:\nIn the lesson’s process, which stage corresponds to “Verify identity”?",
+      "options": [
+        "Actor",
+        "Decision",
+        "Policy",
+        "Credentials"
+      ],
+      "answerIndex": 3,
+      "explanation": "Credentials: Verify identity. Process: Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Credentials | Verify identity"
+      },
+      "id": "Authentication-Security/01/16"
+    },
+    {
+      "prompt": "Which stage follows “Credentials” in the lesson diagram?",
+      "options": [
+        "Policy",
+        "Actor",
+        "Decision",
+        "Credentials"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Credentials | Actor | Policy | Decision"
+      },
+      "id": "Authentication-Security/01/17"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Check action and resource”?",
+      "options": [
+        "Policy",
+        "Credentials",
+        "Decision",
+        "Actor"
+      ],
+      "answerIndex": 0,
+      "explanation": "Policy: Check action and resource. Process: Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Policy | Check action and resource"
+      },
+      "id": "Authentication-Security/01/18"
+    },
+    {
+      "prompt": "For Authentication vs authorization:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Credentials",
+        "Actor",
+        "Policy",
+        "Decision"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Credentials → Actor → Policy → Decision.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Interactive diagram",
+        "evidence": "Credentials | Actor | Policy | Decision"
+      },
+      "id": "Authentication-Security/01/19"
+    },
+    {
+      "prompt": "A logged-in customer requests another customer's private order. What must the API validate?",
+      "options": [
+        "Only whether the frontend shows the order link",
+        "Only whether the request body is JSON",
+        "Only whether the token exists",
+        "Resource-level authorization and ownership"
+      ],
+      "answerIndex": 3,
+      "explanation": "Authentication establishes identity; resource-level authorization checks whether that identity may access the particular order.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/01-authentication-vs-authorization.html",
+        "section": "Applied practice",
+        "evidence": "Authentication establishes identity; resource-level authorization checks whether that identity may access the particular order."
+      },
+      "id": "Authentication-Security/01/20"
+    }
+  ]
+}

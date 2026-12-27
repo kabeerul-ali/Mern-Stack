@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/12",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 12,
+  "title": "useMemo, useCallback, memo and performance trade-offs",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/12-memo-usememo-usecallback-performance.html"
+  ],
+  "qaPaths": [
+    "React/qa/12-memo-usememo-usecallback-performance.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nuseMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a ____ when props compare equal (by default Object.is per prop).",
+      "options": [
+        "component",
+        "state",
+        "hook",
+        "context"
+      ],
+      "answerIndex": 0,
+      "explanation": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Memoization semantics",
+        "evidence": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop)."
+      },
+      "id": "React/12/01"
+    },
+    {
+      "prompt": "What is useMemo vs useCallback?",
+      "options": [
+        "useMemo caches a value; useCallback caches a function reference.",
+        "useMemo caches a value; useEffect caches a function reference.",
+        "No. State/context changes and other factors can still render.",
+        "useMemo caches a value; useReducer caches a function reference."
+      ],
+      "answerIndex": 0,
+      "explanation": "useMemo caches a value; useCallback caches a function reference.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Interview practice",
+        "evidence": "useMemo caches a value; useCallback caches a function reference."
+      },
+      "id": "React/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "options": [
+        "useReducer",
+        "useRef",
+        "useEffect",
+        "useMemo"
+      ],
+      "answerIndex": 3,
+      "explanation": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Memoization semantics",
+        "evidence": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop)."
+      },
+      "id": "React/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nuseMemo caches a calculation result by dependencies; ____ caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "options": [
+        "useState",
+        "useEffect",
+        "useCallback",
+        "useContext"
+      ],
+      "answerIndex": 2,
+      "explanation": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Memoization semantics",
+        "evidence": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop)."
+      },
+      "id": "React/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nuseMemo caches a calculation ____ by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "options": [
+        "task",
+        "result",
+        "STAR",
+        "action"
+      ],
+      "answerIndex": 1,
+      "explanation": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Memoization semantics",
+        "evidence": "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop)."
+      },
+      "id": "React/12/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse measured expensive work or identity-sensitive child ____, not every operation.",
+      "options": [
+        "state",
+        "props",
+        "ref",
+        "context"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use measured expensive work or identity-sensitive child props, not every operation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Use measured expensive work or identity-sensitive child props, not every operation."
+      },
+      "id": "React/12/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "Avoid measured expensive work or identity-sensitive child props, not every operation.",
+        "Passing a freshly created object cannot defeat a memoized child.",
+        "Caching does not have comparison, memory and complexity costs.",
+        "Never rely on memoization to preserve semantic state."
+      ],
+      "answerIndex": 3,
+      "explanation": "Never rely on memoization to preserve semantic state. The other choices reverse or contradict the lesson’s guidance: Passing a freshly created object can defeat a memoized child.; Caching has comparison, memory and complexity costs.; Use measured expensive work or identity-sensitive child props, not every operation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Never rely on memoization to preserve semantic state."
+      },
+      "id": "React/12/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Dependencies”?",
+      "options": [
+        "Compare",
+        "Inputs",
+        "Profile",
+        "Reuse"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inputs: Dependencies. Process: Inputs → Compare → Reuse → Profile.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Interactive diagram",
+        "evidence": "Inputs | Dependencies"
+      },
+      "id": "React/12/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Measure tradeoff”?",
+      "options": [
+        "Inputs",
+        "Reuse",
+        "Compare",
+        "Profile"
+      ],
+      "answerIndex": 3,
+      "explanation": "Profile: Measure tradeoff. Process: Inputs → Compare → Reuse → Profile.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Interactive diagram",
+        "evidence": "Profile | Measure tradeoff"
+      },
+      "id": "React/12/09"
+    },
+    {
+      "prompt": "For useMemo, useCallback, memo and performance trade-offs:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?",
+      "options": [
+        "Caching has comparison, memory and complexity costs.",
+        "Always rely on memoization to preserve semantic state.",
+        "Avoid measured expensive work or identity-sensitive child props, not every operation.",
+        "Passing a freshly created object cannot defeat a memoized child."
+      ],
+      "answerIndex": 0,
+      "explanation": "Caching has comparison, memory and complexity costs. The other choices reverse or contradict the lesson’s guidance: Never rely on memoization to preserve semantic state.; Passing a freshly created object can defeat a memoized child.; Use measured expensive work or identity-sensitive child props, not every operation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Caching has comparison, memory and complexity costs."
+      },
+      "id": "React/12/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Profiling”?",
+      "options": [
+        "Do not treat React Compiler/tooling availability as project-specific.",
+        "Caching does not have comparison, memory and complexity costs.",
+        "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo cannot skip rerendering a component when props compare equal (by default Object.is per prop).",
+        "Use React DevTools Profiler to identify costly commits and unnecessary renders."
+      ],
+      "answerIndex": 3,
+      "explanation": "Use React DevTools Profiler to identify costly commits and unnecessary renders. The other choices reverse or contradict the lesson’s guidance: Treat React Compiler/tooling availability as project-specific.; useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop).; Caching has comparison, memory and complexity costs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Use React DevTools Profiler to identify costly commits and unnecessary renders."
+      },
+      "id": "React/12/11"
+    },
+    {
+      "prompt": "For useMemo, useCallback, memo and performance trade-offs:\nWhich statement matches the lesson’s guidance in “Profiling”?",
+      "options": [
+        "useMemo caches a calculation result by dependencies; useCallback caches function identity; memo cannot skip rerendering a component when props compare equal (by default Object.is per prop).",
+        "Passing a freshly created object cannot defeat a memoized child.",
+        "Treat React Compiler/tooling availability as project-specific.",
+        "Avoid React DevTools Profiler to identify costly commits and unnecessary renders."
+      ],
+      "answerIndex": 2,
+      "explanation": "Treat React Compiler/tooling availability as project-specific. The other choices reverse or contradict the lesson’s guidance: Use React DevTools Profiler to identify costly commits and unnecessary renders.; Passing a freshly created object can defeat a memoized child.; useMemo caches a calculation result by dependencies; useCallback caches function identity; memo can skip rerendering a component when props compare equal (by default Object.is per prop)..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Treat React Compiler/tooling availability as project-specific."
+      },
+      "id": "React/12/12"
+    },
+    {
+      "prompt": "For useMemo, useCallback, memo and performance trade-offs:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?\n(Review item 13)",
+      "options": [
+        "Caching does not have comparison, memory and complexity costs.",
+        "Avoid measured expensive work or identity-sensitive child props, not every operation.",
+        "Passing a freshly created object can defeat a memoized child.",
+        "Always rely on memoization to preserve semantic state."
+      ],
+      "answerIndex": 2,
+      "explanation": "Passing a freshly created object can defeat a memoized child. The other choices reverse or contradict the lesson’s guidance: Use measured expensive work or identity-sensitive child props, not every operation.; Never rely on memoization to preserve semantic state.; Caching has comparison, memory and complexity costs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Passing a freshly created object can defeat a memoized child."
+      },
+      "id": "React/12/13"
+    },
+    {
+      "prompt": "For useMemo, useCallback, memo and performance trade-offs:\nWhich statement matches the lesson’s guidance in “Tradeoffs”?\n(Review item 14)",
+      "options": [
+        "Passing a freshly created object cannot defeat a memoized child.",
+        "Use measured expensive work or identity-sensitive child props, not every operation.",
+        "Always rely on memoization to preserve semantic state.",
+        "Caching does not have comparison, memory and complexity costs."
+      ],
+      "answerIndex": 1,
+      "explanation": "Use measured expensive work or identity-sensitive child props, not every operation. The other choices reverse or contradict the lesson’s guidance: Passing a freshly created object can defeat a memoized child.; Caching has comparison, memory and complexity costs.; Never rely on memoization to preserve semantic state..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Use measured expensive work or identity-sensitive child props, not every operation."
+      },
+      "id": "React/12/14"
+    },
+    {
+      "prompt": "For useMemo, useCallback, memo and performance trade-offs:\nWhich statement matches the lesson’s guidance in “Profiling”?\n(Review item 15)",
+      "options": [
+        "Fix state locality and expensive effects first, then stabilize relevant values/callbacks.",
+        "Avoid React DevTools Profiler to identify costly commits and unnecessary renders.",
+        "Avoid measured expensive work or identity-sensitive child props, not every operation.",
+        "Do not treat React Compiler/tooling availability as project-specific."
+      ],
+      "answerIndex": 0,
+      "explanation": "Fix state locality and expensive effects first, then stabilize relevant values/callbacks. The other choices reverse or contradict the lesson’s guidance: Treat React Compiler/tooling availability as project-specific.; Use React DevTools Profiler to identify costly commits and unnecessary renders.; Use measured expensive work or identity-sensitive child props, not every operation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Fix state locality and expensive effects first, then stabilize relevant values/callbacks."
+      },
+      "id": "React/12/15"
+    },
+    {
+      "prompt": "Which hook memoizes a calculated value according to dependencies?",
+      "options": [
+        "useReducer",
+        "useMemo",
+        "useCallback",
+        "useRef"
+      ],
+      "answerIndex": 1,
+      "explanation": "useMemo caches a calculation result; useCallback memoizes a function reference.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Applied practice",
+        "evidence": "useMemo caches a calculation result; useCallback memoizes a function reference."
+      },
+      "id": "React/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not treat React Compiler/tooling availability as project-specific.\nB. Caching does not have comparison, memory and complexity costs.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Treat React Compiler/tooling availability as project-specific.\nB — Caching has comparison, memory and complexity costs.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Treat React Compiler/tooling availability as project-specific."
+      },
+      "secondarySource": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Caching has comparison, memory and complexity costs."
+      },
+      "id": "React/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Passing a freshly created object can defeat a memoized child.\nB. Avoid measured expensive work or identity-sensitive child props, not every operation.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Passing a freshly created object can defeat a memoized child.\nB — Use measured expensive work or identity-sensitive child props, not every operation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Passing a freshly created object can defeat a memoized child."
+      },
+      "secondarySource": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Use measured expensive work or identity-sensitive child props, not every operation."
+      },
+      "id": "React/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Treat React Compiler/tooling availability as project-specific.\nB. Never rely on memoization to preserve semantic state.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Treat React Compiler/tooling availability as project-specific.\nB — Never rely on memoization to preserve semantic state.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Treat React Compiler/tooling availability as project-specific."
+      },
+      "secondarySource": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Never rely on memoization to preserve semantic state."
+      },
+      "id": "React/12/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always rely on memoization to preserve semantic state.\nB. Avoid React DevTools Profiler to identify costly commits and unnecessary renders.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Never rely on memoization to preserve semantic state.\nB — Use React DevTools Profiler to identify costly commits and unnecessary renders.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Tradeoffs",
+        "evidence": "Never rely on memoization to preserve semantic state."
+      },
+      "secondarySource": {
+        "path": "React/12-memo-usememo-usecallback-performance.html",
+        "section": "Profiling",
+        "evidence": "Use React DevTools Profiler to identify costly commits and unnecessary renders."
+      },
+      "id": "React/12/20"
+    }
+  ]
+}

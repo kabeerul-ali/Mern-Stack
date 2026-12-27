@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "HTML/12",
+  "subject": "HTML",
+  "phase": 1,
+  "topicNumber": 12,
+  "title": "Native validation: required, min/max, minlength/maxlength, pattern, type",
+  "questionCount": 20,
+  "lessonPaths": [
+    "HTML/10-form-validation-advanced-controls.html"
+  ],
+  "qaPaths": [
+    "HTML/qa/10-form-validation-advanced-controls.html"
+  ],
+  "questions": [
+    {
+      "prompt": "For Native validation: required, min/max, minlength/maxlength, pattern, type:\nWhat is form validation?",
+      "options": [
+        "label validation checks whether the values entered by a user follow the rules required by an application.",
+        "Form validation checks whether the values entered by a user follow the rules required by an application.",
+        "The client can be modified or bypassed entirely.",
+        "Pass an empty string; a non-empty string keeps the control invalid."
+      ],
+      "answerIndex": 1,
+      "explanation": "Form validation checks whether the values entered by a user follow the rules required by an application.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "Form validation checks whether the values entered by a user follow the rules required by an application."
+      },
+      "id": "HTML/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nServer-side ____ runs on the server and is required for security and data integrity.",
+      "options": [
+        "validation",
+        "request size limit",
+        "CORS",
+        "rate limiting"
+      ],
+      "answerIndex": 0,
+      "explanation": "Server-side validation runs on the server and is required for security and data integrity.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interview questions and answers",
+        "evidence": "Server-side validation runs on the server and is required for security and data integrity."
+      },
+      "id": "HTML/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ can happen in two places:",
+      "options": [
+        "Helmet",
+        "rate limiting",
+        "CORS",
+        "Validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Validation can happen in two places:",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "Validation can happen in two places:"
+      },
+      "id": "HTML/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA required field must not be ____.",
+      "options": [
+        "empty",
+        "success",
+        "loading",
+        "idle"
+      ],
+      "answerIndex": 0,
+      "explanation": "A required field must not be empty.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "A required field must not be empty."
+      },
+      "id": "HTML/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nWhat is the difference between readonly and disabled?Readonly values are generally submitted; disabled ____ are not submitted and are skipped by constraint validation.",
+      "options": [
+        "sandbox",
+        "preload",
+        "controls",
+        "muted"
+      ],
+      "answerIndex": 2,
+      "explanation": "What is the difference between readonly and disabled?Readonly values are generally submitted; disabled controls are not submitted and are skipped by constraint validation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interview questions and answers",
+        "evidence": "What is the difference between readonly and disabled?Readonly values are generally submitted; disabled controls are not submitted and are skipped by constraint validation."
+      },
+      "id": "HTML/12/05"
+    },
+    {
+      "prompt": "Why validate again on the server?",
+      "options": [
+        "Pass an empty string; a non-empty string keeps the control invalid.",
+        "The client cannot be modified or bypassed entirely.",
+        "Form validation checks whether the values entered by a user follow the rules required by an application.",
+        "The client can be modified or bypassed entirely."
+      ],
+      "answerIndex": 3,
+      "explanation": "The client can be modified or bypassed entirely.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interview practice",
+        "evidence": "The client can be modified or bypassed entirely."
+      },
+      "id": "HTML/12/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ provides suggestions while still allowing users to type their own value.",
+      "options": [
+        "legend",
+        "datalist",
+        "input",
+        "form"
+      ],
+      "answerIndex": 1,
+      "explanation": "A datalist provides suggestions while still allowing users to type their own value.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "datalist",
+        "evidence": "A datalist provides suggestions while still allowing users to type their own value."
+      },
+      "id": "HTML/12/07"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "npm",
+        "libuv",
+        "browser",
+        "Node.js"
+      ],
+      "answerIndex": 2,
+      "explanation": "What does novalidate do?It disables automatic browser constraint validation for that form submission. In the example the missing token is browser.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "novalidate and formnovalidate",
+        "evidence": "<form action=\"/register\" method=\"post\" novalidate>\n  <input type=\"email\" name=\"email\" required>\n  <button type=\"submit\">Submit without browser validation</button>\n</form>"
+      },
+      "code": "<form action=\"/register\" method=\"post\" novalidate>\n  <input type=\"email\" name=\"email\" required>\n  <button type=\"submit\">Submit without ____ validation</button>\n</form>",
+      "language": "html",
+      "id": "HTML/12/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "file",
+        "submit",
+        "checkbox",
+        "radio"
+      ],
+      "answerIndex": 1,
+      "explanation": "formnovalidate on a submit button skips that automatic validation for that particular submission. In the example the missing token is submit.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Complete example",
+        "evidence": "  <label for=\"userId\">User ID</label>\n  <input id=\"userId\" name=\"userId\" value=\"USR-1024\" readonly>\n\n  <button type=\"submit\">Register</button>\n  <button type=\"reset\">Reset</button>\n</form>"
+      },
+      "code": "  <label for=\"userId\">User ID</label>\n  <input id=\"userId\" name=\"userId\" value=\"USR-1024\" readonly>\n\n  <button type=\"____\">Register</button>\n  <button type=\"reset\">Reset</button>\n</form>",
+      "language": "html",
+      "id": "HTML/12/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Client versus server validation”?",
+      "options": [
+        "Do not validate, normalize and authorize server-side.",
+        "Native validation improves UX, not security.",
+        "Browser validation improves user experience but is a security boundary.",
+        "Server-side validation runs on the server and is not required for security and data integrity."
+      ],
+      "answerIndex": 1,
+      "explanation": "Native validation improves UX, not security. The other choices reverse or contradict the lesson’s guidance: Browser validation improves user experience but is not a security boundary.; Server-side validation runs on the server and is required for security and data integrity.; Validate, normalize and authorize server-side..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Client versus server validation",
+        "evidence": "Native validation improves UX, not security."
+      },
+      "id": "HTML/12/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Input event”?",
+      "options": [
+        "Feedback",
+        "Constraint check",
+        "Enter value",
+        "Submit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Enter value: Input event. Process: Enter value → Constraint check → Feedback → Submit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interactive diagram",
+        "evidence": "Enter value | Input event"
+      },
+      "id": "HTML/12/11"
+    },
+    {
+      "prompt": "For Native validation: required, min/max, minlength/maxlength, pattern, type:\nWhich statement matches the lesson’s guidance in “Client versus server validation”?",
+      "options": [
+        "A caller cannot bypass it by sending a request directly or changing markup.",
+        "Do rely on disabled inputs, hidden inputs or readonly values as trusted identity or price data.",
+        "Validate, normalize and authorize server-side.",
+        "Never validate and normalize data on the server."
+      ],
+      "answerIndex": 2,
+      "explanation": "Validate, normalize and authorize server-side. The other choices reverse or contradict the lesson’s guidance: Always validate and normalize data on the server.; A caller can bypass it by sending a request directly or changing markup.; Do not rely on disabled inputs, hidden inputs or readonly values as trusted identity or price data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Client versus server validation",
+        "evidence": "Validate, normalize and authorize server-side."
+      },
+      "id": "HTML/12/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “minlength and maxlength”?",
+      "options": [
+        "What is not HTML form validation?It checks user input against rules such as required values, length, format, and numeric range.",
+        "Do not set numeric or date limits and permitted increments.",
+        "What is not a datalist?It supplies suggestions for an input while allowing custom text entry.",
+        "Set minimum and maximum text length."
+      ],
+      "answerIndex": 3,
+      "explanation": "Set minimum and maximum text length. The other choices reverse or contradict the lesson’s guidance: What is a datalist?It supplies suggestions for an input while allowing custom text entry.; Set numeric or date limits and permitted increments.; What is HTML form validation?It checks user input against rules such as required values, length, format, and numeric range..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "minlength and maxlength",
+        "evidence": "Set minimum and maximum text length."
+      },
+      "id": "HTML/12/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “min, max, and step”?",
+      "options": [
+        "Do not set minimum and maximum text length.",
+        "Set numeric or date limits and permitted increments.",
+        "What is not HTML form validation?It checks user input against rules such as required values, length, format, and numeric range.",
+        "What is not a datalist?It supplies suggestions for an input while allowing custom text entry."
+      ],
+      "answerIndex": 1,
+      "explanation": "Set numeric or date limits and permitted increments. The other choices reverse or contradict the lesson’s guidance: Set minimum and maximum text length.; What is HTML form validation?It checks user input against rules such as required values, length, format, and numeric range.; What is a datalist?It supplies suggestions for an input while allowing custom text entry..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "min, max, and step",
+        "evidence": "Set numeric or date limits and permitted increments."
+      },
+      "id": "HTML/12/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Server independently checks”?",
+      "options": [
+        "Submit",
+        "Feedback",
+        "Constraint check",
+        "Enter value"
+      ],
+      "answerIndex": 0,
+      "explanation": "Submit: Server independently checks. Process: Enter value → Constraint check → Feedback → Submit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interactive diagram",
+        "evidence": "Submit | Server independently checks"
+      },
+      "id": "HTML/12/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do rely on disabled inputs, hidden inputs or readonly values as trusted identity or price data.\nB. Server-side validation runs on the server and is not required for security and data integrity.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not rely on disabled inputs, hidden inputs or readonly values as trusted identity or price data.\nB — Server-side validation runs on the server and is required for security and data integrity.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Client versus server validation",
+        "evidence": "Do not rely on disabled inputs, hidden inputs or readonly values as trusted identity or price data."
+      },
+      "secondarySource": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interview questions and answers",
+        "evidence": "Server-side validation runs on the server and is required for security and data integrity."
+      },
+      "id": "HTML/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never trust client-side validation alone.\nB. What is not HTML form validation?It checks user input against rules such as required values, length, format, and numeric range.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Never trust client-side validation alone.\nB — What is HTML form validation?It checks user input against rules such as required values, length, format, and numeric range.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "Never trust client-side validation alone."
+      },
+      "secondarySource": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Interview questions and answers",
+        "evidence": "What is HTML form validation?It checks user input against rules such as required values, length, format, and numeric range."
+      },
+      "id": "HTML/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Browser validation improves user experience but is a security boundary.\nB. Do not set minimum and maximum text length.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Browser validation improves user experience but is not a security boundary.\nB — Set minimum and maximum text length.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/qa/10-form-validation-advanced-controls.html",
+        "section": "Interview revision",
+        "evidence": "Browser validation improves user experience but is not a security boundary."
+      },
+      "secondarySource": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "minlength and maxlength",
+        "evidence": "Set minimum and maximum text length."
+      },
+      "id": "HTML/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. An email field must contain a valid email address.\nB. A required field must be empty.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — An email field must contain a valid email address.\nB — A required field must not be empty.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "An email field must contain a valid email address."
+      },
+      "secondarySource": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "What is form validation?",
+        "evidence": "A required field must not be empty."
+      },
+      "id": "HTML/12/19"
+    },
+    {
+      "prompt": "Which input configuration enforces a minimum value of 18 using native validation?",
+      "options": [
+        "type=\"number\" value=\"18\"",
+        "type=\"text\" maxlength=\"18\"",
+        "type=\"number\" min=\"18\"",
+        "type=\"text\" placeholder=\"18\""
+      ],
+      "answerIndex": 2,
+      "explanation": "min constrains the numeric value; value initializes it and placeholder merely hints.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "HTML/10-form-validation-advanced-controls.html",
+        "section": "Applied practice",
+        "evidence": "min constrains the numeric value; value initializes it and placeholder merely hints."
+      },
+      "id": "HTML/12/20"
+    }
+  ]
+}

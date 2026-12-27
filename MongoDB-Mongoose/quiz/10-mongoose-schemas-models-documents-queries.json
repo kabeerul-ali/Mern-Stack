@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/10",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 10,
+  "title": "Mongoose schemas, models, documents, queries",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/10-mongoose-schema-model-document-query.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine models once per connection, connect before serving, handle ____/duplicate/connection errors.",
+      "options": [
+        "CORS",
+        "request size limit",
+        "rate limiting",
+        "validation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Define models once per connection, connect before serving, handle validation/duplicate/connection errors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Define models once per connection, connect before serving, handle validation/duplicate/connection errors."
+      },
+      "id": "MongoDB-Mongoose/10/01"
+    },
+    {
+      "prompt": "What describes fields, types and validation rules in Mongoose?",
+      "options": [
+        "Document instance",
+        "HTTP endpoint",
+        "Connection URI",
+        "Schema"
+      ],
+      "answerIndex": 3,
+      "explanation": "A schema defines the document structure and associated behavior.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Applied practice",
+        "evidence": "A schema defines the document structure and associated behavior."
+      },
+      "id": "MongoDB-Mongoose/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCasting converts according to ____ where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+      "options": [
+        "collection",
+        "query",
+        "schema",
+        "model"
+      ],
+      "answerIndex": 2,
+      "explanation": "Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Casting and lean",
+        "evidence": "Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads."
+      },
+      "id": "MongoDB-Mongoose/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDocument instance has data and save; ____ is chainable and executes on await/exec.",
+      "options": [
+        "schema",
+        "query",
+        "collection",
+        "model"
+      ],
+      "answerIndex": 1,
+      "explanation": "Document instance has data and save; query is chainable and executes on await/exec.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Schema/model",
+        "evidence": "Document instance has data and save; query is chainable and executes on await/exec."
+      },
+      "id": "MongoDB-Mongoose/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse appropriate update validators and ____ unique indexes.",
+      "options": [
+        "field",
+        "database",
+        "collection",
+        "document"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use appropriate update validators and database unique indexes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Use appropriate update validators and database unique indexes."
+      },
+      "id": "MongoDB-Mongoose/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse appropriate update validators and database ____ indexes.",
+      "options": [
+        "unique",
+        "required",
+        "default",
+        "enum"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use appropriate update validators and database unique indexes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Use appropriate update validators and database unique indexes."
+      },
+      "id": "MongoDB-Mongoose/10/06"
+    },
+    {
+      "prompt": "Which operation constructs a query to find documents matching a condition?",
+      "options": [
+        "mongoose.disconnect(filter)",
+        "Model.find(filter)",
+        "document.toString(filter)",
+        "new Schema(filter)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Model.find returns a query for matching documents.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Applied practice",
+        "evidence": "Model.find returns a query for matching documents."
+      },
+      "id": "MongoDB-Mongoose/10/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDocument instance has data and save; query is chainable and executes on ____/exec.",
+      "options": [
+        "then",
+        "catch",
+        "await",
+        "finally"
+      ],
+      "answerIndex": 2,
+      "explanation": "Document instance has data and save; query is chainable and executes on await/exec.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Schema/model",
+        "evidence": "Document instance has data and save; query is chainable and executes on await/exec."
+      },
+      "id": "MongoDB-Mongoose/10/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Filter”?",
+      "options": [
+        "Model",
+        "Schema",
+        "Query",
+        "Document"
+      ],
+      "answerIndex": 2,
+      "explanation": "Query: Filter. Process: Schema → Model → Query → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Interactive diagram",
+        "evidence": "Query | Filter"
+      },
+      "id": "MongoDB-Mongoose/10/09"
+    },
+    {
+      "prompt": "Which API creates a model from a schema?",
+      "options": [
+        "mongoose.model(name, schema)",
+        "mongoose.connect(schema)",
+        "JSON.parse(schema)",
+        "new URL(schema)"
+      ],
+      "answerIndex": 0,
+      "explanation": "mongoose.model compiles a model that provides collection operations and document creation.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Applied practice",
+        "evidence": "mongoose.model compiles a model that provides collection operations and document creation."
+      },
+      "id": "MongoDB-Mongoose/10/10"
+    },
+    {
+      "prompt": "Which method can save changes made to an existing Mongoose document?",
+      "options": [
+        "document.save()",
+        "document.populateOnly()",
+        "document.close()",
+        "JSON.stringify(document)"
+      ],
+      "answerIndex": 0,
+      "explanation": "save persists document changes and runs relevant document validation and middleware.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Applied practice",
+        "evidence": "save persists document changes and runs relevant document validation and middleware."
+      },
+      "id": "MongoDB-Mongoose/10/11"
+    },
+    {
+      "prompt": "For Mongoose schemas, models, documents, queries:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Casting converts according to schema where supported; it does authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+        "Plain object reads without ordinary hydration.",
+        "Document instance has data and save; query is not chainable and executes on await/exec.",
+        "Avoid appropriate update validators and database unique indexes."
+      ],
+      "answerIndex": 1,
+      "explanation": "Plain object reads without ordinary hydration. The other choices reverse or contradict the lesson’s guidance: Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.; Document instance has data and save; query is chainable and executes on await/exec.; Use appropriate update validators and database unique indexes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Interview practice",
+        "evidence": "Plain object reads without ordinary hydration."
+      },
+      "id": "MongoDB-Mongoose/10/12"
+    },
+    {
+      "prompt": "For Mongoose schemas, models, documents, queries:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Model",
+        "Query",
+        "Document",
+        "Schema"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Schema → Model → Query → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Model | Query | Document"
+      },
+      "id": "MongoDB-Mongoose/10/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Schema/model”?",
+      "options": [
+        "Document instance has data and save; query is not chainable and executes on await/exec.",
+        "Casting converts according to schema where supported; it does authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+        "Schema defines typed paths, defaults, validators, indexes and hooks; model compiles schema into collection operations.",
+        "Avoid appropriate update validators and database unique indexes."
+      ],
+      "answerIndex": 2,
+      "explanation": "Schema defines typed paths, defaults, validators, indexes and hooks; model compiles schema into collection operations. The other choices reverse or contradict the lesson’s guidance: Use appropriate update validators and database unique indexes.; Document instance has data and save; query is chainable and executes on await/exec.; Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Schema/model",
+        "evidence": "Schema defines typed paths, defaults, validators, indexes and hooks; model compiles schema into collection operations."
+      },
+      "id": "MongoDB-Mongoose/10/14"
+    },
+    {
+      "prompt": "Which stage follows “Schema” in the lesson diagram?",
+      "options": [
+        "Document",
+        "Model",
+        "Schema",
+        "Query"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Schema → Model → Query → Document.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Model | Query | Document"
+      },
+      "id": "MongoDB-Mongoose/10/15"
+    },
+    {
+      "prompt": "For Mongoose schemas, models, documents, queries:\nWhich statement matches the lesson’s guidance in “Errors”?",
+      "options": [
+        "Document instance has data and save; query is not chainable and executes on await/exec.",
+        "Casting converts according to schema where supported; it does authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+        "Avoid appropriate update validators and database unique indexes.",
+        "Define models once per connection, connect before serving, handle validation/duplicate/connection errors."
+      ],
+      "answerIndex": 3,
+      "explanation": "Define models once per connection, connect before serving, handle validation/duplicate/connection errors. The other choices reverse or contradict the lesson’s guidance: Use appropriate update validators and database unique indexes.; Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.; Document instance has data and save; query is chainable and executes on await/exec..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Define models once per connection, connect before serving, handle validation/duplicate/connection errors."
+      },
+      "id": "MongoDB-Mongoose/10/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use appropriate update validators and database unique indexes.\nB. Document instance has data and save; query is chainable and executes on await/exec.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use appropriate update validators and database unique indexes.\nB — Document instance has data and save; query is chainable and executes on await/exec.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Use appropriate update validators and database unique indexes."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Schema/model",
+        "evidence": "Document instance has data and save; query is chainable and executes on await/exec."
+      },
+      "id": "MongoDB-Mongoose/10/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Casting converts according to schema where supported; it does authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.\nB. Use appropriate update validators and database unique indexes.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.\nB — Use appropriate update validators and database unique indexes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Casting and lean",
+        "evidence": "Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Errors",
+        "evidence": "Use appropriate update validators and database unique indexes."
+      },
+      "id": "MongoDB-Mongoose/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Document instance has data and save; query is chainable and executes on await/exec.\nB. Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Document instance has data and save; query is chainable and executes on await/exec.\nB — Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Schema/model",
+        "evidence": "Document instance has data and save; query is chainable and executes on await/exec."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Casting and lean",
+        "evidence": "Casting converts according to schema where supported; it does not authorize untrusted queries. lean returns plain objects, without ordinary hydrated document methods/getters, useful for read-only workloads."
+      },
+      "id": "MongoDB-Mongoose/10/19"
+    },
+    {
+      "prompt": "Which Mongoose abstraction represents an instance of persisted data with document methods?",
+      "options": [
+        "Document",
+        "Express Router",
+        "Schema definition only",
+        "Database URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "A document is an instance of a model and represents data with document behavior.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/10-mongoose-schema-model-document-query.html",
+        "section": "Applied practice",
+        "evidence": "A document is an instance of a model and represents data with document behavior."
+      },
+      "id": "MongoDB-Mongoose/10/20"
+    }
+  ]
+}

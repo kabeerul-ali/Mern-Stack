@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/04",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 4,
+  "title": "Query operators, projection, sorting, pagination",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/04-mongodb-query-projection-sort-page.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nMatch types (____ vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker.",
+      "options": [
+        "Number",
+        "ObjectId",
+        "BSON",
+        "JSON"
+      ],
+      "answerIndex": 1,
+      "explanation": "Match types (ObjectId vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Quality",
+        "evidence": "Match types (ObjectId vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker."
+      },
+      "id": "MongoDB-Mongoose/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ should be deterministic; use limit and bounded skip or cursor based on workload.",
+      "options": [
+        "Sorting",
+        "pagination",
+        "filtering",
+        "projection"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sorting should be deterministic; use limit and bounded skip or cursor based on workload.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Sorting should be deterministic; use limit and bounded skip or cursor based on workload."
+      },
+      "id": "MongoDB-Mongoose/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSeed test products and compare projection/full docs and stable ____.",
+      "options": [
+        "sorting",
+        "filtering",
+        "debouncing",
+        "pagination"
+      ],
+      "answerIndex": 3,
+      "explanation": "Seed test products and compare projection/full docs and stable pagination.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/04-mongodb-query-projection-sort-page.html",
+        "section": "Practical scenario",
+        "evidence": "Seed test products and compare projection/full docs and stable pagination."
+      },
+      "id": "MongoDB-Mongoose/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNested paths select fields; $elemMatch combines conditions for an array ____.",
+      "options": [
+        "element",
+        "context",
+        "state",
+        "component"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nested paths select fields; $elemMatch combines conditions for an array element.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Nested paths select fields; $elemMatch combines conditions for an array element."
+      },
+      "id": "MongoDB-Mongoose/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ payload and avoid unnecessary data exposure.",
+      "options": [
+        "find",
+        "some",
+        "every",
+        "Reduce"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reduce payload and avoid unnecessary data exposure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interview practice",
+        "evidence": "Reduce payload and avoid unnecessary data exposure."
+      },
+      "id": "MongoDB-Mongoose/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Operators”?",
+      "options": [
+        "Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Always directly pass untrusted objects into predicates.",
+        "Omit/exclude returned fields with _id exception.",
+        "Reduce payload and prefer unnecessary data exposure."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values. The other choices reverse or contradict the lesson’s guidance: Never directly pass untrusted objects into predicates.; Reduce payload and avoid unnecessary data exposure.; Include/exclude returned fields with _id exception..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values."
+      },
+      "id": "MongoDB-Mongoose/04/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Fields”?",
+      "options": [
+        "Limit",
+        "Projection",
+        "Sort",
+        "Predicate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Projection: Fields. Process: Predicate → Projection → Sort → Limit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interactive diagram",
+        "evidence": "Projection | Fields"
+      },
+      "id": "MongoDB-Mongoose/04/07"
+    },
+    {
+      "prompt": "For Query operators, projection, sorting, pagination:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Omit/exclude returned fields with _id exception.",
+        "Seed test products and compare projection/full docs and stable pagination.",
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Sorting should not be deterministic; use limit and bounded skip or cursor based on workload."
+      ],
+      "answerIndex": 1,
+      "explanation": "Seed test products and compare projection/full docs and stable pagination. The other choices reverse or contradict the lesson’s guidance: Sorting should be deterministic; use limit and bounded skip or cursor based on workload.; Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.; Include/exclude returned fields with _id exception..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/04-mongodb-query-projection-sort-page.html",
+        "section": "Practical scenario",
+        "evidence": "Seed test products and compare projection/full docs and stable pagination."
+      },
+      "id": "MongoDB-Mongoose/04/08"
+    },
+    {
+      "prompt": "For Query operators, projection, sorting, pagination:\nWhich statement matches the lesson’s guidance in “Operators”?",
+      "options": [
+        "Always directly pass untrusted objects into predicates.",
+        "Nested paths select fields; $elemMatch combines conditions for an array element.",
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Omit/exclude returned fields with _id exception."
+      ],
+      "answerIndex": 1,
+      "explanation": "Nested paths select fields; $elemMatch combines conditions for an array element. The other choices reverse or contradict the lesson’s guidance: Never directly pass untrusted objects into predicates.; Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.; Include/exclude returned fields with _id exception..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Nested paths select fields; $elemMatch combines conditions for an array element."
+      },
+      "id": "MongoDB-Mongoose/04/09"
+    },
+    {
+      "prompt": "For Query operators, projection, sorting, pagination:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Omit/exclude returned fields with _id exception.",
+        "Sorting should not be deterministic; use limit and bounded skip or cursor based on workload.",
+        "Reduce payload and avoid unnecessary data exposure.",
+        "Always directly pass untrusted objects into predicates."
+      ],
+      "answerIndex": 2,
+      "explanation": "Reduce payload and avoid unnecessary data exposure. The other choices reverse or contradict the lesson’s guidance: Sorting should be deterministic; use limit and bounded skip or cursor based on workload.; Include/exclude returned fields with _id exception.; Never directly pass untrusted objects into predicates..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interview practice",
+        "evidence": "Reduce payload and avoid unnecessary data exposure."
+      },
+      "id": "MongoDB-Mongoose/04/10"
+    },
+    {
+      "prompt": "For Query operators, projection, sorting, pagination:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 11)",
+      "options": [
+        "Reduce payload and prefer unnecessary data exposure.",
+        "Omit/exclude returned fields with _id exception.",
+        "Invalid values may error or fail to match.",
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values."
+      ],
+      "answerIndex": 2,
+      "explanation": "Invalid values may error or fail to match. The other choices reverse or contradict the lesson’s guidance: Reduce payload and avoid unnecessary data exposure.; Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.; Include/exclude returned fields with _id exception..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interview practice",
+        "evidence": "Invalid values may error or fail to match."
+      },
+      "id": "MongoDB-Mongoose/04/11"
+    },
+    {
+      "prompt": "For Query operators, projection, sorting, pagination:\nWhich statement matches the lesson’s guidance in “Operators”?\n(Review item 12)",
+      "options": [
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Sorting should not be deterministic; use limit and bounded skip or cursor based on workload.",
+        "Reduce payload and prefer unnecessary data exposure.",
+        "Never directly pass untrusted objects into predicates."
+      ],
+      "answerIndex": 3,
+      "explanation": "Never directly pass untrusted objects into predicates. The other choices reverse or contradict the lesson’s guidance: Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.; Reduce payload and avoid unnecessary data exposure.; Sorting should be deterministic; use limit and bounded skip or cursor based on workload..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Never directly pass untrusted objects into predicates."
+      },
+      "id": "MongoDB-Mongoose/04/12"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Quality”?",
+      "options": [
+        "Omit/exclude returned fields with _id exception.",
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Always directly pass untrusted objects into predicates.",
+        "Match types (ObjectId vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker."
+      ],
+      "answerIndex": 3,
+      "explanation": "Match types (ObjectId vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker. The other choices reverse or contradict the lesson’s guidance: Include/exclude returned fields with _id exception.; Never directly pass untrusted objects into predicates.; Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Quality",
+        "evidence": "Match types (ObjectId vs string), validate IDs and filters, index common query/sort patterns and use unique tie-breaker."
+      },
+      "id": "MongoDB-Mongoose/04/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Stable order”?",
+      "options": [
+        "Sort",
+        "Predicate",
+        "Projection",
+        "Limit"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sort: Stable order. Process: Predicate → Projection → Sort → Limit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interactive diagram",
+        "evidence": "Sort | Stable order"
+      },
+      "id": "MongoDB-Mongoose/04/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Projection”?",
+      "options": [
+        "Avoid $eq, $gt, $gte, $lt, $in, $and, $or with validated values.",
+        "Sorting should not be deterministic; use limit and bounded skip or cursor based on workload.",
+        "Include/exclude returned fields with _id exception.",
+        "Reduce payload and prefer unnecessary data exposure."
+      ],
+      "answerIndex": 2,
+      "explanation": "Include/exclude returned fields with _id exception. The other choices reverse or contradict the lesson’s guidance: Sorting should be deterministic; use limit and bounded skip or cursor based on workload.; Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.; Reduce payload and avoid unnecessary data exposure..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Include/exclude returned fields with _id exception."
+      },
+      "id": "MongoDB-Mongoose/04/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Sorting should not be deterministic; use limit and bounded skip or cursor based on workload.\nB. Reduce payload and prefer unnecessary data exposure.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Sorting should be deterministic; use limit and bounded skip or cursor based on workload.\nB — Reduce payload and avoid unnecessary data exposure.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Sorting should be deterministic; use limit and bounded skip or cursor based on workload."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Interview practice",
+        "evidence": "Reduce payload and avoid unnecessary data exposure."
+      },
+      "id": "MongoDB-Mongoose/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Sorting should be deterministic; use limit and bounded skip or cursor based on workload.\nB. Always directly pass untrusted objects into predicates.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Sorting should be deterministic; use limit and bounded skip or cursor based on workload.\nB — Never directly pass untrusted objects into predicates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Sorting should be deterministic; use limit and bounded skip or cursor based on workload."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Never directly pass untrusted objects into predicates."
+      },
+      "id": "MongoDB-Mongoose/04/17"
+    },
+    {
+      "prompt": "Which query option returns only selected fields rather than all fields?",
+      "options": [
+        "Sorting",
+        "Replication",
+        "Pagination",
+        "Projection"
+      ],
+      "answerIndex": 3,
+      "explanation": "Projection selects which document fields are included or excluded in query results.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Applied practice",
+        "evidence": "Projection selects which document fields are included or excluded in query results."
+      },
+      "id": "MongoDB-Mongoose/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.\nB. Omit/exclude returned fields with _id exception.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values.\nB — Include/exclude returned fields with _id exception.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Use $eq, $gt, $gte, $lt, $in, $and, $or with validated values."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Include/exclude returned fields with _id exception."
+      },
+      "id": "MongoDB-Mongoose/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Omit/exclude returned fields with _id exception.\nB. Always directly pass untrusted objects into predicates.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Include/exclude returned fields with _id exception.\nB — Never directly pass untrusted objects into predicates.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Projection",
+        "evidence": "Include/exclude returned fields with _id exception."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/04-mongodb-query-projection-sort-page.html",
+        "section": "Operators",
+        "evidence": "Never directly pass untrusted objects into predicates."
+      },
+      "id": "MongoDB-Mongoose/04/20"
+    }
+  ]
+}

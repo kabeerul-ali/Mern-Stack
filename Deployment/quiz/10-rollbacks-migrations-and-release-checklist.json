@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "Deployment/10",
+  "subject": "Deployment",
+  "phase": 13,
+  "topicNumber": 10,
+  "title": "Rollbacks, migrations and release checklist",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Deployment/10-rollbacks-migrations-release-checklist.html"
+  ],
+  "qaPaths": [
+    "Deployment/qa/10-rollbacks-migrations-release-checklist.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid destructive migrations without review/____; code rollback may not reverse data changes.",
+      "options": [
+        "migration",
+        "backup",
+        "release",
+        "deployment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Avoid destructive migrations without review/backup; code rollback may not reverse data changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Data migrations",
+        "evidence": "Avoid destructive migrations without review/backup; code rollback may not reverse data changes."
+      },
+      "id": "Deployment/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRestore previous ____/config if compatible; handle DB schema separately, avoid blind rollback that loses data.",
+      "options": [
+        "workflow",
+        "artifact",
+        "job",
+        "step"
+      ],
+      "answerIndex": 1,
+      "explanation": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Rollback",
+        "evidence": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data."
+      },
+      "id": "Deployment/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine triggers, ____ owner, safe procedure and verification.",
+      "options": [
+        "architecture",
+        "evidence",
+        "result",
+        "decision"
+      ],
+      "answerIndex": 3,
+      "explanation": "Define triggers, decision owner, safe procedure and verification.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Rollback",
+        "evidence": "Define triggers, decision owner, safe procedure and verification."
+      },
+      "id": "Deployment/10/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRestore previous artifact/config if compatible; handle DB schema separately, avoid blind ____ that loses data.",
+      "options": [
+        "deployment",
+        "release",
+        "migration",
+        "rollback"
+      ],
+      "answerIndex": 3,
+      "explanation": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Rollback",
+        "evidence": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data."
+      },
+      "id": "Deployment/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRestore previous artifact/config if compatible; handle DB ____ separately, avoid blind rollback that loses data.",
+      "options": [
+        "model",
+        "query",
+        "collection",
+        "schema"
+      ],
+      "answerIndex": 3,
+      "explanation": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Rollback",
+        "evidence": "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data."
+      },
+      "id": "Deployment/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMaintains compatibility across rolling deploy and ____.",
+      "options": [
+        "rollback",
+        "deployment",
+        "migration",
+        "release"
+      ],
+      "answerIndex": 2,
+      "explanation": "Maintains compatibility across rolling deploy and migration.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interview practice",
+        "evidence": "Maintains compatibility across rolling deploy and migration."
+      },
+      "id": "Deployment/10/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPlan backward/forward compatibility (expand-migrate-contract), back up and ____ restore, use idempotent/bounded migration where possible.",
+      "options": [
+        "test",
+        "staging",
+        "production",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded migration where possible.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Data migrations",
+        "evidence": "Plan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded migration where possible."
+      },
+      "id": "Deployment/10/07"
+    },
+    {
+      "prompt": "Why expand/contract?",
+      "options": [
+        "Maintains compatibility across rolling deploy and release.",
+        "Maintains compatibility across rolling deploy and rollback.",
+        "Maintains compatibility across rolling deploy and migration.",
+        "No, migrations/config/external effects may make old code incompatible."
+      ],
+      "answerIndex": 2,
+      "explanation": "Maintains compatibility across rolling deploy and migration.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interview practice",
+        "evidence": "Maintains compatibility across rolling deploy and migration."
+      },
+      "id": "Deployment/10/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid destructive migrations without review/backup; code ____ may not reverse data changes.",
+      "options": [
+        "migration",
+        "release",
+        "deployment",
+        "rollback"
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid destructive migrations without review/backup; code rollback may not reverse data changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Data migrations",
+        "evidence": "Avoid destructive migrations without review/backup; code rollback may not reverse data changes."
+      },
+      "id": "Deployment/10/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nPlan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded ____ where possible.",
+      "options": [
+        "deployment",
+        "migration",
+        "backup",
+        "rollback"
+      ],
+      "answerIndex": 1,
+      "explanation": "Plan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded migration where possible.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Data migrations",
+        "evidence": "Plan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded migration where possible."
+      },
+      "id": "Deployment/10/10"
+    },
+    {
+      "prompt": "For Rollbacks, migrations and release checklist:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Prepare",
+        "Deploy",
+        "Rollback",
+        "Observe"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Prepare | Deploy | Observe | Rollback"
+      },
+      "id": "Deployment/10/11"
+    },
+    {
+      "prompt": "Which stage follows “Observe” in the lesson diagram?",
+      "options": [
+        "Rollback",
+        "Deploy",
+        "Observe",
+        "Prepare"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Prepare | Deploy | Observe | Rollback"
+      },
+      "id": "Deployment/10/12"
+    },
+    {
+      "prompt": "Which stage follows “Deploy” in the lesson diagram?",
+      "options": [
+        "Prepare",
+        "Deploy",
+        "Observe",
+        "Rollback"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Prepare | Deploy | Observe | Rollback"
+      },
+      "id": "Deployment/10/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Compatibility plan”?",
+      "options": [
+        "Prepare",
+        "Observe",
+        "Deploy",
+        "Rollback"
+      ],
+      "answerIndex": 3,
+      "explanation": "Rollback: Compatibility plan. Process: Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Rollback | Compatibility plan"
+      },
+      "id": "Deployment/10/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Smoke/metrics”?",
+      "options": [
+        "Observe",
+        "Prepare",
+        "Rollback",
+        "Deploy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Observe: Smoke/metrics. Process: Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Observe | Smoke/metrics"
+      },
+      "id": "Deployment/10/15"
+    },
+    {
+      "prompt": "Which stage follows “Prepare” in the lesson diagram?",
+      "options": [
+        "Prepare",
+        "Deploy",
+        "Rollback",
+        "Observe"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Prepare | Deploy | Observe | Rollback"
+      },
+      "id": "Deployment/10/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Version”?",
+      "options": [
+        "Prepare",
+        "Deploy",
+        "Rollback",
+        "Observe"
+      ],
+      "answerIndex": 1,
+      "explanation": "Deploy: Version. Process: Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Deploy | Version"
+      },
+      "id": "Deployment/10/17"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Test/backup”?",
+      "options": [
+        "Observe",
+        "Rollback",
+        "Prepare",
+        "Deploy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Prepare: Test/backup. Process: Prepare → Deploy → Observe → Rollback.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Interactive diagram",
+        "evidence": "Prepare | Test/backup"
+      },
+      "id": "Deployment/10/18"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Release strategy” section?",
+      "options": [
+        "Deploy in small reversible steps, monitor metrics and preserve previous stable artifact.",
+        "Avoid destructive migrations without review/backup; code rollback may not reverse data changes.",
+        "Plan backward/forward compatibility (expand-migrate-contract), back up and test restore, use idempotent/bounded migration where possible.",
+        "Restore previous artifact/config if compatible; handle DB schema separately, avoid blind rollback that loses data."
+      ],
+      "answerIndex": 0,
+      "explanation": "Deploy in small reversible steps, monitor metrics and preserve previous stable artifact.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Release strategy",
+        "evidence": "Deploy in small reversible steps, monitor metrics and preserve previous stable artifact."
+      },
+      "id": "Deployment/10/19"
+    },
+    {
+      "prompt": "A release includes an irreversible database migration. What is the safest release plan?",
+      "options": [
+        "Run untested migrations directly in production",
+        "Delete the database before each deployment",
+        "Test the migration and recovery procedure, take a verified backup, and plan a compatible rollback",
+        "Assume switching the frontend build restores the database"
+      ],
+      "answerIndex": 2,
+      "explanation": "Application rollback does not automatically revert data changes. A migration and recovery strategy must account for database compatibility and backups.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Deployment/10-rollbacks-migrations-release-checklist.html",
+        "section": "Applied practice",
+        "evidence": "Application rollback does not automatically revert data changes. A migration and recovery strategy must account for database compatibility and backups."
+      },
+      "id": "Deployment/10/20"
+    }
+  ]
+}

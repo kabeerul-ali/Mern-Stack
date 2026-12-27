@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/02",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 2,
+  "title": "Jest/Vitest, Supertest, React Testing Library, Playwright basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/02-vitest-jest-supertest-rtl-playwright.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Why query role/name?",
+      "options": [
+        "development behavior meaningful to users and accessibility.",
+        "Test behavior meaningful to users and accessibility.",
+        "production behavior meaningful to users and accessibility.",
+        "Real browser rendering/layout and some APIs."
+      ],
+      "answerIndex": 1,
+      "explanation": "Test behavior meaningful to users and accessibility.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Interview practice",
+        "evidence": "Test behavior meaningful to users and accessibility."
+      },
+      "id": "Quality-Testing/02/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ runs browser interactions in test environment. jsdom does not fully model browser layout/network.",
+      "options": [
+        "Vitest",
+        "Supertest",
+        "Playwright",
+        "React Testing Library"
+      ],
+      "answerIndex": 2,
+      "explanation": "Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network."
+      },
+      "id": "Quality-Testing/02/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ renders UI and selects by role/name.",
+      "options": [
+        "Playwright",
+        "Vitest",
+        "Supertest",
+        "React Testing Library"
+      ],
+      "answerIndex": 3,
+      "explanation": "React Testing Library renders UI and selects by role/name.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "React Testing Library renders UI and selects by role/name."
+      },
+      "id": "Quality-Testing/02/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn CI install pinned dependencies/____ binaries required by Playwright.",
+      "options": [
+        "load balancer",
+        "browser",
+        "client",
+        "router"
+      ],
+      "answerIndex": 1,
+      "explanation": "In CI install pinned dependencies/browser binaries required by Playwright.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Verification",
+        "evidence": "In CI install pinned dependencies/browser binaries required by Playwright."
+      },
+      "id": "Quality-Testing/02/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ integrates with Vite; Jest is another test runner with assertion/mock tooling.",
+      "options": [
+        "React Testing Library",
+        "Supertest",
+        "Vitest",
+        "Playwright"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling."
+      },
+      "id": "Quality-Testing/02/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ verifies HTTP behavior of Express app.",
+      "options": [
+        "Postman",
+        "Swagger UI",
+        "Supertest",
+        "OpenAPI"
+      ],
+      "answerIndex": 2,
+      "explanation": "Supertest verifies HTTP behavior of Express app.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "Supertest verifies HTTP behavior of Express app."
+      },
+      "id": "Quality-Testing/02/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Execute tests”?",
+      "options": [
+        "HTTP",
+        "Browser",
+        "Component",
+        "Runner"
+      ],
+      "answerIndex": 3,
+      "explanation": "Runner: Execute tests. Process: Runner → HTTP → Component → Browser.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Interactive diagram",
+        "evidence": "Runner | Execute tests"
+      },
+      "id": "Quality-Testing/02/07"
+    },
+    {
+      "prompt": "For Jest/Vitest, Supertest, React Testing Library, Playwright basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+        "Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling.",
+        "Real browser rendering/layout and some APIs."
+      ],
+      "answerIndex": 3,
+      "explanation": "Real browser rendering/layout and some APIs. The other choices reverse or contradict the lesson’s guidance: Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.; Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Interview practice",
+        "evidence": "Real browser rendering/layout and some APIs."
+      },
+      "id": "Quality-Testing/02/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Runner choices”?",
+      "options": [
+        "Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling.",
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults.",
+        "Choose configured runner and supported versions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Choose configured runner and supported versions. The other choices reverse or contradict the lesson’s guidance: Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.; Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.; Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Choose configured runner and supported versions."
+      },
+      "id": "Quality-Testing/02/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Boundary tools”?",
+      "options": [
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+        "Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling.",
+        "React Testing Library renders UI and selects by role/name."
+      ],
+      "answerIndex": 3,
+      "explanation": "React Testing Library renders UI and selects by role/name. The other choices reverse or contradict the lesson’s guidance: Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.; Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "React Testing Library renders UI and selects by role/name."
+      },
+      "id": "Quality-Testing/02/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Supertest”?",
+      "options": [
+        "HTTP",
+        "Runner",
+        "Component",
+        "Browser"
+      ],
+      "answerIndex": 0,
+      "explanation": "HTTP: Supertest. Process: Runner → HTTP → Component → Browser.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Interactive diagram",
+        "evidence": "HTTP | Supertest"
+      },
+      "id": "Quality-Testing/02/11"
+    },
+    {
+      "prompt": "For Jest/Vitest, Supertest, React Testing Library, Playwright basics:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults.",
+        "Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling."
+      ],
+      "answerIndex": 1,
+      "explanation": "Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project. The other choices reverse or contradict the lesson’s guidance: Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.; Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/qa/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Practical scenario",
+        "evidence": "Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project."
+      },
+      "id": "Quality-Testing/02/12"
+    },
+    {
+      "prompt": "For Jest/Vitest, Supertest, React Testing Library, Playwright basics:\nWhich statement matches the lesson’s guidance in “Verification”?",
+      "options": [
+        "In CI install pinned dependencies/browser binaries required by Playwright.",
+        "Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling.",
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults."
+      ],
+      "answerIndex": 0,
+      "explanation": "In CI install pinned dependencies/browser binaries required by Playwright. The other choices reverse or contradict the lesson’s guidance: Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.; Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Verification",
+        "evidence": "In CI install pinned dependencies/browser binaries required by Playwright."
+      },
+      "id": "Quality-Testing/02/13"
+    },
+    {
+      "prompt": "For Jest/Vitest, Supertest, React Testing Library, Playwright basics:\nWhich statement matches the lesson’s guidance in “Boundary tools”?",
+      "options": [
+        "Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+        "Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults.",
+        "Supertest verifies HTTP behavior of Express app.",
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network."
+      ],
+      "answerIndex": 2,
+      "explanation": "Supertest verifies HTTP behavior of Express app. The other choices reverse or contradict the lesson’s guidance: Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.; Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "Supertest verifies HTTP behavior of Express app."
+      },
+      "id": "Quality-Testing/02/14"
+    },
+    {
+      "prompt": "For Jest/Vitest, Supertest, React Testing Library, Playwright basics:\nWhich statement matches the lesson’s guidance in “Verification”?\n(Review item 15)",
+      "options": [
+        "Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+        "Collect useful failure artifacts without secrets.",
+        "Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.",
+        "Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults."
+      ],
+      "answerIndex": 1,
+      "explanation": "Collect useful failure artifacts without secrets. The other choices reverse or contradict the lesson’s guidance: Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.; Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.; Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Verification",
+        "evidence": "Collect useful failure artifacts without secrets."
+      },
+      "id": "Quality-Testing/02/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.\nB. Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.\nB — Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling."
+      },
+      "id": "Quality-Testing/02/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Playwright runs browser interactions in test environment. jsdom does fully model browser layout/network.\nB. Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network.\nB — Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Boundary tools",
+        "evidence": "Playwright runs browser interactions in test environment. jsdom does not fully model browser layout/network."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/qa/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Practical scenario",
+        "evidence": "Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project."
+      },
+      "id": "Quality-Testing/02/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.\nB. Do not set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.\nB — Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/qa/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Practical scenario",
+        "evidence": "Set up appropriate test scripts for Node and React; create one test per tool boundary in a local project."
+      },
+      "id": "Quality-Testing/02/18"
+    },
+    {
+      "prompt": "Which tool automates browser interactions such as filling fields and clicking buttons?",
+      "options": [
+        "ESLint",
+        "Playwright",
+        "Supertest alone",
+        "Mongoose"
+      ],
+      "answerIndex": 1,
+      "explanation": "Playwright drives real browser contexts for end-to-end tests.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Applied practice",
+        "evidence": "Playwright drives real browser contexts for end-to-end tests."
+      },
+      "id": "Quality-Testing/02/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use test/expect/describe and setup/teardown; prefer mixing incompatible tooling defaults.\nB. Vitest integrates with Vite; Jest is not another test runner with assertion/mock tooling.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults.\nB — Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Use test/expect/describe and setup/teardown; avoid mixing incompatible tooling defaults."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/02-vitest-jest-supertest-rtl-playwright.html",
+        "section": "Runner choices",
+        "evidence": "Vitest integrates with Vite; Jest is another test runner with assertion/mock tooling."
+      },
+      "id": "Quality-Testing/02/20"
+    }
+  ]
+}

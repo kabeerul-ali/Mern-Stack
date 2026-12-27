@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Web-Foundations/07",
+  "subject": "Web-Foundations",
+  "phase": 0,
+  "topicNumber": 7,
+  "title": "GitHub: repositories, README, issues, pull requests, .gitignore",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Web-Foundations/07-github-repositories-pr-issues-ignore.html"
+  ],
+  "qaPaths": [
+    "Web-Foundations/qa/07-github-repositories-pr-issues-ignore.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nMake a tiny GitHub practice ____, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.",
+      "options": [
+        "controller",
+        "service",
+        "route handler",
+        "repository"
+      ],
+      "answerIndex": 3,
+      "explanation": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/qa/07-github-repositories-pr-issues-ignore.html",
+        "section": "Practical scenario",
+        "evidence": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local."
+      },
+      "id": "Web-Foundations/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.",
+      "options": [
+        "vite.config.js",
+        "package-lock.json",
+        "README",
+        ".gitignore"
+      ],
+      "answerIndex": 3,
+      "explanation": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Ignore and secrets",
+        "evidence": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history."
+      },
+      "id": "Web-Foundations/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA proposal to merge a ____ after review and checks.",
+      "options": [
+        "issue",
+        "rebase",
+        "commit",
+        "branch"
+      ],
+      "answerIndex": 3,
+      "explanation": "A proposal to merge a branch after review and checks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Interview practice",
+        "evidence": "A proposal to merge a branch after review and checks."
+      },
+      "id": "Web-Foundations/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ should describe what, why, setup, limitations, and verified demo links.",
+      "options": [
+        "package.json",
+        "README",
+        "package-lock.json",
+        ".gitignore"
+      ],
+      "answerIndex": 1,
+      "explanation": "A README should describe what, why, setup, limitations, and verified demo links.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "A README should describe what, why, setup, limitations, and verified demo links."
+      },
+      "id": "Web-Foundations/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ hosts repositories and collaboration metadata.",
+      "options": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Vite"
+      ],
+      "answerIndex": 1,
+      "explanation": "GitHub hosts repositories and collaboration metadata.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "GitHub hosts repositories and collaboration metadata."
+      },
+      "id": "Web-Foundations/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Ignore and secrets”?",
+      "options": [
+        ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.",
+        "A README should not describe what, why, setup, limitations, and verified demo links.",
+        "Avoid least-privilege access and protected branches.",
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local."
+      ],
+      "answerIndex": 0,
+      "explanation": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history. The other choices reverse or contradict the lesson’s guidance: Use least-privilege access and protected branches.; A README should describe what, why, setup, limitations, and verified demo links.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Ignore and secrets",
+        "evidence": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history."
+      },
+      "id": "Web-Foundations/07/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Review checks”?",
+      "options": [
+        "PR",
+        "Branch",
+        "Issue",
+        "Merge"
+      ],
+      "answerIndex": 0,
+      "explanation": "PR: Review checks. Process: Issue → Branch → PR → Merge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Interactive diagram",
+        "evidence": "PR | Review checks"
+      },
+      "id": "Web-Foundations/07/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Review workflow”?",
+      "options": [
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local.",
+        "A README should not describe what, why, setup, limitations, and verified demo links.",
+        "Use least-privilege access and protected branches.",
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use least-privilege access and protected branches. The other choices reverse or contradict the lesson’s guidance: A README should describe what, why, setup, limitations, and verified demo links.; .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Review workflow",
+        "evidence": "Use least-privilege access and protected branches."
+      },
+      "id": "Web-Foundations/07/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Repository documentation”?",
+      "options": [
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local.",
+        "GitHub hosts repositories and collaboration metadata.",
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+        "A README should not describe what, why, setup, limitations, and verified demo links."
+      ],
+      "answerIndex": 1,
+      "explanation": "GitHub hosts repositories and collaboration metadata. The other choices reverse or contradict the lesson’s guidance: A README should describe what, why, setup, limitations, and verified demo links.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.; .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "GitHub hosts repositories and collaboration metadata."
+      },
+      "id": "Web-Foundations/07/09"
+    },
+    {
+      "prompt": "For GitHub: repositories, README, issues, pull requests, .gitignore:\nWhich statement matches the lesson’s guidance in “Repository documentation”?",
+      "options": [
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+        "A README should not describe what, why, setup, limitations, and verified demo links.",
+        "Issues track work; pull requests propose branch changes for review, CI and discussion.",
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local."
+      ],
+      "answerIndex": 2,
+      "explanation": "Issues track work; pull requests propose branch changes for review, CI and discussion. The other choices reverse or contradict the lesson’s guidance: A README should describe what, why, setup, limitations, and verified demo links.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.; .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "Issues track work; pull requests propose branch changes for review, CI and discussion."
+      },
+      "id": "Web-Foundations/07/10"
+    },
+    {
+      "prompt": "For GitHub: repositories, README, issues, pull requests, .gitignore:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "No; remove/rotate secrets and handle committed history appropriately.",
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local.",
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+        "Avoid least-privilege access and protected branches."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; remove/rotate secrets and handle committed history appropriately. The other choices reverse or contradict the lesson’s guidance: .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.; Use least-privilege access and protected branches.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Interview practice",
+        "evidence": "No; remove/rotate secrets and handle committed history appropriately."
+      },
+      "id": "Web-Foundations/07/11"
+    },
+    {
+      "prompt": "For GitHub: repositories, README, issues, pull requests, .gitignore:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is not ignored using git check-ignore .env.local.",
+        "A proposal to merge a branch after review and checks.",
+        "Avoid least-privilege access and protected branches.",
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history."
+      ],
+      "answerIndex": 1,
+      "explanation": "A proposal to merge a branch after review and checks. The other choices reverse or contradict the lesson’s guidance: .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.; Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.; Use least-privilege access and protected branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Interview practice",
+        "evidence": "A proposal to merge a branch after review and checks."
+      },
+      "id": "Web-Foundations/07/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Isolate change”?",
+      "options": [
+        "Issue",
+        "PR",
+        "Branch",
+        "Merge"
+      ],
+      "answerIndex": 2,
+      "explanation": "Branch: Isolate change. Process: Issue → Branch → PR → Merge.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Interactive diagram",
+        "evidence": "Branch | Isolate change"
+      },
+      "id": "Web-Foundations/07/13"
+    },
+    {
+      "prompt": "For GitHub: repositories, README, issues, pull requests, .gitignore:\nWhich statement matches the lesson’s guidance in “Ignore and secrets”?",
+      "options": [
+        "If a secret was committed, revoke/rotate it immediately and follow approved remediation before rewriting history.",
+        "Avoid least-privilege access and protected branches.",
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+        "A README should not describe what, why, setup, limitations, and verified demo links."
+      ],
+      "answerIndex": 0,
+      "explanation": "If a secret was committed, revoke/rotate it immediately and follow approved remediation before rewriting history. The other choices reverse or contradict the lesson’s guidance: .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.; A README should describe what, why, setup, limitations, and verified demo links.; Use least-privilege access and protected branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Ignore and secrets",
+        "evidence": "If a secret was committed, revoke/rotate it immediately and follow approved remediation before rewriting history."
+      },
+      "id": "Web-Foundations/07/14"
+    },
+    {
+      "prompt": "For GitHub: repositories, README, issues, pull requests, .gitignore:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        ".gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+        "A README should not describe what, why, setup, limitations, and verified demo links.",
+        "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.",
+        "Avoid least-privilege access and protected branches."
+      ],
+      "answerIndex": 2,
+      "explanation": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local. The other choices reverse or contradict the lesson’s guidance: A README should describe what, why, setup, limitations, and verified demo links.; Use least-privilege access and protected branches.; .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Web-Foundations/qa/07-github-repositories-pr-issues-ignore.html",
+        "section": "Practical scenario",
+        "evidence": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local."
+      },
+      "id": "Web-Foundations/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.\nB. Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.\nB — Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Ignore and secrets",
+        "evidence": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/qa/07-github-repositories-pr-issues-ignore.html",
+        "section": "Practical scenario",
+        "evidence": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local."
+      },
+      "id": "Web-Foundations/07/16"
+    },
+    {
+      "prompt": "Which file prevents an untracked .env file from being accidentally added to Git?",
+      "options": [
+        "package.json",
+        "index.html",
+        "README.md",
+        ".gitignore"
+      ],
+      "answerIndex": 3,
+      "explanation": "A Git ignore rule excludes matching untracked paths; an already tracked file must be handled separately.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Applied practice",
+        "evidence": "A Git ignore rule excludes matching untracked paths; an already tracked file must be handled separately."
+      },
+      "id": "Web-Foundations/07/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.\nB. A README should not describe what, why, setup, limitations, and verified demo links.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local.\nB — A README should describe what, why, setup, limitations, and verified demo links.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/qa/07-github-repositories-pr-issues-ignore.html",
+        "section": "Practical scenario",
+        "evidence": "Make a tiny GitHub practice repository, add README and an issue, open a feature PR, and confirm .env.local is ignored using git check-ignore .env.local."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "A README should describe what, why, setup, limitations, and verified demo links."
+      },
+      "id": "Web-Foundations/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use least-privilege access and protected branches.\nB. .gitignore prevents matching untracked files from being added by default; it does remove already-tracked files or erase history.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use least-privilege access and protected branches.\nB — .gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Review workflow",
+        "evidence": "Use least-privilege access and protected branches."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Ignore and secrets",
+        "evidence": ".gitignore prevents matching untracked files from being added by default; it does not remove already-tracked files or erase history."
+      },
+      "id": "Web-Foundations/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid least-privilege access and protected branches.\nB. A README should describe what, why, setup, limitations, and verified demo links.",
+      "options": [
+        "Both A and B",
+        "Neither A nor B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use least-privilege access and protected branches.\nB — A README should describe what, why, setup, limitations, and verified demo links.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Review workflow",
+        "evidence": "Use least-privilege access and protected branches."
+      },
+      "secondarySource": {
+        "path": "Web-Foundations/07-github-repositories-pr-issues-ignore.html",
+        "section": "Repository documentation",
+        "evidence": "A README should describe what, why, setup, limitations, and verified demo links."
+      },
+      "id": "Web-Foundations/07/20"
+    }
+  ]
+}

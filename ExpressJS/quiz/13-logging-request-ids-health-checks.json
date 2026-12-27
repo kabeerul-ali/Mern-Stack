@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/13",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 13,
+  "title": "Logging, request IDs, health checks",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/13-logging-request-id-health.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/13-logging-request-id-health.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nSimulate unavailable dependency and implement readiness returning 503 with no ____ details.",
+      "options": [
+        "environment variable",
+        "build-time config",
+        "secret",
+        "runtime config"
+      ],
+      "answerIndex": 2,
+      "explanation": "Simulate unavailable dependency and implement readiness returning 503 with no secret details.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/13-logging-request-id-health.html",
+        "section": "Practical scenario",
+        "evidence": "Simulate unavailable dependency and implement readiness returning 503 with no secret details."
+      },
+      "id": "ExpressJS/13/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSet retention and access ____; use request tracing when distributed.",
+      "options": [
+        "sandbox",
+        "controls",
+        "loop",
+        "muted"
+      ],
+      "answerIndex": 1,
+      "explanation": "Set retention and access controls; use request tracing when distributed.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Operations",
+        "evidence": "Set retention and access controls; use request tracing when distributed."
+      },
+      "id": "ExpressJS/13/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nSimulate unavailable ____ and implement readiness returning 503 with no secret details.",
+      "options": [
+        "peerDependency",
+        "devDependency",
+        "dependency",
+        "optionalDependency"
+      ],
+      "answerIndex": 2,
+      "explanation": "Simulate unavailable dependency and implement readiness returning 503 with no secret details.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/13-logging-request-id-health.html",
+        "section": "Practical scenario",
+        "evidence": "Simulate unavailable dependency and implement readiness returning 503 with no secret details."
+      },
+      "id": "ExpressJS/13/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse bounded checks and ____ 503 if not ready; avoid exposing detailed internal topology.",
+      "options": [
+        "switch",
+        "else",
+        "continue",
+        "return"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology."
+      },
+      "id": "ExpressJS/13/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse bounded checks and return ____ if not ready; avoid exposing detailed internal topology.",
+      "options": [
+        "429",
+        "503",
+        "500",
+        "204"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology."
+      },
+      "id": "ExpressJS/13/05"
+    },
+    {
+      "prompt": "For Logging, request IDs, health checks:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Liveness is process health; readiness is whether it should receive traffic.",
+        "Do log raw authorization, cookies, passwords or full sensitive bodies.",
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Health endpoints should not be cheap and monitored."
+      ],
+      "answerIndex": 0,
+      "explanation": "Liveness is process health; readiness is whether it should receive traffic. The other choices reverse or contradict the lesson’s guidance: Health endpoints should be cheap and monitored.; Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Do not log raw authorization, cookies, passwords or full sensitive bodies..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Interview practice",
+        "evidence": "Liveness is process health; readiness is whether it should receive traffic."
+      },
+      "id": "ExpressJS/13/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Request correlation”?",
+      "options": [
+        "Health endpoints should not be cheap and monitored.",
+        "Do not log raw authorization, cookies, passwords or full sensitive bodies.",
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Liveness is process health; readiness is whether it should not receive traffic."
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not log raw authorization, cookies, passwords or full sensitive bodies. The other choices reverse or contradict the lesson’s guidance: Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Liveness is process health; readiness is whether it should receive traffic.; Health endpoints should be cheap and monitored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Request correlation",
+        "evidence": "Do not log raw authorization, cookies, passwords or full sensitive bodies."
+      },
+      "id": "ExpressJS/13/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Carry context”?",
+      "options": [
+        "Monitor",
+        "Finish",
+        "Handler",
+        "Request"
+      ],
+      "answerIndex": 2,
+      "explanation": "Handler: Carry context. Process: Request → Handler → Finish → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Interactive diagram",
+        "evidence": "Handler | Carry context"
+      },
+      "id": "ExpressJS/13/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Operations”?",
+      "options": [
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Do log raw authorization, cookies, passwords or full sensitive bodies.",
+        "Health endpoints should not be cheap and monitored.",
+        "Set retention and access controls; use request tracing when distributed."
+      ],
+      "answerIndex": 3,
+      "explanation": "Set retention and access controls; use request tracing when distributed. The other choices reverse or contradict the lesson’s guidance: Do not log raw authorization, cookies, passwords or full sensitive bodies.; Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Health endpoints should be cheap and monitored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Operations",
+        "evidence": "Set retention and access controls; use request tracing when distributed."
+      },
+      "id": "ExpressJS/13/09"
+    },
+    {
+      "prompt": "For Logging, request IDs, health checks:\nWhich statement matches the lesson’s guidance in “Request correlation”?",
+      "options": [
+        "Do not set retention and access controls; use request tracing when distributed.",
+        "Attach a generated request ID or validate a trusted propagated ID; return it to client and log structured fields method, route, status and duration.",
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Do log raw authorization, cookies, passwords or full sensitive bodies."
+      ],
+      "answerIndex": 1,
+      "explanation": "Attach a generated request ID or validate a trusted propagated ID; return it to client and log structured fields method, route, status and duration. The other choices reverse or contradict the lesson’s guidance: Do not log raw authorization, cookies, passwords or full sensitive bodies.; Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Set retention and access controls; use request tracing when distributed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Request correlation",
+        "evidence": "Attach a generated request ID or validate a trusted propagated ID; return it to client and log structured fields method, route, status and duration."
+      },
+      "id": "ExpressJS/13/10"
+    },
+    {
+      "prompt": "For Logging, request IDs, health checks:\nWhich statement matches the lesson’s guidance in “Operations”?",
+      "options": [
+        "Do not set retention and access controls; use request tracing when distributed.",
+        "Log errors with appropriate level, correlation IDs and safe metadata.",
+        "Health endpoints should not be cheap and monitored.",
+        "Do log raw authorization, cookies, passwords or full sensitive bodies."
+      ],
+      "answerIndex": 1,
+      "explanation": "Log errors with appropriate level, correlation IDs and safe metadata. The other choices reverse or contradict the lesson’s guidance: Set retention and access controls; use request tracing when distributed.; Do not log raw authorization, cookies, passwords or full sensitive bodies.; Health endpoints should be cheap and monitored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Operations",
+        "evidence": "Log errors with appropriate level, correlation IDs and safe metadata."
+      },
+      "id": "ExpressJS/13/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Health checks”?",
+      "options": [
+        "Liveness indicates process functioning; readiness indicates ability to serve dependencies.",
+        "Liveness is process health; readiness is whether it should not receive traffic.",
+        "Health endpoints should not be cheap and monitored.",
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology."
+      ],
+      "answerIndex": 0,
+      "explanation": "Liveness indicates process functioning; readiness indicates ability to serve dependencies. The other choices reverse or contradict the lesson’s guidance: Liveness is process health; readiness is whether it should receive traffic.; Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Health endpoints should be cheap and monitored..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Liveness indicates process functioning; readiness indicates ability to serve dependencies."
+      },
+      "id": "ExpressJS/13/12"
+    },
+    {
+      "prompt": "For Logging, request IDs, health checks:\nWhich statement matches the lesson’s guidance in “Health checks”?",
+      "options": [
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Do not set retention and access controls; use request tracing when distributed.",
+        "Health endpoints should be cheap and monitored.",
+        "Liveness is process health; readiness is whether it should not receive traffic."
+      ],
+      "answerIndex": 2,
+      "explanation": "Health endpoints should be cheap and monitored. The other choices reverse or contradict the lesson’s guidance: Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.; Liveness is process health; readiness is whether it should receive traffic.; Set retention and access controls; use request tracing when distributed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Health endpoints should be cheap and monitored."
+      },
+      "id": "ExpressJS/13/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Health and alerts”?",
+      "options": [
+        "Monitor",
+        "Handler",
+        "Request",
+        "Finish"
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitor: Health and alerts. Process: Request → Handler → Finish → Monitor.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Interactive diagram",
+        "evidence": "Monitor | Health and alerts"
+      },
+      "id": "ExpressJS/13/14"
+    },
+    {
+      "prompt": "For Logging, request IDs, health checks:\nWhich statement matches the lesson’s guidance in “Operations”?\n(Review item 15)",
+      "options": [
+        "Monitor latency, error rate and resource saturation.",
+        "Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.",
+        "Health endpoints should not be cheap and monitored.",
+        "Do not set retention and access controls; use request tracing when distributed."
+      ],
+      "answerIndex": 0,
+      "explanation": "Monitor latency, error rate and resource saturation. The other choices reverse or contradict the lesson’s guidance: Set retention and access controls; use request tracing when distributed.; Health endpoints should be cheap and monitored.; Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Operations",
+        "evidence": "Monitor latency, error rate and resource saturation."
+      },
+      "id": "ExpressJS/13/15"
+    },
+    {
+      "prompt": "What makes logs from one HTTP request easy to correlate across services?",
+      "options": [
+        "Random unrelated IDs for every message",
+        "The user's plaintext password",
+        "Only a frontend CSS class",
+        "A shared request ID"
+      ],
+      "answerIndex": 3,
+      "explanation": "A propagated request or correlation ID links related log records.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Applied practice",
+        "evidence": "A propagated request or correlation ID links related log records."
+      },
+      "id": "ExpressJS/13/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not log raw authorization, cookies, passwords or full sensitive bodies.\nB. Liveness is process health; readiness is whether it should receive traffic.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Do not log raw authorization, cookies, passwords or full sensitive bodies.\nB — Liveness is process health; readiness is whether it should receive traffic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Request correlation",
+        "evidence": "Do not log raw authorization, cookies, passwords or full sensitive bodies."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Interview practice",
+        "evidence": "Liveness is process health; readiness is whether it should receive traffic."
+      },
+      "id": "ExpressJS/13/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Set retention and access controls; use request tracing when distributed.\nB. Liveness is process health; readiness is whether it should not receive traffic.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Set retention and access controls; use request tracing when distributed.\nB — Liveness is process health; readiness is whether it should receive traffic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Operations",
+        "evidence": "Set retention and access controls; use request tracing when distributed."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Interview practice",
+        "evidence": "Liveness is process health; readiness is whether it should receive traffic."
+      },
+      "id": "ExpressJS/13/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do log raw authorization, cookies, passwords or full sensitive bodies.\nB. Health endpoints should not be cheap and monitored.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Do not log raw authorization, cookies, passwords or full sensitive bodies.\nB — Health endpoints should be cheap and monitored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Request correlation",
+        "evidence": "Do not log raw authorization, cookies, passwords or full sensitive bodies."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Health endpoints should be cheap and monitored."
+      },
+      "id": "ExpressJS/13/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use bounded checks and return 503 if not ready; prefer exposing detailed internal topology.\nB. Health endpoints should be cheap and monitored.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology.\nB — Health endpoints should be cheap and monitored.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Use bounded checks and return 503 if not ready; avoid exposing detailed internal topology."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/13-logging-request-id-health.html",
+        "section": "Health checks",
+        "evidence": "Health endpoints should be cheap and monitored."
+      },
+      "id": "ExpressJS/13/20"
+    }
+  ]
+}

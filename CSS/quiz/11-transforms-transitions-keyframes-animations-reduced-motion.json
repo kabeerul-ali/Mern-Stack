@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "CSS/11",
+  "subject": "CSS",
+  "phase": 2,
+  "topicNumber": 11,
+  "title": "Transforms, transitions, keyframes, animations, reduced motion",
+  "questionCount": 20,
+  "lessonPaths": [
+    "CSS/11-transforms-transitions-animations.html"
+  ],
+  "qaPaths": [
+    "CSS/qa/11-transforms-transitions-animations.html"
+  ],
+  "questions": [
+    {
+      "prompt": "When use keyframes instead of transition?",
+      "options": [
+        "A transition smoothly interpolates a property between its old and new values after a state change. It needs a trigger and compatible values.",
+        "When animation requires independently defined stages, repeats or timed movement not limited to a property change.",
+        "Transition interpolates state changes; animation follows explicit keyframes and can repeat.",
+        "transition: property duration timing-function delay; Example: transition: opacity 200ms ease 50ms;."
+      ],
+      "answerIndex": 1,
+      "explanation": "When animation requires independently defined stages, repeats or timed movement not limited to a property change.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interview practice",
+        "evidence": "When animation requires independently defined stages, repeats or timed movement not limited to a property change."
+      },
+      "id": "CSS/11/01"
+    },
+    {
+      "prompt": "What is reduced motion?",
+      "options": [
+        "Transition interpolates state changes; animation follows explicit keyframes and can repeat.",
+        "It honors users who request less motion for comfort, accessibility or vestibular reasons.",
+        "No; it changes visual rendering while the original layout slot remains.",
+        "A user preference exposed by media query so motion can be reduced or disabled."
+      ],
+      "answerIndex": 3,
+      "explanation": "A user preference exposed by media query so motion can be reduced or disabled.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interview quick answers",
+        "evidence": "A user preference exposed by media query so motion can be reduced or disabled."
+      },
+      "id": "CSS/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse @____ for a defined timeline, repeated motion, or multiple stages.",
+      "options": [
+        "opacity",
+        "keyframes",
+        "transition",
+        "animation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use @keyframes for a defined timeline, repeated motion, or multiple stages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Keyframe animation",
+        "evidence": "Use @keyframes for a defined timeline, repeated motion, or multiple stages."
+      },
+      "id": "CSS/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____: keyframes define one or more timeline stages; can run on page load, repeat, reverse, or pause.",
+      "options": [
+        "transform",
+        "transition",
+        "Animation",
+        "opacity"
+      ],
+      "answerIndex": 2,
+      "explanation": "Animation: keyframes define one or more timeline stages; can run on page load, repeat, reverse, or pause.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transition vs animation",
+        "evidence": "Animation: keyframes define one or more timeline stages; can run on page load, repeat, reverse, or pause."
+      },
+      "id": "CSS/11/04"
+    },
+    {
+      "prompt": "How are transitions different from keyframe animations?",
+      "options": [
+        "No; it changes visual rendering while the original layout slot remains.",
+        "A transition smoothly interpolates a property between its old and new values after a state change. It needs a trigger and compatible values.",
+        "Transition interpolates state changes; animation follows explicit keyframes and can repeat.",
+        "Transitions generally animate between states; keyframe animations describe multiple timeline points and can start automatically, repeat, reverse and pause."
+      ],
+      "answerIndex": 3,
+      "explanation": "Transitions generally animate between states; keyframe animations describe multiple timeline points and can start automatically, repeat, reverse and pause.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "CSS/qa/11-transforms-transitions-animations.html",
+        "section": "How are transitions different from keyframe animations?",
+        "evidence": "Transitions generally animate between states; keyframe animations describe multiple timeline points and can start automatically, repeat, reverse and pause."
+      },
+      "id": "CSS/11/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ interpolates an animatable property when its computed value changes.",
+      "options": [
+        "transform",
+        "transition",
+        "opacity",
+        "animation"
+      ],
+      "answerIndex": 1,
+      "explanation": "A transition interpolates an animatable property when its computed value changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "A transition interpolates an animatable property when its computed value changes."
+      },
+      "id": "CSS/11/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid using transforms as a substitute for layout tools such as Flexbox/____.",
+      "options": [
+        "inline",
+        "inline-block",
+        "Grid",
+        "flex"
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid using transforms as a substitute for layout tools such as Flexbox/Grid.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transform: change visual geometry",
+        "evidence": "Avoid using transforms as a substitute for layout tools such as Flexbox/Grid."
+      },
+      "id": "CSS/11/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTransition interpolates state changes; animation follows explicit keyframes and can ____.",
+      "options": [
+        "repeat",
+        "fit-content",
+        "auto-fit",
+        "minmax"
+      ],
+      "answerIndex": 0,
+      "explanation": "Transition interpolates state changes; animation follows explicit keyframes and can repeat.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interview quick answers",
+        "evidence": "Transition interpolates state changes; animation follows explicit keyframes and can repeat."
+      },
+      "id": "CSS/11/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “New value”?",
+      "options": [
+        "Paint",
+        "Initial computed style",
+        "Keyframe / end",
+        "Interpolation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keyframe / end: New value. Process: Initial computed style → Interpolation → Keyframe / end → Paint.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interactive diagram",
+        "evidence": "Keyframe / end | New value"
+      },
+      "id": "CSS/11/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Quiz”?",
+      "options": [
+        "Transform and opacity are often efficient choices because they cannot avoid layout recalculation.",
+        "Avoid @keyframes for a defined timeline, repeated motion, or multiple stages.",
+        "Respect prefers-reduced-motion, prefer perpetual distracting effects and ensure the end state communicates information even without motion.",
+        "Name two properties often suitable for performant UI motion."
+      ],
+      "answerIndex": 3,
+      "explanation": "Name two properties often suitable for performant UI motion. The other choices reverse or contradict the lesson’s guidance: Respect prefers-reduced-motion, avoid perpetual distracting effects and ensure the end state communicates information even without motion.; Use @keyframes for a defined timeline, repeated motion, or multiple stages.; Transform and opacity are often efficient choices because they can avoid layout recalculation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/qa/11-transforms-transitions-animations.html",
+        "section": "Quiz",
+        "evidence": "Name two properties often suitable for performant UI motion."
+      },
+      "id": "CSS/11/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Transitions and keyframes”?",
+      "options": [
+        "Transform and opacity are often efficient choices because they can avoid layout recalculation. Never profile actual behavior.",
+        "Some properties are discrete rather than smoothly interpolated.",
+        "Specify property, duration, timing function and delay explicitly; transition:all cannot animate costly changes.",
+        "Transforms usually do reflow surrounding normal-flow siblings and can create stacking contexts."
+      ],
+      "answerIndex": 1,
+      "explanation": "Some properties are discrete rather than smoothly interpolated. The other choices reverse or contradict the lesson’s guidance: Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes.; Transform and opacity are often efficient choices because they can avoid layout recalculation. Always profile actual behavior.; Transforms usually do not reflow surrounding normal-flow siblings and can create stacking contexts..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "Some properties are discrete rather than smoothly interpolated."
+      },
+      "id": "CSS/11/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Visual transform”?",
+      "options": [
+        "Initial computed style",
+        "Keyframe / end",
+        "Interpolation",
+        "Paint"
+      ],
+      "answerIndex": 3,
+      "explanation": "Paint: Visual transform. Process: Initial computed style → Interpolation → Keyframe / end → Paint.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interactive diagram",
+        "evidence": "Paint | Visual transform"
+      },
+      "id": "CSS/11/12"
+    },
+    {
+      "prompt": "For Transforms, transitions, keyframes, animations, reduced motion:\nWhich statement matches the lesson’s guidance in “Transitions and keyframes”?",
+      "options": [
+        "Specify property, duration, timing function and delay explicitly; transition:all cannot animate costly changes.",
+        "Some properties are not discrete rather than smoothly interpolated.",
+        "Transitions generally animate between states; keyframe animations describe multiple timeline points and cannot start automatically, repeat, reverse and pause.",
+        "A keyframe animation defines named states over time, with iteration count, direction and fill mode."
+      ],
+      "answerIndex": 3,
+      "explanation": "A keyframe animation defines named states over time, with iteration count, direction and fill mode. The other choices reverse or contradict the lesson’s guidance: Transitions generally animate between states; keyframe animations describe multiple timeline points and can start automatically, repeat, reverse and pause.; Some properties are discrete rather than smoothly interpolated.; Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "A keyframe animation defines named states over time, with iteration count, direction and fill mode."
+      },
+      "id": "CSS/11/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Interview quick answers”?",
+      "options": [
+        "The reference/pivot point around which transforms operate.",
+        "Transform functions compose in order; rotate then translate cannot differ from translate then rotate. transform-origin changes pivot.",
+        "Transition interpolates state changes; animation follows explicit keyframes and cannot repeat.",
+        "A user preference exposed by media query so motion cannot be reduced or disabled."
+      ],
+      "answerIndex": 0,
+      "explanation": "The reference/pivot point around which transforms operate. The other choices reverse or contradict the lesson’s guidance: Transition interpolates state changes; animation follows explicit keyframes and can repeat.; A user preference exposed by media query so motion can be reduced or disabled.; Transform functions compose in order; rotate then translate can differ from translate then rotate. transform-origin changes pivot..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interview quick answers",
+        "evidence": "The reference/pivot point around which transforms operate."
+      },
+      "id": "CSS/11/14"
+    },
+    {
+      "prompt": "For Transforms, transitions, keyframes, animations, reduced motion:\nWhich statement matches the lesson’s guidance in “Transitions and keyframes”?\n(Review item 15)",
+      "options": [
+        "Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes.",
+        "Transition interpolates state changes; animation follows explicit keyframes and cannot repeat.",
+        "Transitions generally animate between states; keyframe animations describe multiple timeline points and cannot start automatically, repeat, reverse and pause.",
+        "Some properties are not discrete rather than smoothly interpolated."
+      ],
+      "answerIndex": 0,
+      "explanation": "Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes. The other choices reverse or contradict the lesson’s guidance: Transition interpolates state changes; animation follows explicit keyframes and can repeat.; Some properties are discrete rather than smoothly interpolated.; Transitions generally animate between states; keyframe animations describe multiple timeline points and can start automatically, repeat, reverse and pause..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes."
+      },
+      "id": "CSS/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Transforms cannot create stacking contexts and affect containing-block behavior for positioned descendants.\nB. Some properties are not discrete rather than smoothly interpolated.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Transforms can create stacking contexts and affect containing-block behavior for positioned descendants.\nB — Some properties are discrete rather than smoothly interpolated.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transform: change visual geometry",
+        "evidence": "Transforms can create stacking contexts and affect containing-block behavior for positioned descendants."
+      },
+      "secondarySource": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "Some properties are discrete rather than smoothly interpolated."
+      },
+      "id": "CSS/11/16"
+    },
+    {
+      "prompt": "Which CSS feature can disable nonessential motion for users who request reduced motion?",
+      "options": [
+        "position: fixed",
+        "@media (min-width: 600px)",
+        "@media (prefers-reduced-motion: reduce)",
+        "@keyframes reduce"
+      ],
+      "answerIndex": 2,
+      "explanation": "The preferences media feature lets styles adapt to a user's reduced-motion setting.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Applied practice",
+        "evidence": "The preferences media feature lets styles adapt to a user's reduced-motion setting."
+      },
+      "id": "CSS/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A user preference exposed by media query so motion cannot be reduced or disabled.\nB. Respect prefers-reduced-motion, avoid perpetual distracting effects and ensure the end state communicates information even without motion.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A user preference exposed by media query so motion can be reduced or disabled.\nB — Respect prefers-reduced-motion, avoid perpetual distracting effects and ensure the end state communicates information even without motion.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Interview quick answers",
+        "evidence": "A user preference exposed by media query so motion can be reduced or disabled."
+      },
+      "secondarySource": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Performance and accessibility",
+        "evidence": "Respect prefers-reduced-motion, avoid perpetual distracting effects and ensure the end state communicates information even without motion."
+      },
+      "id": "CSS/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use looping motion only when it conveys meaning or is subtle and appropriate.\nB. Specify property, duration, timing function and delay explicitly; transition:all cannot animate costly changes.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use looping motion only when it conveys meaning or is subtle and appropriate.\nB — Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Keyframe animation",
+        "evidence": "Use looping motion only when it conveys meaning or is subtle and appropriate."
+      },
+      "secondarySource": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transitions and keyframes",
+        "evidence": "Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes."
+      },
+      "id": "CSS/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. translate(x, y): move along axes; percentages are relative to the element's own dimensions.\nB. Avoid @keyframes for a defined timeline, repeated motion, or multiple stages.",
+      "options": [
+        "A only",
+        "B only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — translate(x, y): move along axes; percentages are relative to the element's own dimensions.\nB — Use @keyframes for a defined timeline, repeated motion, or multiple stages.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Transform: change visual geometry",
+        "evidence": "translate(x, y): move along axes; percentages are relative to the element's own dimensions."
+      },
+      "secondarySource": {
+        "path": "CSS/11-transforms-transitions-animations.html",
+        "section": "Keyframe animation",
+        "evidence": "Use @keyframes for a defined timeline, repeated motion, or multiple stages."
+      },
+      "id": "CSS/11/20"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Authentication-Security/08",
+  "subject": "Authentication-Security",
+  "phase": 10,
+  "topicNumber": 8,
+  "title": "Protecting routes and ownership checks",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Authentication-Security/08-protected-routes-ownership-checks.html"
+  ],
+  "qaPaths": [
+    "Authentication-Security/qa/08-protected-routes-ownership-checks.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ then evaluates policy and validates params/body.",
+      "options": [
+        "Route",
+        "Navigate",
+        "Routes",
+        "useNavigate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Route then evaluates policy and validates params/body.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Request authentication",
+        "evidence": "Route then evaluates policy and validates params/body."
+      },
+      "id": "Authentication-Security/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn disposable app ____ as user A and B; B cannot edit A note even with known id.",
+      "options": [
+        "logout",
+        "login",
+        "registration",
+        "email verification"
+      ],
+      "answerIndex": 1,
+      "explanation": "In disposable app login as user A and B; B cannot edit A note even with known id.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/qa/08-protected-routes-ownership-checks.html",
+        "section": "Practical scenario",
+        "evidence": "In disposable app login as user A and B; B cannot edit A note even with known id."
+      },
+      "id": "Authentication-Security/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nScope ____ read/update/delete by resource ID AND actor owner/tenant.",
+      "options": [
+        "load balancer",
+        "client",
+        "proxy",
+        "database"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scope database read/update/delete by resource ID AND actor owner/tenant.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Scope database read/update/delete by resource ID AND actor owner/tenant."
+      },
+      "id": "Authentication-Security/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ 404 or 403 consistently according to disclosure policy.",
+      "options": [
+        "if",
+        "break",
+        "continue",
+        "Return"
+      ],
+      "answerIndex": 3,
+      "explanation": "Return 404 or 403 consistently according to disclosure policy.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Return 404 or 403 consistently according to disclosure policy."
+      },
+      "id": "Authentication-Security/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ reads approved session/token and validates cryptographically/server-side; attach trusted actor ID.",
+      "options": [
+        "controller",
+        "repository",
+        "Middleware",
+        "route handler"
+      ],
+      "answerIndex": 2,
+      "explanation": "Middleware reads approved session/token and validates cryptographically/server-side; attach trusted actor ID.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Request authentication",
+        "evidence": "Middleware reads approved session/token and validates cryptographically/server-side; attach trusted actor ID."
+      },
+      "id": "Authentication-Security/08/05"
+    },
+    {
+      "prompt": "For Protecting routes and ownership checks:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Atomic conditional updates prefer read-then-update race for ownership changes.",
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "No; derive actor from authenticated server context.",
+        "In disposable app login as user A and B; B can edit A note even with known id."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; derive actor from authenticated server context. The other choices reverse or contradict the lesson’s guidance: In disposable app login as user A and B; B cannot edit A note even with known id.; Return 404 or 403 consistently according to disclosure policy.; Atomic conditional updates avoid read-then-update race for ownership changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Interview practice",
+        "evidence": "No; derive actor from authenticated server context."
+      },
+      "id": "Authentication-Security/08/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Trusted actor”?",
+      "options": [
+        "Validate",
+        "Authorize",
+        "Write",
+        "Authenticate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Authenticate: Trusted actor. Process: Authenticate → Validate → Authorize → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Interactive diagram",
+        "evidence": "Authenticate | Trusted actor"
+      },
+      "id": "Authentication-Security/08/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Request authentication”?",
+      "options": [
+        "Middleware reads approved session/token and validates cryptographically/server-side; attach trusted actor ID.",
+        "Atomic conditional updates prefer read-then-update race for ownership changes.",
+        "In disposable app login as user A and B; B can edit A note even with known id.",
+        "Do not return 404 or 403 consistently according to disclosure policy."
+      ],
+      "answerIndex": 0,
+      "explanation": "Middleware reads approved session/token and validates cryptographically/server-side; attach trusted actor ID. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; In disposable app login as user A and B; B cannot edit A note even with known id.; Atomic conditional updates avoid read-then-update race for ownership changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Request authentication",
+        "evidence": "Middleware reads approved session/token and validates cryptographically/server-side; attach trusted actor ID."
+      },
+      "id": "Authentication-Security/08/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Ownership filters”?",
+      "options": [
+        "In disposable app login as user A and B; B can edit A note even with known id.",
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "React protected layout is UX; API must not authenticate and authorize separately.",
+        "Atomic conditional updates avoid read-then-update race for ownership changes."
+      ],
+      "answerIndex": 3,
+      "explanation": "Atomic conditional updates avoid read-then-update race for ownership changes. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; React protected layout is UX; API must authenticate and authorize separately.; In disposable app login as user A and B; B cannot edit A note even with known id..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Atomic conditional updates avoid read-then-update race for ownership changes."
+      },
+      "id": "Authentication-Security/08/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Frontend vs backend”?",
+      "options": [
+        "In disposable app login as user A and B; B can edit A note even with known id.",
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "React protected layout is UX; API must authenticate and authorize separately.",
+        "Atomic conditional updates prefer read-then-update race for ownership changes."
+      ],
+      "answerIndex": 2,
+      "explanation": "React protected layout is UX; API must authenticate and authorize separately. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; In disposable app login as user A and B; B cannot edit A note even with known id.; Atomic conditional updates avoid read-then-update race for ownership changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Frontend vs backend",
+        "evidence": "React protected layout is UX; API must authenticate and authorize separately."
+      },
+      "id": "Authentication-Security/08/10"
+    },
+    {
+      "prompt": "For Protecting routes and ownership checks:\nWhich statement matches the lesson’s guidance in “Frontend vs backend”?",
+      "options": [
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "React protected layout is UX; API must not authenticate and authorize separately.",
+        "Unit test policy and integration test direct requests with multiple synthetic actors.",
+        "Atomic conditional updates prefer read-then-update race for ownership changes."
+      ],
+      "answerIndex": 2,
+      "explanation": "Unit test policy and integration test direct requests with multiple synthetic actors. The other choices reverse or contradict the lesson’s guidance: React protected layout is UX; API must authenticate and authorize separately.; Return 404 or 403 consistently according to disclosure policy.; Atomic conditional updates avoid read-then-update race for ownership changes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Frontend vs backend",
+        "evidence": "Unit test policy and integration test direct requests with multiple synthetic actors."
+      },
+      "id": "Authentication-Security/08/11"
+    },
+    {
+      "prompt": "For Protecting routes and ownership checks:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "React protected layout is UX; API must not authenticate and authorize separately.",
+        "Enforces resource scope at actual write, reducing authorization races.",
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "In disposable app login as user A and B; B can edit A note even with known id."
+      ],
+      "answerIndex": 1,
+      "explanation": "Enforces resource scope at actual write, reducing authorization races. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; React protected layout is UX; API must authenticate and authorize separately.; In disposable app login as user A and B; B cannot edit A note even with known id..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Interview practice",
+        "evidence": "Enforces resource scope at actual write, reducing authorization races."
+      },
+      "id": "Authentication-Security/08/12"
+    },
+    {
+      "prompt": "For Protecting routes and ownership checks:\nWhich statement matches the lesson’s guidance in “Request authentication”?",
+      "options": [
+        "Route then evaluates policy and validates params/body.",
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "Atomic conditional updates prefer read-then-update race for ownership changes.",
+        "In disposable app login as user A and B; B can edit A note even with known id."
+      ],
+      "answerIndex": 0,
+      "explanation": "Route then evaluates policy and validates params/body. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; Atomic conditional updates avoid read-then-update race for ownership changes.; In disposable app login as user A and B; B cannot edit A note even with known id..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Request authentication",
+        "evidence": "Route then evaluates policy and validates params/body."
+      },
+      "id": "Authentication-Security/08/13"
+    },
+    {
+      "prompt": "For Protecting routes and ownership checks:\nWhich statement matches the lesson’s guidance in “Ownership filters”?",
+      "options": [
+        "Do not return 404 or 403 consistently according to disclosure policy.",
+        "Scope database read/update/delete by resource ID AND actor owner/tenant.",
+        "Atomic conditional updates prefer read-then-update race for ownership changes.",
+        "In disposable app login as user A and B; B can edit A note even with known id."
+      ],
+      "answerIndex": 1,
+      "explanation": "Scope database read/update/delete by resource ID AND actor owner/tenant. The other choices reverse or contradict the lesson’s guidance: Return 404 or 403 consistently according to disclosure policy.; Atomic conditional updates avoid read-then-update race for ownership changes.; In disposable app login as user A and B; B cannot edit A note even with known id..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Scope database read/update/delete by resource ID AND actor owner/tenant."
+      },
+      "id": "Authentication-Security/08/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Owner/tenant”?",
+      "options": [
+        "Authenticate",
+        "Validate",
+        "Write",
+        "Authorize"
+      ],
+      "answerIndex": 3,
+      "explanation": "Authorize: Owner/tenant. Process: Authenticate → Validate → Authorize → Write.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Interactive diagram",
+        "evidence": "Authorize | Owner/tenant"
+      },
+      "id": "Authentication-Security/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Return 404 or 403 consistently according to disclosure policy.\nB. Atomic conditional updates prefer read-then-update race for ownership changes.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Return 404 or 403 consistently according to disclosure policy.\nB — Atomic conditional updates avoid read-then-update race for ownership changes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Return 404 or 403 consistently according to disclosure policy."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Atomic conditional updates avoid read-then-update race for ownership changes."
+      },
+      "id": "Authentication-Security/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. In disposable app login as user A and B; B can edit A note even with known id.\nB. Atomic conditional updates prefer read-then-update race for ownership changes.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — In disposable app login as user A and B; B cannot edit A note even with known id.\nB — Atomic conditional updates avoid read-then-update race for ownership changes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/qa/08-protected-routes-ownership-checks.html",
+        "section": "Practical scenario",
+        "evidence": "In disposable app login as user A and B; B cannot edit A note even with known id."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Atomic conditional updates avoid read-then-update race for ownership changes."
+      },
+      "id": "Authentication-Security/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. React protected layout is UX; API must authenticate and authorize separately.\nB. In disposable app login as user A and B; B can edit A note even with known id.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — React protected layout is UX; API must authenticate and authorize separately.\nB — In disposable app login as user A and B; B cannot edit A note even with known id.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Frontend vs backend",
+        "evidence": "React protected layout is UX; API must authenticate and authorize separately."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/qa/08-protected-routes-ownership-checks.html",
+        "section": "Practical scenario",
+        "evidence": "In disposable app login as user A and B; B cannot edit A note even with known id."
+      },
+      "id": "Authentication-Security/08/18"
+    },
+    {
+      "prompt": "A route accepts /orders/:id. Which condition should constrain the database lookup for a regular user?",
+      "options": [
+        "Order ID and authenticated user's ownership",
+        "The submitted userId without verification",
+        "Order ID alone for every customer",
+        "A CSS selector matching the order card"
+      ],
+      "answerIndex": 0,
+      "explanation": "Checking ownership using trusted authenticated identity prevents unauthorized object access.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Applied practice",
+        "evidence": "Checking ownership using trusted authenticated identity prevents unauthorized object access."
+      },
+      "id": "Authentication-Security/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. React protected layout is UX; API must authenticate and authorize separately.\nB. Return 404 or 403 consistently according to disclosure policy.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — React protected layout is UX; API must authenticate and authorize separately.\nB — Return 404 or 403 consistently according to disclosure policy.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Frontend vs backend",
+        "evidence": "React protected layout is UX; API must authenticate and authorize separately."
+      },
+      "secondarySource": {
+        "path": "Authentication-Security/08-protected-routes-ownership-checks.html",
+        "section": "Ownership filters",
+        "evidence": "Return 404 or 403 consistently according to disclosure policy."
+      },
+      "id": "Authentication-Security/08/20"
+    }
+  ]
+}

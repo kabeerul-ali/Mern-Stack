@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "MongoDB-Mongoose/14",
+  "subject": "MongoDB-Mongoose",
+  "phase": 9,
+  "topicNumber": 14,
+  "title": "Backups, data modeling trade-offs, security",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MongoDB-Mongoose/14-backups-modeling-security.html"
+  ],
+  "qaPaths": [
+    "MongoDB-Mongoose/qa/14-backups-modeling-security.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse least-privilege DB users, TLS, network restrictions, environment separation, ____ rotation, allowlisted queries and tenant scope.",
+      "options": [
+        "environment variable",
+        "secret",
+        "build-time config",
+        "runtime config"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Security",
+        "evidence": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope."
+      },
+      "id": "MongoDB-Mongoose/14/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nChoose backups/snapshots and retention; protect ____ encryption/access.",
+      "options": [
+        "deployment",
+        "rollback",
+        "backup",
+        "migration"
+      ],
+      "answerIndex": 2,
+      "explanation": "Choose backups/snapshots and retention; protect backup encryption/access.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Recovery",
+        "evidence": "Choose backups/snapshots and retention; protect backup encryption/access."
+      },
+      "id": "MongoDB-Mongoose/14/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant ____.",
+      "options": [
+        "scope",
+        "colspan",
+        "caption",
+        "headers"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Security",
+        "evidence": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope."
+      },
+      "id": "MongoDB-Mongoose/14/03"
+    },
+    {
+      "prompt": "Why test restore?",
+      "options": [
+        "Backup existence does prove recoverability.",
+        "Validate primitive inputs, deliberately construct queries and enforce authorization.",
+        "Backup existence does not prove recoverability.",
+        "deployment existence does not prove recoverability."
+      ],
+      "answerIndex": 2,
+      "explanation": "Backup existence does not prove recoverability.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interview practice",
+        "evidence": "Backup existence does not prove recoverability."
+      },
+      "id": "MongoDB-Mongoose/14/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDefine RPO acceptable data loss and RTO acceptable recovery ____.",
+      "options": [
+        "strong",
+        "time",
+        "pre",
+        "code"
+      ],
+      "answerIndex": 1,
+      "explanation": "Define RPO acceptable data loss and RTO acceptable recovery time.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Recovery",
+        "evidence": "Define RPO acceptable data loss and RTO acceptable recovery time."
+      },
+      "id": "MongoDB-Mongoose/14/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nChoose backups/snapshots and retention; protect backup ____/access.",
+      "options": [
+        "encryption",
+        "pepper",
+        "password hash",
+        "salt"
+      ],
+      "answerIndex": 0,
+      "explanation": "Choose backups/snapshots and retention; protect backup encryption/access.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Recovery",
+        "evidence": "Choose backups/snapshots and retention; protect backup encryption/access."
+      },
+      "id": "MongoDB-Mongoose/14/06"
+    },
+    {
+      "prompt": "For Backups, data modeling trade-offs, security:\nWhich statement matches the lesson’s guidance in “Recovery”?",
+      "options": [
+        "Backup existence does prove recoverability.",
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization.",
+        "Choose backups/snapshots and retention; protect backup encryption/access."
+      ],
+      "answerIndex": 3,
+      "explanation": "Choose backups/snapshots and retention; protect backup encryption/access. The other choices reverse or contradict the lesson’s guidance: Backup existence does not prove recoverability.; Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Validate primitive inputs, deliberately construct queries and enforce authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Recovery",
+        "evidence": "Choose backups/snapshots and retention; protect backup encryption/access."
+      },
+      "id": "MongoDB-Mongoose/14/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Separate DB”?",
+      "options": [
+        "Verify",
+        "Restore",
+        "Backup",
+        "Policy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Restore: Separate DB. Process: Policy → Backup → Restore → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interactive diagram",
+        "evidence": "Restore | Separate DB"
+      },
+      "id": "MongoDB-Mongoose/14/08"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "em",
+        "pre",
+        "time",
+        "mark"
+      ],
+      "answerIndex": 2,
+      "explanation": "Define RPO acceptable data loss and RTO acceptable recovery time. In the example the missing token is time.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Worked example",
+        "evidence": "Recovery exercise:\n1. Back up authorized synthetic dataset.\n2. Restore to isolated test DB.\n3. Verify counts/indexes/representative records.\n4. Run app smoke tests and record actual elapsed time."
+      },
+      "code": "Recovery exercise:\n1. Back up authorized synthetic dataset.\n2. Restore to isolated test DB.\n3. Verify counts/indexes/representative records.\n4. Run app smoke tests and record actual elapsed ____.",
+      "language": "text",
+      "id": "MongoDB-Mongoose/14/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Modeling change”?",
+      "options": [
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+        "Review index changes and migrations, validate counts and query plans, backfill incrementally.",
+        "Backup existence does prove recoverability.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization."
+      ],
+      "answerIndex": 1,
+      "explanation": "Review index changes and migrations, validate counts and query plans, backfill incrementally. The other choices reverse or contradict the lesson’s guidance: Validate primitive inputs, deliberately construct queries and enforce authorization.; Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Backup existence does not prove recoverability..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Modeling change",
+        "evidence": "Review index changes and migrations, validate counts and query plans, backfill incrementally."
+      },
+      "id": "MongoDB-Mongoose/14/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Security”?",
+      "options": [
+        "Backup existence does prove recoverability.",
+        "Monitor errors and abnormal access.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization.",
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope."
+      ],
+      "answerIndex": 1,
+      "explanation": "Monitor errors and abnormal access. The other choices reverse or contradict the lesson’s guidance: Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Backup existence does not prove recoverability.; Validate primitive inputs, deliberately construct queries and enforce authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Security",
+        "evidence": "Monitor errors and abnormal access."
+      },
+      "id": "MongoDB-Mongoose/14/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Integrity and access”?",
+      "options": [
+        "Backup",
+        "Policy",
+        "Verify",
+        "Restore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Verify: Integrity and access. Process: Policy → Backup → Restore → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interactive diagram",
+        "evidence": "Verify | Integrity and access"
+      },
+      "id": "MongoDB-Mongoose/14/12"
+    },
+    {
+      "prompt": "For Backups, data modeling trade-offs, security:\nWhich statement matches the lesson’s guidance in “Modeling change”?",
+      "options": [
+        "Evaluate cardinality, access patterns, growth and consistency.",
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+        "Backup existence does prove recoverability.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization."
+      ],
+      "answerIndex": 0,
+      "explanation": "Evaluate cardinality, access patterns, growth and consistency. The other choices reverse or contradict the lesson’s guidance: Validate primitive inputs, deliberately construct queries and enforce authorization.; Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Backup existence does not prove recoverability..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Modeling change",
+        "evidence": "Evaluate cardinality, access patterns, growth and consistency."
+      },
+      "id": "MongoDB-Mongoose/14/13"
+    },
+    {
+      "prompt": "For Backups, data modeling trade-offs, security:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Backup existence does prove recoverability.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization.",
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+        "Plan backup frequency around RPO/RTO, restore local test data and document limits."
+      ],
+      "answerIndex": 3,
+      "explanation": "Plan backup frequency around RPO/RTO, restore local test data and document limits. The other choices reverse or contradict the lesson’s guidance: Backup existence does not prove recoverability.; Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Validate primitive inputs, deliberately construct queries and enforce authorization..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/qa/14-backups-modeling-security.html",
+        "section": "Practical scenario",
+        "evidence": "Plan backup frequency around RPO/RTO, restore local test data and document limits."
+      },
+      "id": "MongoDB-Mongoose/14/14"
+    },
+    {
+      "prompt": "For Backups, data modeling trade-offs, security:\nWhich statement matches the lesson’s guidance in “Recovery”?\n(Review item 15)",
+      "options": [
+        "Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.",
+        "Do not validate primitive inputs, deliberately construct queries and enforce authorization.",
+        "Backup existence does prove recoverability.",
+        "Define RPO acceptable data loss and RTO acceptable recovery time."
+      ],
+      "answerIndex": 3,
+      "explanation": "Define RPO acceptable data loss and RTO acceptable recovery time. The other choices reverse or contradict the lesson’s guidance: Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.; Validate primitive inputs, deliberately construct queries and enforce authorization.; Backup existence does not prove recoverability..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Recovery",
+        "evidence": "Define RPO acceptable data loss and RTO acceptable recovery time."
+      },
+      "id": "MongoDB-Mongoose/14/15"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "test",
+        "staging",
+        "production",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plan backup frequency around RPO/RTO, restore local test data and document limits. In the example the missing token is test.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Worked example",
+        "evidence": "Recovery exercise:\n1. Back up authorized synthetic dataset.\n2. Restore to isolated test DB.\n3. Verify counts/indexes/representative records.\n4. Run app smoke tests and record actual elapsed time."
+      },
+      "code": "Recovery exercise:\n1. Back up authorized synthetic dataset.\n2. Restore to isolated ____ DB.\n3. Verify counts/indexes/representative records.\n4. Run app smoke tests and record actual elapsed time.",
+      "language": "text",
+      "id": "MongoDB-Mongoose/14/16"
+    },
+    {
+      "prompt": "Which practice makes a backup strategy trustworthy?",
+      "options": [
+        "Only create backups without verifying them",
+        "Store the only copy on the same disk",
+        "Assume indexes are backups",
+        "Regularly test restoration from backups"
+      ],
+      "answerIndex": 3,
+      "explanation": "A backup is useful only if it can restore the required data within recovery objectives.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Applied practice",
+        "evidence": "A backup is useful only if it can restore the required data within recovery objectives."
+      },
+      "id": "MongoDB-Mongoose/14/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.\nB. Do not validate primitive inputs, deliberately construct queries and enforce authorization.",
+      "options": [
+        "A only",
+        "B only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.\nB — Validate primitive inputs, deliberately construct queries and enforce authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Security",
+        "evidence": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interview practice",
+        "evidence": "Validate primitive inputs, deliberately construct queries and enforce authorization."
+      },
+      "id": "MongoDB-Mongoose/14/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.\nB. Backup existence does not prove recoverability.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope.\nB — Backup existence does not prove recoverability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Security",
+        "evidence": "Use least-privilege DB users, TLS, network restrictions, environment separation, secret rotation, allowlisted queries and tenant scope."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interview practice",
+        "evidence": "Backup existence does not prove recoverability."
+      },
+      "id": "MongoDB-Mongoose/14/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate primitive inputs, deliberately construct queries and enforce authorization.\nB. Backup existence does prove recoverability.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Validate primitive inputs, deliberately construct queries and enforce authorization.\nB — Backup existence does not prove recoverability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interview practice",
+        "evidence": "Validate primitive inputs, deliberately construct queries and enforce authorization."
+      },
+      "secondarySource": {
+        "path": "MongoDB-Mongoose/14-backups-modeling-security.html",
+        "section": "Interview practice",
+        "evidence": "Backup existence does not prove recoverability."
+      },
+      "id": "MongoDB-Mongoose/14/20"
+    }
+  ]
+}

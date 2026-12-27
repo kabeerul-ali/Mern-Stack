@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/10",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 10,
+  "title": "Debugging production issues",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/10-debugging-production-incidents.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/10-debugging-production-incidents.html"
+  ],
+  "questions": [
+    {
+      "prompt": "What is a regression test?",
+      "options": [
+        "production that prevents recurrence of a specific defect.",
+        "Restore safe service while investigation continues when appropriate.",
+        "staging that prevents recurrence of a specific defect.",
+        "Test that prevents recurrence of a specific defect."
+      ],
+      "answerIndex": 3,
+      "explanation": "Test that prevents recurrence of a specific defect.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interview practice",
+        "evidence": "Test that prevents recurrence of a specific defect."
+      },
+      "id": "Quality-Testing/10/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not run destructive data actions without backup and ____.",
+      "options": [
+        "authentication",
+        "auditing",
+        "authorization",
+        "identification"
+      ],
+      "answerIndex": 2,
+      "explanation": "Do not run destructive data actions without backup and authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Mitigate and diagnose",
+        "evidence": "Do not run destructive data actions without backup and authorization."
+      },
+      "id": "Quality-Testing/10/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProtect user data and avoid random ____ edits.",
+      "options": [
+        "production",
+        "test",
+        "staging",
+        "development"
+      ],
+      "answerIndex": 0,
+      "explanation": "Protect user data and avoid random production edits.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Triage",
+        "evidence": "Protect user data and avoid random production edits."
+      },
+      "id": "Quality-Testing/10/03"
+    },
+    {
+      "prompt": "What is a safe immediate mitigation when a known new release causes severe errors?",
+      "options": [
+        "Roll back to a compatible known-good release if the rollback plan permits",
+        "Make untested unrelated changes",
+        "Delete production backups",
+        "Expose raw errors to users"
+      ],
+      "answerIndex": 0,
+      "explanation": "A planned rollback can reduce impact while preserving data compatibility.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Applied practice",
+        "evidence": "A planned rollback can reduce impact while preserving data compatibility."
+      },
+      "id": "Quality-Testing/10/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDo not run destructive data actions without ____ and authorization.",
+      "options": [
+        "backup",
+        "migration",
+        "rollback",
+        "deployment"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not run destructive data actions without backup and authorization.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Mitigate and diagnose",
+        "evidence": "Do not run destructive data actions without backup and authorization."
+      },
+      "id": "Quality-Testing/10/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReproduce using safe ____ or sanitized fixtures.",
+      "options": [
+        "preview",
+        "staging",
+        "development",
+        "production"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reproduce using safe staging or sanitized fixtures.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Triage",
+        "evidence": "Reproduce using safe staging or sanitized fixtures."
+      },
+      "id": "Quality-Testing/10/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ that prevents recurrence of a specific defect.",
+      "options": [
+        "development",
+        "Test",
+        "production",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "Test that prevents recurrence of a specific defect.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interview practice",
+        "evidence": "Test that prevents recurrence of a specific defect."
+      },
+      "id": "Quality-Testing/10/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRestore safe service ____ investigation continues when appropriate.",
+      "options": [
+        "for...in",
+        "do-while",
+        "for",
+        "while"
+      ],
+      "answerIndex": 3,
+      "explanation": "Restore safe service while investigation continues when appropriate.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interview practice",
+        "evidence": "Restore safe service while investigation continues when appropriate."
+      },
+      "id": "Quality-Testing/10/08"
+    },
+    {
+      "prompt": "Which stage follows “Triage” in the lesson diagram?",
+      "options": [
+        "Detect",
+        "Triage",
+        "Mitigate",
+        "Learn"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Detect | Triage | Mitigate | Learn"
+      },
+      "id": "Quality-Testing/10/09"
+    },
+    {
+      "prompt": "Which stage follows “Detect” in the lesson diagram?",
+      "options": [
+        "Mitigate",
+        "Triage",
+        "Detect",
+        "Learn"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Detect | Triage | Mitigate | Learn"
+      },
+      "id": "Quality-Testing/10/10"
+    },
+    {
+      "prompt": "Which statement belongs to the lesson’s “Triage” section?",
+      "options": [
+        "Protect user data and avoid random production edits.",
+        "Do not run destructive data actions without backup and authorization.",
+        "Test that prevents recurrence of a specific defect.",
+        "Simulate failed API due to missing env in local environment and practice triage, rollback and regression test."
+      ],
+      "answerIndex": 0,
+      "explanation": "Protect user data and avoid random production edits.",
+      "difficulty": "intermediate",
+      "kind": "section-review",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Triage",
+        "evidence": "Protect user data and avoid random production edits."
+      },
+      "id": "Quality-Testing/10/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Scope/cause”?",
+      "options": [
+        "Mitigate",
+        "Detect",
+        "Learn",
+        "Triage"
+      ],
+      "answerIndex": 3,
+      "explanation": "Triage: Scope/cause. Process: Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Triage | Scope/cause"
+      },
+      "id": "Quality-Testing/10/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Safe recovery”?",
+      "options": [
+        "Detect",
+        "Triage",
+        "Mitigate",
+        "Learn"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mitigate: Safe recovery. Process: Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Mitigate | Safe recovery"
+      },
+      "id": "Quality-Testing/10/13"
+    },
+    {
+      "prompt": "Which stage follows “Mitigate” in the lesson diagram?",
+      "options": [
+        "Mitigate",
+        "Triage",
+        "Learn",
+        "Detect"
+      ],
+      "answerIndex": 2,
+      "explanation": "The illustrated sequence is Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Detect | Triage | Mitigate | Learn"
+      },
+      "id": "Quality-Testing/10/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Signals”?",
+      "options": [
+        "Detect",
+        "Learn",
+        "Triage",
+        "Mitigate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Detect: Signals. Process: Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Detect | Signals"
+      },
+      "id": "Quality-Testing/10/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Regression/runbook”?",
+      "options": [
+        "Mitigate",
+        "Learn",
+        "Triage",
+        "Detect"
+      ],
+      "answerIndex": 1,
+      "explanation": "Learn: Regression/runbook. Process: Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Learn | Regression/runbook"
+      },
+      "id": "Quality-Testing/10/16"
+    },
+    {
+      "prompt": "For Debugging production issues:\nWhich stage begins the process in the lesson diagram?",
+      "options": [
+        "Mitigate",
+        "Learn",
+        "Triage",
+        "Detect"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Detect → Triage → Mitigate → Learn.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Interactive diagram",
+        "evidence": "Detect | Triage | Mitigate | Learn"
+      },
+      "id": "Quality-Testing/10/17"
+    },
+    {
+      "prompt": "What should be recorded after diagnosing a production incident?",
+      "options": [
+        "Private user passwords",
+        "Root cause, impact, mitigation and follow-up actions",
+        "Unverified guesses",
+        "Only blame"
+      ],
+      "answerIndex": 1,
+      "explanation": "Incident review documents evidence and preventive improvements.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Applied practice",
+        "evidence": "Incident review documents evidence and preventive improvements."
+      },
+      "id": "Quality-Testing/10/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Protect user data and avoid random production edits.\nB. Do run destructive data actions without backup and authorization.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Protect user data and avoid random production edits.\nB — Do not run destructive data actions without backup and authorization.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Triage",
+        "evidence": "Protect user data and avoid random production edits."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Mitigate and diagnose",
+        "evidence": "Do not run destructive data actions without backup and authorization."
+      },
+      "id": "Quality-Testing/10/19"
+    },
+    {
+      "prompt": "A production error appears after a release. What should you do before making blind fixes?",
+      "options": [
+        "Change unrelated components randomly",
+        "Delete all monitoring",
+        "Correlate logs, release changes and reproducible symptoms",
+        "Share secrets in a public issue"
+      ],
+      "answerIndex": 2,
+      "explanation": "Evidence-based diagnosis narrows causes and helps choose a safe mitigation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/10-debugging-production-incidents.html",
+        "section": "Applied practice",
+        "evidence": "Evidence-based diagnosis narrows causes and helps choose a safe mitigation."
+      },
+      "id": "Quality-Testing/10/20"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/09",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 9,
+  "title": "Pagination, filtering, sorting, search",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/09-pagination-filtering-sorting-search.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/09-pagination-filtering-sorting-search.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Offset vs cursor?",
+      "options": [
+        "Offset jumps by count; cursor continues from ordered position and is often better for deep pages.",
+        "limit jumps by count; cursor continues from ordered position and is often better for deep pages.",
+        "Items with equal primary sort keys need deterministic positions.",
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages."
+      ],
+      "answerIndex": 0,
+      "explanation": "Offset jumps by count; cursor continues from ordered position and is often better for deep pages.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Interview practice",
+        "evidence": "Offset jumps by count; cursor continues from ordered position and is often better for deep pages."
+      },
+      "id": "ExpressJS/09/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAlways use deterministic sort for ____.",
+      "options": [
+        "projection",
+        "aggregation",
+        "pagination",
+        "sorting"
+      ],
+      "answerIndex": 2,
+      "explanation": "Always use deterministic sort for pagination.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Always use deterministic sort for pagination."
+      },
+      "id": "ExpressJS/09/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.",
+      "options": [
+        "filter",
+        "sort",
+        "cursor",
+        "Offset"
+      ],
+      "answerIndex": 3,
+      "explanation": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability."
+      },
+      "id": "ExpressJS/09/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAllowlist filter fields and sort options, parse ____ values strictly, validate search length and avoid unsafe dynamic operators/regex.",
+      "options": [
+        "model",
+        "query",
+        "collection",
+        "schema"
+      ],
+      "answerIndex": 1,
+      "explanation": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex."
+      },
+      "id": "ExpressJS/09/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nCursor pagination uses a stable sort key with ____ tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor.",
+      "options": [
+        "validate",
+        "enum",
+        "unique",
+        "required"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cursor pagination uses a stable sort key with unique tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Cursor pagination uses a stable sort key with unique tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor."
+      },
+      "id": "ExpressJS/09/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAllowlist filter fields and sort options, parse query values strictly, ____ search length and avoid unsafe dynamic operators/regex.",
+      "options": [
+        "type",
+        "required",
+        "default",
+        "validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex."
+      },
+      "id": "ExpressJS/09/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Response contract”?",
+      "options": [
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability.",
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages.",
+        "Provide items, page/cursor, next indicator and total only when necessary."
+      ],
+      "answerIndex": 3,
+      "explanation": "Provide items, page/cursor, next indicator and total only when necessary. The other choices reverse or contradict the lesson’s guidance: Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.; Offset jumps by count; cursor continues from ordered position and is often better for deep pages.; Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Response contract",
+        "evidence": "Provide items, page/cursor, next indicator and total only when necessary."
+      },
+      "id": "ExpressJS/09/07"
+    },
+    {
+      "prompt": "For Pagination, filtering, sorting, search:\nWhich statement matches the lesson’s guidance in “Response contract”?",
+      "options": [
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability.",
+        "Empty list is valid success.",
+        "Never use deterministic sort for pagination.",
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages."
+      ],
+      "answerIndex": 1,
+      "explanation": "Empty list is valid success. The other choices reverse or contradict the lesson’s guidance: Always use deterministic sort for pagination.; Offset jumps by count; cursor continues from ordered position and is often better for deep pages.; Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Response contract",
+        "evidence": "Empty list is valid success."
+      },
+      "id": "ExpressJS/09/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Page and cursor models”?",
+      "options": [
+        "Cursor pagination uses a stable sort key with unique tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor.",
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability.",
+        "Never use deterministic sort for pagination.",
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex."
+      ],
+      "answerIndex": 0,
+      "explanation": "Cursor pagination uses a stable sort key with unique tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor. The other choices reverse or contradict the lesson’s guidance: Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.; Always use deterministic sort for pagination.; Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Cursor pagination uses a stable sort key with unique tie-breaker (e.g. createdAt and _id), filters after cursor and returns next cursor."
+      },
+      "id": "ExpressJS/09/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Authorized records”?",
+      "options": [
+        "Query",
+        "Filter",
+        "Sort",
+        "Page"
+      ],
+      "answerIndex": 1,
+      "explanation": "Filter: Authorized records. Process: Query → Filter → Sort → Page.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Interactive diagram",
+        "evidence": "Filter | Authorized records"
+      },
+      "id": "ExpressJS/09/10"
+    },
+    {
+      "prompt": "For Pagination, filtering, sorting, search:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Items with equal primary sort keys need deterministic positions.",
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages.",
+        "Never use deterministic sort for pagination."
+      ],
+      "answerIndex": 0,
+      "explanation": "Items with equal primary sort keys need deterministic positions. The other choices reverse or contradict the lesson’s guidance: Always use deterministic sort for pagination.; Offset jumps by count; cursor continues from ordered position and is often better for deep pages.; Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Interview practice",
+        "evidence": "Items with equal primary sort keys need deterministic positions."
+      },
+      "id": "ExpressJS/09/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Return items/next”?",
+      "options": [
+        "Query",
+        "Filter",
+        "Page",
+        "Sort"
+      ],
+      "answerIndex": 2,
+      "explanation": "Page: Return items/next. Process: Query → Filter → Sort → Page.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Interactive diagram",
+        "evidence": "Page | Return items/next"
+      },
+      "id": "ExpressJS/09/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "pagination",
+        "aggregation",
+        "sorting",
+        "projection"
+      ],
+      "answerIndex": 0,
+      "explanation": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability. In the example the missing token is pagination.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Worked example",
+        "evidence": "app.get(\"/notes\",(req,res)=>{const limit=Number(req.query.limit??20),page=Number(req.query.page??1);if(!Number.isInteger(limit)||limit<1||limit>100||!Number.isInteger(page)||page<1||page>10000)return res.status(400).json({error:\"Invalid pagination\"});const sort=req.query.sort===\"oldest\"?\"oldest\":\"newest\";res.json({page,limit,sort,items:[]})});\n// Service must apply bounded validated query and actor ownership."
+      },
+      "code": "app.get(\"/notes\",(req,res)=>{const limit=Number(req.query.limit??20),page=Number(req.query.page??1);if(!Number.isInteger(limit)||limit<1||limit>100||!Number.isInteger(page)||page<1||page>10000)return res.status(400).json({error:\"Invalid ____\"});const sort=req.query.sort===\"oldest\"?\"oldest\":\"newest\";res.json({page,limit,sort,items:[]})});\n// Service must apply bounded validated query and actor ownership.",
+      "language": "express",
+      "id": "ExpressJS/09/13"
+    },
+    {
+      "prompt": "For Pagination, filtering, sorting, search:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 14)",
+      "options": [
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability.",
+        "Never use deterministic sort for pagination.",
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+        "Offset jumps by count; cursor continues from ordered position and is often better for deep pages."
+      ],
+      "answerIndex": 3,
+      "explanation": "Offset jumps by count; cursor continues from ordered position and is often better for deep pages. The other choices reverse or contradict the lesson’s guidance: Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.; Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.; Always use deterministic sort for pagination..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Interview practice",
+        "evidence": "Offset jumps by count; cursor continues from ordered position and is often better for deep pages."
+      },
+      "id": "ExpressJS/09/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Filtering and sorting”?",
+      "options": [
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages.",
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+        "Always use deterministic sort for pagination.",
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability."
+      ],
+      "answerIndex": 2,
+      "explanation": "Always use deterministic sort for pagination. The other choices reverse or contradict the lesson’s guidance: Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.; Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.; Offset jumps by count; cursor continues from ordered position and is often better for deep pages..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Always use deterministic sort for pagination."
+      },
+      "id": "ExpressJS/09/15"
+    },
+    {
+      "prompt": "For Pagination, filtering, sorting, search:\nWhich statement matches the lesson’s guidance in “Page and cursor models”?",
+      "options": [
+        "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.",
+        "Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+        "Never use deterministic sort for pagination.",
+        "Offset jumps by count; cursor continues from ordered position and is not often better for deep pages."
+      ],
+      "answerIndex": 0,
+      "explanation": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability. The other choices reverse or contradict the lesson’s guidance: Always use deterministic sort for pagination.; Offset jumps by count; cursor continues from ordered position and is often better for deep pages.; Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability."
+      },
+      "id": "ExpressJS/09/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes cannot cause instability.\nB. Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.\nB — Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex."
+      },
+      "id": "ExpressJS/09/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always use deterministic sort for pagination.\nB. Allowlist filter fields and sort options, parse query values strictly, validate search length and prefer unsafe dynamic operators/regex.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Always use deterministic sort for pagination.\nB — Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Always use deterministic sort for pagination."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Allowlist filter fields and sort options, parse query values strictly, validate search length and avoid unsafe dynamic operators/regex."
+      },
+      "id": "ExpressJS/09/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never use deterministic sort for pagination.\nB. Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Always use deterministic sort for pagination.\nB — Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Filtering and sorting",
+        "evidence": "Always use deterministic sort for pagination."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Page and cursor models",
+        "evidence": "Offset pagination uses skip/limit with bounded positive page/limit; expensive large offsets and concurrent changes can cause instability."
+      },
+      "id": "ExpressJS/09/19"
+    },
+    {
+      "prompt": "How can an API prevent clients from requesting an excessively large page?",
+      "options": [
+        "Ignore every query parameter",
+        "Sort only in the browser",
+        "Validate and cap the page size",
+        "Always return the entire collection"
+      ],
+      "answerIndex": 2,
+      "explanation": "A bounded page size protects response time and resource usage.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/09-pagination-filtering-sorting-search.html",
+        "section": "Applied practice",
+        "evidence": "A bounded page size protects response time and resource usage."
+      },
+      "id": "ExpressJS/09/20"
+    }
+  ]
+}

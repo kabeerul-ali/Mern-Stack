@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "NodeJS/11",
+  "subject": "NodeJS",
+  "phase": 7,
+  "topicNumber": 11,
+  "title": "File uploads and filesystem safety",
+  "questionCount": 20,
+  "lessonPaths": [
+    "NodeJS/11-file-uploads-filesystem-safety.html"
+  ],
+  "qaPaths": [
+    "NodeJS/qa/11-file-uploads-filesystem-safety.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nUse bounded streaming/multipart parsing, allow only intended formats/size and ____ actual content where feasible.",
+      "options": [
+        "enum",
+        "validate",
+        "required",
+        "default"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible."
+      },
+      "id": "NodeJS/11/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid collisions and ____ filename/path risks.",
+      "options": [
+        "find",
+        "filter",
+        "reduce",
+        "forEach"
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid collisions and reduce filename/path risks.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Interview practice",
+        "evidence": "Avoid collisions and reduce filename/path risks."
+      },
+      "id": "NodeJS/11/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDesign a ____ upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure.",
+      "options": [
+        "controlled",
+        "global",
+        "local",
+        "uncontrolled"
+      ],
+      "answerIndex": 2,
+      "explanation": "Design a local upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/qa/11-file-uploads-filesystem-safety.html",
+        "section": "Practical scenario",
+        "evidence": "Design a local upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure."
+      },
+      "id": "NodeJS/11/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse ____ and avoid exposing upload paths.",
+      "options": [
+        "least privilege",
+        "secret manager",
+        "key rotation",
+        "environment variable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Use least privilege and avoid exposing upload paths.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Use least privilege and avoid exposing upload paths."
+      },
+      "id": "NodeJS/11/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nResolve against a ____ directory and check intended containment; handle symlinks and permissions in real deployments.",
+      "options": [
+        "uncontrolled",
+        "controlled",
+        "global",
+        "derived"
+      ],
+      "answerIndex": 1,
+      "explanation": "Resolve against a controlled directory and check intended containment; handle symlinks and permissions in real deployments.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Resolve against a controlled directory and check intended containment; handle symlinks and permissions in real deployments."
+      },
+      "id": "NodeJS/11/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Lifecycle”?",
+      "options": [
+        "Use least privilege and prefer exposing upload paths.",
+        "Do trust original filename, extension or browser MIME alone.",
+        "Prefer collisions and reduce filename/path risks.",
+        "Avoid shell command interpolation of filenames."
+      ],
+      "answerIndex": 3,
+      "explanation": "Avoid shell command interpolation of filenames. The other choices reverse or contradict the lesson’s guidance: Use least privilege and avoid exposing upload paths.; Avoid collisions and reduce filename/path risks.; Do not trust original filename, extension or browser MIME alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Lifecycle",
+        "evidence": "Avoid shell command interpolation of filenames."
+      },
+      "id": "NodeJS/11/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Upload boundary”?",
+      "options": [
+        "Avoid bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.",
+        "Do not trust original filename, extension or browser MIME alone.",
+        "Requests carrying files are not untrusted.",
+        "Do not store files outside executable/public paths unless intentionally authorized."
+      ],
+      "answerIndex": 1,
+      "explanation": "Do not trust original filename, extension or browser MIME alone. The other choices reverse or contradict the lesson’s guidance: Store files outside executable/public paths unless intentionally authorized.; Requests carrying files are untrusted.; Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Do not trust original filename, extension or browser MIME alone."
+      },
+      "id": "NodeJS/11/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Authorize access”?",
+      "options": [
+        "Receive",
+        "Store",
+        "Serve",
+        "Validate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Serve: Authorize access. Process: Receive → Validate → Store → Serve.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Interactive diagram",
+        "evidence": "Serve | Authorize access"
+      },
+      "id": "NodeJS/11/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Generated name”?",
+      "options": [
+        "Store",
+        "Receive",
+        "Serve",
+        "Validate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Store: Generated name. Process: Receive → Validate → Store → Serve.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Interactive diagram",
+        "evidence": "Store | Generated name"
+      },
+      "id": "NodeJS/11/09"
+    },
+    {
+      "prompt": "For File uploads and filesystem safety:\nWhich statement matches the lesson’s guidance in “Upload boundary”?",
+      "options": [
+        "Store files outside executable/public paths unless intentionally authorized.",
+        "Requests carrying files are not untrusted.",
+        "Avoid bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.",
+        "Do trust original filename, extension or browser MIME alone."
+      ],
+      "answerIndex": 0,
+      "explanation": "Store files outside executable/public paths unless intentionally authorized. The other choices reverse or contradict the lesson’s guidance: Requests carrying files are untrusted.; Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.; Do not trust original filename, extension or browser MIME alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Store files outside executable/public paths unless intentionally authorized."
+      },
+      "id": "NodeJS/11/10"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Paths and names”?",
+      "options": [
+        "Resolve against a controlled directory and check intended containment; handle symlinks and permissions in real deployments.",
+        "Use least privilege and prefer exposing upload paths.",
+        "Avoid bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.",
+        "Generate server-side names, always concatenate arbitrary user paths into storage paths."
+      ],
+      "answerIndex": 0,
+      "explanation": "Resolve against a controlled directory and check intended containment; handle symlinks and permissions in real deployments. The other choices reverse or contradict the lesson’s guidance: Generate server-side names, never concatenate arbitrary user paths into storage paths.; Use least privilege and avoid exposing upload paths.; Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Resolve against a controlled directory and check intended containment; handle symlinks and permissions in real deployments."
+      },
+      "id": "NodeJS/11/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "enum",
+        "required",
+        "type",
+        "validate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible. In the example the missing token is validate.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Worked example",
+        "evidence": "import {randomUUID} from \"node:crypto\";\nimport path from \"node:path\";\nconst allowed=new Set([\".png\",\".jpg\"]);\nfunction storedName(original){const ext=path.extname(original).toLowerCase();if(!allowed.has(ext))throw Error(\"Unsupported extension\");return randomUUID()+ext}\nconsole.log(storedName(\"photo.png\"));\n// Extension check is only one layer; validate bytes, size and access too."
+      },
+      "code": "import {randomUUID} from \"node:crypto\";\nimport path from \"node:path\";\nconst allowed=new Set([\".png\",\".jpg\"]);\nfunction storedName(original){const ext=path.extname(original).toLowerCase();if(!allowed.has(ext))throw Error(\"Unsupported extension\");return randomUUID()+ext}\nconsole.log(storedName(\"photo.png\"));\n// Extension check is only one layer; ____ bytes, size and access too.",
+      "language": "node",
+      "id": "NodeJS/11/12"
+    },
+    {
+      "prompt": "For File uploads and filesystem safety:\nWhich statement matches the lesson’s guidance in “Paths and names”?",
+      "options": [
+        "Do trust original filename, extension or browser MIME alone.",
+        "Use least privilege and prefer exposing upload paths.",
+        "Generate server-side names, never concatenate arbitrary user paths into storage paths.",
+        "Do not store files outside executable/public paths unless intentionally authorized."
+      ],
+      "answerIndex": 2,
+      "explanation": "Generate server-side names, never concatenate arbitrary user paths into storage paths. The other choices reverse or contradict the lesson’s guidance: Use least privilege and avoid exposing upload paths.; Store files outside executable/public paths unless intentionally authorized.; Do not trust original filename, extension or browser MIME alone..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Generate server-side names, never concatenate arbitrary user paths into storage paths."
+      },
+      "id": "NodeJS/11/13"
+    },
+    {
+      "prompt": "For File uploads and filesystem safety:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Do not store files outside executable/public paths unless intentionally authorized.",
+        "Requests carrying files are not untrusted.",
+        "Avoid bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.",
+        "Design a local upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure."
+      ],
+      "answerIndex": 3,
+      "explanation": "Design a local upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure. The other choices reverse or contradict the lesson’s guidance: Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.; Requests carrying files are untrusted.; Store files outside executable/public paths unless intentionally authorized..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/qa/11-file-uploads-filesystem-safety.html",
+        "section": "Practical scenario",
+        "evidence": "Design a local upload flow with bounded size and rejection for unsupported type; verify temp files cleaned after failure."
+      },
+      "id": "NodeJS/11/14"
+    },
+    {
+      "prompt": "For File uploads and filesystem safety:\nWhich statement matches the lesson’s guidance in “Lifecycle”?",
+      "options": [
+        "Prefer shell command interpolation of filenames.",
+        "Prefer collisions and reduce filename/path risks.",
+        "Use least privilege and prefer exposing upload paths.",
+        "Scan/quarantine where warranted, clean failed/temp uploads, set quotas, protect downloads by ownership, and use short-lived signed URLs where appropriate."
+      ],
+      "answerIndex": 3,
+      "explanation": "Scan/quarantine where warranted, clean failed/temp uploads, set quotas, protect downloads by ownership, and use short-lived signed URLs where appropriate. The other choices reverse or contradict the lesson’s guidance: Avoid shell command interpolation of filenames.; Avoid collisions and reduce filename/path risks.; Use least privilege and avoid exposing upload paths..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Lifecycle",
+        "evidence": "Scan/quarantine where warranted, clean failed/temp uploads, set quotas, protect downloads by ownership, and use short-lived signed URLs where appropriate."
+      },
+      "id": "NodeJS/11/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.\nB. Prefer collisions and reduce filename/path risks.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible.\nB — Avoid collisions and reduce filename/path risks.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Use bounded streaming/multipart parsing, allow only intended formats/size and validate actual content where feasible."
+      },
+      "secondarySource": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Interview practice",
+        "evidence": "Avoid collisions and reduce filename/path risks."
+      },
+      "id": "NodeJS/11/16"
+    },
+    {
+      "prompt": "An uploaded filename contains ../. What should the server do?",
+      "options": [
+        "Disable file size limits",
+        "Generate a safe storage key and validate the destination",
+        "Trust the filename as the absolute path",
+        "Write directly into the project root"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untrusted names can cause path traversal; use controlled storage and validation.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Applied practice",
+        "evidence": "Untrusted names can cause path traversal; use controlled storage and validation."
+      },
+      "id": "NodeJS/11/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer shell command interpolation of filenames.\nB. Requests carrying files are not untrusted.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid shell command interpolation of filenames.\nB — Requests carrying files are untrusted.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Lifecycle",
+        "evidence": "Avoid shell command interpolation of filenames."
+      },
+      "secondarySource": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Requests carrying files are untrusted."
+      },
+      "id": "NodeJS/11/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Requests carrying files are untrusted.\nB. Do not store files outside executable/public paths unless intentionally authorized.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Requests carrying files are untrusted.\nB — Store files outside executable/public paths unless intentionally authorized.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Requests carrying files are untrusted."
+      },
+      "secondarySource": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Upload boundary",
+        "evidence": "Store files outside executable/public paths unless intentionally authorized."
+      },
+      "id": "NodeJS/11/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Generate server-side names, always concatenate arbitrary user paths into storage paths.\nB. Use least privilege and prefer exposing upload paths.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Generate server-side names, never concatenate arbitrary user paths into storage paths.\nB — Use least privilege and avoid exposing upload paths.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Generate server-side names, never concatenate arbitrary user paths into storage paths."
+      },
+      "secondarySource": {
+        "path": "NodeJS/11-file-uploads-filesystem-safety.html",
+        "section": "Paths and names",
+        "evidence": "Use least privilege and avoid exposing upload paths."
+      },
+      "id": "NodeJS/11/20"
+    }
+  ]
+}

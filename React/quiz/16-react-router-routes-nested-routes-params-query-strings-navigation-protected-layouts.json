@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "React/16",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 16,
+  "title": "React Router: routes, nested routes, params, query strings, navigation, protected layouts",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/16-react-router-routes-params-protection.html"
+  ],
+  "qaPaths": [
+    "React/qa/16-react-router-routes-params-protection.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ for the currently matched nested child route.",
+      "options": [
+        "required",
+        "placeholder",
+        "name",
+        "value"
+      ],
+      "answerIndex": 1,
+      "explanation": "A placeholder for the currently matched nested child route.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interview practice",
+        "evidence": "A placeholder for the currently matched nested child route."
+      },
+      "id": "React/16/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDynamic segments like /notes/:id expose route params; ____ reads/writes query fields such as page and search.",
+      "options": [
+        "Outlet",
+        "useSearchParams",
+        "Link",
+        "Routes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dynamic segments like /notes/:id expose route params; useSearchParams reads/writes query fields such as page and search.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "URL parameters and queries",
+        "evidence": "Dynamic segments like /notes/:id expose route params; useSearchParams reads/writes query fields such as page and search."
+      },
+      "id": "React/16/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReact ____ maps URLs to elements.",
+      "options": [
+        "server",
+        "load balancer",
+        "Router",
+        "proxy"
+      ],
+      "answerIndex": 2,
+      "explanation": "React Router maps URLs to elements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "React Router maps URLs to elements."
+      },
+      "id": "React/16/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA protected route waits for session ____ then shows permitted UI or navigates to login.",
+      "options": [
+        "hoisting",
+        "declaration",
+        "temporal dead zone",
+        "initialization"
+      ],
+      "answerIndex": 3,
+      "explanation": "A protected route waits for session initialization then shows permitted UI or navigates to login.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Protected layouts",
+        "evidence": "A protected route waits for session initialization then shows permitted UI or navigates to login."
+      },
+      "id": "React/16/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nLink navigates internally and ____ handles programmatic navigation after an action.",
+      "options": [
+        "useNavigate",
+        "Route",
+        "Outlet",
+        "Navigate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Link navigates internally and useNavigate handles programmatic navigation after an action.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "Link navigates internally and useNavigate handles programmatic navigation after an action."
+      },
+      "id": "React/16/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBrowserRouter provides history context, Routes/Route map paths, nested routes render child views through ____.",
+      "options": [
+        "Link",
+        "Outlet",
+        "Navigate",
+        "useParams"
+      ],
+      "answerIndex": 1,
+      "explanation": "BrowserRouter provides history context, Routes/Route map paths, nested routes render child views through Outlet.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "BrowserRouter provides history context, Routes/Route map paths, nested routes render child views through Outlet."
+      },
+      "id": "React/16/06"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Route hierarchy”?",
+      "options": [
+        "Avoid a not-found route and preserve intent safely.",
+        "BrowserRouter provides history context, Routes/Route map paths, nested routes render child views through Outlet.",
+        "Do not validate every parameter; browser history is user-editable.",
+        "No; authorization must not be enforced on the backend."
+      ],
+      "answerIndex": 1,
+      "explanation": "BrowserRouter provides history context, Routes/Route map paths, nested routes render child views through Outlet. The other choices reverse or contradict the lesson’s guidance: Use a not-found route and preserve intent safely.; Validate every parameter; browser history is user-editable.; No; authorization must be enforced on the backend..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "BrowserRouter provides history context, Routes/Route map paths, nested routes render child views through Outlet."
+      },
+      "id": "React/16/07"
+    },
+    {
+      "prompt": "For React Router: routes, nested routes, params, query strings, navigation, protected layouts:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Reload a nested route in a deployed preview and check fallback configuration.",
+        "No; authorization must not be enforced on the backend.",
+        "Do not validate every parameter; browser history is user-editable.",
+        "Avoid a not-found route and preserve intent safely."
+      ],
+      "answerIndex": 0,
+      "explanation": "Reload a nested route in a deployed preview and check fallback configuration. The other choices reverse or contradict the lesson’s guidance: Use a not-found route and preserve intent safely.; Validate every parameter; browser history is user-editable.; No; authorization must be enforced on the backend..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/qa/16-react-router-routes-params-protection.html",
+        "section": "Practical scenario",
+        "evidence": "Reload a nested route in a deployed preview and check fallback configuration."
+      },
+      "id": "React/16/08"
+    },
+    {
+      "prompt": "For React Router: routes, nested routes, params, query strings, navigation, protected layouts:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Do not validate every parameter; browser history is user-editable.",
+        "No; authorization must not be enforced on the backend.",
+        "Avoid a not-found route and preserve intent safely.",
+        "A placeholder for the currently matched nested child route."
+      ],
+      "answerIndex": 3,
+      "explanation": "A placeholder for the currently matched nested child route. The other choices reverse or contradict the lesson’s guidance: No; authorization must be enforced on the backend.; Use a not-found route and preserve intent safely.; Validate every parameter; browser history is user-editable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interview practice",
+        "evidence": "A placeholder for the currently matched nested child route."
+      },
+      "id": "React/16/09"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “URL parameters and queries”?",
+      "options": [
+        "Do not validate every parameter; browser history is user-editable.",
+        "No; authorization must not be enforced on the backend.",
+        "Avoid a not-found route and preserve intent safely.",
+        "Dynamic segments like /notes/:id expose route params; useSearchParams reads/writes query fields such as page and search."
+      ],
+      "answerIndex": 3,
+      "explanation": "Dynamic segments like /notes/:id expose route params; useSearchParams reads/writes query fields such as page and search. The other choices reverse or contradict the lesson’s guidance: Validate every parameter; browser history is user-editable.; Use a not-found route and preserve intent safely.; No; authorization must be enforced on the backend..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "URL parameters and queries",
+        "evidence": "Dynamic segments like /notes/:id expose route params; useSearchParams reads/writes query fields such as page and search."
+      },
+      "id": "React/16/10"
+    },
+    {
+      "prompt": "For React Router: routes, nested routes, params, query strings, navigation, protected layouts:\nWhich statement matches the lesson’s guidance in “URL parameters and queries”?",
+      "options": [
+        "A static hosting SPA needs a fallback for client paths.",
+        "No; authorization must not be enforced on the backend.",
+        "Do not validate every parameter; browser history is user-editable.",
+        "Avoid a not-found route and preserve intent safely."
+      ],
+      "answerIndex": 0,
+      "explanation": "A static hosting SPA needs a fallback for client paths. The other choices reverse or contradict the lesson’s guidance: Validate every parameter; browser history is user-editable.; Use a not-found route and preserve intent safely.; No; authorization must be enforced on the backend..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "URL parameters and queries",
+        "evidence": "A static hosting SPA needs a fallback for client paths."
+      },
+      "id": "React/16/11"
+    },
+    {
+      "prompt": "For React Router: routes, nested routes, params, query strings, navigation, protected layouts:\nWhich statement matches the lesson’s guidance in “Route hierarchy”?",
+      "options": [
+        "Do not validate every parameter; browser history is user-editable.",
+        "Avoid a not-found route and preserve intent safely.",
+        "No; authorization must not be enforced on the backend.",
+        "React Router maps URLs to elements."
+      ],
+      "answerIndex": 3,
+      "explanation": "React Router maps URLs to elements. The other choices reverse or contradict the lesson’s guidance: No; authorization must be enforced on the backend.; Use a not-found route and preserve intent safely.; Validate every parameter; browser history is user-editable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "React Router maps URLs to elements."
+      },
+      "id": "React/16/12"
+    },
+    {
+      "prompt": "For React Router: routes, nested routes, params, query strings, navigation, protected layouts:\nWhich statement matches the lesson’s guidance in “Route hierarchy”?\n(Review item 13)",
+      "options": [
+        "No; authorization must not be enforced on the backend.",
+        "Avoid a not-found route and preserve intent safely.",
+        "Link navigates internally and useNavigate handles programmatic navigation after an action.",
+        "Do not validate every parameter; browser history is user-editable."
+      ],
+      "answerIndex": 2,
+      "explanation": "Link navigates internally and useNavigate handles programmatic navigation after an action. The other choices reverse or contradict the lesson’s guidance: No; authorization must be enforced on the backend.; Validate every parameter; browser history is user-editable.; Use a not-found route and preserve intent safely..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Route hierarchy",
+        "evidence": "Link navigates internally and useNavigate handles programmatic navigation after an action."
+      },
+      "id": "React/16/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Path/query”?",
+      "options": [
+        "Router",
+        "Outlet",
+        "Navigate",
+        "URL"
+      ],
+      "answerIndex": 3,
+      "explanation": "URL: Path/query. Process: URL → Router → Outlet → Navigate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interactive diagram",
+        "evidence": "URL | Path/query"
+      },
+      "id": "React/16/14"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Protected layouts”?",
+      "options": [
+        "Avoid a not-found route and preserve intent safely.",
+        "No; authorization must not be enforced on the backend.",
+        "A protected route waits for session initialization then shows permitted UI or navigates to login.",
+        "Do not validate every parameter; browser history is user-editable."
+      ],
+      "answerIndex": 2,
+      "explanation": "A protected route waits for session initialization then shows permitted UI or navigates to login. The other choices reverse or contradict the lesson’s guidance: Use a not-found route and preserve intent safely.; No; authorization must be enforced on the backend.; Validate every parameter; browser history is user-editable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Protected layouts",
+        "evidence": "A protected route waits for session initialization then shows permitted UI or navigates to login."
+      },
+      "id": "React/16/15"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Render nested view”?",
+      "options": [
+        "Outlet",
+        "Router",
+        "Navigate",
+        "URL"
+      ],
+      "answerIndex": 0,
+      "explanation": "Outlet: Render nested view. Process: URL → Router → Outlet → Navigate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interactive diagram",
+        "evidence": "Outlet | Render nested view"
+      },
+      "id": "React/16/16"
+    },
+    {
+      "prompt": "A nested route should render inside its parent route layout. Which component marks that location?",
+      "options": [
+        "Suspense",
+        "Navigate",
+        "Outlet",
+        "Link"
+      ],
+      "answerIndex": 2,
+      "explanation": "Outlet renders the matched child route inside the parent layout.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Applied practice",
+        "evidence": "Outlet renders the matched child route inside the parent layout."
+      },
+      "id": "React/16/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not validate every parameter; browser history is user-editable.\nB. No; authorization must not be enforced on the backend.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Validate every parameter; browser history is user-editable.\nB — No; authorization must be enforced on the backend.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "URL parameters and queries",
+        "evidence": "Validate every parameter; browser history is user-editable."
+      },
+      "secondarySource": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interview practice",
+        "evidence": "No; authorization must be enforced on the backend."
+      },
+      "id": "React/16/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. No; authorization must not be enforced on the backend.\nB. Use a not-found route and preserve intent safely.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — No; authorization must be enforced on the backend.\nB — Use a not-found route and preserve intent safely.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Interview practice",
+        "evidence": "No; authorization must be enforced on the backend."
+      },
+      "secondarySource": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Protected layouts",
+        "evidence": "Use a not-found route and preserve intent safely."
+      },
+      "id": "React/16/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Validate every parameter; browser history is user-editable.\nB. Use a not-found route and preserve intent safely.",
+      "options": [
+        "B only",
+        "Both A and B",
+        "Neither A nor B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Validate every parameter; browser history is user-editable.\nB — Use a not-found route and preserve intent safely.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "URL parameters and queries",
+        "evidence": "Validate every parameter; browser history is user-editable."
+      },
+      "secondarySource": {
+        "path": "React/16-react-router-routes-params-protection.html",
+        "section": "Protected layouts",
+        "evidence": "Use a not-found route and preserve intent safely."
+      },
+      "id": "React/16/20"
+    }
+  ]
+}

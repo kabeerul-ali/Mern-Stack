@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/03",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 3,
+  "title": "Test data, mocks, fixtures and coverage",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/03-fixtures-mocks-coverage.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/03-fixtures-mocks-coverage.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Mock vs fixture?",
+      "options": [
+        "Mock controls/verifies collaborator behavior; fixture is not known test data.",
+        "No; assertions and input selection determine strength.",
+        "Mock controls/verifies collaborator behavior; fixture is known staging data.",
+        "Mock controls/verifies collaborator behavior; fixture is known test data."
+      ],
+      "answerIndex": 3,
+      "explanation": "Mock controls/verifies collaborator behavior; fixture is known test data.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interview practice",
+        "evidence": "Mock controls/verifies collaborator behavior; fixture is known test data."
+      },
+      "id": "Quality-Testing/03/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReset isolated DB before/after test and avoid shared global ____.",
+      "options": [
+        "deep copy",
+        "shallow copy",
+        "reference",
+        "mutation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reset isolated DB before/after test and avoid shared global mutation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Reset isolated DB before/after test and avoid shared global mutation."
+      },
+      "id": "Quality-Testing/03/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ supplies controlled response, mock can assert interactions; fake provides simplified working behavior.",
+      "options": [
+        "spy",
+        "factory",
+        "Stub",
+        "fixture"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Mocks/stubs",
+        "evidence": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior."
+      },
+      "id": "Quality-Testing/03/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nStub supplies ____ response, mock can assert interactions; fake provides simplified working behavior.",
+      "options": [
+        "global",
+        "controlled",
+        "local",
+        "uncontrolled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Mocks/stubs",
+        "evidence": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior."
+      },
+      "id": "Quality-Testing/03/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMock ____/verifies collaborator behavior; fixture is known test data.",
+      "options": [
+        "loop",
+        "controls",
+        "sandbox",
+        "autoplay"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mock controls/verifies collaborator behavior; fixture is known test data.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interview practice",
+        "evidence": "Mock controls/verifies collaborator behavior; fixture is known test data."
+      },
+      "id": "Quality-Testing/03/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ isolated DB before/after test and avoid shared global mutation.",
+      "options": [
+        "Reset",
+        "button",
+        "submit",
+        "radio"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reset isolated DB before/after test and avoid shared global mutation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Reset isolated DB before/after test and avoid shared global mutation."
+      },
+      "id": "Quality-Testing/03/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Known data”?",
+      "options": [
+        "Coverage",
+        "Test",
+        "Mock",
+        "Fixture"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fixture: Known data. Process: Fixture → Mock → Test → Coverage.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interactive diagram",
+        "evidence": "Fixture | Known data"
+      },
+      "id": "Quality-Testing/03/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Fixtures”?",
+      "options": [
+        "Fixtures are deterministic known data used to recreate scenarios.",
+        "Mock controls/verifies collaborator behavior; fixture is not known test data.",
+        "Avoid factories/builders to generate relevant variants; no real customer records.",
+        "Reset isolated DB before/after test and prefer shared global mutation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Fixtures are deterministic known data used to recreate scenarios. The other choices reverse or contradict the lesson’s guidance: Mock controls/verifies collaborator behavior; fixture is known test data.; Use factories/builders to generate relevant variants; no real customer records.; Reset isolated DB before/after test and avoid shared global mutation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Fixtures are deterministic known data used to recreate scenarios."
+      },
+      "id": "Quality-Testing/03/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Mocks/stubs”?",
+      "options": [
+        "Mock boundaries such as external payment/mail, not every internal function.",
+        "Stub supplies controlled response, mock cannot assert interactions; fake provides simplified working behavior.",
+        "Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment.",
+        "Mock controls/verifies collaborator behavior; fixture is not known test data."
+      ],
+      "answerIndex": 0,
+      "explanation": "Mock boundaries such as external payment/mail, not every internal function. The other choices reverse or contradict the lesson’s guidance: Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.; Mock controls/verifies collaborator behavior; fixture is known test data.; Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Mocks/stubs",
+        "evidence": "Mock boundaries such as external payment/mail, not every internal function."
+      },
+      "id": "Quality-Testing/03/09"
+    },
+    {
+      "prompt": "For Test data, mocks, fixtures and coverage:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Mock controls/verifies collaborator behavior; fixture is not known test data.",
+        "Fixtures are not deterministic known data used to recreate scenarios.",
+        "No; assertions and input selection determine strength.",
+        "Stub supplies controlled response, mock cannot assert interactions; fake provides simplified working behavior."
+      ],
+      "answerIndex": 2,
+      "explanation": "No; assertions and input selection determine strength. The other choices reverse or contradict the lesson’s guidance: Mock controls/verifies collaborator behavior; fixture is known test data.; Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.; Fixtures are deterministic known data used to recreate scenarios..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interview practice",
+        "evidence": "No; assertions and input selection determine strength."
+      },
+      "id": "Quality-Testing/03/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Find gaps”?",
+      "options": [
+        "Mock",
+        "Fixture",
+        "Test",
+        "Coverage"
+      ],
+      "answerIndex": 3,
+      "explanation": "Coverage: Find gaps. Process: Fixture → Mock → Test → Coverage.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interactive diagram",
+        "evidence": "Coverage | Find gaps"
+      },
+      "id": "Quality-Testing/03/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Coverage”?",
+      "options": [
+        "Stub supplies controlled response, mock cannot assert interactions; fake provides simplified working behavior.",
+        "Reset isolated DB before/after test and prefer shared global mutation.",
+        "Line/branch/function coverage identifies unexecuted paths, not correctness.",
+        "Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment."
+      ],
+      "answerIndex": 2,
+      "explanation": "Line/branch/function coverage identifies unexecuted paths, not correctness. The other choices reverse or contradict the lesson’s guidance: Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment.; Reset isolated DB before/after test and avoid shared global mutation.; Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Coverage",
+        "evidence": "Line/branch/function coverage identifies unexecuted paths, not correctness."
+      },
+      "id": "Quality-Testing/03/12"
+    },
+    {
+      "prompt": "For Test data, mocks, fixtures and coverage:\nWhich statement matches the lesson’s guidance in “Coverage”?",
+      "options": [
+        "Mock controls/verifies collaborator behavior; fixture is not known test data.",
+        "Assert behavior, errors and invariants.",
+        "Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment.",
+        "Stub supplies controlled response, mock cannot assert interactions; fake provides simplified working behavior."
+      ],
+      "answerIndex": 1,
+      "explanation": "Assert behavior, errors and invariants. The other choices reverse or contradict the lesson’s guidance: Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.; Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment.; Mock controls/verifies collaborator behavior; fixture is known test data..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Coverage",
+        "evidence": "Assert behavior, errors and invariants."
+      },
+      "id": "Quality-Testing/03/13"
+    },
+    {
+      "prompt": "For Test data, mocks, fixtures and coverage:\nWhich statement matches the lesson’s guidance in “Mocks/stubs”?",
+      "options": [
+        "Mock controls/verifies collaborator behavior; fixture is not known test data.",
+        "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior.",
+        "Avoid factories/builders to generate relevant variants; no real customer records.",
+        "Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment."
+      ],
+      "answerIndex": 1,
+      "explanation": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior. The other choices reverse or contradict the lesson’s guidance: Mock controls/verifies collaborator behavior; fixture is known test data.; Use factories/builders to generate relevant variants; no real customer records.; Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Mocks/stubs",
+        "evidence": "Stub supplies controlled response, mock can assert interactions; fake provides simplified working behavior."
+      },
+      "id": "Quality-Testing/03/14"
+    },
+    {
+      "prompt": "For Test data, mocks, fixtures and coverage:\nWhich statement matches the lesson’s guidance in “Fixtures”?",
+      "options": [
+        "Use factories/builders to generate relevant variants; no real customer records.",
+        "Reset isolated DB before/after test and prefer shared global mutation.",
+        "Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment.",
+        "Fixtures are not deterministic known data used to recreate scenarios."
+      ],
+      "answerIndex": 0,
+      "explanation": "Use factories/builders to generate relevant variants; no real customer records. The other choices reverse or contradict the lesson’s guidance: Fixtures are deterministic known data used to recreate scenarios.; Reset isolated DB before/after test and avoid shared global mutation.; Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Use factories/builders to generate relevant variants; no real customer records."
+      },
+      "id": "Quality-Testing/03/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Fixtures are deterministic known data used to recreate scenarios.\nB. Use factories/builders to generate relevant variants; no real customer records.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Fixtures are deterministic known data used to recreate scenarios.\nB — Use factories/builders to generate relevant variants; no real customer records.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Fixtures are deterministic known data used to recreate scenarios."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Use factories/builders to generate relevant variants; no real customer records."
+      },
+      "id": "Quality-Testing/03/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Fixtures are not deterministic known data used to recreate scenarios.\nB. Reset isolated DB before/after test and avoid shared global mutation.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Fixtures are deterministic known data used to recreate scenarios.\nB — Reset isolated DB before/after test and avoid shared global mutation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Fixtures are deterministic known data used to recreate scenarios."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Reset isolated DB before/after test and avoid shared global mutation."
+      },
+      "id": "Quality-Testing/03/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment.\nB. Mock controls/verifies collaborator behavior; fixture is known test data.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment.\nB — Mock controls/verifies collaborator behavior; fixture is known test data.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Coverage",
+        "evidence": "Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Interview practice",
+        "evidence": "Mock controls/verifies collaborator behavior; fixture is known test data."
+      },
+      "id": "Quality-Testing/03/18"
+    },
+    {
+      "prompt": "Why mock an external email service in a unit test?",
+      "options": [
+        "Prove the real service is always available",
+        "Prevent real side effects and control outcomes",
+        "Send production emails during every test",
+        "Eliminate all integration tests"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mocks isolate behavior and simulate success/failure without external side effects.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Applied practice",
+        "evidence": "Mocks isolate behavior and simulate success/failure without external side effects."
+      },
+      "id": "Quality-Testing/03/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer tests with meaningful failure reason; prefer arbitrary target percentages without risk judgment.\nB. Avoid factories/builders to generate relevant variants; no real customer records.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment.\nB — Use factories/builders to generate relevant variants; no real customer records.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Coverage",
+        "evidence": "Prefer tests with meaningful failure reason; avoid arbitrary target percentages without risk judgment."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/03-fixtures-mocks-coverage.html",
+        "section": "Fixtures",
+        "evidence": "Use factories/builders to generate relevant variants; no real customer records."
+      },
+      "id": "Quality-Testing/03/20"
+    }
+  ]
+}

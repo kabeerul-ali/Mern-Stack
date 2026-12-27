@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/04",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 4,
+  "title": "Environment variables and configuration safety",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/04-environment-variables-config-safety.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/04-environment-variables-config-safety.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nVite exposes prefixed client variables such as VITE_API_BASE through import.____.env; their values may be bundled into public browser code.",
+      "options": [
+        "head",
+        "meta",
+        "title",
+        "doctype"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Frontend variables",
+        "evidence": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code."
+      },
+      "id": "Developer-Workflow/04/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nVite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public ____ code.",
+      "options": [
+        "V8",
+        "libuv",
+        "browser",
+        "Node.js"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Frontend variables",
+        "evidence": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code."
+      },
+      "id": "Developer-Workflow/04/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and ____ exposed secrets.",
+      "options": [
+        "translate",
+        "scale",
+        "skew",
+        "rotate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Environment separation",
+        "evidence": "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets."
+      },
+      "id": "Developer-Workflow/04/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nParse and ____ required values at startup; do not hardcode credentials.",
+      "options": [
+        "type",
+        "unique",
+        "validate",
+        "default"
+      ],
+      "answerIndex": 2,
+      "explanation": "Parse and validate required values at startup; do not hardcode credentials.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "Parse and validate required values at startup; do not hardcode credentials."
+      },
+      "id": "Developer-Workflow/04/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA .env ____ is local configuration, not encrypted storage.",
+      "options": [
+        "file",
+        "checkbox",
+        "radio",
+        "number"
+      ],
+      "answerIndex": 0,
+      "explanation": "A .env file is local configuration, not encrypted storage.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "A .env file is local configuration, not encrypted storage."
+      },
+      "id": "Developer-Workflow/04/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Environment separation”?",
+      "options": [
+        "A .env file is not local configuration, not encrypted storage.",
+        "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+        "Parse and validate required values at startup; do hardcode credentials.",
+        "Do not validate URLs, ports, feature flags and missing configuration before serving traffic."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets. The other choices reverse or contradict the lesson’s guidance: Validate URLs, ports, feature flags and missing configuration before serving traffic.; A .env file is local configuration, not encrypted storage.; Parse and validate required values at startup; do not hardcode credentials..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Environment separation",
+        "evidence": "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets."
+      },
+      "id": "Developer-Workflow/04/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Vite",
+        "GitHub",
+        "VS Code",
+        "npm"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code. In the example the missing token is Vite.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Worked example",
+        "evidence": "// Server config module (Node)\nconst port=Number(process.env.PORT ?? 3000);\nif(!Number.isInteger(port)||port<1||port>65535) throw new Error(\"Invalid PORT\");\nexport {port};\n// In Vite frontend: const api = import.meta.env.VITE_API_BASE;"
+      },
+      "code": "// Server config module (Node)\nconst port=Number(process.env.PORT ?? 3000);\nif(!Number.isInteger(port)||port<1||port>65535) throw new Error(\"Invalid PORT\");\nexport {port};\n// In ____ frontend: const api = import.meta.env.VITE_API_BASE;",
+      "language": "javascript",
+      "id": "Developer-Workflow/04/07"
+    },
+    {
+      "prompt": "For Environment variables and configuration safety:\nWhich statement matches the lesson’s guidance in “Environment separation”?",
+      "options": [
+        "Validate URLs, ports, feature flags and missing configuration before serving traffic.",
+        "Do not keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+        "A .env file is not local configuration, not encrypted storage.",
+        "Failing at startup is not clearer and safer than serving requests with incorrect settings."
+      ],
+      "answerIndex": 0,
+      "explanation": "Validate URLs, ports, feature flags and missing configuration before serving traffic. The other choices reverse or contradict the lesson’s guidance: Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.; Failing at startup is clearer and safer than serving requests with incorrect settings.; A .env file is local configuration, not encrypted storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Environment separation",
+        "evidence": "Validate URLs, ports, feature flags and missing configuration before serving traffic."
+      },
+      "id": "Developer-Workflow/04/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Configuration boundary”?",
+      "options": [
+        "Do not keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+        "Do not validate URLs, ports, feature flags and missing configuration before serving traffic.",
+        "A .env file is local configuration, not encrypted storage.",
+        "Parse and validate required values at startup; do hardcode credentials."
+      ],
+      "answerIndex": 2,
+      "explanation": "A .env file is local configuration, not encrypted storage. The other choices reverse or contradict the lesson’s guidance: Parse and validate required values at startup; do not hardcode credentials.; Validate URLs, ports, feature flags and missing configuration before serving traffic.; Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "A .env file is local configuration, not encrypted storage."
+      },
+      "id": "Developer-Workflow/04/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "meta",
+        "html",
+        "script",
+        "title"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code. In the example the missing token is meta.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Worked example",
+        "evidence": "// Server config module (Node)\nconst port=Number(process.env.PORT ?? 3000);\nif(!Number.isInteger(port)||port<1||port>65535) throw new Error(\"Invalid PORT\");\nexport {port};\n// In Vite frontend: const api = import.meta.env.VITE_API_BASE;"
+      },
+      "code": "// Server config module (Node)\nconst port=Number(process.env.PORT ?? 3000);\nif(!Number.isInteger(port)||port<1||port>65535) throw new Error(\"Invalid PORT\");\nexport {port};\n// In Vite frontend: const api = import.____.env.VITE_API_BASE;",
+      "language": "javascript",
+      "id": "Developer-Workflow/04/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Protect secrets”?",
+      "options": [
+        "Environment",
+        "Validate",
+        "Server/client split",
+        "Run"
+      ],
+      "answerIndex": 2,
+      "explanation": "Server/client split: Protect secrets. Process: Environment → Validate → Server/client split → Run.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Interactive diagram",
+        "evidence": "Server/client split | Protect secrets"
+      },
+      "id": "Developer-Workflow/04/11"
+    },
+    {
+      "prompt": "For Environment variables and configuration safety:\nWhich statement matches the lesson’s guidance in “Configuration boundary”?",
+      "options": [
+        "Parse and validate required values at startup; do hardcode credentials.",
+        "Always put DB URI, signing keys or private API credentials in frontend variables.",
+        "A .env file is not local configuration, not encrypted storage.",
+        "Server configuration comes from environment variables, secret managers or deployment settings."
+      ],
+      "answerIndex": 3,
+      "explanation": "Server configuration comes from environment variables, secret managers or deployment settings. The other choices reverse or contradict the lesson’s guidance: A .env file is local configuration, not encrypted storage.; Parse and validate required values at startup; do not hardcode credentials.; Never put DB URI, signing keys or private API credentials in frontend variables..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "Server configuration comes from environment variables, secret managers or deployment settings."
+      },
+      "id": "Developer-Workflow/04/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Use safe config”?",
+      "options": [
+        "Validate",
+        "Environment",
+        "Server/client split",
+        "Run"
+      ],
+      "answerIndex": 3,
+      "explanation": "Run: Use safe config. Process: Environment → Validate → Server/client split → Run.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Interactive diagram",
+        "evidence": "Run | Use safe config"
+      },
+      "id": "Developer-Workflow/04/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Frontend variables”?",
+      "options": [
+        "A .env file is not local configuration, not encrypted storage.",
+        "Always put DB URI, signing keys or private API credentials in frontend variables.",
+        "Do not keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+        "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code."
+      ],
+      "answerIndex": 3,
+      "explanation": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code. The other choices reverse or contradict the lesson’s guidance: Never put DB URI, signing keys or private API credentials in frontend variables.; Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.; A .env file is local configuration, not encrypted storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Frontend variables",
+        "evidence": "Vite exposes prefixed client variables such as VITE_API_BASE through import.meta.env; their values may be bundled into public browser code."
+      },
+      "id": "Developer-Workflow/04/14"
+    },
+    {
+      "prompt": "For Environment variables and configuration safety:\nWhich statement matches the lesson’s guidance in “Frontend variables”?",
+      "options": [
+        "A .env file is not local configuration, not encrypted storage.",
+        "Never put DB URI, signing keys or private API credentials in frontend variables.",
+        "Do not keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+        "Parse and validate required values at startup; do hardcode credentials."
+      ],
+      "answerIndex": 1,
+      "explanation": "Never put DB URI, signing keys or private API credentials in frontend variables. The other choices reverse or contradict the lesson’s guidance: Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.; Parse and validate required values at startup; do not hardcode credentials.; A .env file is local configuration, not encrypted storage..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Frontend variables",
+        "evidence": "Never put DB URI, signing keys or private API credentials in frontend variables."
+      },
+      "id": "Developer-Workflow/04/15"
+    },
+    {
+      "prompt": "A Vite environment variable used by client code is included in the build. What security rule follows?",
+      "options": [
+        "It becomes inaccessible to all visitors",
+        "It can safely contain database passwords",
+        "Never put a private server secret in it",
+        "It is protected by minification"
+      ],
+      "answerIndex": 2,
+      "explanation": "Client-side build variables can be read from delivered assets; private secrets stay on trusted servers.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Applied practice",
+        "evidence": "Client-side build variables can be read from delivered assets; private secrets stay on trusted servers."
+      },
+      "id": "Developer-Workflow/04/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Failing at startup is clearer and safer than serving requests with incorrect settings.\nB. Parse and validate required values at startup; do not hardcode credentials.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "B only",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Failing at startup is clearer and safer than serving requests with incorrect settings.\nB — Parse and validate required values at startup; do not hardcode credentials.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Interview practice",
+        "evidence": "Failing at startup is clearer and safer than serving requests with incorrect settings."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "Parse and validate required values at startup; do not hardcode credentials."
+      },
+      "id": "Developer-Workflow/04/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Parse and validate required values at startup; do hardcode credentials.\nB. Do not keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Parse and validate required values at startup; do not hardcode credentials.\nB — Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "Parse and validate required values at startup; do not hardcode credentials."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Environment separation",
+        "evidence": "Keep .env.example with names and safe placeholders, ignore real .env files, use separate dev/test/prod credentials and rotate exposed secrets."
+      },
+      "id": "Developer-Workflow/04/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Failing at startup is not clearer and safer than serving requests with incorrect settings.\nB. Validate URLs, ports, feature flags and missing configuration before serving traffic.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Failing at startup is clearer and safer than serving requests with incorrect settings.\nB — Validate URLs, ports, feature flags and missing configuration before serving traffic.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Interview practice",
+        "evidence": "Failing at startup is clearer and safer than serving requests with incorrect settings."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Environment separation",
+        "evidence": "Validate URLs, ports, feature flags and missing configuration before serving traffic."
+      },
+      "id": "Developer-Workflow/04/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never put DB URI, signing keys or private API credentials in frontend variables.\nB. A .env file is local configuration, not encrypted storage.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Never put DB URI, signing keys or private API credentials in frontend variables.\nB — A .env file is local configuration, not encrypted storage.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Frontend variables",
+        "evidence": "Never put DB URI, signing keys or private API credentials in frontend variables."
+      },
+      "secondarySource": {
+        "path": "Developer-Workflow/04-environment-variables-config-safety.html",
+        "section": "Configuration boundary",
+        "evidence": "A .env file is local configuration, not encrypted storage."
+      },
+      "id": "Developer-Workflow/04/20"
+    }
+  ]
+}

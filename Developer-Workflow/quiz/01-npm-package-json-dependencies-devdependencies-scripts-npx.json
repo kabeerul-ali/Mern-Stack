@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "Developer-Workflow/01",
+  "subject": "Developer-Workflow",
+  "phase": 5,
+  "topicNumber": 1,
+  "title": "npm, package.json, dependencies, devDependencies, scripts, npx",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Developer-Workflow/01-npm-package-scripts-npx.html"
+  ],
+  "qaPaths": [
+    "Developer-Workflow/qa/01-npm-package-scripts-npx.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nnpm exec or ____ can execute package binaries, sometimes downloading packages.",
+      "options": [
+        "npm ci",
+        "npm install",
+        "npm run build",
+        "npx"
+      ],
+      "answerIndex": 3,
+      "explanation": "npm exec or npx can execute package binaries, sometimes downloading packages.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Executing tools",
+        "evidence": "npm exec or npx can execute package binaries, sometimes downloading packages."
+      },
+      "id": "Developer-Workflow/01/01"
+    },
+    {
+      "prompt": "Which command executes a package binary without requiring a global install first?",
+      "options": [
+        "node --version",
+        "git",
+        "npm init alone",
+        "npx"
+      ],
+      "answerIndex": 3,
+      "explanation": "npx resolves and runs package executables, installing as needed subject to npm behavior.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Applied practice",
+        "evidence": "npx resolves and runs package executables, installing as needed subject to npm behavior."
+      },
+      "id": "Developer-Workflow/01/02"
+    },
+    {
+      "prompt": "Which file declares the project's npm scripts?",
+      "options": [
+        "package.json",
+        "index.html",
+        ".gitignore",
+        "package-lock.json only"
+      ],
+      "answerIndex": 0,
+      "explanation": "package.json defines scripts, metadata and direct dependency ranges.",
+      "difficulty": "beginner",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Applied practice",
+        "evidence": "package.json defines scripts, metadata and direct dependency ranges."
+      },
+      "id": "Developer-Workflow/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInstall runtime packages with ____ and dev tools with -D.",
+      "options": [
+        "npm run build",
+        "npm install",
+        "npm run dev",
+        "npx"
+      ],
+      "answerIndex": 1,
+      "explanation": "Install runtime packages with npm install and dev tools with -D.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Dependency discipline",
+        "evidence": "Install runtime packages with npm install and dev tools with -D."
+      },
+      "id": "Developer-Workflow/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\npackage.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. ____ resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "options": [
+        "npm install",
+        "npx",
+        "npm run build",
+        "npm run dev"
+      ],
+      "answerIndex": 0,
+      "explanation": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Project manifest",
+        "evidence": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation."
+      },
+      "id": "Developer-Workflow/01/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\npackage.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run ____ binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "options": [
+        "uncontrolled",
+        "global",
+        "local",
+        "derived"
+      ],
+      "answerIndex": 2,
+      "explanation": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Project manifest",
+        "evidence": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation."
+      },
+      "id": "Developer-Workflow/01/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\npackage.json declares project name, scripts, dependencies needed by the application and devDependencies used for ____/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "options": [
+        "production",
+        "development",
+        "test",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Project manifest",
+        "evidence": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation."
+      },
+      "id": "Developer-Workflow/01/07"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA package used to develop/____/build rather than directly required by runtime code.",
+      "options": [
+        "production",
+        "test",
+        "development",
+        "staging"
+      ],
+      "answerIndex": 1,
+      "explanation": "A package used to develop/test/build rather than directly required by runtime code.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interview practice",
+        "evidence": "A package used to develop/test/build rather than directly required by runtime code."
+      },
+      "id": "Developer-Workflow/01/08"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "options": [
+        "index.html",
+        "src/App.jsx",
+        "src/main.jsx",
+        "package.json"
+      ],
+      "answerIndex": 3,
+      "explanation": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Project manifest",
+        "evidence": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation."
+      },
+      "id": "Developer-Workflow/01/09"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\npackage.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; ____ uses the lockfile for clean reproducible installation.",
+      "options": [
+        "npm run build",
+        "npm run dev",
+        "npm ci",
+        "npm run preview"
+      ],
+      "answerIndex": 2,
+      "explanation": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Project manifest",
+        "evidence": "package.json declares project name, scripts, dependencies needed by the application and devDependencies used for development/testing/build. package scripts run local binaries through npm and make commands reproducible. npm install resolves and installs dependencies; npm ci uses the lockfile for clean reproducible installation."
+      },
+      "id": "Developer-Workflow/01/10"
+    },
+    {
+      "prompt": "Which stage begins the process in the lesson diagram?",
+      "options": [
+        "Install",
+        "Script",
+        "Lockfile",
+        "Manifest"
+      ],
+      "answerIndex": 3,
+      "explanation": "The illustrated sequence is Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Manifest | Lockfile | Install | Script"
+      },
+      "id": "Developer-Workflow/01/11"
+    },
+    {
+      "prompt": "Which npm command runs the script named test?",
+      "options": [
+        "npm init test",
+        "npm version test",
+        "npm test",
+        "npm install test"
+      ],
+      "answerIndex": 2,
+      "explanation": "npm test executes the configured test script.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Applied practice",
+        "evidence": "npm test executes the configured test script."
+      },
+      "id": "Developer-Workflow/01/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Exact resolution”?",
+      "options": [
+        "Manifest",
+        "Lockfile",
+        "Install",
+        "Script"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lockfile: Exact resolution. Process: Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Lockfile | Exact resolution"
+      },
+      "id": "Developer-Workflow/01/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Declare requirements”?",
+      "options": [
+        "Install",
+        "Script",
+        "Lockfile",
+        "Manifest"
+      ],
+      "answerIndex": 3,
+      "explanation": "Manifest: Declare requirements. Process: Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Manifest | Declare requirements"
+      },
+      "id": "Developer-Workflow/01/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Local packages”?",
+      "options": [
+        "Lockfile",
+        "Manifest",
+        "Install",
+        "Script"
+      ],
+      "answerIndex": 2,
+      "explanation": "Install: Local packages. Process: Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Install | Local packages"
+      },
+      "id": "Developer-Workflow/01/15"
+    },
+    {
+      "prompt": "Which stage follows “Manifest” in the lesson diagram?",
+      "options": [
+        "Lockfile",
+        "Script",
+        "Manifest",
+        "Install"
+      ],
+      "answerIndex": 0,
+      "explanation": "The illustrated sequence is Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Manifest | Lockfile | Install | Script"
+      },
+      "id": "Developer-Workflow/01/16"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Execute tool”?",
+      "options": [
+        "Manifest",
+        "Lockfile",
+        "Script",
+        "Install"
+      ],
+      "answerIndex": 2,
+      "explanation": "Script: Execute tool. Process: Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Script | Execute tool"
+      },
+      "id": "Developer-Workflow/01/17"
+    },
+    {
+      "prompt": "Which stage follows “Lockfile” in the lesson diagram?",
+      "options": [
+        "Manifest",
+        "Install",
+        "Script",
+        "Lockfile"
+      ],
+      "answerIndex": 1,
+      "explanation": "The illustrated sequence is Manifest → Lockfile → Install → Script.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Interactive diagram",
+        "evidence": "Manifest | Lockfile | Install | Script"
+      },
+      "id": "Developer-Workflow/01/18"
+    },
+    {
+      "prompt": "Where should a linter used only during development normally be listed?",
+      "options": [
+        "devDependencies",
+        "scripts",
+        "name",
+        "dependencies only for every case"
+      ],
+      "answerIndex": 0,
+      "explanation": "Development-only tooling generally belongs in devDependencies.",
+      "difficulty": "intermediate",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Applied practice",
+        "evidence": "Development-only tooling generally belongs in devDependencies."
+      },
+      "id": "Developer-Workflow/01/19"
+    },
+    {
+      "prompt": "Which command installs exactly the locked dependency tree in CI when package.json and package-lock.json agree?",
+      "options": [
+        "npm ci",
+        "npx create-vite",
+        "npm run dev",
+        "npm init"
+      ],
+      "answerIndex": 0,
+      "explanation": "npm ci performs a clean installation using the lockfile and rejects inconsistent package metadata.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Developer-Workflow/01-npm-package-scripts-npx.html",
+        "section": "Applied practice",
+        "evidence": "npm ci performs a clean installation using the lockfile and rejects inconsistent package metadata."
+      },
+      "id": "Developer-Workflow/01/20"
+    }
+  ]
+}

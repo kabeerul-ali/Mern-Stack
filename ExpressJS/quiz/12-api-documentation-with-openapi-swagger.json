@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/12",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 12,
+  "title": "API documentation with OpenAPI/Swagger",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/12-openapi-swagger-documentation.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/12-openapi-swagger-documentation.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nLint specification and check endpoints/response shapes in ____.",
+      "options": [
+        "artifact",
+        "CI",
+        "workflow",
+        "step"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lint specification and check endpoints/response shapes in CI.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Validation",
+        "evidence": "Lint specification and check endpoints/response shapes in CI."
+      },
+      "id": "ExpressJS/12/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ can render interactive documentation.",
+      "options": [
+        "Supertest",
+        "OpenAPI",
+        "Postman",
+        "Swagger UI"
+      ],
+      "answerIndex": 3,
+      "explanation": "Swagger UI can render interactive documentation.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Swagger UI can render interactive documentation."
+      },
+      "id": "ExpressJS/12/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInteractive docs must target authorized ____ servers; avoid exposing internal endpoints or credentials publicly.",
+      "options": [
+        "production",
+        "development",
+        "staging",
+        "test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Validation",
+        "evidence": "Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly."
+      },
+      "id": "ExpressJS/12/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nInclude representative synthetic examples and ____ scheme without secrets.",
+      "options": [
+        "authentication",
+        "auditing",
+        "identification",
+        "authorization"
+      ],
+      "answerIndex": 3,
+      "explanation": "Include representative synthetic examples and authorization scheme without secrets.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Schema and examples",
+        "evidence": "Include representative synthetic examples and authorization scheme without secrets."
+      },
+      "id": "ExpressJS/12/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nDocument ____ /notes with 201 and 400 schemas; lint spec and compare with local responses.",
+      "options": [
+        "PATCH",
+        "OPTIONS",
+        "POST",
+        "DELETE"
+      ],
+      "answerIndex": 2,
+      "explanation": "Document POST /notes with 201 and 400 schemas; lint spec and compare with local responses.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/qa/12-openapi-swagger-documentation.html",
+        "section": "Practical scenario",
+        "evidence": "Document POST /notes with 201 and 400 schemas; lint spec and compare with local responses."
+      },
+      "id": "ExpressJS/12/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Schema and examples”?",
+      "options": [
+        "Omit representative synthetic examples and authorization scheme without secrets.",
+        "Document pagination, rate limits and error semantics.",
+        "Contract is distinct from implementation and should not remain synchronized.",
+        "Swagger UI cannot render interactive documentation."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document pagination, rate limits and error semantics. The other choices reverse or contradict the lesson’s guidance: Include representative synthetic examples and authorization scheme without secrets.; Contract is distinct from implementation and should remain synchronized.; Swagger UI can render interactive documentation..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Schema and examples",
+        "evidence": "Document pagination, rate limits and error semantics."
+      },
+      "id": "ExpressJS/12/06"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Swagger UI cannot render interactive documentation.",
+        "Omit representative synthetic examples and authorization scheme without secrets.",
+        "Clients need to handle failure consistently, not just successful calls.",
+        "Contract is distinct from implementation and should not remain synchronized."
+      ],
+      "answerIndex": 2,
+      "explanation": "Clients need to handle failure consistently, not just successful calls. The other choices reverse or contradict the lesson’s guidance: Swagger UI can render interactive documentation.; Include representative synthetic examples and authorization scheme without secrets.; Contract is distinct from implementation and should remain synchronized..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Interview practice",
+        "evidence": "Clients need to handle failure consistently, not just successful calls."
+      },
+      "id": "ExpressJS/12/07"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Inputs/outputs”?",
+      "options": [
+        "Contract",
+        "Schema",
+        "CI",
+        "UI"
+      ],
+      "answerIndex": 1,
+      "explanation": "Schema: Inputs/outputs. Process: Contract → Schema → UI → CI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Interactive diagram",
+        "evidence": "Schema | Inputs/outputs"
+      },
+      "id": "ExpressJS/12/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “API contract”?",
+      "options": [
+        "Contract is distinct from implementation and should not remain synchronized.",
+        "OpenAPI describes HTTP paths, methods, parameters, request/response media types, schemas, security schemes and status codes.",
+        "Omit representative synthetic examples and authorization scheme without secrets.",
+        "Swagger UI cannot render interactive documentation."
+      ],
+      "answerIndex": 1,
+      "explanation": "OpenAPI describes HTTP paths, methods, parameters, request/response media types, schemas, security schemes and status codes. The other choices reverse or contradict the lesson’s guidance: Contract is distinct from implementation and should remain synchronized.; Swagger UI can render interactive documentation.; Include representative synthetic examples and authorization scheme without secrets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "OpenAPI describes HTTP paths, methods, parameters, request/response media types, schemas, security schemes and status codes."
+      },
+      "id": "ExpressJS/12/09"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “Schema and examples”?",
+      "options": [
+        "Omit representative synthetic examples and authorization scheme without secrets.",
+        "Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+        "Define reusable components schemas, required fields, enums and error envelope.",
+        "Contract is distinct from implementation and should not remain synchronized."
+      ],
+      "answerIndex": 2,
+      "explanation": "Define reusable components schemas, required fields, enums and error envelope. The other choices reverse or contradict the lesson’s guidance: Include representative synthetic examples and authorization scheme without secrets.; Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.; Contract is distinct from implementation and should remain synchronized..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Schema and examples",
+        "evidence": "Define reusable components schemas, required fields, enums and error envelope."
+      },
+      "id": "ExpressJS/12/10"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Document POST /notes with 201 and 400 schemas; lint spec and compare with local responses.",
+        "Omit representative synthetic examples and authorization scheme without secrets.",
+        "Contract is distinct from implementation and should not remain synchronized.",
+        "Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly."
+      ],
+      "answerIndex": 0,
+      "explanation": "Document POST /notes with 201 and 400 schemas; lint spec and compare with local responses. The other choices reverse or contradict the lesson’s guidance: Contract is distinct from implementation and should remain synchronized.; Include representative synthetic examples and authorization scheme without secrets.; Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/qa/12-openapi-swagger-documentation.html",
+        "section": "Practical scenario",
+        "evidence": "Document POST /notes with 201 and 400 schemas; lint spec and compare with local responses."
+      },
+      "id": "ExpressJS/12/11"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "No; it displays and may interact with an OpenAPI-described API.",
+        "Contract is distinct from implementation and should not remain synchronized.",
+        "Swagger UI cannot render interactive documentation.",
+        "Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly."
+      ],
+      "answerIndex": 0,
+      "explanation": "No; it displays and may interact with an OpenAPI-described API. The other choices reverse or contradict the lesson’s guidance: Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.; Swagger UI can render interactive documentation.; Contract is distinct from implementation and should remain synchronized..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Interview practice",
+        "evidence": "No; it displays and may interact with an OpenAPI-described API."
+      },
+      "id": "ExpressJS/12/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “OpenAPI paths”?",
+      "options": [
+        "UI",
+        "Schema",
+        "CI",
+        "Contract"
+      ],
+      "answerIndex": 3,
+      "explanation": "Contract: OpenAPI paths. Process: Contract → Schema → UI → CI.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Interactive diagram",
+        "evidence": "Contract | OpenAPI paths"
+      },
+      "id": "ExpressJS/12/13"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “API contract”?",
+      "options": [
+        "Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+        "Swagger UI cannot render interactive documentation.",
+        "Contract is distinct from implementation and should remain synchronized.",
+        "Omit representative synthetic examples and authorization scheme without secrets."
+      ],
+      "answerIndex": 2,
+      "explanation": "Contract is distinct from implementation and should remain synchronized. The other choices reverse or contradict the lesson’s guidance: Swagger UI can render interactive documentation.; Include representative synthetic examples and authorization scheme without secrets.; Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Contract is distinct from implementation and should remain synchronized."
+      },
+      "id": "ExpressJS/12/14"
+    },
+    {
+      "prompt": "For API documentation with OpenAPI/Swagger:\nWhich statement matches the lesson’s guidance in “Validation”?",
+      "options": [
+        "Contract is distinct from implementation and should not remain synchronized.",
+        "Lint specification and check endpoints/response shapes in CI.",
+        "Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+        "Omit representative synthetic examples and authorization scheme without secrets."
+      ],
+      "answerIndex": 1,
+      "explanation": "Lint specification and check endpoints/response shapes in CI. The other choices reverse or contradict the lesson’s guidance: Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.; Contract is distinct from implementation and should remain synchronized.; Include representative synthetic examples and authorization scheme without secrets..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Validation",
+        "evidence": "Lint specification and check endpoints/response shapes in CI."
+      },
+      "id": "ExpressJS/12/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Swagger UI cannot render interactive documentation.\nB. Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+      "options": [
+        "Neither A nor B",
+        "Both A and B",
+        "A only",
+        "B only"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Swagger UI can render interactive documentation.\nB — Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Swagger UI can render interactive documentation."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Validation",
+        "evidence": "Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly."
+      },
+      "id": "ExpressJS/12/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Interactive docs must not target authorized test servers; avoid exposing internal endpoints or credentials publicly.\nB. Include representative synthetic examples and authorization scheme without secrets.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly.\nB — Include representative synthetic examples and authorization scheme without secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Validation",
+        "evidence": "Interactive docs must target authorized test servers; avoid exposing internal endpoints or credentials publicly."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Schema and examples",
+        "evidence": "Include representative synthetic examples and authorization scheme without secrets."
+      },
+      "id": "ExpressJS/12/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Contract is distinct from implementation and should not remain synchronized.\nB. Omit representative synthetic examples and authorization scheme without secrets.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Contract is distinct from implementation and should remain synchronized.\nB — Include representative synthetic examples and authorization scheme without secrets.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Contract is distinct from implementation and should remain synchronized."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Schema and examples",
+        "evidence": "Include representative synthetic examples and authorization scheme without secrets."
+      },
+      "id": "ExpressJS/12/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Swagger UI can render interactive documentation.\nB. Contract is distinct from implementation and should not remain synchronized.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Swagger UI can render interactive documentation.\nB — Contract is distinct from implementation and should remain synchronized.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Swagger UI can render interactive documentation."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "API contract",
+        "evidence": "Contract is distinct from implementation and should remain synchronized."
+      },
+      "id": "ExpressJS/12/19"
+    },
+    {
+      "prompt": "An API consumer needs machine-readable endpoint and response schemas. Which specification fits?",
+      "options": [
+        "OpenAPI",
+        "Mongoose populate",
+        "CSS Grid",
+        "Git ignore rules"
+      ],
+      "answerIndex": 0,
+      "explanation": "OpenAPI describes HTTP operations, parameters and schemas for consumers and tools.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/12-openapi-swagger-documentation.html",
+        "section": "Applied practice",
+        "evidence": "OpenAPI describes HTTP operations, parameters and schemas for consumers and tools."
+      },
+      "id": "ExpressJS/12/20"
+    }
+  ]
+}

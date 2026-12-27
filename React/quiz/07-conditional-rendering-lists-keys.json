@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "React/07",
+  "subject": "React",
+  "phase": 6,
+  "topicNumber": 7,
+  "title": "Conditional rendering, lists, keys",
+  "questionCount": 20,
+  "lessonPaths": [
+    "React/07-conditional-lists-keys.html"
+  ],
+  "qaPaths": [
+    "React/qa/07-conditional-lists-keys.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nReact associates component state with ____/type/key.",
+      "options": [
+        "z-index",
+        "overflow",
+        "opacity",
+        "position"
+      ],
+      "answerIndex": 3,
+      "explanation": "React associates component state with position/type/key.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "React associates component state with position/type/key."
+      },
+      "id": "React/07/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeys are reserved for ____ and are not available as ordinary props; pass id explicitly if child needs it.",
+      "options": [
+        "effect",
+        "reconciliation",
+        "commit",
+        "event handler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it."
+      },
+      "id": "React/07/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNever generate random keys on every render; ____ keys are risky for reorderable lists or stateful rows.",
+      "options": [
+        "database",
+        "field",
+        "index",
+        "collection"
+      ],
+      "answerIndex": 2,
+      "explanation": "Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Lists",
+        "evidence": "Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows."
+      },
+      "id": "React/07/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUse early returns, ternaries or && to ____ branches.",
+      "options": [
+        "opacity",
+        "display",
+        "z-index",
+        "visibility"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use early returns, ternaries or && to display branches.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Use early returns, ternaries or && to display branches."
+      },
+      "id": "React/07/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep logic readable and model loading/error/empty/____ explicitly.",
+      "options": [
+        "server error",
+        "client error",
+        "redirection",
+        "success"
+      ],
+      "answerIndex": 3,
+      "explanation": "Keep logic readable and model loading/error/empty/success explicitly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Keep logic readable and model loading/error/empty/success explicitly."
+      },
+      "id": "React/07/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Conditional views”?",
+      "options": [
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it.",
+        "Keep logic readable and model loading/error/empty/success explicitly.",
+        "Avoid early returns, ternaries or && to display branches.",
+        "Avoid stable IDs and verify input follows the same item after sorting."
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep logic readable and model loading/error/empty/success explicitly. The other choices reverse or contradict the lesson’s guidance: Use early returns, ternaries or && to display branches.; Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.; Use stable IDs and verify input follows the same item after sorting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Keep logic readable and model loading/error/empty/success explicitly."
+      },
+      "id": "React/07/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Element list”?",
+      "options": [
+        "Map",
+        "Commit",
+        "Items",
+        "Reconcile"
+      ],
+      "answerIndex": 0,
+      "explanation": "Map: Element list. Process: Items → Map → Reconcile → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Interactive diagram",
+        "evidence": "Map | Element list"
+      },
+      "id": "React/07/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “State preservation”?",
+      "options": [
+        "Avoid stable IDs and verify input follows the same item after sorting.",
+        "Avoid early returns, ternaries or && to display branches.",
+        "React associates component state with position/type/key.",
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it."
+      ],
+      "answerIndex": 2,
+      "explanation": "React associates component state with position/type/key. The other choices reverse or contradict the lesson’s guidance: Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.; Use early returns, ternaries or && to display branches.; Use stable IDs and verify input follows the same item after sorting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "React associates component state with position/type/key."
+      },
+      "id": "React/07/08"
+    },
+    {
+      "prompt": "For Conditional rendering, lists, keys:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it.",
+        "Only among siblings in the relevant list.",
+        "Avoid stable IDs and verify input follows the same item after sorting.",
+        "Avoid early returns, ternaries or && to display branches."
+      ],
+      "answerIndex": 1,
+      "explanation": "Only among siblings in the relevant list. The other choices reverse or contradict the lesson’s guidance: Use stable IDs and verify input follows the same item after sorting.; Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.; Use early returns, ternaries or && to display branches..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Interview practice",
+        "evidence": "Only among siblings in the relevant list."
+      },
+      "id": "React/07/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Match keys”?",
+      "options": [
+        "Reconcile",
+        "Map",
+        "Commit",
+        "Items"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reconcile: Match keys. Process: Items → Map → Reconcile → Commit.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Interactive diagram",
+        "evidence": "Reconcile | Match keys"
+      },
+      "id": "React/07/10"
+    },
+    {
+      "prompt": "For Conditional rendering, lists, keys:\nWhich statement matches the lesson’s guidance in “State preservation”?",
+      "options": [
+        "Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows.",
+        "Avoid stable IDs and verify input follows the same item after sorting.",
+        "A deliberate key change resets state.",
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it."
+      ],
+      "answerIndex": 2,
+      "explanation": "A deliberate key change resets state. The other choices reverse or contradict the lesson’s guidance: Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.; Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.; Use stable IDs and verify input follows the same item after sorting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "A deliberate key change resets state."
+      },
+      "id": "React/07/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Lists”?",
+      "options": [
+        "Keys represent item identity across reorders, insertions and deletions.",
+        "Avoid stable IDs and verify input follows the same item after sorting.",
+        "Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows.",
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it."
+      ],
+      "answerIndex": 0,
+      "explanation": "Keys represent item identity across reorders, insertions and deletions. The other choices reverse or contradict the lesson’s guidance: Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.; Use stable IDs and verify input follows the same item after sorting.; Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Lists",
+        "evidence": "Keys represent item identity across reorders, insertions and deletions."
+      },
+      "id": "React/07/12"
+    },
+    {
+      "prompt": "For Conditional rendering, lists, keys:\nWhich statement matches the lesson’s guidance in “Conditional views”?",
+      "options": [
+        "Avoid stable IDs and verify input follows the same item after sorting.",
+        "Do not keep logic readable and model loading/error/empty/success explicitly.",
+        "Use early returns, ternaries or && to display branches.",
+        "Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows."
+      ],
+      "answerIndex": 2,
+      "explanation": "Use early returns, ternaries or && to display branches. The other choices reverse or contradict the lesson’s guidance: Keep logic readable and model loading/error/empty/success explicitly.; Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.; Use stable IDs and verify input follows the same item after sorting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Use early returns, ternaries or && to display branches."
+      },
+      "id": "React/07/13"
+    },
+    {
+      "prompt": "For Conditional rendering, lists, keys:\nWhich statement matches the lesson’s guidance in “Lists”?",
+      "options": [
+        "Map arrays to components, with stable keys unique among siblings.",
+        "Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it.",
+        "Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows.",
+        "Avoid stable IDs and verify input follows the same item after sorting."
+      ],
+      "answerIndex": 0,
+      "explanation": "Map arrays to components, with stable keys unique among siblings. The other choices reverse or contradict the lesson’s guidance: Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.; Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.; Use stable IDs and verify input follows the same item after sorting..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Lists",
+        "evidence": "Map arrays to components, with stable keys unique among siblings."
+      },
+      "id": "React/07/14"
+    },
+    {
+      "prompt": "For Conditional rendering, lists, keys:\nWhich statement matches the lesson’s guidance in “Conditional views”?\n(Review item 15)",
+      "options": [
+        "Be careful with numeric zero on the left of &&: React may render 0, not nothing.",
+        "Avoid early returns, ternaries or && to display branches.",
+        "Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows.",
+        "Do not keep logic readable and model loading/error/empty/success explicitly."
+      ],
+      "answerIndex": 0,
+      "explanation": "Be careful with numeric zero on the left of &&: React may render 0, not nothing. The other choices reverse or contradict the lesson’s guidance: Use early returns, ternaries or && to display branches.; Keep logic readable and model loading/error/empty/success explicitly.; Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Be careful with numeric zero on the left of &&: React may render 0, not nothing."
+      },
+      "id": "React/07/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.\nB. Use stable IDs and verify input follows the same item after sorting.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.\nB — Use stable IDs and verify input follows the same item after sorting.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it."
+      },
+      "secondarySource": {
+        "path": "React/qa/07-conditional-lists-keys.html",
+        "section": "Practical scenario",
+        "evidence": "Use stable IDs and verify input follows the same item after sorting."
+      },
+      "id": "React/07/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Use early returns, ternaries or && to display branches.\nB. Keep logic readable and model loading/error/empty/success explicitly.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use early returns, ternaries or && to display branches.\nB — Keep logic readable and model loading/error/empty/success explicitly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Use early returns, ternaries or && to display branches."
+      },
+      "secondarySource": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Conditional views",
+        "evidence": "Keep logic readable and model loading/error/empty/success explicitly."
+      },
+      "id": "React/07/17"
+    },
+    {
+      "prompt": "A list can be reordered and each item has local state. What should be used as its key?",
+      "options": [
+        "The same string for every item",
+        "Math.random() each render",
+        "Stable unique item ID",
+        "The array index"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stable keys preserve component identity across reorders.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Applied practice",
+        "evidence": "Stable keys preserve component identity across reorders."
+      },
+      "id": "React/07/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Always generate random keys on every render; index keys are risky for reorderable lists or stateful rows.\nB. Avoid stable IDs and verify input follows the same item after sorting.",
+      "options": [
+        "B only",
+        "A only",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.\nB — Use stable IDs and verify input follows the same item after sorting.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Lists",
+        "evidence": "Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows."
+      },
+      "secondarySource": {
+        "path": "React/qa/07-conditional-lists-keys.html",
+        "section": "Practical scenario",
+        "evidence": "Use stable IDs and verify input follows the same item after sorting."
+      },
+      "id": "React/07/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.\nB. Keys are reserved for reconciliation and are available as ordinary props; pass id explicitly if child needs it.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows.\nB — Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "Lists",
+        "evidence": "Never generate random keys on every render; index keys are risky for reorderable lists or stateful rows."
+      },
+      "secondarySource": {
+        "path": "React/07-conditional-lists-keys.html",
+        "section": "State preservation",
+        "evidence": "Keys are reserved for reconciliation and are not available as ordinary props; pass id explicitly if child needs it."
+      },
+      "id": "React/07/20"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "JavaScript/05",
+  "subject": "JavaScript",
+  "phase": 3,
+  "topicNumber": 5,
+  "title": "Strings and template literals",
+  "questionCount": 20,
+  "lessonPaths": [
+    "JavaScript/05-strings-template-literals.html"
+  ],
+  "qaPaths": [
+    "JavaScript/qa/05-strings.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nA ____ value representing text.",
+      "options": [
+        "reference",
+        "object",
+        "array",
+        "primitive"
+      ],
+      "answerIndex": 3,
+      "explanation": "A primitive value representing text.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "A primitive value representing text."
+      },
+      "id": "JavaScript/05/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ length counts UTF-16 code units.",
+      "options": [
+        "CSS",
+        "JSX",
+        "JavaScript",
+        "HTML"
+      ],
+      "answerIndex": 2,
+      "explanation": "JavaScript length counts UTF-16 code units.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "JavaScript length counts UTF-16 code units."
+      },
+      "id": "JavaScript/05/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nTemplate literals support interpolation and multiline strings; they do not automatically escape ____ or SQL.",
+      "options": [
+        "CSS",
+        "Markdown",
+        "JavaScript",
+        "HTML"
+      ],
+      "answerIndex": 3,
+      "explanation": "Template literals support interpolation and multiline strings; they do not automatically escape HTML or SQL.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Template interpolation and safe text",
+        "evidence": "Template literals support interpolation and multiline strings; they do not automatically escape HTML or SQL."
+      },
+      "id": "JavaScript/05/03"
+    },
+    {
+      "prompt": "What does split() return?",
+      "options": [
+        "With single quotes, double quotes, or backticks.",
+        "No. String values are immutable; methods return new strings.",
+        "An array of substrings.",
+        "A primitive value representing text."
+      ],
+      "answerIndex": 2,
+      "explanation": "An array of substrings.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "An array of substrings."
+      },
+      "id": "JavaScript/05/04"
+    },
+    {
+      "prompt": "What is the difference between split() and join()?",
+      "options": [
+        "split converts a string to an array; join converts array elements into a string.",
+        "No. String values are immutable; methods return new strings.",
+        "No. Interpolation converts values to text but does not sanitize output.",
+        "A backtick-delimited string supporting interpolation, expressions and multiline text."
+      ],
+      "answerIndex": 0,
+      "explanation": "split converts a string to an array; join converts array elements into a string.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "split converts a string to an array; join converts array elements into a string."
+      },
+      "id": "JavaScript/05/05"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBackticks allow interpolation with ${____} and convenient multiline strings.",
+      "options": [
+        "expression",
+        "declaration",
+        "callback function",
+        "arrow function"
+      ],
+      "answerIndex": 0,
+      "explanation": "Backticks allow interpolation with ${expression} and convenient multiline strings.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Template literals",
+        "evidence": "Backticks allow interpolation with ${expression} and convenient multiline strings."
+      },
+      "id": "JavaScript/05/06"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nNormalization is useful, but it is not a replacement for proper email ____ on the server.",
+      "options": [
+        "rate limiting",
+        "Helmet",
+        "validation",
+        "request size limit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Normalization is useful, but it is not a replacement for proper email validation on the server.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Practical input normalization",
+        "evidence": "Normalization is useful, but it is not a replacement for proper email validation on the server."
+      },
+      "id": "JavaScript/05/07"
+    },
+    {
+      "prompt": "What does at(-1) return?",
+      "options": [
+        "The final element/character.",
+        "No. Interpolation converts values to text but does not sanitize output.",
+        "UTF-16 code units, not necessarily characters or grapheme clusters.",
+        "No. String values are immutable; methods return new strings."
+      ],
+      "answerIndex": 0,
+      "explanation": "The final element/character.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "The final element/character."
+      },
+      "id": "JavaScript/05/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Strings and template literals”?",
+      "options": [
+        "The end index is not excluded in both.",
+        "Avoid ${variable} inside a template literal.",
+        "Strings represent text and cannot use single quotes, double quotes, or backticks.",
+        "Removes whitespace from both ends, not from the middle."
+      ],
+      "answerIndex": 3,
+      "explanation": "Removes whitespace from both ends, not from the middle. The other choices reverse or contradict the lesson’s guidance: Use ${variable} inside a template literal.; The end index is excluded in both.; Strings represent text and can use single quotes, double quotes, or backticks..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "Removes whitespace from both ends, not from the middle."
+      },
+      "id": "JavaScript/05/09"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “UTF-16 units”?",
+      "options": [
+        "Template",
+        "Input string",
+        "Output",
+        "Normalize / search"
+      ],
+      "answerIndex": 1,
+      "explanation": "Input string: UTF-16 units. Process: Input string → Normalize / search → Template → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Interactive diagram",
+        "evidence": "Input string | UTF-16 units"
+      },
+      "id": "JavaScript/05/10"
+    },
+    {
+      "prompt": "For Strings and template literals:\nWhich statement matches the lesson’s guidance in “Strings and template literals”?",
+      "options": [
+        "If start is not greater than end, slice() returns an empty string; substring() swaps the arguments.",
+        "Avoid ${variable} inside a template literal.",
+        "String(null), which returns \"null\"; null.toString() throws.",
+        "Avoid String(value) when the value could be null or undefined; calling .toString() on either directly throws."
+      ],
+      "answerIndex": 2,
+      "explanation": "String(null), which returns \"null\"; null.toString() throws. The other choices reverse or contradict the lesson’s guidance: Use String(value) when the value could be null or undefined; calling .toString() on either directly throws.; If start is greater than end, slice() returns an empty string; substring() swaps the arguments.; Use ${variable} inside a template literal..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "String(null), which returns \"null\"; null.toString() throws."
+      },
+      "id": "JavaScript/05/11"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Transform values”?",
+      "options": [
+        "Template",
+        "Normalize / search",
+        "Output",
+        "Input string"
+      ],
+      "answerIndex": 1,
+      "explanation": "Normalize / search: Transform values. Process: Input string → Normalize / search → Template → Output.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Interactive diagram",
+        "evidence": "Normalize / search | Transform values"
+      },
+      "id": "JavaScript/05/12"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "queue",
+        "array",
+        "hash map",
+        "Stack"
+      ],
+      "answerIndex": 3,
+      "explanation": "Count words in \"I am learning MERN Stack\". In the example the missing token is Stack.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Template literals",
+        "evidence": "const name = \"Kabeer\";\nconst age = 24;\nconsole.log(`My name is ${name}; age: ${age}.`);\nconsole.log(`Next year: ${age + 1}`);\nconst profile = `\nName: ${name}\nRole: MERN Stack Developer\n`;"
+      },
+      "code": "const name = \"Kabeer\";\nconst age = 24;\nconsole.log(`My name is ${name}; age: ${age}.`);\nconsole.log(`Next year: ${age + 1}`);\nconst profile = `\nName: ${name}\nRole: MERN ____ Developer\n`;",
+      "language": "js",
+      "id": "JavaScript/05/13"
+    },
+    {
+      "prompt": "For Strings and template literals:\nWhich statement matches the lesson’s guidance in “Strings and template literals”?\n(Review item 14)",
+      "options": [
+        "Avoid ${variable} inside a template literal.",
+        "A backtick-delimited string supporting interpolation, expressions and multiline text.",
+        "Template literals support interpolation and multiline strings; they do automatically escape HTML or SQL.",
+        "If start is not greater than end, slice() returns an empty string; substring() swaps the arguments."
+      ],
+      "answerIndex": 1,
+      "explanation": "A backtick-delimited string supporting interpolation, expressions and multiline text. The other choices reverse or contradict the lesson’s guidance: Template literals support interpolation and multiline strings; they do not automatically escape HTML or SQL.; Use ${variable} inside a template literal.; If start is greater than end, slice() returns an empty string; substring() swaps the arguments..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "A backtick-delimited string supporting interpolation, expressions and multiline text."
+      },
+      "id": "JavaScript/05/14"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "Array",
+        "function",
+        "object",
+        "reference"
+      ],
+      "answerIndex": 0,
+      "explanation": "Strings are immutable sequences of UTF-16 code units. length counts code units, not user-perceived characters. for...of and Array.from iterate Unicode code points, which still differ from grapheme clusters such as combined emoji. In the example the missing token is Array.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Unicode and length",
+        "evidence": "\"😀\".length;                 // 2\nArray.from(\"😀\").length;     // 1 code point\n[...\"😀\"].length;            // 1 code point"
+      },
+      "code": "\"😀\".length;                 // 2\n____.from(\"😀\").length;     // 1 code point\n[...\"😀\"].length;            // 1 code point",
+      "language": "js",
+      "id": "JavaScript/05/15"
+    },
+    {
+      "prompt": "For Strings and template literals:\nWhich statement matches the lesson’s guidance in “Strings and template literals”?\n(Review item 16)",
+      "options": [
+        "Avoid ${variable} inside a template literal.",
+        "Strings represent text and cannot use single quotes, double quotes, or backticks.",
+        "The end index in slice is not excluded.",
+        "With single quotes, double quotes, or backticks."
+      ],
+      "answerIndex": 3,
+      "explanation": "With single quotes, double quotes, or backticks. The other choices reverse or contradict the lesson’s guidance: Strings represent text and can use single quotes, double quotes, or backticks.; Use ${variable} inside a template literal.; The end index in slice is excluded..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "JavaScript/qa/05-strings.html",
+        "section": "Strings and template literals",
+        "evidence": "With single quotes, double quotes, or backticks."
+      },
+      "id": "JavaScript/05/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Strings represent text and cannot use single quotes, double quotes, or backticks.\nB. Strings are not primitive and immutable.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Strings represent text and can use single quotes, double quotes, or backticks.\nB — Strings are primitive and immutable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Creating strings",
+        "evidence": "Strings represent text and can use single quotes, double quotes, or backticks."
+      },
+      "secondarySource": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Interview recap",
+        "evidence": "Strings are primitive and immutable."
+      },
+      "id": "JavaScript/05/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A string's characters cannot be changed in place.\nB. Strings are not immutable sequences of UTF-16 code units. length counts code units, not user-perceived characters. for...of and Array.from iterate Unicode code points, which still differ from grapheme clusters such as combined emoji.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — A string's characters cannot be changed in place.\nB — Strings are immutable sequences of UTF-16 code units. length counts code units, not user-perceived characters. for...of and Array.from iterate Unicode code points, which still differ from grapheme clusters such as combined emoji.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Strings are immutable",
+        "evidence": "A string's characters cannot be changed in place."
+      },
+      "secondarySource": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Strings and Unicode",
+        "evidence": "Strings are immutable sequences of UTF-16 code units. length counts code units, not user-perceived characters. for...of and Array.from iterate Unicode code points, which still differ from grapheme clusters such as combined emoji."
+      },
+      "id": "JavaScript/05/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Intl.Segmenter cannot segment graphemes where supported.\nB. Use matching quote styles consistently.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Intl.Segmenter can segment graphemes where supported.\nB — Use matching quote styles consistently.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Strings and Unicode",
+        "evidence": "Intl.Segmenter can segment graphemes where supported."
+      },
+      "secondarySource": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Creating strings",
+        "evidence": "Use matching quote styles consistently."
+      },
+      "id": "JavaScript/05/19"
+    },
+    {
+      "id": "JavaScript/05/20",
+      "prompt": "What is printed?",
+      "code": "const name = 'Ali';\nconsole.log(`Hi ${name.toUpperCase()}`);",
+      "language": "javascript",
+      "options": [
+        "Hi",
+        "Hi ALI",
+        "Hi name",
+        "Hi ${name.toUpperCase()}"
+      ],
+      "answerIndex": 1,
+      "explanation": "Template literals interpolate expressions inside ${}; toUpperCase produces ALI.",
+      "difficulty": "advanced",
+      "kind": "code-output",
+      "source": {
+        "path": "JavaScript/05-strings-template-literals.html",
+        "section": "Applied practice",
+        "evidence": "Template literals interpolate expressions inside ${}; toUpperCase produces ALI."
+      }
+    }
+  ]
+}

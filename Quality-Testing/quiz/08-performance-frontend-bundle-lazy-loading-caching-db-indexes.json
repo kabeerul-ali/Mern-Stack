@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "Quality-Testing/08",
+  "subject": "Quality-Testing",
+  "phase": 12,
+  "topicNumber": 8,
+  "title": "Performance: frontend bundle, lazy loading, caching, DB indexes",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Quality-Testing/08-frontend-backend-db-performance.html"
+  ],
+  "qaPaths": [
+    "Quality-Testing/qa/08-frontend-backend-db-performance.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nBound payload/page size, use ____, connection reuse, appropriate caching and avoid N+1 queries.",
+      "options": [
+        "synchronous I/O",
+        "blocking I/O",
+        "non-blocking I/O",
+        "asynchronous I/O"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries."
+      },
+      "id": "Quality-Testing/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ keyed by relevant parameters/tenant and invalidate correctly.",
+      "options": [
+        "Cache",
+        "refetch",
+        "optimistic update",
+        "invalidation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cache keyed by relevant parameters/tenant and invalidate correctly.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Cache keyed by relevant parameters/tenant and invalidate correctly."
+      },
+      "id": "Quality-Testing/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nProfile local app before/after adding appropriate ____ or splitting a route; record actual measurements.",
+      "options": [
+        "compound index",
+        "text index",
+        "single-field index",
+        "unique index"
+      ],
+      "answerIndex": 0,
+      "explanation": "Profile local app before/after adding appropriate compound index or splitting a route; record actual measurements.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/qa/08-frontend-backend-db-performance.html",
+        "section": "Practical scenario",
+        "evidence": "Profile local app before/after adding appropriate compound index or splitting a route; record actual measurements."
+      },
+      "id": "Quality-Testing/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIndex real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded ____/arrays.",
+      "options": [
+        "populate",
+        "embedded document",
+        "aggregation",
+        "denormalization"
+      ],
+      "answerIndex": 2,
+      "explanation": "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Database",
+        "evidence": "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays."
+      },
+      "id": "Quality-Testing/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nBenchmark representative data and ____ correctness after changes.",
+      "options": [
+        "development",
+        "test",
+        "staging",
+        "production"
+      ],
+      "answerIndex": 1,
+      "explanation": "Benchmark representative data and test correctness after changes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Database",
+        "evidence": "Benchmark representative data and test correctness after changes."
+      },
+      "id": "Quality-Testing/08/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Backend”?",
+      "options": [
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Cache keyed by relevant parameters/tenant and invalidate correctly.",
+        "Stale or wrong-scope data cannot violate freshness/access.",
+        "Prefer premature memoization and excessive JS."
+      ],
+      "answerIndex": 1,
+      "explanation": "Cache keyed by relevant parameters/tenant and invalidate correctly. The other choices reverse or contradict the lesson’s guidance: Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Stale or wrong-scope data can violate freshness/access.; Avoid premature memoization and excessive JS..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Cache keyed by relevant parameters/tenant and invalidate correctly."
+      },
+      "id": "Quality-Testing/08/06"
+    },
+    {
+      "prompt": "For Performance: frontend bundle, lazy loading, caching, DB indexes:\nWhich statement matches the lesson’s guidance in “Backend”?",
+      "options": [
+        "Measure p95 latency/error rate, not only average.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Index real filter/sort patterns, inspect explain statistics, project required fields, prefer unbounded aggregation/arrays."
+      ],
+      "answerIndex": 0,
+      "explanation": "Measure p95 latency/error rate, not only average. The other choices reverse or contradict the lesson’s guidance: Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Avoid optimizing the wrong bottleneck and establish baseline.; Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Measure p95 latency/error rate, not only average."
+      },
+      "id": "Quality-Testing/08/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Database”?",
+      "options": [
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Prefer premature memoization and excessive JS."
+      ],
+      "answerIndex": 1,
+      "explanation": "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays. The other choices reverse or contradict the lesson’s guidance: Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Avoid premature memoization and excessive JS.; Avoid optimizing the wrong bottleneck and establish baseline..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Database",
+        "evidence": "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays."
+      },
+      "id": "Quality-Testing/08/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Frontend”?",
+      "options": [
+        "Avoid premature memoization and excessive JS.",
+        "Index real filter/sort patterns, inspect explain statistics, project required fields, prefer unbounded aggregation/arrays.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries."
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid premature memoization and excessive JS. The other choices reverse or contradict the lesson’s guidance: Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.; Avoid optimizing the wrong bottleneck and establish baseline.; Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Frontend",
+        "evidence": "Avoid premature memoization and excessive JS."
+      },
+      "id": "Quality-Testing/08/09"
+    },
+    {
+      "prompt": "For Performance: frontend bundle, lazy loading, caching, DB indexes:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Prefer premature memoization and excessive JS.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Stale or wrong-scope data can violate freshness/access."
+      ],
+      "answerIndex": 3,
+      "explanation": "Stale or wrong-scope data can violate freshness/access. The other choices reverse or contradict the lesson’s guidance: Avoid optimizing the wrong bottleneck and establish baseline.; Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Avoid premature memoization and excessive JS..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interview practice",
+        "evidence": "Stale or wrong-scope data can violate freshness/access."
+      },
+      "id": "Quality-Testing/08/10"
+    },
+    {
+      "prompt": "For Performance: frontend bundle, lazy loading, caching, DB indexes:\nWhich statement matches the lesson’s guidance in “Practical scenario”?",
+      "options": [
+        "Index real filter/sort patterns, inspect explain statistics, project required fields, prefer unbounded aggregation/arrays.",
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Profile local app before/after adding appropriate compound index or splitting a route; record actual measurements."
+      ],
+      "answerIndex": 3,
+      "explanation": "Profile local app before/after adding appropriate compound index or splitting a route; record actual measurements. The other choices reverse or contradict the lesson’s guidance: Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.; Avoid optimizing the wrong bottleneck and establish baseline..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/qa/08-frontend-backend-db-performance.html",
+        "section": "Practical scenario",
+        "evidence": "Profile local app before/after adding appropriate compound index or splitting a route; record actual measurements."
+      },
+      "id": "Quality-Testing/08/11"
+    },
+    {
+      "prompt": "For Performance: frontend bundle, lazy loading, caching, DB indexes:\nWhich statement matches the lesson’s guidance in “Database”?",
+      "options": [
+        "Stale or wrong-scope data cannot violate freshness/access.",
+        "Prefer optimizing the wrong bottleneck and establish baseline.",
+        "Benchmark representative data and test correctness after changes.",
+        "Index real filter/sort patterns, inspect explain statistics, project required fields, prefer unbounded aggregation/arrays."
+      ],
+      "answerIndex": 2,
+      "explanation": "Benchmark representative data and test correctness after changes. The other choices reverse or contradict the lesson’s guidance: Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.; Stale or wrong-scope data can violate freshness/access.; Avoid optimizing the wrong bottleneck and establish baseline..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Database",
+        "evidence": "Benchmark representative data and test correctness after changes."
+      },
+      "id": "Quality-Testing/08/12"
+    },
+    {
+      "prompt": "For Performance: frontend bundle, lazy loading, caching, DB indexes:\nWhich statement matches the lesson’s guidance in “Frontend”?",
+      "options": [
+        "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+        "Stale or wrong-scope data cannot violate freshness/access.",
+        "Measure LCP, INP, CLS and bundle/network behavior with appropriate tools; code splitting, lazy loading noncritical content, optimized images and good caching may help.",
+        "Prefer premature memoization and excessive JS."
+      ],
+      "answerIndex": 2,
+      "explanation": "Measure LCP, INP, CLS and bundle/network behavior with appropriate tools; code splitting, lazy loading noncritical content, optimized images and good caching may help. The other choices reverse or contradict the lesson’s guidance: Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.; Avoid premature memoization and excessive JS.; Stale or wrong-scope data can violate freshness/access..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Frontend",
+        "evidence": "Measure LCP, INP, CLS and bundle/network behavior with appropriate tools; code splitting, lazy loading noncritical content, optimized images and good caching may help."
+      },
+      "id": "Quality-Testing/08/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Bottleneck”?",
+      "options": [
+        "Optimize",
+        "Verify",
+        "Identify",
+        "Measure"
+      ],
+      "answerIndex": 2,
+      "explanation": "Identify: Bottleneck. Process: Measure → Identify → Optimize → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interactive diagram",
+        "evidence": "Identify | Bottleneck"
+      },
+      "id": "Quality-Testing/08/14"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “One change”?",
+      "options": [
+        "Verify",
+        "Identify",
+        "Optimize",
+        "Measure"
+      ],
+      "answerIndex": 2,
+      "explanation": "Optimize: One change. Process: Measure → Identify → Optimize → Verify.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interactive diagram",
+        "evidence": "Optimize | One change"
+      },
+      "id": "Quality-Testing/08/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer optimizing the wrong bottleneck and establish baseline.\nB. Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.",
+      "options": [
+        "Neither A nor B",
+        "B only",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Avoid optimizing the wrong bottleneck and establish baseline.\nB — Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interview practice",
+        "evidence": "Avoid optimizing the wrong bottleneck and establish baseline."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Database",
+        "evidence": "Index real filter/sort patterns, inspect explain statistics, project required fields, avoid unbounded aggregation/arrays."
+      },
+      "id": "Quality-Testing/08/16"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid premature memoization and excessive JS.\nB. Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Avoid premature memoization and excessive JS.\nB — Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Frontend",
+        "evidence": "Avoid premature memoization and excessive JS."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries."
+      },
+      "id": "Quality-Testing/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Prefer optimizing the wrong bottleneck and establish baseline.\nB. Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and prefer N+1 queries.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Avoid optimizing the wrong bottleneck and establish baseline.\nB — Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interview practice",
+        "evidence": "Avoid optimizing the wrong bottleneck and establish baseline."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Backend",
+        "evidence": "Bound payload/page size, use asynchronous I/O, connection reuse, appropriate caching and avoid N+1 queries."
+      },
+      "id": "Quality-Testing/08/18"
+    },
+    {
+      "prompt": "An infrequently visited route increases the initial JavaScript bundle. Which change can reduce initial download size?",
+      "options": [
+        "Duplicate it in the entry file",
+        "Add more global dependencies",
+        "Disable caching for every asset",
+        "Lazy-load its route component"
+      ],
+      "answerIndex": 3,
+      "explanation": "Code splitting loads optional code when needed rather than all at startup.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Applied practice",
+        "evidence": "Code splitting loads optional code when needed rather than all at startup."
+      },
+      "id": "Quality-Testing/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Stale or wrong-scope data cannot violate freshness/access.\nB. Prefer premature memoization and excessive JS.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Stale or wrong-scope data can violate freshness/access.\nB — Avoid premature memoization and excessive JS.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Interview practice",
+        "evidence": "Stale or wrong-scope data can violate freshness/access."
+      },
+      "secondarySource": {
+        "path": "Quality-Testing/08-frontend-backend-db-performance.html",
+        "section": "Frontend",
+        "evidence": "Avoid premature memoization and excessive JS."
+      },
+      "id": "Quality-Testing/08/20"
+    }
+  ]
+}

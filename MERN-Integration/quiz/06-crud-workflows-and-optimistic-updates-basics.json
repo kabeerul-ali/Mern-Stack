@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "MERN-Integration/06",
+  "subject": "MERN-Integration",
+  "phase": 11,
+  "topicNumber": 6,
+  "title": "CRUD workflows and optimistic updates basics",
+  "questionCount": 20,
+  "lessonPaths": [
+    "MERN-Integration/06-crud-optimistic-updates.html"
+  ],
+  "qaPaths": [
+    "MERN-Integration/qa/06-crud-optimistic-updates.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nDisplay anticipated state before confirmation with ____/rollback.",
+      "options": [
+        "effect",
+        "reconciliation",
+        "event handler",
+        "render"
+      ],
+      "answerIndex": 1,
+      "explanation": "Display anticipated state before confirmation with reconciliation/rollback.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interview practice",
+        "evidence": "Display anticipated state before confirmation with reconciliation/rollback."
+      },
+      "id": "MERN-Integration/06/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nKeep previous state/____ snapshot or inverse operation and stable temporary IDs.",
+      "options": [
+        "transaction",
+        "rollback",
+        "commit",
+        "atomicity"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Keep previous state/rollback snapshot or inverse operation and stable temporary IDs."
+      },
+      "id": "MERN-Integration/06/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nReconcile server ____ ID/result and version; handle races.",
+      "options": [
+        "favicon",
+        "canonical",
+        "description",
+        "charset"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reconcile server canonical ID/result and version; handle races.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Reconcile server canonical ID/result and version; handle races."
+      },
+      "id": "MERN-Integration/06/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nAvoid optimistic irreversible high-impact actions without clear ____ status.",
+      "options": [
+        "pending",
+        "settled",
+        "rejected",
+        "fulfilled"
+      ],
+      "answerIndex": 0,
+      "explanation": "Avoid optimistic irreversible high-impact actions without clear pending status.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Avoid optimistic irreversible high-impact actions without clear pending status."
+      },
+      "id": "MERN-Integration/06/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nApply temporary ____ change before response for snappy UX when failure is manageable.",
+      "options": [
+        "global",
+        "local",
+        "derived",
+        "uncontrolled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Apply temporary local change before response for snappy UX when failure is manageable.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Apply temporary local change before response for snappy UX when failure is manageable."
+      },
+      "id": "MERN-Integration/06/05"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Pending”?",
+      "options": [
+        "Optimistic UI",
+        "Action",
+        "API",
+        "Reconcile"
+      ],
+      "answerIndex": 0,
+      "explanation": "Optimistic UI: Pending. Process: Action → Optimistic UI → API → Reconcile.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interactive diagram",
+        "evidence": "Optimistic UI | Pending"
+      },
+      "id": "MERN-Integration/06/06"
+    },
+    {
+      "prompt": "For CRUD workflows and optimistic updates basics:\nWhich statement matches the lesson’s guidance in “Consistency”?",
+      "options": [
+        "Late responses or rollback cannot overwrite newer edits.",
+        "Prefer optimistic irreversible high-impact actions without clear pending status.",
+        "Avoid idempotency for retryable mutation where supported.",
+        "Revalidate/invalidate relevant query cache and surface conflict instead of silently overwriting."
+      ],
+      "answerIndex": 3,
+      "explanation": "Revalidate/invalidate relevant query cache and surface conflict instead of silently overwriting. The other choices reverse or contradict the lesson’s guidance: Use idempotency for retryable mutation where supported.; Avoid optimistic irreversible high-impact actions without clear pending status.; Late responses or rollback can overwrite newer edits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Revalidate/invalidate relevant query cache and surface conflict instead of silently overwriting."
+      },
+      "id": "MERN-Integration/06/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Optimistic changes”?",
+      "options": [
+        "Avoid idempotency for retryable mutation where supported.",
+        "Apply temporary local change before response for snappy UX when failure is not manageable.",
+        "Reconcile server canonical ID/result and version; handle races.",
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs."
+      ],
+      "answerIndex": 2,
+      "explanation": "Reconcile server canonical ID/result and version; handle races. The other choices reverse or contradict the lesson’s guidance: Apply temporary local change before response for snappy UX when failure is manageable.; Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.; Use idempotency for retryable mutation where supported..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Reconcile server canonical ID/result and version; handle races."
+      },
+      "id": "MERN-Integration/06/08"
+    },
+    {
+      "prompt": "For CRUD workflows and optimistic updates basics:\nWhich statement matches the lesson’s guidance in “Consistency”?\n(Review item 9)",
+      "options": [
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs.",
+        "Late responses or rollback cannot overwrite newer edits.",
+        "Avoid optimistic irreversible high-impact actions without clear pending status.",
+        "Avoid idempotency for retryable mutation where supported."
+      ],
+      "answerIndex": 2,
+      "explanation": "Avoid optimistic irreversible high-impact actions without clear pending status. The other choices reverse or contradict the lesson’s guidance: Use idempotency for retryable mutation where supported.; Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.; Late responses or rollback can overwrite newer edits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Avoid optimistic irreversible high-impact actions without clear pending status."
+      },
+      "id": "MERN-Integration/06/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "atomicity",
+        "rollback",
+        "commit",
+        "session"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keep previous state/rollback snapshot or inverse operation and stable temporary IDs. In the example the missing token is rollback.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Worked example",
+        "evidence": "async function renameOptimistic(note,id,title,setNotes,api){const previous=note.title;setNotes(xs=>xs.map(n=>n.id===id?{...n,title,pending:true}:n));try{const saved=await api.update(id,{title});setNotes(xs=>xs.map(n=>n.id===id?saved:n))}catch(e){setNotes(xs=>xs.map(n=>n.id===id?{...n,title:previous,pending:false}:n));throw e}}\n// Serialize simultaneous edits per record or use version-aware rollback."
+      },
+      "code": "async function renameOptimistic(note,id,title,setNotes,api){const previous=note.title;setNotes(xs=>xs.map(n=>n.id===id?{...n,title,pending:true}:n));try{const saved=await api.update(id,{title});setNotes(xs=>xs.map(n=>n.id===id?saved:n))}catch(e){setNotes(xs=>xs.map(n=>n.id===id?{...n,title:previous,pending:false}:n));throw e}}\n// Serialize simultaneous edits per record or use version-aware ____.",
+      "language": "javascript",
+      "id": "MERN-Integration/06/10"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Draft change”?",
+      "options": [
+        "Optimistic UI",
+        "API",
+        "Action",
+        "Reconcile"
+      ],
+      "answerIndex": 2,
+      "explanation": "Action: Draft change. Process: Action → Optimistic UI → API → Reconcile.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interactive diagram",
+        "evidence": "Action | Draft change"
+      },
+      "id": "MERN-Integration/06/11"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “CRUD UI”?",
+      "options": [
+        "Apply temporary local change before response for snappy UX when failure is not manageable.",
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs.",
+        "List records, create validated draft, edit with stable IDs and delete after confirmation where destructive.",
+        "Late responses or rollback cannot overwrite newer edits."
+      ],
+      "answerIndex": 2,
+      "explanation": "List records, create validated draft, edit with stable IDs and delete after confirmation where destructive. The other choices reverse or contradict the lesson’s guidance: Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.; Apply temporary local change before response for snappy UX when failure is manageable.; Late responses or rollback can overwrite newer edits..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "CRUD UI",
+        "evidence": "List records, create validated draft, edit with stable IDs and delete after confirmation where destructive."
+      },
+      "id": "MERN-Integration/06/12"
+    },
+    {
+      "prompt": "For CRUD workflows and optimistic updates basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Late responses or rollback cannot overwrite newer edits.",
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs.",
+        "Apply temporary local change before response for snappy UX when failure is not manageable.",
+        "Display anticipated state before confirmation with reconciliation/rollback."
+      ],
+      "answerIndex": 3,
+      "explanation": "Display anticipated state before confirmation with reconciliation/rollback. The other choices reverse or contradict the lesson’s guidance: Late responses or rollback can overwrite newer edits.; Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.; Apply temporary local change before response for snappy UX when failure is manageable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interview practice",
+        "evidence": "Display anticipated state before confirmation with reconciliation/rollback."
+      },
+      "id": "MERN-Integration/06/13"
+    },
+    {
+      "prompt": "For CRUD workflows and optimistic updates basics:\nWhich statement matches the lesson’s guidance in “CRUD UI”?",
+      "options": [
+        "Avoid idempotency for retryable mutation where supported.",
+        "Prefer optimistic irreversible high-impact actions without clear pending status.",
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs.",
+        "Map each UI action to appropriate REST route, show pending/error/success and update cached data."
+      ],
+      "answerIndex": 3,
+      "explanation": "Map each UI action to appropriate REST route, show pending/error/success and update cached data. The other choices reverse or contradict the lesson’s guidance: Avoid optimistic irreversible high-impact actions without clear pending status.; Use idempotency for retryable mutation where supported.; Keep previous state/rollback snapshot or inverse operation and stable temporary IDs..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "CRUD UI",
+        "evidence": "Map each UI action to appropriate REST route, show pending/error/success and update cached data."
+      },
+      "id": "MERN-Integration/06/14"
+    },
+    {
+      "prompt": "For CRUD workflows and optimistic updates basics:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 15)",
+      "options": [
+        "Late responses or rollback can overwrite newer edits.",
+        "Apply temporary local change before response for snappy UX when failure is not manageable.",
+        "Avoid idempotency for retryable mutation where supported.",
+        "Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs."
+      ],
+      "answerIndex": 0,
+      "explanation": "Late responses or rollback can overwrite newer edits. The other choices reverse or contradict the lesson’s guidance: Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.; Use idempotency for retryable mutation where supported.; Apply temporary local change before response for snappy UX when failure is manageable..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interview practice",
+        "evidence": "Late responses or rollback can overwrite newer edits."
+      },
+      "id": "MERN-Integration/06/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do not keep previous state/rollback snapshot or inverse operation and stable temporary IDs.\nB. Apply temporary local change before response for snappy UX when failure is manageable.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "A only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.\nB — Apply temporary local change before response for snappy UX when failure is manageable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Keep previous state/rollback snapshot or inverse operation and stable temporary IDs."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Apply temporary local change before response for snappy UX when failure is manageable."
+      },
+      "id": "MERN-Integration/06/16"
+    },
+    {
+      "prompt": "An optimistic delete fails on the server. What should happen to the UI?",
+      "options": [
+        "Delete unrelated items",
+        "Ignore all future API errors",
+        "Permanently hide the item regardless of the server",
+        "Restore or refetch the item and communicate the error"
+      ],
+      "answerIndex": 3,
+      "explanation": "Optimistic mutations require rollback or reconciliation if the server rejects them.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Applied practice",
+        "evidence": "Optimistic mutations require rollback or reconciliation if the server rejects them."
+      },
+      "id": "MERN-Integration/06/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid idempotency for retryable mutation where supported.\nB. Apply temporary local change before response for snappy UX when failure is manageable.",
+      "options": [
+        "B only",
+        "Neither A nor B",
+        "Both A and B",
+        "A only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Use idempotency for retryable mutation where supported.\nB — Apply temporary local change before response for snappy UX when failure is manageable.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Use idempotency for retryable mutation where supported."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Apply temporary local change before response for snappy UX when failure is manageable."
+      },
+      "id": "MERN-Integration/06/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Avoid idempotency for retryable mutation where supported.\nB. Late responses or rollback cannot overwrite newer edits.",
+      "options": [
+        "Both A and B",
+        "A only",
+        "B only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Use idempotency for retryable mutation where supported.\nB — Late responses or rollback can overwrite newer edits.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Use idempotency for retryable mutation where supported."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Interview practice",
+        "evidence": "Late responses or rollback can overwrite newer edits."
+      },
+      "id": "MERN-Integration/06/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.\nB. Avoid optimistic irreversible high-impact actions without clear pending status.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Keep previous state/rollback snapshot or inverse operation and stable temporary IDs.\nB — Avoid optimistic irreversible high-impact actions without clear pending status.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Optimistic changes",
+        "evidence": "Keep previous state/rollback snapshot or inverse operation and stable temporary IDs."
+      },
+      "secondarySource": {
+        "path": "MERN-Integration/06-crud-optimistic-updates.html",
+        "section": "Consistency",
+        "evidence": "Avoid optimistic irreversible high-impact actions without clear pending status."
+      },
+      "id": "MERN-Integration/06/20"
+    }
+  ]
+}

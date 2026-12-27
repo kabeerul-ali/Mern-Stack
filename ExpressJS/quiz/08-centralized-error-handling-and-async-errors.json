@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "ExpressJS/08",
+  "subject": "ExpressJS",
+  "phase": 8,
+  "topicNumber": 8,
+  "title": "Centralized error handling and async errors",
+  "questionCount": 20,
+  "lessonPaths": [
+    "ExpressJS/08-centralized-errors-async.html"
+  ],
+  "qaPaths": [
+    "ExpressJS/qa/08-centralized-errors-async.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\nExpress 5 automatically forwards ____ returned promises; errors from detached callbacks still need explicit handling.",
+      "options": [
+        "pending",
+        "settled",
+        "rejected",
+        "fulfilled"
+      ],
+      "answerIndex": 2,
+      "explanation": "Express 5 automatically forwards rejected returned promises; errors from detached callbacks still need explicit handling.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Async behavior",
+        "evidence": "Express 5 automatically forwards rejected returned promises; errors from detached callbacks still need explicit handling."
+      },
+      "id": "ExpressJS/08/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ domain/operational errors with safe code/status and message; controller or centralized handler maps recognized errors.",
+      "options": [
+        "return",
+        "next(error)",
+        "Throw",
+        "next"
+      ],
+      "answerIndex": 2,
+      "explanation": "Throw domain/operational errors with safe code/status and message; controller or centralized handler maps recognized errors.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Typed errors",
+        "evidence": "Throw domain/operational errors with safe code/status and message; controller or centralized handler maps recognized errors."
+      },
+      "id": "ExpressJS/08/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nIn Express 4 use next(err) or ____ wrapper.",
+      "options": [
+        "async",
+        "finally",
+        "then",
+        "await"
+      ],
+      "answerIndex": 0,
+      "explanation": "In Express 4 use next(err) or async wrapper.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Async behavior",
+        "evidence": "In Express 4 use next(err) or async wrapper."
+      },
+      "id": "ExpressJS/08/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nA no-match ____ handler is ordinary middleware, after routes; error middleware has four parameters.",
+      "options": [
+        "404",
+        "429",
+        "201",
+        "403"
+      ],
+      "answerIndex": 0,
+      "explanation": "A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters."
+      },
+      "id": "ExpressJS/08/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nUnexpected errors produce generic ____ and internal structured log.",
+      "options": [
+        "200",
+        "404",
+        "201",
+        "500"
+      ],
+      "answerIndex": 3,
+      "explanation": "Unexpected errors produce generic 500 and internal structured log.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Typed errors",
+        "evidence": "Unexpected errors produce generic 500 and internal structured log."
+      },
+      "id": "ExpressJS/08/05"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Not-found and logging”?",
+      "options": [
+        "Do not ensure one response per request.",
+        "Include request ID, redact data, and return meaningful client errors.",
+        "Do trust arbitrary error.status blindly.",
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters."
+      ],
+      "answerIndex": 1,
+      "explanation": "Include request ID, redact data, and return meaningful client errors. The other choices reverse or contradict the lesson’s guidance: A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.; Ensure one response per request.; Do not trust arbitrary error.status blindly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "Include request ID, redact data, and return meaningful client errors."
+      },
+      "id": "ExpressJS/08/06"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Forward error”?",
+      "options": [
+        "Express",
+        "Service",
+        "Response",
+        "Middleware"
+      ],
+      "answerIndex": 0,
+      "explanation": "Express: Forward error. Process: Service → Express → Middleware → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Interactive diagram",
+        "evidence": "Express | Forward error"
+      },
+      "id": "ExpressJS/08/07"
+    },
+    {
+      "prompt": "For Centralized error handling and async errors:\nWhich statement matches the lesson’s guidance in “Interview practice”?",
+      "options": [
+        "Delegate to next(err) instead of sending a second response.",
+        "Do trust arbitrary error.status blindly.",
+        "Do not ensure one response per request.",
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters."
+      ],
+      "answerIndex": 0,
+      "explanation": "Delegate to next(err) instead of sending a second response. The other choices reverse or contradict the lesson’s guidance: Ensure one response per request.; Do not trust arbitrary error.status blindly.; A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Interview practice",
+        "evidence": "Delegate to next(err) instead of sending a second response."
+      },
+      "id": "ExpressJS/08/08"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Async behavior”?",
+      "options": [
+        "Do trust arbitrary error.status blindly.",
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.",
+        "Ensure one response per request.",
+        "Omit request ID, redact data, and return meaningful client errors."
+      ],
+      "answerIndex": 2,
+      "explanation": "Ensure one response per request. The other choices reverse or contradict the lesson’s guidance: Include request ID, redact data, and return meaningful client errors.; Do not trust arbitrary error.status blindly.; A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Async behavior",
+        "evidence": "Ensure one response per request."
+      },
+      "id": "ExpressJS/08/09"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "catch",
+        "throw",
+        "finally",
+        "try"
+      ],
+      "answerIndex": 1,
+      "explanation": "Throw domain/operational errors with safe code/status and message; controller or centralized handler maps recognized errors. In the example the missing token is throw.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Worked example",
+        "evidence": "class AppError extends Error{constructor(status,code,message){super(message);this.status=status;this.code=code}}\napp.get(\"/notes/:id\",async()=>{throw new AppError(404,\"NOT_FOUND\",\"Note not found\")});\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);if(err instanceof AppError)return res.status(err.status).json({code:err.code,error:err.message});console.error(\"Unexpected request failure\");res.status(500).json({error:\"Internal error\"})});"
+      },
+      "code": "class AppError extends Error{constructor(status,code,message){super(message);this.status=status;this.code=code}}\napp.get(\"/notes/:id\",async()=>{____ new AppError(404,\"NOT_FOUND\",\"Note not found\")});\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);if(err instanceof AppError)return res.status(err.status).json({code:err.code,error:err.message});console.error(\"Unexpected request failure\");res.status(500).json({error:\"Internal error\"})});",
+      "language": "express",
+      "id": "ExpressJS/08/10"
+    },
+    {
+      "prompt": "For Centralized error handling and async errors:\nWhich statement matches the lesson’s guidance in “Not-found and logging”?",
+      "options": [
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.",
+        "Do trust arbitrary error.status blindly.",
+        "If headers sent call next(err).",
+        "Omit request ID, redact data, and return meaningful client errors."
+      ],
+      "answerIndex": 2,
+      "explanation": "If headers sent call next(err). The other choices reverse or contradict the lesson’s guidance: A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.; Include request ID, redact data, and return meaningful client errors.; Do not trust arbitrary error.status blindly..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "If headers sent call next(err)."
+      },
+      "id": "ExpressJS/08/11"
+    },
+    {
+      "prompt": "For Centralized error handling and async errors:\nWhich statement matches the lesson’s guidance in “Interview practice”?\n(Review item 12)",
+      "options": [
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.",
+        "Omit request ID, redact data, and return meaningful client errors.",
+        "Do not ensure one response per request.",
+        "Yes when handler returns the rejecting promise."
+      ],
+      "answerIndex": 3,
+      "explanation": "Yes when handler returns the rejecting promise. The other choices reverse or contradict the lesson’s guidance: A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.; Include request ID, redact data, and return meaningful client errors.; Ensure one response per request..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Interview practice",
+        "evidence": "Yes when handler returns the rejecting promise."
+      },
+      "id": "ExpressJS/08/12"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Safe status/body”?",
+      "options": [
+        "Express",
+        "Middleware",
+        "Service",
+        "Response"
+      ],
+      "answerIndex": 3,
+      "explanation": "Response: Safe status/body. Process: Service → Express → Middleware → Response.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Interactive diagram",
+        "evidence": "Response | Safe status/body"
+      },
+      "id": "ExpressJS/08/13"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “Typed errors”?",
+      "options": [
+        "Do not ensure one response per request.",
+        "Omit request ID, redact data, and return meaningful client errors.",
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.",
+        "Do not trust arbitrary error.status blindly."
+      ],
+      "answerIndex": 3,
+      "explanation": "Do not trust arbitrary error.status blindly. The other choices reverse or contradict the lesson’s guidance: A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.; Include request ID, redact data, and return meaningful client errors.; Ensure one response per request..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Typed errors",
+        "evidence": "Do not trust arbitrary error.status blindly."
+      },
+      "id": "ExpressJS/08/14"
+    },
+    {
+      "prompt": "For Centralized error handling and async errors:\nWhich statement matches the lesson’s guidance in “Async behavior”?",
+      "options": [
+        "Omit request ID, redact data, and return meaningful client errors.",
+        "Do not ensure one response per request.",
+        "A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.",
+        "Express 5 automatically forwards rejected returned promises; errors from detached callbacks still need explicit handling."
+      ],
+      "answerIndex": 3,
+      "explanation": "Express 5 automatically forwards rejected returned promises; errors from detached callbacks still need explicit handling. The other choices reverse or contradict the lesson’s guidance: Ensure one response per request.; Include request ID, redact data, and return meaningful client errors.; A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Async behavior",
+        "evidence": "Express 5 automatically forwards rejected returned promises; errors from detached callbacks still need explicit handling."
+      },
+      "id": "ExpressJS/08/15"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "500",
+        "429",
+        "422",
+        "409"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unexpected errors produce generic 500 and internal structured log. In the example the missing token is 500.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Worked example",
+        "evidence": "class AppError extends Error{constructor(status,code,message){super(message);this.status=status;this.code=code}}\napp.get(\"/notes/:id\",async()=>{throw new AppError(404,\"NOT_FOUND\",\"Note not found\")});\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);if(err instanceof AppError)return res.status(err.status).json({code:err.code,error:err.message});console.error(\"Unexpected request failure\");res.status(500).json({error:\"Internal error\"})});"
+      },
+      "code": "class AppError extends Error{constructor(status,code,message){super(message);this.status=status;this.code=code}}\napp.get(\"/notes/:id\",async()=>{throw new AppError(404,\"NOT_FOUND\",\"Note not found\")});\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);if(err instanceof AppError)return res.status(err.status).json({code:err.code,error:err.message});console.error(\"Unexpected request failure\");res.status(____).json({error:\"Internal error\"})});",
+      "language": "express",
+      "id": "ExpressJS/08/16"
+    },
+    {
+      "prompt": "What should centralized error handling avoid sending in production?",
+      "options": [
+        "A suitable HTTP status",
+        "Internal stack traces and secret details",
+        "A request correlation ID",
+        "A safe error message"
+      ],
+      "answerIndex": 1,
+      "explanation": "Detailed internal diagnostics belong in protected logs, not public responses.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Applied practice",
+        "evidence": "Detailed internal diagnostics belong in protected logs, not public responses."
+      },
+      "id": "ExpressJS/08/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Do trust arbitrary error.status blindly.\nB. Include request ID, redact data, and return meaningful client errors.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — Do not trust arbitrary error.status blindly.\nB — Include request ID, redact data, and return meaningful client errors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Typed errors",
+        "evidence": "Do not trust arbitrary error.status blindly."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "Include request ID, redact data, and return meaningful client errors."
+      },
+      "id": "ExpressJS/08/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A no-match 404 handler is not ordinary middleware, after routes; error middleware has four parameters.\nB. Omit request ID, redact data, and return meaningful client errors.",
+      "options": [
+        "B only",
+        "A only",
+        "Neither A nor B",
+        "Both A and B"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.\nB — Include request ID, redact data, and return meaningful client errors.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "Include request ID, redact data, and return meaningful client errors."
+      },
+      "id": "ExpressJS/08/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.\nB. Do not trust arbitrary error.status blindly.",
+      "options": [
+        "A only",
+        "Both A and B",
+        "Neither A nor B",
+        "B only"
+      ],
+      "answerIndex": 1,
+      "explanation": "A — A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters.\nB — Do not trust arbitrary error.status blindly.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Not-found and logging",
+        "evidence": "A no-match 404 handler is ordinary middleware, after routes; error middleware has four parameters."
+      },
+      "secondarySource": {
+        "path": "ExpressJS/08-centralized-errors-async.html",
+        "section": "Typed errors",
+        "evidence": "Do not trust arbitrary error.status blindly."
+      },
+      "id": "ExpressJS/08/20"
+    }
+  ]
+}

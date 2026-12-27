@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "Browser-JavaScript/01",
+  "subject": "Browser-JavaScript",
+  "phase": 4,
+  "topicNumber": 1,
+  "title": "DOM tree, selecting elements, traversing, creating/removing elements",
+  "questionCount": 20,
+  "lessonPaths": [
+    "Browser-JavaScript/01-dom.html"
+  ],
+  "qaPaths": [
+    "Browser-JavaScript/qa/01-dom.html"
+  ],
+  "questions": [
+    {
+      "prompt": "Which term completes the lesson statement?\n____ global environment versus current document.",
+      "options": [
+        "Node.js",
+        "V8",
+        "libuv",
+        "Browser"
+      ],
+      "answerIndex": 3,
+      "explanation": "Browser global environment versus current document.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Browser global environment versus current document."
+      },
+      "id": "Browser-JavaScript/01/01"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nMultiple strings/nodes versus one node; ____ versus inserted node.",
+      "options": [
+        "false",
+        "NaN",
+        "undefined",
+        "null"
+      ],
+      "answerIndex": 2,
+      "explanation": "Multiple strings/nodes versus one node; undefined versus inserted node.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Multiple strings/nodes versus one node; undefined versus inserted node."
+      },
+      "id": "Browser-JavaScript/01/02"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\n____ are nodes; text and comments are also nodes.",
+      "options": [
+        "Sources",
+        "Elements",
+        "Console",
+        "Application"
+      ],
+      "answerIndex": 1,
+      "explanation": "Elements are nodes; text and comments are also nodes.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Elements are nodes; text and comments are also nodes."
+      },
+      "id": "Browser-JavaScript/01/03"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nParsing and relevant deferred/____ script execution complete.",
+      "options": [
+        "blocking",
+        "defer",
+        "module",
+        "async"
+      ],
+      "answerIndex": 2,
+      "explanation": "Parsing and relevant deferred/module script execution complete.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Parsing and relevant deferred/module script execution complete."
+      },
+      "id": "Browser-JavaScript/01/04"
+    },
+    {
+      "prompt": "Which term completes the lesson statement?\nRemove ____? remove or removeChild.",
+      "options": [
+        "element",
+        "component",
+        "context",
+        "prop"
+      ],
+      "answerIndex": 0,
+      "explanation": "Remove element? remove or removeChild.",
+      "difficulty": "beginner",
+      "kind": "concept",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Remove element? remove or removeChild."
+      },
+      "id": "Browser-JavaScript/01/05"
+    },
+    {
+      "prompt": "What is the difference between children and childNodes?",
+      "options": [
+        "No; it normally returns a static snapshot NodeList.",
+        "children lists component children; childNodes includes text and comment nodes too.",
+        "children lists context children; childNodes includes text and comment nodes too.",
+        "children lists element children; childNodes includes text and comment nodes too."
+      ],
+      "answerIndex": 3,
+      "explanation": "children lists element children; childNodes includes text and comment nodes too.",
+      "difficulty": "beginner",
+      "kind": "interview",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Interview practice",
+        "evidence": "children lists element children; childNodes includes text and comment nodes too."
+      },
+      "id": "Browser-JavaScript/01/06"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "class",
+        "static",
+        "constructor",
+        "extends"
+      ],
+      "answerIndex": 1,
+      "explanation": "querySelector returns the first match or null; querySelectorAll returns a static NodeList. getElementsByClassName returns a live HTMLCollection, so removal during iteration can skip items. parentElement, children and nextElementSibling skip non-element nodes; childNodes includes text/comment nodes. In the example the missing token is static.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Selection",
+        "evidence": "document.getElementById(\"title\"); // element or null\ndocument.querySelector(\"#title\"); // first CSS match or null\ndocument.querySelectorAll(\"li\"); // static NodeList\ndocument.getElementsByClassName(\"item\"); // live HTMLCollection\ndocument.getElementsByTagName(\"li\"); // live HTMLCollection\ndocument.getElementsByName(\"username\"); // live NodeList"
+      },
+      "code": "document.getElementById(\"title\"); // element or null\ndocument.querySelector(\"#title\"); // first CSS match or null\ndocument.querySelectorAll(\"li\"); // ____ NodeList\ndocument.getElementsByClassName(\"item\"); // live HTMLCollection\ndocument.getElementsByTagName(\"li\"); // live HTMLCollection\ndocument.getElementsByName(\"username\"); // live NodeList",
+      "language": "js",
+      "id": "Browser-JavaScript/01/07"
+    },
+    {
+      "prompt": "Which statement matches the lesson’s guidance in “DOM tree, selecting elements, traversing, creating/removing elements”?",
+      "options": [
+        "The Document Object Model is not a Web API representing a document as a tree of nodes.",
+        "Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body cannot be null before it is parsed.",
+        "Nodes include elements (1), attributes (2), text (3), comments (8), document (9), doctype (10), and fragments (11).",
+        "Elements are not nodes; text and comments are also nodes."
+      ],
+      "answerIndex": 2,
+      "explanation": "Nodes include elements (1), attributes (2), text (3), comments (8), document (9), doctype (10), and fragments (11). The other choices reverse or contradict the lesson’s guidance: Elements are nodes; text and comments are also nodes.; Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body can be null before it is parsed.; The Document Object Model is a Web API representing a document as a tree of nodes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Nodes include elements (1), attributes (2), text (3), comments (8), document (9), doctype (10), and fragments (11)."
+      },
+      "id": "Browser-JavaScript/01/08"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Create and append”?",
+      "options": [
+        "Select",
+        "Traverse",
+        "HTML parser",
+        "Mutate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mutate: Create and append. Process: HTML parser → Select → Traverse → Mutate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Interactive diagram",
+        "evidence": "Mutate | Create and append"
+      },
+      "id": "Browser-JavaScript/01/09"
+    },
+    {
+      "prompt": "For DOM tree, selecting elements, traversing, creating/removing elements:\nWhich statement matches the lesson’s guidance in “DOM tree, selecting elements, traversing, creating/removing elements”?",
+      "options": [
+        "Every element is not a node, not vice versa.",
+        "First node versus first element.",
+        "Elements versus nodes; NodeList cannot be live or static.",
+        "Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body cannot be null before it is parsed."
+      ],
+      "answerIndex": 1,
+      "explanation": "First node versus first element. The other choices reverse or contradict the lesson’s guidance: Every element is a node, not vice versa.; Elements versus nodes; NodeList can be live or static.; Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body can be null before it is parsed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "First node versus first element."
+      },
+      "id": "Browser-JavaScript/01/10"
+    },
+    {
+      "prompt": "For DOM tree, selecting elements, traversing, creating/removing elements:\nWhich statement matches the lesson’s guidance in “DOM tree, selecting elements, traversing, creating/removing elements”?\n(Review item 11)",
+      "options": [
+        "Elements are not nodes; text and comments are also nodes.",
+        "The Document Object Model is a Web API representing a document as a tree of nodes.",
+        "Window is not the browser global environment; document represents the current document.",
+        "Elements versus nodes; NodeList cannot be live or static."
+      ],
+      "answerIndex": 1,
+      "explanation": "The Document Object Model is a Web API representing a document as a tree of nodes. The other choices reverse or contradict the lesson’s guidance: Elements are nodes; text and comments are also nodes.; Elements versus nodes; NodeList can be live or static.; Window is the browser global environment; document represents the current document..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "The Document Object Model is a Web API representing a document as a tree of nodes."
+      },
+      "id": "Browser-JavaScript/01/11"
+    },
+    {
+      "prompt": "Which missing token restores the worked example for this lesson?",
+      "options": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SVG"
+      ],
+      "answerIndex": 2,
+      "explanation": "First CSS selector match or null. In the example the missing token is CSS.",
+      "difficulty": "intermediate",
+      "kind": "code-completion",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Selection",
+        "evidence": "document.getElementById(\"title\"); // element or null\ndocument.querySelector(\"#title\"); // first CSS match or null\ndocument.querySelectorAll(\"li\"); // static NodeList\ndocument.getElementsByClassName(\"item\"); // live HTMLCollection\ndocument.getElementsByTagName(\"li\"); // live HTMLCollection\ndocument.getElementsByName(\"username\"); // live NodeList"
+      },
+      "code": "document.getElementById(\"title\"); // element or null\ndocument.querySelector(\"#title\"); // first ____ match or null\ndocument.querySelectorAll(\"li\"); // static NodeList\ndocument.getElementsByClassName(\"item\"); // live HTMLCollection\ndocument.getElementsByTagName(\"li\"); // live HTMLCollection\ndocument.getElementsByName(\"username\"); // live NodeList",
+      "language": "js",
+      "id": "Browser-JavaScript/01/12"
+    },
+    {
+      "prompt": "For DOM tree, selecting elements, traversing, creating/removing elements:\nWhich statement matches the lesson’s guidance in “DOM tree, selecting elements, traversing, creating/removing elements”?\n(Review item 13)",
+      "options": [
+        "Elements versus nodes; NodeList cannot be live or static.",
+        "Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body cannot be null before it is parsed.",
+        "Every element is not a node, not vice versa.",
+        "Any parent node versus element parent."
+      ],
+      "answerIndex": 3,
+      "explanation": "Any parent node versus element parent. The other choices reverse or contradict the lesson’s guidance: Every element is a node, not vice versa.; Elements versus nodes; NodeList can be live or static.; Node includes elements, text, comments and the document; Element is a subset. document.documentElement is html and document.body can be null before it is parsed..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Any parent node versus element parent."
+      },
+      "id": "Browser-JavaScript/01/13"
+    },
+    {
+      "prompt": "In the lesson’s process, which stage corresponds to “Parent / children”?",
+      "options": [
+        "Traverse",
+        "Mutate",
+        "HTML parser",
+        "Select"
+      ],
+      "answerIndex": 0,
+      "explanation": "Traverse: Parent / children. Process: HTML parser → Select → Traverse → Mutate.",
+      "difficulty": "intermediate",
+      "kind": "workflow",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Interactive diagram",
+        "evidence": "Traverse | Parent / children"
+      },
+      "id": "Browser-JavaScript/01/14"
+    },
+    {
+      "prompt": "For DOM tree, selecting elements, traversing, creating/removing elements:\nWhich statement matches the lesson’s guidance in “DOM tree, selecting elements, traversing, creating/removing elements”?\n(Review item 15)",
+      "options": [
+        "Window is not the browser global environment; document represents the current document.",
+        "Nearest matching self or ancestor.",
+        "The Document Object Model is not a Web API representing a document as a tree of nodes.",
+        "Avoid closest for delegated ancestor matching."
+      ],
+      "answerIndex": 1,
+      "explanation": "Nearest matching self or ancestor. The other choices reverse or contradict the lesson’s guidance: Use closest for delegated ancestor matching.; Window is the browser global environment; document represents the current document.; The Document Object Model is a Web API representing a document as a tree of nodes..",
+      "difficulty": "intermediate",
+      "kind": "application",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Nearest matching self or ancestor."
+      },
+      "id": "Browser-JavaScript/01/15"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Every element is a node, not vice versa.\nB. Elements versus nodes; NodeList can be live or static.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "Both A and B",
+        "B only"
+      ],
+      "answerIndex": 2,
+      "explanation": "A — Every element is a node, not vice versa.\nB — Elements versus nodes; NodeList can be live or static.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Every element is a node, not vice versa."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Elements versus nodes; NodeList can be live or static."
+      },
+      "id": "Browser-JavaScript/01/16"
+    },
+    {
+      "prompt": "Which API creates a new detached paragraph element?",
+      "options": [
+        "document.createElement('p')",
+        "document.querySelector('p')",
+        "document.querySelectorAll('p')",
+        "document.getElementById('p')"
+      ],
+      "answerIndex": 0,
+      "explanation": "createElement constructs a new element; selector APIs retrieve existing elements.",
+      "difficulty": "advanced",
+      "kind": "scenario",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "Applied practice",
+        "evidence": "createElement constructs a new element; selector APIs retrieve existing elements."
+      },
+      "id": "Browser-JavaScript/01/17"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Window is the browser global environment; document represents the current document.\nB. HTML is markup; DOM is its runtime representation.",
+      "options": [
+        "A only",
+        "Neither A nor B",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 3,
+      "explanation": "A — Window is the browser global environment; document represents the current document.\nB — HTML is markup; DOM is its runtime representation.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Window is the browser global environment; document represents the current document."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "HTML is markup; DOM is its runtime representation."
+      },
+      "id": "Browser-JavaScript/01/18"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. HTML is not markup; DOM is its runtime representation.\nB. The Document Object Model is not a Web API representing a document as a tree of nodes.",
+      "options": [
+        "Neither A nor B",
+        "A only",
+        "B only",
+        "Both A and B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — HTML is markup; DOM is its runtime representation.\nB — The Document Object Model is a Web API representing a document as a tree of nodes.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "HTML is markup; DOM is its runtime representation."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "The Document Object Model is a Web API representing a document as a tree of nodes."
+      },
+      "id": "Browser-JavaScript/01/19"
+    },
+    {
+      "prompt": "Evaluate the two statements. Which are correct?\nA. Elements are nodes; text and comments are also nodes.\nB. Elements versus nodes; NodeList can be live or static.",
+      "options": [
+        "Both A and B",
+        "B only",
+        "A only",
+        "Neither A nor B"
+      ],
+      "answerIndex": 0,
+      "explanation": "A — Elements are nodes; text and comments are also nodes.\nB — Elements versus nodes; NodeList can be live or static.",
+      "difficulty": "advanced",
+      "kind": "reasoning",
+      "source": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Elements are nodes; text and comments are also nodes."
+      },
+      "secondarySource": {
+        "path": "Browser-JavaScript/qa/01-dom.html",
+        "section": "DOM tree, selecting elements, traversing, creating/removing elements",
+        "evidence": "Elements versus nodes; NodeList can be live or static."
+      },
+      "id": "Browser-JavaScript/01/20"
+    }
+  ]
+}
