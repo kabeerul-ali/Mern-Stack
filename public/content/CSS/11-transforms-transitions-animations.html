@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'unsafe-inline'; img-src data:; worker-src blob:; frame-src 'self' data: blob:; media-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>CSS Lesson 11 — Transforms, Transitions and Animations</title>
+<style>
+:root{color-scheme:light;--ink:#192333;--muted:#657287;--line:#dfe5ee;--teal:#176c63;--mint:#dcf6ee;--code:#15263a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;background:white;color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{min-width:0}article.content{width:100%;max-width:1150px;margin:auto;padding:16px clamp(12px,2.5vw,28px) 38px}
+h2,h3,h4{line-height:1.3;letter-spacing:-.02em;overflow-wrap:anywhere}h2{font-size:clamp(23px,3vw,30px);margin:32px 0 13px}h2:first-child{margin-top:0}h3{font-size:20px;margin:23px 0 9px}h4{font-size:17px;margin:19px 0 8px}p{margin:10px 0;max-width:930px}ul,ol{padding-left:25px;margin:12px 0;max-width:940px}li+li{margin-top:4px}a{color:var(--teal);overflow-wrap:anywhere}hr{border:0;border-top:1px solid var(--line);margin:26px 0}strong{font-weight:700}button,input,textarea{font:inherit}button{cursor:pointer;border:1px solid #cbd9dd;border-radius:8px;padding:8px 13px;background:white;color:var(--ink);font-weight:650;font-size:14px}button:hover{background:#eaf3f1}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #45b8a2;outline-offset:3px}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button[aria-selected=true],button[aria-pressed=true]{background:var(--mint);border-color:#139181;color:#075e53}button:disabled{opacity:.5;cursor:not-allowed}
+code{font:.9em ui-monospace,Consolas,monospace;background:#e9eef5;color:#214f75;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;line-height:1.6;font:14px/1.65 ui-monospace,Consolas,monospace}pre code{padding:0;color:inherit;background:transparent;white-space:inherit;overflow-wrap:inherit}blockquote{border-left:4px solid #1d8777;margin:16px 0;background:#eaf7f1;padding:12px 16px;border-radius:0 8px 8px 0;color:#25564f}blockquote p{margin:0}
+.codeblock{border-radius:10px;overflow:hidden;background:var(--code);color:#e5f1fc;margin:14px 0}.codeblock .codebar{background:#213950;color:#c4dded;font-size:12px;font-weight:700;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}.codebar button{background:transparent;border-color:#547085;color:#e5f1fc;padding:4px 9px;font-size:12px}.codeblock pre{padding:14px;overflow:auto}
+.table-wrap{margin:15px 0;border:1px solid var(--line);border-radius:10px;overflow:auto}table{border-collapse:collapse;width:100%;min-width:420px;font-size:14px}td,th{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#eaf0f3;color:#385263}tr:last-child td{border-bottom:0}img{max-width:100%;height:auto}input[type=checkbox]{accent-color:var(--teal)}
+.deep{border-top:1px solid var(--line);margin-top:30px;padding-top:2px}.concept{padding:12px 15px;border-left:3px solid #a4d2c2;background:#f5faf7;margin:12px 0;border-radius:0 9px 9px 0}.concept h3{margin:0 0 7px;color:#185e56;font-size:18px}.concept p{margin:0}
+.visual,.lab,.practice,.interview{margin:18px 0;background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 2px 8px #182f4005}.visual{padding:16px}.visual-top,.lab-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.visual-top{margin-bottom:10px}.visual canvas{display:block;width:100%;height:220px;background:#f5f8fa;border-radius:8px}.visual canvas.diagram-tall{height:310px}.controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.controls button{font-size:13px;min-height:34px}.canvas-note{font-size:13px;color:var(--muted);margin:9px 0 0;min-height:24px}.lab-head{padding:13px 16px;border-bottom:1px solid var(--line);background:#fbfcfd}.lab-head small{display:block;font-size:12px;color:var(--muted)}.lab-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.editor-side,.output-side{display:flex;flex-direction:column;min-width:0}.editor-side{background:var(--code)}.editor-tabs{display:flex;align-items:flex-end;gap:4px;background:#213950;padding:4px 8px 0;min-height:43px;overflow:auto}.editor-tabs button{background:transparent;color:#b8cddd;border:1px solid transparent;border-radius:7px 7px 0 0;padding:9px 12px;white-space:nowrap;font:600 12px ui-monospace,Consolas,monospace}.editor-tabs button[aria-selected=true]{background:var(--code);color:#b8f0da;border-top-color:#72cdb4}.editor{display:flex;flex:1;flex-direction:column;min-width:0}.editor[hidden]{display:none}.editor textarea{width:100%;height:280px;min-height:160px;padding:13px 14px;background:var(--code);color:#e1edf6;border:0;resize:vertical;tab-size:2;font:13px/1.65 ui-monospace,Consolas,monospace}.editor textarea:focus-visible{outline-offset:-3px}.output-side{border-left:1px solid var(--line)}.preview-label{min-height:43px;background:#f5f8fa;border-bottom:1px solid var(--line);padding:9px 13px;font-size:12px;font-weight:750;color:#42596b;display:flex;align-items:center;justify-content:space-between;gap:7px}.status{font-size:11px;color:var(--teal);text-align:right}.status.edited{color:#996017}.lab iframe{width:100%;height:280px;min-height:160px;border:0;background:white;display:block;flex:1}.console-output{color:#24384b;background:#f8fafb;padding:13px;min-height:280px;max-height:560px;overflow:auto;flex:1}.lab-hint{padding:10px 15px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);margin:0;max-width:none}.practice,.interview{padding:15px}.practice h3,.interview h3{margin:0 0 8px}.practice p{margin:6px 0}.interview details{border-top:1px solid var(--line);padding:9px 0}.interview details:first-of-type{border-top:0}.interview summary{font-weight:650;cursor:pointer}.interview details p{margin:8px 0;color:#37475a}
+@media(max-width:680px){article.content{padding:12px 10px 27px}h2{margin-top:26px}.lab-body{grid-template-columns:1fr}.output-side{border-left:0;border-top:1px solid var(--line)}.visual{padding:10px}.visual canvas{height:324px}.visual canvas.diagram-tall{height:330px}.lab-head{padding:10px 12px}.lab-head .controls{width:100%}.lab-head .controls button{flex:1}.editor textarea,.lab iframe{height:230px}.console-output{min-height:160px}.concept{padding:10px 12px}table{min-width:360px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition:none!important}}
+
+</style>
+</head>
+<body><main><article class="content" aria-label="CSS Lesson 11 — Transforms, Transitions and Animations">
+<h2 id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Apply 2D transforms and understand transform order.</li>
+<li>Smoothly interpolate state changes with transitions.</li>
+<li>Create timeline-based motion with keyframes.</li>
+<li>Respect reduced-motion preferences and avoid unnecessary layout work.</li>
+</ul>
+<h2 id="1-transform-change-visual-geometry">1. Transform: change visual geometry</h2>
+<p>The <code>transform</code> property changes an element&#39;s rendered position, size, rotation or skew without changing its normal-flow space. Nearby elements generally do not move to fill the transformed visual space.</p>
+<div class="codeblock"><div class="codebar"><span>css</span><button type="button" class="code-copy">Copy</button></div><pre><code class="language-css">.card { transform: translateX(12px); }
+.card { transform: scale(1.05); }
+.card { transform: rotate(-3deg); }
+.card { transform: skewX(8deg); }
+.card { transform: translateY(-8px) scale(1.02) rotate(1deg); }</code></pre></div>
+<p>Common functions:</p>
+<ul>
+<li><code>translate(x, y)</code>: move along axes; percentages are relative to the element&#39;s own dimensions.</li>
+<li><code>scale(x, y)</code>: resize visually; values below 1 shrink, above 1 enlarge.</li>
+<li><code>rotate(angle)</code>: rotate clockwise for positive angles in the usual CSS coordinate system.</li>
+<li><code>skew(x, y)</code>: slant.</li>
+<li><code>transform-origin</code>: pivot point, e.g. <code>transform-origin: top left;</code>.</li>
+</ul>
+<p><strong>Order matters:</strong> transform functions compose in sequence; changing their order can produce a different result because rotation, translation and scaling are not generally commutative.</p>
+<p>Transforms can create stacking contexts and affect containing-block behavior for positioned descendants. Avoid using transforms as a substitute for layout tools such as Flexbox/Grid.</p>
+<h2 id="2-transition-animate-a-change-between-states">2. Transition: animate a change between states</h2>
+<p>Transitions interpolate a property&#39;s value when a state changes—often on hover, focus, class change or interaction.</p>
+<div class="codeblock"><div class="codebar"><span>css</span><button type="button" class="code-copy">Copy</button></div><pre><code class="language-css">.button {
+  background: #6d4aff;
+  transform: translateY(0);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+.button:hover,
+.button:focus-visible {
+  background: #5433d6;
+  transform: translateY(-3px);
+}</code></pre></div>
+<p>Shorthand: <code>transition: property duration timing-function delay;</code></p>
+<ul>
+<li><code>property</code>: which properties transition; prefer listing properties instead of <code>all</code>.</li>
+<li><code>duration</code>: e.g. <code>180ms</code> or <code>0.2s</code>.</li>
+<li><code>timing-function</code>: <code>ease</code>, <code>linear</code>, <code>ease-in</code>, <code>ease-out</code>, <code>ease-in-out</code>, or <code>cubic-bezier()</code>.</li>
+<li><code>delay</code>: optional wait before starting.</li>
+</ul>
+<p>A transition needs a change between states and compatible/interpolable values. It does not automatically animate an element into existence.</p>
+<h2 id="3-keyframe-animation">3. Keyframe animation</h2>
+<p>Use <code>@keyframes</code> for a defined timeline, repeated motion, or multiple stages.</p>
+<div class="codeblock"><div class="codebar"><span>css</span><button type="button" class="code-copy">Copy</button></div><pre><code class="language-css">@keyframes float-in {
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.panel { animation: float-in 500ms ease-out both; }</code></pre></div>
+<p>Animation controls:</p>
+<ul>
+<li><code>animation-name</code>, <code>animation-duration</code>, <code>animation-timing-function</code></li>
+<li><code>animation-delay</code>, <code>animation-iteration-count</code></li>
+<li><code>animation-direction</code>, <code>animation-fill-mode</code>, <code>animation-play-state</code></li>
+</ul>
+<p><code>both</code> applies backwards and forwards fill behavior; <code>infinite</code> repeats forever. Use looping motion only when it conveys meaning or is subtle and appropriate.</p>
+<h2 id="4-transition-vs-animation">4. Transition vs animation</h2>
+<ul>
+<li><strong>Transition:</strong> typically reacts to a state change; specify start/end states.</li>
+<li><strong>Animation:</strong> keyframes define one or more timeline stages; can run on page load, repeat, reverse, or pause.</li>
+</ul>
+<h2 id="5-performance-and-accessibility">5. Performance and accessibility</h2>
+<ul>
+<li>Prefer animating <code>transform</code> and <code>opacity</code> for many UI effects; they often avoid layout recalculation, though performance must be profiled.</li>
+<li>Animating <code>width</code>, <code>height</code>, <code>top</code>, <code>left</code>, margins, etc. can trigger layout/paint and may be more expensive.</li>
+<li>Do not blanket-apply <code>will-change</code>; use it sparingly after measuring a real issue.</li>
+<li>Provide reduced-motion alternatives:</li>
+</ul>
+<div class="codeblock"><div class="codebar"><span>css</span><button type="button" class="code-copy">Copy</button></div><pre><code class="language-css">@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}</code></pre></div>
+<p>For production, scope this thoughtfully; don&#39;t remove meaningful feedback or make content inaccessible.</p>
+<h2 id="6-premium-hover-card-example">6. Premium hover card example</h2>
+<div class="codeblock"><div class="codebar"><span>css</span><button type="button" class="code-copy">Copy</button></div><pre><code class="language-css">.card {
+  transform: translateY(0);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgb(0 0 0 / 20%);
+}</code></pre></div>
+<p>Ensure keyboard users receive comparable feedback using <code>:focus-visible</code> where the element is interactive.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li>Expecting transform to change surrounding document flow.</li>
+<li>Writing <code>transition: all</code> without considering unwanted properties.</li>
+<li>Assuming transition works without a state/value change.</li>
+<li>Animating many expensive layout properties simultaneously.</li>
+<li>Using continuous decorative motion without reduced-motion support.</li>
+<li>Using <code>will-change</code> everywhere.</li>
+</ul>
+<h2 id="practice">Practice</h2>
+<ol>
+<li>Make a button lift and change color on hover and keyboard focus.</li>
+<li>Animate a card entrance with keyframes.</li>
+<li>Build a rotating loader and pause it when appropriate.</li>
+<li>Change <code>transform-origin</code> to create a hinge/swing effect.</li>
+<li>Add a reduced-motion media query and test the browser preference.</li>
+</ol>
+<h2 id="interview-quick-answers">Interview quick answers</h2>
+<ol>
+<li><strong>Does transform affect normal flow?</strong> No; it changes visual rendering while the original layout slot remains.</li>
+<li><strong>Transition vs animation?</strong> Transition interpolates state changes; animation follows explicit keyframes and can repeat.</li>
+<li><strong>Why transform/opacity?</strong> They often avoid layout work and can be composited efficiently; verify with profiling.</li>
+<li><strong>What is transform-origin?</strong> The reference/pivot point around which transforms operate.</li>
+<li><strong>What is reduced motion?</strong> A user preference exposed by media query so motion can be reduced or disabled.</li>
+</ol>
+<section class="deep"><h2>Deeper understanding</h2><div class="concept"><h3>Transform coordinates and order</h3><p>translate moves a painted element, scale changes size visually, rotate turns it, skew shears it. Transform functions compose in order; rotate then translate can differ from translate then rotate. transform-origin changes pivot. Transforms usually do not reflow surrounding normal-flow siblings and can create stacking contexts.</p></div><div class="concept"><h3>Transitions and keyframes</h3><p>A transition interpolates an animatable property when its computed value changes. Specify property, duration, timing function and delay explicitly; transition:all can animate costly changes. A keyframe animation defines named states over time, with iteration count, direction and fill mode. Some properties are discrete rather than smoothly interpolated.</p></div><div class="concept"><h3>Performance and accessibility</h3><p>Prefer transform and opacity when appropriate; animating width/height may trigger layout. Never assume GPU acceleration is guaranteed. Respect prefers-reduced-motion, avoid perpetual distracting effects and ensure the end state communicates information even without motion.</p></div><div class="visual" id="diagram"></div><h2>Runnable example</h2><div class="lab" id="lab"></div><div class="practice"><h3>Hands-on challenge</h3><p>Edit the duration, reverse function order, and test reduced-motion preferences.</p></div><div class="interview"><h3>Scenario-based interview questions</h3><details><summary>Does transform change normal-flow layout?</summary><p>Usually no; it changes the rendered geometry while normal-flow space is retained.</p></details><details><summary>When use keyframes instead of transition?</summary><p>When animation requires independently defined stages, repeats or timed movement not limited to a property change.</p></details></div></section>
+</article></main>
+<script type="application/json" id="lesson-data">{"steps":["Initial computed style|Start","Interpolation|Timing function","Keyframe / end|New value","Paint|Visual transform"],"lab":{"mode":"page","html":"\u003cbutton class=\"motion\"\u003eHover or focus\u003c/button\u003e\u003cdiv class=\"dot\"\u003e\u003c/div\u003e","css":".motion{background:#176c63;color:white;padding:12px 22px;border:0;border-radius:7px;transition:transform .3s,background .3s}.motion:hover,.motion:focus-visible{transform:translateY(-5px) scale(1.04);background:#23568b}.dot{margin:20px;width:25px;height:25px;background:#176c63;border-radius:50%;animation:slide 1.4s ease-in-out 2 alternate}@keyframes slide{to{transform:translateX(120px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}","js":""},"diagram":"flow"}</script>
+<script>
+'use strict';
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>Array.from(e.querySelectorAll(s));
+function el(tag,attrs={},text=''){const e=document.createElement(tag);Object.assign(e,attrs);if(text)e.textContent=text;return e}
+async function copy(text,button,field){try{await navigator.clipboard.writeText(text);const original=button.textContent;button.textContent='Copied';setTimeout(()=>button.textContent=original,1200)}catch{if(field){field.focus();field.select()}else{const range=document.createRange();range.selectNodeContents(button.closest('.codeblock').querySelector('pre'));const selected=window.getSelection();selected.removeAllRanges();selected.addRange(range)}const original=button.textContent;button.textContent='Press Ctrl/Cmd+C';setTimeout(()=>button.textContent=original,1800)}}
+$$('.code-copy').forEach(b=>b.onclick=()=>copy(b.closest('.codeblock').querySelector('code').textContent,b));
+const dataElement=$('#lesson-data');const data=dataElement?JSON.parse(dataElement.textContent):null;
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const palette={ink:'#1c3347',muted:'#617587',line:'#b9cdd3',teal:'#176c63',pale:'#dcf6ee',white:'#ffffff',blue:'#335ab8'};
+function canvasSize(canvas){const w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(devicePixelRatio||1,2);if(w<1||h<1)return null;if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}const c=canvas.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle='#f5f8fa';c.fillRect(0,0,w,h);return{c,w,h}}
+function rect(c,x,y,w,h,fill,stroke,rad=8){c.beginPath();c.roundRect(x,y,Math.max(1,w),Math.max(1,h),rad);c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=1.6;c.stroke()}}
+function text(c,s,x,y,size=14,color=palette.ink,bold=false,align='center',maxWidth){c.font=(bold?'bold ':'normal ')+size+'px sans-serif';c.textAlign=align;c.textBaseline='middle';c.fillStyle=color;if(maxWidth)c.fillText(s,x,y,maxWidth);else c.fillText(s,x,y)}
+function arrow(c,x,y,x2,y2,color=palette.line){c.strokeStyle=color;c.lineWidth=2;c.beginPath();c.moveTo(x,y);c.lineTo(x2,y2);c.stroke();let a=Math.atan2(y2-y,x2-x);c.beginPath();c.moveTo(x2-7*Math.cos(a-.5),y2-7*Math.sin(a-.5));c.lineTo(x2,y2);c.lineTo(x2-7*Math.cos(a+.5),y2-7*Math.sin(a+.5));c.stroke()}
+function mountDiagram(host,d){
+ const top=el('div',{className:'visual-top'}),title=el('strong',{},'How it works'),controls=el('div',{className:'controls'}),prev=el('button',{type:'button'},'Previous step'),next=el('button',{type:'button'},'Next step'),play=el('button',{type:'button'},'Play sequence'),canvas=el('canvas'),note=el('p',{className:'canvas-note'});
+ canvas.setAttribute('aria-label',d.steps.map(s=>s.replace('|',': ')).join('; '));canvas.setAttribute('role','img');note.setAttribute('role','status');if(d.diagram==='box'||d.diagram==='grid'||d.diagram==='stack'||d.diagram==='event'||d.diagram==='tree'||d.diagram==='flex')canvas.classList.add('diagram-tall');controls.append(prev,next,play);top.append(title,controls);host.append(top,canvas,note);
+ let step=0,playing=false,timer=null,frame=null,started=performance.now(),opened=true;
+ function refresh(){note.textContent=(step+1)+' / '+d.steps.length+' — '+d.steps[step].replace('|',': ');prev.disabled=step===0;next.disabled=step===d.steps.length-1;play.textContent=playing?'Stop':'Play sequence';play.setAttribute('aria-pressed',String(playing))}
+ function flow(c,w,h,progress){const narrow=w<620, n=d.steps.length;const pad=12, gap=narrow?15:14, bw=narrow?w-2*pad:(w-2*pad-gap*(n-1))/n,bh=narrow?Math.min(58,(h-2*pad-(n-1)*gap)/n):82;const startY=narrow?(h-(n*bh+(n-1)*gap))/2:(h-bh)/2;
+ const boxes=d.steps.map((s,i)=>({x:narrow?pad:pad+i*(bw+gap),y:narrow?startY+i*(bh+gap):startY,title:s.split('|')[0],sub:s.split('|').slice(1).join('|')}));
+ boxes.forEach((b,i)=>{if(i){const a=boxes[i-1];arrow(c,narrow?w/2:a.x+bw,narrow?a.y+bh:a.y+bh/2,narrow?w/2:b.x,narrow?b.y:b.y+bh/2,i<=step?palette.teal:palette.line)}});
+ boxes.forEach((b,i)=>{let active=i===step;rect(c,b.x,b.y,bw,bh,active?palette.pale:palette.white,active?palette.teal:palette.line);text(c,b.title,b.x+bw/2,b.y+bh*.32,14,active?palette.teal:palette.ink,true,'center',bw-14);text(c,b.sub,b.x+bw/2,b.y+bh*.69,12,palette.muted,false,'center',bw-14)});
+ if(step>0&&!reduce&&progress<1){const a=boxes[step-1],b=boxes[step];let x=narrow?w/2:a.x+bw+(b.x-a.x-bw)*progress,y=narrow?a.y+bh+(b.y-a.y-bh)*progress:a.y+bh/2;c.beginPath();c.arc(x,y,4,0,Math.PI*2);c.fillStyle=palette.teal;c.fill()}}
+ function box(c,w,h){const baseW=Math.min(w-24,420),baseH=h-30,spaces=[0,23,43,64],colors=['#eadcc4','#d5e5f9','#d8efe6','#fff'];['Margin (outside)','Border','Padding','Content'].forEach((label,i)=>{const x=(w-baseW)/2+spaces[i],y=15+spaces[i];rect(c,x,y,baseW-2*spaces[i],baseH-2*spaces[i],colors[i],i===step?palette.teal:palette.line,4);text(c,label,w/2,y+12,11,i===step?palette.teal:palette.ink,i===step,'center',baseW-2*spaces[i]-10)});}
+ function grid(c,w,h){const x=16,y=15,gap=7,cw=(w-32-gap*2)/3,rh=(h-56-gap)/2;for(let r=0;r<2;r++)for(let col=0;col<3;col++){let i=r*3+col;rect(c,x+col*(cw+gap),y+r*(rh+gap),cw,rh,i===step||step===3?palette.pale:palette.white,palette.line);text(c,'Cell '+(i+1),x+col*(cw+gap)+cw/2,y+r*(rh+gap)+rh/2,13,palette.ink,true,'center',cw-7)}text(c,['Lines bound tracks','Three column tracks','Auto-placement fills cells','Items align in their areas'][step],w/2,h-17,12,palette.teal,true,'center',w-20)}
+ function flex(c,w,h){const x=14,y=48,wide=w-28;rect(c,x,y,wide,h-96,'#fff',palette.line);const gap=10,available=wide-4*gap,base=step===2?[.25,.5,.25]:[1/3,1/3,1/3];let px=x+gap;for(let i=0;i<3;i++){const bw=available*base[i],bh=step===3&&i===1?90:65;rect(c,px,y+(h-96-bh)/2,bw,bh,i===1?palette.pale:'#e1ebf8',palette.line);text(c,['A','B','C'][i],px+bw/2,h/2,15,palette.ink,true);px+=bw+gap}arrow(c,x+10,y-15,x+wide-10,y-15,palette.teal);text(c,'Main axis',w/2,y-29,12,palette.teal,true);text(c,['Available container width','Initial flex-basis sizes','B receives more free space','Cross-axis alignment'][step],w/2,h-17,12,palette.muted,true,'center',w-20)}
+ function stack(c,w,h){const wide=w>=520,sw=wide?(w-45)/2:w-30,sx=15,envX=wide?sx+sw+15:sx,envY=wide?76:118;const labels=step===0?['Global context']:step===1?['Global context','outer() call']:step===2?['Global context']:['Global context','counter() call'];text(c,'Call stack',sx+sw/2,17,13,palette.teal,true,'center',sw-10);labels.forEach((l,i)=>{const y=wide?h-36-(i+1)*43:86-i*30;rect(c,sx,y,sw,wide?36:26,i===labels.length-1?palette.pale:palette.white,palette.line);text(c,l,sx+sw/2,y+(wide?18:13),12,palette.ink,i===labels.length-1,'center',sw-12)});if(step>=1){rect(c,envX,envY,sw,wide?105:128,'#e4edf8',palette.blue);text(c,'Lexical environment',envX+sw/2,envY+24,13,palette.blue,true,'center',sw-14);text(c,step===3?'count = 1':'count = 0',envX+sw/2,envY+52,14,palette.ink,true);text(c,step>=2?'Retained by returned closure':'Created by outer()',envX+sw/2,envY+79,12,palette.muted,false,'center',sw-12)}text(c,step>=2?'Retained environment is not an active call frame.':'Frames push and pop; bindings live in environments.',w/2,h-13,11,palette.muted,false,'center',w-20)}
+ function tree(c,w,h){const labels=['document','html','body','main','p','button'],pts=[[.5,.07],[.5,.24],[.5,.42],[.5,.60],[.25,.83],[.75,.83]];for(const [a,b] of [[0,1],[1,2],[2,3],[3,4],[3,5]])arrow(c,pts[a][0]*w,pts[a][1]*h+14,pts[b][0]*w,pts[b][1]*h-14);pts.forEach(([px,py],i)=>{const nw=Math.min(w*.34,122);rect(c,px*w-nw/2,py*h-14,nw,28,step===0||i===(step===1?4:step===2?3:5)?palette.pale:palette.white,palette.line);text(c,labels[i],px*w,py*h,12,palette.ink,true,'center',nw-8)})}
+ function draw(t){const size=canvasSize(canvas);if(!size)return;const {c,w,h}=size;const progress=reduce?1:Math.min(1,(t-started)/450);if(d.diagram==='box')box(c,w,h);else if(d.diagram==='grid')grid(c,w,h);else if(d.diagram==='flex')flex(c,w,h);else if(d.diagram==='stack')stack(c,w,h);else if(d.diagram==='tree')tree(c,w,h);else flow(c,w,h,progress);if(progress<1&&!reduce)frame=requestAnimationFrame(draw)}
+ function setStep(n){step=Math.max(0,Math.min(n,d.steps.length-1));started=performance.now();refresh();if(frame!==null)cancelAnimationFrame(frame);draw(started)}
+ function stop(){playing=false;if(timer!==null)clearInterval(timer);timer=null;refresh()}
+ prev.onclick=()=>{stop();setStep(step-1)};next.onclick=()=>{stop();setStep(step+1)};play.onclick=()=>{if(playing){stop();return}playing=true;setStep(0);timer=setInterval(()=>{if(step===d.steps.length-1){stop();return}setStep(step+1)},reduce?1700:1250)};if('ResizeObserver' in window)new ResizeObserver(()=>draw(performance.now())).observe(canvas);else window.addEventListener('resize',()=>draw(performance.now()));document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});setStep(0);
+}
+function escapeScript(s){return s.replace(/<\/script/gi,'<\\/script')}
+function escapeStyle(s){return s.replace(/<\/style/gi,'<\\/style')}
+function pageDocument(html,css,script){const policy="default-src 'none'; script-src 'unsafe-inline' data:; style-src 'unsafe-inline'; img-src data:; media-src data:; frame-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'";return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="'+policy+'"><style>body{margin:0;padding:16px;font:16px/1.5 system-ui;color:#192333}img{max-width:100%}input,button{font:inherit}'+escapeStyle(css)+'</style></head><body>'+html+(script?'<script>'+escapeScript(script)+'</scr'+'ipt>':'')+'</body></html>'}
+const workerSource=`self.onmessage = async ({data:code}) => {const send=(text)=>self.postMessage(String(text));const format=(v)=>{if(typeof v==="string")return v;if(typeof v==="bigint")return v+"n";if(v instanceof Error)return v.name+": "+v.message;if(typeof v==="undefined")return "undefined";if(typeof v==="function")return String(v);try{return JSON.stringify(v,(_,x)=>typeof x==="bigint"?x+"n":typeof x==="number"&&!Number.isFinite(x)?String(x):x)}catch{return String(v)}};for(const k of ["log","info","warn","error","table","debug"])console[k]=(...a)=>send(a.map(format).join(" "));console.assert=(test,...args)=>{if(!test)send("Assertion failed: "+args.map(format).join(" "))};self.addEventListener("unhandledrejection",e=>{send("Unhandled rejection: "+format(e.reason));e.preventDefault()});self.addEventListener("error",e=>send(e.message));try{const f=new Function(code);await f()}catch(e){send(format(e))}};`;
+function mountLab(host,config){
+ const head=el('div',{className:'lab-head'}),label=el('div');label.append(el('strong',{},'Try the code'),el('small',{},'Edit the file. Run with the button or Ctrl/⌘ + Enter.'));const controls=el('div',{className:'controls'}),run=el('button',{className:'primary',type:'button'},'Run code'),copyBtn=el('button',{type:'button'},'Copy file'),reset=el('button',{type:'button'},'Reset');controls.append(run,copyBtn,reset);head.append(label,controls);
+ const body=el('div',{className:'lab-body'}),editSide=el('div',{className:'editor-side'}),outSide=el('div',{className:'output-side'}),tabs=el('div',{className:'editor-tabs'});tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Example code files');editSide.append(tabs);const names=config.mode==='console'?['js']:config.js?['html','css','js']:['html','css'],labels={html:'index.html',css:'style.css',js:'script.js'},fields={},panels={},buttons={};let active=config.mode==='console'?'js':config.css?'css':'html',worker=null,stopTimer=null,workerUrl=null,runId=0;
+ const status=el('span',{className:'status'},'Ready');status.setAttribute('role','status');const outHead=el('div',{className:'preview-label'});outHead.append(el('span',{},config.mode==='console'?'JavaScript console':'Live browser output'),status);outSide.append(outHead);let output;
+ if(config.mode==='console'){output=el('pre',{className:'console-output'});output.setAttribute('aria-label','Console output');output.setAttribute('aria-live','polite')}else{output=el('iframe',{title:'Example live output'});output.setAttribute('sandbox','allow-scripts allow-forms');output.setAttribute('loading','lazy')}outSide.append(output);
+ function select(n,focus=false){active=n;for(const name of names){const selected=name===n;panels[name].hidden=!selected;buttons[name].setAttribute('aria-selected',String(selected));buttons[name].tabIndex=selected?0:-1}if(focus)buttons[n].focus()}
+ for(const [i,name] of names.entries()){const b=el('button',{type:'button',id:'tab-'+name},labels[name]);b.setAttribute('role','tab');b.setAttribute('aria-controls','panel-'+name);tabs.append(b);buttons[name]=b;const p=el('div',{className:'editor',id:'panel-'+name});p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);const field=el('textarea',{spellcheck:false,value:config[name]||''});field.setAttribute('aria-label',labels[name]+' editor');p.append(field);editSide.append(p);panels[name]=p;fields[name]=field;b.onclick=()=>select(name);b.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();select(names[e.key==='Home'?0:e.key==='End'?names.length-1:(i+(e.key==='ArrowLeft'?-1:1)+names.length)%names.length],true)}};field.oninput=()=>{status.classList.add('edited');status.textContent='Changes not run'};field.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();execute()}}}
+ body.append(editSide,outSide);host.append(head,body,el('p',{className:'lab-hint'},config.mode==='console'?'This code runs in a time-limited JavaScript worker without DOM or network access. Timers longer than 3 seconds may be stopped.':'This is an isolated local browser preview; external network requests and network form submissions are blocked.'));select(active);
+ function cancel(){if(worker){worker.terminate();worker=null}if(stopTimer){clearTimeout(stopTimer);stopTimer=null}if(workerUrl){URL.revokeObjectURL(workerUrl);workerUrl=null}}
+ function execute(){status.classList.remove('edited');if(config.mode!=='console'){output.srcdoc=pageDocument(fields.html.value,fields.css?.value||'',fields.js?.value||'');status.textContent='Preview updated';return}cancel();const thisRun=++runId;output.textContent='';status.textContent='Running';let lines=0;try{workerUrl=URL.createObjectURL(new Blob([workerSource],{type:'text/javascript'}));worker=new Worker(workerUrl);worker.onmessage=e=>{if(thisRun!==runId)return;if(lines++<100)output.textContent+=String(e.data).slice(0,1500)+'\n';if(lines===100)output.textContent+='[Output limited]\n'};worker.onerror=e=>{if(thisRun===runId){output.textContent+=e.message||'Worker blocked or unsupported';status.textContent='Execution error';cancel()}};worker.postMessage(fields.js.value);stopTimer=setTimeout(()=>{if(thisRun===runId){cancel();if(!output.textContent)output.textContent='No console output.';status.textContent='Run finished'}},3000)}catch(e){output.textContent='Worker unavailable: '+e.message+'\nRun this example in a local JavaScript environment.';status.textContent='Not run';cancel()}}
+ run.onclick=execute;reset.onclick=()=>{for(const n of names)fields[n].value=config[n]||'';execute()};copyBtn.onclick=()=>copy(fields[active].value,copyBtn,fields[active]);window.addEventListener('pagehide',cancel,{once:true});execute();
+}
+if(data){const diagram=$('#diagram');if(diagram)mountDiagram(diagram,data);const lab=$('#lab');if(lab)mountLab(lab,data.lab)}
+
+</script>
+</body>
+</html>

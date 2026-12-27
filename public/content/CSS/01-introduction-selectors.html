@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn CSS introduction, rule syntax, selectors, pseudo-classes and cascade through animated diagrams and executable examples.">
+<title>CSS 01 · Introduction, Syntax & Selectors | MERN Classroom</title>
+<style>
+:root{color-scheme:light;--ink:#192333;--muted:#657287;--paper:#f4f6fa;--white:#fff;--line:#dfe5ee;--nav:#12263b;--teal:#0f8075;--mint:#dcf6ee;--blue:#335ab8;--code:#15263a;--accent:#a8e7cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #45b8a2;outline-offset:3px}a{color:#216b64;overflow-wrap:anywhere}button{border:1px solid var(--line);border-radius:8px;padding:9px 14px;background:white;color:var(--ink);font-weight:650;font-size:14px}button:hover{background:#eaf3f1}button.primary{background:#176c63;color:white;border-color:#176c63}button.active,[aria-pressed=true]{background:var(--mint);border-color:#139181;color:#075e53}button.small{padding:6px 10px;font-size:12px}.main{min-width:0}.section{margin-top:48px;scroll-margin-top:20px}.section h2{font-size:clamp(23px,3vw,32px);line-height:1.24;letter-spacing:-.03em;margin:0 0 14px}.section h3{font-size:19px;line-height:1.4;margin:22px 0 8px}.section p{margin:10px 0}.section-head{display:flex;gap:12px;align-items:center}.lead{color:var(--muted);font-size:17px;max-width:820px}.card,.visual,.lab,.quiz{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0}.card{padding:20px}.visual{padding:18px}.visual-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.visual-top strong{font-size:15px}.controls{display:flex;flex-wrap:wrap;gap:7px}.controls button{font-size:13px;padding:7px 10px}.visual canvas{display:block;width:100%;height:240px;border-radius:9px;background:#f5f8fa}.visual canvas.tall{height:300px}.canvas-note{color:var(--muted);font-size:13px;margin:10px 0 0!important}.grid3,.grid2{display:grid;gap:12px;margin:15px 0}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3 .card,.grid2 .card{margin:0}.card strong{color:#155f60}.card p{font-size:14px;color:#546176;margin-bottom:0}.note{border-left:4px solid #1d8777;padding:12px 16px;background:#eaf7f1;border-radius:0 8px 8px 0;color:#25564f;font-size:14px;margin:16px 0}code{font: .9em ui-monospace,Consolas,monospace;background:#e9eef5;color:#214f75;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{margin:0;overflow:auto;white-space:pre-wrap;line-height:1.6}pre code{padding:0;background:transparent;color:inherit}.static-code{background:var(--code);color:#e5f1fc;border-radius:9px;padding:14px;font-size:13px;margin:12px 0;overflow:auto}.table-wrap{overflow-x:auto;border:1px solid var(--line);background:white;border-radius:12px;margin:18px 0}table{border-collapse:collapse;width:100%;min-width:550px;font-size:14px}td,th{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#eaf0f3;color:#385263;font-size:12px;text-transform:uppercase;letter-spacing:.06em}tr:last-child td{border-bottom:0}.lab-head{padding:15px 17px;background:#f8fafb;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.lab-head strong{font-size:15px}.lab-head small{display:block;color:var(--muted);font-size:12px}.selector-options{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.selector-options button{font:600 13px ui-monospace,Consolas,monospace}.selected-info{padding:12px;border:1px solid #cbdfd8;background:#eff8f5;border-radius:9px;margin:10px 0;font-size:14px}.checks{display:grid;gap:10px}.checks label{background:#f8fafb;border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;gap:10px;align-items:flex-start}.checks input{accent-color:#168578;margin-top:6px;flex:none}.quiz{padding:18px}.quiz fieldset{border:0;padding:0;margin:0 0 18px}.quiz legend{font-weight:700;margin-bottom:8px}.quiz label{display:block;border:1px solid var(--line);border-radius:8px;margin:5px 0;padding:8px 10px;cursor:pointer}.quiz input{accent-color:#176c63;vertical-align:middle;margin-right:8px}.feedback{font-weight:650;font-size:14px;padding:10px 0;min-height:30px}.good{color:#176c63}.bad{color:#9a3b24}
+
+
+body{background:#fff}
+.content{width:100%;max-width:1150px;margin:0 auto;padding:34px clamp(16px,3.4vw,40px) 60px}
+.section{margin-top:42px;padding-top:8px;scroll-margin-top:12px}
+.section+.section{border-top:1px solid var(--line);padding-top:28px}
+.section>p:not(.note){max-width:900px}.section h3{margin-top:24px}
+.card,.visual,.lab,.quiz{box-shadow:0 2px 8px #182f4005}
+.visual{padding:20px}.visual-top{margin-bottom:13px}
+.visual canvas{background:#f5f8fa;height:240px}
+.visual .canvas-note{line-height:1.55}
+.controls button{min-height:34px}
+.lab{--workspace-height:230px}
+.lab-head{padding:13px 17px;background:#fff}
+.lab-head .controls{align-items:center}.lab-head .primary{padding-inline:18px}
+.lab-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.editor-side,.output-side{min-width:0;display:flex;flex-direction:column}
+.editor-side{background:#15263a}
+.editor-tabs{display:flex;gap:4px;background:#213950;padding:4px 8px 0;min-height:43px;align-items:flex-end}
+.editor-tabs button{background:transparent;border:1px solid transparent;color:#b8cddd;border-radius:7px 7px 0 0;padding:9px 13px;min-width:76px;line-height:1.2;font:600 12px ui-monospace,Consolas,monospace}
+.editor-tabs button[aria-selected=true]{background:#15263a;color:#b8f0da;border-top-color:#72cdb4}
+.editor{min-width:0;display:flex;flex:1;flex-direction:column}
+.editor[hidden]{display:none}
+.editor textarea{display:block;width:100%;height:var(--workspace-height);min-height:160px;border:0;background:#15263a;color:#e1edf6;padding:15px 16px;resize:vertical;tab-size:2;font:14px/1.65 ui-monospace,Consolas,monospace}
+.editor textarea:focus-visible{outline:2px solid #72cdb4;outline-offset:-3px}
+.output-side{border-left:1px solid var(--line);background:white}
+.preview-label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:43px;background:#f5f8fa;border-bottom:1px solid var(--line);padding:9px 14px;font-size:12px;font-weight:750;color:#42596b}
+.preview-label .status{font-size:11px;line-height:1.3;font-weight:600;color:#176c63;text-align:right}
+.preview-label .status.edited{color:#996017}
+.lab iframe{display:block;width:100%;height:var(--workspace-height);min-height:160px;border:0;background:#fff;flex:1}
+.lab-hint{font-size:13px;color:var(--muted);padding:11px 16px;border-top:1px solid var(--line);margin:0!important;background:#fbfcfd}
+
+@media(max-width:650px){
+ html{scroll-padding-top:16px}
+ .content{padding:16px 12px 42px}
+ .section{margin-top:27px}.section+.section{padding-top:23px}
+ .grid3,.grid2{grid-template-columns:1fr}.card{padding:15px}.visual{padding:11px}.visual canvas.tall{height:320px}
+ .lab-head{padding:12px}.lab-head .controls{width:100%;gap:6px}.lab-head .controls button{flex:1;padding:8px}
+ .lab-body{grid-template-columns:1fr}.output-side{border-left:0;border-top:1px solid var(--line)}
+ .editor textarea{font-size:13px;min-height:180px}.lab iframe{min-height:180px}
+ .section h2{font-size:23px}.controls button{font-size:12px}.canvas-note{font-size:12px}
+}
+@media(max-width:360px){.lab-head .controls button{font-size:11px}.section h2{font-size:21px}}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.content{padding:20px clamp(14px,2.5vw,28px) 36px}
+.section:first-of-type{margin-top:0;padding-top:0}
+.section+.section{margin-top:32px;padding-top:24px}
+@media(max-width:650px){.content{padding:12px 10px 24px}.section+.section{margin-top:26px;padding-top:22px}}
+</style>
+</head>
+<body>
+<main class="main">
+  <article class="content" aria-label="CSS introduction, syntax and selectors">
+    <section class="section" id="intro">
+        <div class="section-head"><h2>What is CSS?</h2></div>
+        <p class="lead"><strong>CSS (Cascading Style Sheets)</strong> is a stylesheet language that controls the presentation of HTML documents — colors, fonts, spacing, layout, responsive design and visual effects.</p>
+        <p>HTML creates the structure and meaning. CSS selects elements and describes how they look. JavaScript adds behavior. For example, HTML provides a button, CSS gives it a shape and color, and JavaScript can decide what should happen when it is clicked.</p>
+        <div class="visual"><div class="visual-top"><strong>Visual model: one page, three layers</strong><div id="layers" class="controls"><button data-layer="0" aria-pressed="false">HTML only</button><button data-layer="1" aria-pressed="true">+ CSS</button><button data-layer="2" aria-pressed="false">+ JavaScript</button></div></div><canvas id="layersCanvas" aria-label="Animated webpage layers showing HTML structure, CSS styling and JavaScript behavior"></canvas><p class="canvas-note" id="layerNote">CSS adds color, spacing and layout while HTML retains its structure.</p></div>
+        <div class="grid3"><div class="card"><strong>HTML</strong><p>Headings, paragraphs, links and semantic document structure.</p></div><div class="card"><strong>CSS</strong><p>Visual presentation: typography, spacing, colors and responsive layout.</p></div><div class="card"><strong>JavaScript</strong><p>Behavior: events, data updates and interactions.</p></div></div>
+        <div data-lab="intro"></div>
+        <p class="note">Try removing the CSS in the editor and running it again. The HTML remains functional, but its presentation changes.</p>
+      </section>
+
+      <section class="section" id="syntax">
+        <div class="section-head"><h2>CSS rule syntax</h2></div>
+        <p>A CSS rule contains a <strong>selector</strong> and a declaration block. Each declaration contains a property, a colon, a value and usually a semicolon. The selector determines the target elements; the declarations determine the styling to apply.</p>
+        <div class="visual"><div class="visual-top"><strong>Rule anatomy</strong><div class="controls" id="syntaxControls"><button data-token="0" aria-pressed="true">Selector</button><button data-token="1" aria-pressed="false">Property</button><button data-token="2" aria-pressed="false">Value</button><button data-token="3" aria-pressed="false">Declaration</button></div></div><canvas id="syntaxCanvas" aria-label="Animated CSS rule anatomy: h1 selector, color property, purple value and declaration"></canvas><p class="canvas-note" id="syntaxNote">Selector: h1 matches every h1 element.</p></div>
+        <div class="grid2"><div class="card"><strong>Selector: <code>h1</code></strong><p>Which HTML elements should receive this rule?</p></div><div class="card"><strong>Property: <code>color</code></strong><p>Which appearance setting should change?</p></div><div class="card"><strong>Value: <code>purple</code></strong><p>What should the property be set to?</p></div><div class="card"><strong>Declaration: <code>color: purple;</code></strong><p>A complete property-value instruction. Multiple declarations can share the same rule.</p></div></div>
+        <div data-lab="syntax"></div>
+        <p class="note">Try changing <code>purple</code> to <code>tomato</code> and <code>32px</code> to <code>22px</code>. Only the matching heading changes; the paragraph keeps its normal style.</p>
+      </section>
+
+      <section class="section" id="ways">
+        <div class="section-head"><h2>Three ways to add CSS</h2></div>
+        <h3>Inline CSS</h3><p>Write a declaration directly in an element's <code>style</code> attribute. It is quick for a one-off test, but repeating it across many elements makes maintenance harder.</p><div data-lab="inline"></div>
+        <h3>Internal CSS</h3><p>Place rules in a <code>&lt;style&gt;</code> element, usually inside the document's head. The rules apply to matching elements in this document. It is useful in small standalone demos.</p><div data-lab="internal"></div>
+        <h3>External CSS (recommended)</h3><p>Store rules in a separate <code>style.css</code> file and link it from HTML. Multiple pages can reuse the same stylesheet, keeping structure and presentation separate.</p>
+        <div class="static-code"><pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre></div>
+        <div data-lab="external"></div><div class="controls"><button id="downloadExternalHTML">Download index.html</button><button id="downloadExternalCSS">Download style.css</button></div>
+        <p class="note">This self-contained playground injects the CSS into its isolated preview to simulate an external file. Download both files into the same folder to test the real &lt;link&gt; workflow in your browser.</p>
+      </section>
+
+      <section class="section" id="selectors">
+        <div class="section-head"><h2>Core selectors</h2></div>
+        <p>A selector is a pattern that describes which HTML elements a CSS rule applies to. Use element, class and ID selectors for simple targets, and combinators for relationships between elements. Select a pattern below to see the actual matching nodes light up.</p>
+        <div class="table-wrap"><table><thead><tr><th>Selector</th><th>Meaning</th><th>Example rule</th></tr></thead><tbody>
+          <tr><td>Element</td><td>All elements with a given tag name.</td><td><code>p { color: gray; }</code></td></tr>
+          <tr><td>Class</td><td>All elements with that class; reusable.</td><td><code>.card { background: #222; }</code></td></tr>
+          <tr><td>ID</td><td>An ID should uniquely identify one element in a document.</td><td><code>#header { color: white; }</code></td></tr>
+          <tr><td>Universal</td><td>Matches every element in the selector's scope.</td><td><code>* { box-sizing: border-box; }</code></td></tr>
+          <tr><td>Grouping</td><td>Same declaration for any listed selector.</td><td><code>h1, h2, p { font-family: Arial; }</code></td></tr>
+          <tr><td>Descendant</td><td>Matches a paragraph anywhere inside .card.</td><td><code>.card p { color: orange; }</code></td></tr>
+          <tr><td>Child</td><td>Only p elements directly inside .card.</td><td><code>.card &gt; p { color: cyan; }</code></td></tr>
+          <tr><td>Attribute</td><td>Matches inputs with type equal to email.</td><td><code>input[type="email"] { border: 1px solid blue; }</code></td></tr>
+        </tbody></table></div>
+        <div class="visual"><div class="visual-top"><strong>Selector matching: simplified DOM tree</strong></div><div id="selectorOptions" class="selector-options" aria-label="Choose CSS selector"></div><canvas class="tall" id="selectorCanvas" aria-label="DOM tree showing selected elements, including direct and nested paragraphs"></canvas><div class="selected-info" id="selectorInfo" aria-live="polite"></div><p class="canvas-note">Green nodes match the selected CSS pattern; connecting lines show parent-child relationships. The diagram represents the subtree inside body.</p></div>
+        <div data-lab="selector"></div>
+        <p class="note">Try <code>.card p</code> and then <code>.card &gt; p</code> in the editor. The nested paragraph changes only with the descendant selector. Use class selectors for reusable components and reserve IDs for unique identifiers.</p>
+      </section>
+
+      <section class="section" id="pseudo">
+        <div class="section-head"><h2>Pseudo-classes: select by state or position</h2></div>
+        <p>Pseudo-classes start with a colon and match elements only when a condition is true. They can describe interaction states, form states, or position in the document. They do not require adding a new HTML class manually.</p>
+        <div class="table-wrap"><table><thead><tr><th>Pseudo-class</th><th>When it matches</th></tr></thead><tbody><tr><td><code>button:hover</code></td><td>Pointer is over the button (on touch devices, hover behavior can vary).</td></tr><tr><td><code>input:focus</code></td><td>Input receives keyboard or pointer focus.</td></tr><tr><td><code>li:first-child</code></td><td>List item is the first child element of its parent.</td></tr><tr><td><code>input:checked</code></td><td>Checkbox or radio is checked.</td></tr><tr><td><code>button:disabled</code></td><td>Button is disabled.</td></tr></tbody></table></div>
+        <div class="visual"><div class="visual-top"><strong>State changes</strong><div class="controls" id="stateControls"><button data-state="0" aria-pressed="true">Normal</button><button data-state="1" aria-pressed="false">Hover</button><button data-state="2" aria-pressed="false">Focus</button><button data-state="3" aria-pressed="false">Checked</button><button data-state="4" aria-pressed="false">Disabled</button></div></div><canvas id="stateCanvas" aria-label="Illustration of CSS pseudo-class states"></canvas><p class="canvas-note" id="stateNote">Normal: base styles apply before any special state matches.</p></div>
+        <div data-lab="pseudo"></div>
+        <p class="note">Hover over the enabled button, focus the email input, check the checkbox, and compare the disabled button. The real browser applies the matching rules instantly — no event listener is needed.</p>
+      </section>
+
+      <section class="section" id="comments">
+        <div class="section-head"><h2>CSS comments</h2></div>
+        <p>CSS uses <code>/* ... */</code> to write comments. Browsers ignore comments while interpreting the stylesheet. Use them to explain why a rule exists, organize larger files, or temporarily disable a declaration while debugging.</p>
+        <div data-lab="comments"></div>
+        <p class="note">Try removing the comment markers around <code>color: teal;</code>, then run. CSS does not use JavaScript's <code>//</code> single-line comment syntax.</p>
+      </section>
+
+      <section class="section" id="cascade">
+        <div class="section-head"><h2>Cascade basics</h2></div>
+        <p>When two declarations set the same property on the same element, the cascade determines which declaration wins. It evaluates origin and importance, cascade layers, specificity, scope proximity where applicable, and then source order. When all higher-priority factors are equal, the later declaration wins.</p>
+        <div class="visual"><div class="visual-top"><strong>Why does this paragraph change color?</strong><div class="controls" id="cascadeControls"><button data-cascade="0" aria-pressed="true">Equal specificity</button><button data-cascade="1" aria-pressed="false">Reverse order</button><button data-cascade="2" aria-pressed="false">Class specificity</button></div></div><canvas id="cascadeCanvas" aria-label="Animated cascade comparing two declarations and the winning paragraph color"></canvas><p class="canvas-note" id="cascadeNote">Both rules have the same specificity and priority, so the later declaration wins.</p></div>
+        <div data-lab="cascade"></div>
+        <div class="note">“Last rule wins” is only correct when the other cascade factors are equal. A class selector is more specific than an element selector in an ordinary same-layer, same-origin comparison. Avoid using <code>!important</code> as a routine fix.</div>
+      </section>
+
+      <section class="section" id="practice">
+        <div class="section-head"><h2>Practice: developer profile card</h2></div>
+        <p>Build a developer card with an external stylesheet. The starter HTML already includes an image, unique heading, about paragraph, skills and contact link. Write the CSS yourself, compare the reference solution, and download a real pair of files to finish in your own editor.</p>
+        <div class="card"><strong>Requirements</strong><div class="checks" id="practiceChecks" style="margin-top:12px"><label><input type="checkbox">Name heading, profile image and about paragraph</label><label><input type="checkbox">Skills list and contact link styled as a button</label><label><input type="checkbox">Reusable .profile-card class and unique #profile-name ID</label><label><input type="checkbox">Button hover/focus effect</label><label><input type="checkbox">At least five selector types; no inline CSS</label></div></div>
+        <div class="controls"><button id="solution" aria-pressed="false">Load reference solution</button><button id="practiceHTML">Download index.html</button><button id="practiceCSS">Download style.css</button></div>
+        <div data-lab="practice"></div>
+        <p class="note">Keep your exported HTML and CSS in the same folder. Open index.html in a browser. The exported HTML links to style.css; the image is embedded so the example works offline.</p>
+      </section>
+
+      <section class="section" id="review">
+        <div class="section-head"><h2>Interview quick revision</h2></div>
+        <div class="card"><p><strong>What is CSS?</strong><br>CSS stands for Cascading Style Sheets. It describes the presentation of HTML content.</p><p><strong>Class vs ID?</strong><br>A class begins with a dot and can be reused. An ID begins with a hash and should identify a unique element.</p><p><strong>Descendant vs child?</strong><br>A space matches descendants at any depth; &gt; matches only direct children.</p><p><strong>Why external CSS?</strong><br>It improves reuse, separation of concerns and maintainability.</p><p><strong>Does the last declaration always win?</strong><br>No. Source order decides only when higher-priority cascade factors are equal.</p></div>
+        <div class="quiz"><h3 style="margin-top:0">Check your understanding</h3><form id="quiz"></form><button id="grade" class="primary">Check answers</button><p id="score" class="feedback" role="status"></p></div>
+      </section>
+      </article>
+</main>
+<script>
+'use strict';
+// All examples are authored as editable HTML and CSS, then rendered in isolated iframes.
+const examples = {
+ intro:{title:'Build a styled element',html:'<h1>Welcome, developer!</h1>\n<p>HTML gives this content structure.</p>\n<button>Start learning</button>',css:'h1 { color: #176c63; }\np { color: #657287; }\nbutton {\n  background: #176c63;\n  color: white;\n  border: 0;\n  padding: 12px 18px;\n  border-radius: 8px;\n}',hint:'Change color, padding or border-radius, then press Run.'},
+ syntax:{title:'Selector, property and value',html:'<h1>Hello CSS</h1>\n<p>This paragraph is not an h1.</p>',css:'h1 {\n  color: purple;\n  font-size: 32px;\n}',hint:'The selector h1 matches the heading, not the paragraph.'},
+ inline:{title:'Inline style',html:'<h1 style="color: red;">Hello</h1>\n<h1>Another heading</h1>',css:'/* Inline styling lives inside HTML. */',hint:'Change the style attribute and run. The other heading is unaffected.'},
+ internal:{title:'Internal stylesheet',html:'<style>\n  h1 { color: blue; }\n</style>\n<h1>Hello</h1>\n<h1>Another heading</h1>',css:'/* The rule above is inside the HTML. */',hint:'Change the internal style tag. Both headings match.'},
+ external:{title:'External stylesheet simulation',html:'<h1>Hello external CSS</h1>\n<p>Keep the HTML and CSS separate.</p>',css:'h1 { color: green; }\np { color: #657287; }',hint:'Edit the style.css panel, then Run. Export for a real separate CSS file.'},
+ selector:{title:'Live selector playground',html:'<main>\n  <h1 id="header">Dashboard</h1>\n  <div class="card">\n    <p>Direct paragraph</p>\n    <section><p>Nested paragraph</p></section>\n  </div>\n  <p>Outside paragraph</p>\n  <input type="email" placeholder="Email">\n</main>',css:'p { color: gray; }',hint:'Select a pattern above or edit the CSS; the browser applies it to matching elements.'},
+ pseudo:{title:'Interactive pseudo-class lab',html:'<button>Hover me</button> <button disabled>Disabled</button>\n<p><input type="email" placeholder="Focus me"></p>\n<label><input type="checkbox"> Select me</label>\n<ul><li>First item</li><li>Second item</li><li>Third item</li></ul>',css:'button:hover {\n  background: black;\n  color: white;\n}\ninput:focus { outline: 2px solid blue; }\nli:first-child { font-weight: bold; }\ninput:checked { accent-color: #168578; }\nbutton:disabled { opacity: .5; cursor: not-allowed; }',hint:'Interact directly with the preview. Try changing the hover color or first-child style.'},
+ comments:{title:'Comment and uncomment a declaration',html:'<h1>CSS comments</h1>\n<p>Browser ignores commented-out rules.</p>',css:'h1 {\n  color: purple;\n  /* color: teal; */\n}\n/* Group related styles here. */',hint:'Uncomment the teal rule and run again.'},
+ cascade:{title:'Cascade playground',html:'<p class="notice">Which color wins?</p>',css:'p { color: red; }\np { color: blue; }',hint:'Compare equal-specificity and higher-specificity cases using the diagram controls.'},
+ practice:{title:'Developer profile card',html:'<article class="profile-card">\n  <img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%23176c63%22/%3E%3Ccircle cx=%2250%22 cy=%2236%22 r=%2218%22 fill=%22%23d4f4e7%22/%3E%3Cpath d=%22M18 88Q50 43 82 88%22 fill=%22%23d4f4e7%22/%3E%3C/svg%3E" alt="Developer avatar">\n  <h1 id="profile-name">Kabeerul Ali</h1>\n  <p>Learning full-stack development.</p>\n  <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>\n  <a class="contact" href="mailto:hello@example.com">Contact</a>\n</article>',css:'/* Your stylesheet starts here. */\n.profile-card {\n  /* Add your styles. */\n}',hint:'Write your own solution, then download both files. Replace the example contact address.'}
+};
+const practiceSolution = '* { box-sizing: border-box; }\nbody { font: 16px system-ui; background: #edf5f1; padding: 24px; }\n.profile-card { max-width: 420px; margin: auto; background: white; border-radius: 18px; padding: 24px; box-shadow: 0 8px 24px #132b4020; }\n#profile-name { margin: 12px 0; color: #176c63; }\n.profile-card > img { width: 72px; border-radius: 50%; }\n.profile-card p { color: #526473; }\n.profile-card ul { padding-left: 20px; }\n.contact { display: inline-block; background: #176c63; color: white; padding: 10px 15px; border-radius: 7px; text-decoration: none; }\n.contact:hover, .contact:focus-visible { background: #123e37; }\nimg[alt] { border: 2px solid #9cdcc8; }';
+const labs = {};
+function make(tag,props={},value=''){const el=document.createElement(tag);Object.assign(el,props);if(value)el.textContent=value;return el}
+function escapeStyle(css){return css.replace(/<\/style/gi,'<\\/style')}
+function previewDocument(html,css){
+  return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src data:; form-action \'none\'; base-uri \'none\'"><style>body{margin:0;padding:18px;font:16px/1.5 system-ui;color:#192333;}img{max-width:100%;}input,button{font:inherit}'+escapeStyle(css)+'</style></head><body>'+html+'</body></html>';
+}
+function renderLab(key){
+  const lab=labs[key];lab.frame.srcdoc=previewDocument(lab.html.value,lab.css.value);
+  lab.status.classList.remove('edited');lab.status.textContent='Preview updated';
+}
+async function copyFile(field,button){try{await navigator.clipboard.writeText(field.value);button.textContent='Copied';setTimeout(()=>button.textContent='Copy file',1400)}catch{field.focus();field.select();button.textContent='Press Ctrl/Cmd+C';setTimeout(()=>button.textContent='Copy file',2400)}}
+function mountLab(el){
+  const key=el.dataset.lab,config=examples[key];
+  const lab=make('div',{className:'lab'}),head=make('div',{className:'lab-head'}),title=make('div'),tools=make('div',{className:'controls'});
+  lab.style.setProperty('--workspace-height',key==='practice'?'440px':key==='selector'||key==='pseudo'?'300px':'230px');
+  title.append(make('strong',{},config.title),make('small',{},'Edit a file and run it (Ctrl/⌘ + Enter).'));
+  const body=make('div',{className:'lab-body'}),editorSide=make('div',{className:'editor-side'}),outputSide=make('div',{className:'output-side'});
+  const tabs=make('div',{className:'editor-tabs'});tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label',config.title+' code files');
+  const fields={},panels={},tabButtons={};let active=key==='inline'||key==='internal'?'html':'css';
+  function selectFile(type,focus=false){
+    active=type;
+    for(const name of ['html','css']){
+      const selected=name===type;panels[name].hidden=!selected;tabButtons[name].setAttribute('aria-selected',String(selected));tabButtons[name].tabIndex=selected?0:-1;
+    }
+    if(focus)tabButtons[type].focus();
+  }
+  for(const type of ['html','css']){
+    const id=key+'-'+type,tab=make('button',{id:id+'-tab',type:'button'},type==='html'?'index.html':'style.css');
+    tab.setAttribute('role','tab');tab.setAttribute('aria-controls',id+'-panel');tabButtons[type]=tab;tabs.append(tab);
+    const wrap=make('div',{className:'editor',id:id+'-panel'});wrap.setAttribute('role','tabpanel');wrap.setAttribute('aria-labelledby',tab.id);
+    const ta=make('textarea',{id,spellcheck:false,value:config[type]});ta.setAttribute('aria-label',config.title+' '+type+' editor');
+    wrap.append(ta);panels[type]=wrap;fields[type]=ta;
+    tab.addEventListener('click',()=>selectFile(type));
+    tab.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();selectFile(e.key==='Home'?'html':e.key==='End'?'css':type==='html'?'css':'html',true)}});
+    ta.addEventListener('input',()=>{status.textContent='Changes not run';status.classList.add('edited')});
+    ta.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();renderLab(key)}});
+  }
+  editorSide.append(tabs,panels.html,panels.css);
+  const run=make('button',{type:'button',className:'primary'},'Run code'),reset=make('button',{type:'button'},'Reset'),copy=make('button',{type:'button'},'Copy file');
+  const hint=make('p',{className:'lab-hint'},config.hint),status=make('span',{className:'status'},'Ready');status.setAttribute('role','status');
+  const outputLabel=make('div',{className:'preview-label'});outputLabel.append(make('span',{},'Live browser output'),status);
+  const frame=make('iframe',{title:config.title+' output'});frame.setAttribute('sandbox','');frame.setAttribute('loading','lazy');
+  outputSide.append(outputLabel,frame);body.append(editorSide,outputSide);
+  tools.append(run,copy,reset);head.append(title,tools);lab.append(head,body,hint);el.append(lab);
+  labs[key]={...fields,frame,status,selectFile};selectFile(active);
+  run.addEventListener('click',()=>renderLab(key));
+  reset.addEventListener('click',()=>{fields.html.value=config.html;fields.css.value=config.css;renderLab(key);if(key==='practice')document.getElementById('solution').setAttribute('aria-pressed','false')});
+  copy.addEventListener('click',()=>copyFile(fields[active],copy));
+  renderLab(key);status.textContent='Ready';
+}
+document.querySelectorAll('[data-lab]').forEach(mountLab);
+function download(name,text){const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const a=make('a',{href:url,download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function externalHTML(body){return '<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>CSS practice</title>\n  <link rel="stylesheet" href="style.css">\n</head>\n<body>\n'+body+'\n</body>\n</html>\n'}
+document.getElementById('downloadExternalHTML').onclick=()=>download('index.html',externalHTML(labs.external.html.value));
+document.getElementById('downloadExternalCSS').onclick=()=>download('style.css',labs.external.css.value);
+document.getElementById('practiceHTML').onclick=()=>download('index.html',externalHTML(labs.practice.html.value));
+document.getElementById('practiceCSS').onclick=()=>download('style.css',labs.practice.css.value);
+document.getElementById('solution').onclick=()=>{labs.practice.css.value=practiceSolution;labs.practice.selectFile('css');renderLab('practice');document.getElementById('solution').setAttribute('aria-pressed','true')};
+
+// Canvas diagrams: high-DPI responsive drawing, keyboard-accessible HTML controls.
+const canvases=[...document.querySelectorAll('canvas')];
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let paused=reduced,clock=0,last=performance.now(),animateUntil=last+2800;
+function beginDiagramMotion(){if(reduced)return;paused=false;clock=0;animateUntil=performance.now()+2800;}
+function canvasContext(id){
+ const c=document.getElementById(id), w=c.clientWidth,h=c.clientHeight,dpr=Math.min(window.devicePixelRatio||1,2);
+ if(w<=0||h<=0)return null;
+ if(c.width!==Math.round(w*dpr)||c.height!==Math.round(h*dpr)){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr)}
+ const ctx=c.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);ctx.fillStyle='#f5f8fa';ctx.fillRect(0,0,w,h);return {ctx,w,h};
+}
+const C={ink:'#1c3347',muted:'#60768a',line:'#bccdd7',teal:'#177e70',green:'#dcf6ee',white:'#ffffff',blue:'#335ab8'};
+function rect(ctx,x,y,w,h,fill,stroke=null,r=9){ctx.beginPath();ctx.roundRect(x,y,Math.max(1,w),Math.max(1,h),r);ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1.5;ctx.stroke()}}
+function txt(ctx,text,x,y,size=14,color=C.ink,weight=600,align='left',mono=false){ctx.font=(weight>=650?'bold ':'normal ')+size+'px '+(mono?'monospace':'sans-serif');ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(text,x,y)}
+function line(ctx,x,y,x2,y2,color=C.line,width=2){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke()}
+function pulse(){return paused?.5:(Math.sin(clock/420)+1)/2}
+function arrow(ctx,x,y,x2,y2,color=C.teal){line(ctx,x,y,x2,y2,color);const a=Math.atan2(y2-y,x2-x);line(ctx,x2,y2,x2-7*Math.cos(a-.5),y2-7*Math.sin(a-.5),color);line(ctx,x2,y2,x2-7*Math.cos(a+.5),y2-7*Math.sin(a+.5),color)}
+let layer=1,token=0,selectorIndex=0,pseudo=0,cascadeIndex=0;
+const layersNotes=['HTML only: headings, content and button use ordinary browser presentation.','CSS adds color, spacing and layout while HTML retains its structure.','JavaScript can add behavior, such as updating a counter when a button is clicked.'];
+function drawLayers(){const a=canvasContext('layersCanvas');if(!a)return;const{ctx,w,h}=a;const pad=14, bw=Math.min(400,w-28), bx=(w-bw)/2, top=24, bh=h-46;
+ rect(ctx,bx,top,bw,bh,C.white,C.line,12);rect(ctx,bx+1,top+1,bw-2,25,'#dfe9ee',null,10);for(let i=0;i<3;i++){ctx.beginPath();ctx.arc(bx+13+i*12,top+13,3,0,Math.PI*2);ctx.fillStyle=['#d58f78','#cfbb78','#79bfa5'][i];ctx.fill()}
+ const inset=layer?20:13, sx=bx+inset, sy=top+43;
+ if(layer){rect(ctx,sx,sy,bw-inset*2,Math.min(140,bh-54),'#e9f6f0',null,10)}
+ txt(ctx,'Welcome, developer!',sx+(layer?12:0),sy+22,Math.min(w<350?15:20,20),layer?C.teal:C.ink,750);
+ txt(ctx,'Learn web development',sx+(layer?12:0),sy+47,13,C.muted,500);
+ rect(ctx,sx+(layer?12:0),sy+64,Math.min(148,bw-inset*2-24),32,layer?C.teal:'#e9edf0',layer?null:C.line,layer?8:3);
+ txt(ctx,layer===2?'Clicks: '+(paused?3:Math.floor(clock/1400)%6):'Start learning',sx+(layer?22:10),sy+80,12,layer?C.white:C.ink,650);
+ if(layer===2){const x=sx+130,y=sy+81;ctx.beginPath();ctx.arc(x,y,8+10*pulse(),0,Math.PI*2);ctx.strokeStyle='rgba(16,128,117,.5)';ctx.stroke()}
+ txt(ctx,['STRUCTURE','STRUCTURE + STYLE','STRUCTURE + STYLE + BEHAVIOR'][layer],w/2,h-11,10,C.muted,750,'center');
+}
+const syntaxNotes=['Selector: h1 matches every h1 element.','Property: color controls foreground text color.','Value: purple specifies the desired color.','Declaration: color: purple; is one complete styling instruction.'];
+function drawSyntax(){const a=canvasContext('syntaxCanvas');if(!a)return;const{ctx,w,h}=a;const size=w<420?16:21, boxW=Math.min(w-24,470),x=(w-boxW)/2,y=20;rect(ctx,x,y,boxW,h-40,'#15263a',null,12);
+ const codeX=x+16, gap=size*.61;const l1='h1 {', l2='  color: purple;',l3='  font-size: 32px;',l4='}';const ys=[y+36,y+74,y+112,y+150];const active=[{x:codeX,y:ys[0],n:2},{x:codeX+2*gap,y:ys[1],n:5},{x:codeX+9*gap,y:ys[1],n:6},{x:codeX+2*gap,y:ys[1],n:14}][token];
+ rect(ctx,active.x-4,active.y-size*.8,active.n*gap+8,size*1.6,'rgba(84,213,167,'+(.15+pulse()*.12)+')','#79dfb9',5);
+ [l1,l2,l3,l4].forEach((l,i)=>txt(ctx,l,codeX,ys[i],size,'#eaf4fa',500,'left',true));
+}
+const selectors=[
+ {s:'p',d:'Element selector: every paragraph in the illustrated subtree.',rule:'p { color: gray; }',match:[2,4,5]},
+ {s:'.card',d:'Class selector: every element with class card.',rule:'.card { background: #222; color: white; padding: 12px; }',match:[1]},
+ {s:'#header',d:'ID selector: the unique element with ID header.',rule:'#header { background: #176c63; color: white; padding: 8px; }',match:[0]},
+ {s:'*',d:'Universal selector: every element in the illustrated subtree.',rule:'* { box-sizing: border-box; outline: 1px dashed #8db6a8; }',match:[0,1,2,3,4,5,6,7]},
+ {s:'h1, h2, p',d:'Grouping: all h1, h2 and p elements; no h2 exists in this subtree.',rule:'h1, h2, p { font-family: Arial, sans-serif; color: #3364aa; }',match:[0,2,4,5]},
+ {s:'.card p',d:'Descendant: both direct and nested paragraphs inside .card; not the outside paragraph.',rule:'.card p { color: orange; font-weight: bold; }',match:[2,4]},
+ {s:'.card > p',d:'Child: only the direct paragraph inside .card; not the nested one.',rule:'.card > p { color: #007d89; font-weight: bold; }',match:[2]},
+ {s:'input[type="email"]',d:'Attribute selector: only the input whose type is email.',rule:'input[type="email"] { border: 2px solid blue; padding: 8px; }',match:[6]}
+];
+function drawSelectors(){
+ const a=canvasContext('selectorCanvas');if(!a)return;const{ctx,w,h}=a;const mobile=w<520,matched=new Set(selectors[selectorIndex].match);
+ // Tree is main > h1, div.card > p, section > p; outside p and email input are siblings.
+ if(mobile){
+  const rows=[{id:7,label:'main',depth:0},{id:0,label:'h1#header',depth:1},{id:1,label:'div.card',depth:1},{id:2,label:'p (direct)',depth:2},{id:3,label:'section',depth:2},{id:4,label:'p (nested)',depth:3},{id:5,label:'p (outside)',depth:1},{id:6,label:'input[type=email]',depth:1}];
+  const rh=Math.min(32,(h-20)/8),start=7;
+  rows.forEach((n,i)=>{const x=12+n.depth*18,y=start+i*rh;if(n.depth)line(ctx,x-12,y+rh/2,x,y+rh/2);const yes=matched.has(n.id);rect(ctx,x,y+3,w-x-12,rh-6,yes?C.green:C.white,yes?C.teal:C.line,5);txt(ctx,n.label,x+8,y+rh/2,12,yes?C.teal:C.ink,yes?800:500)});
+ }else{
+  const nodes=[{id:7,x:.5,y:.12,label:'main'},{id:0,x:.12,y:.38,label:'h1#header'},{id:1,x:.38,y:.38,label:'div.card'},{id:5,x:.64,y:.38,label:'p (outside)'},{id:6,x:.87,y:.38,label:'email input'},{id:2,x:.24,y:.65,label:'p (direct)'},{id:3,x:.49,y:.65,label:'section'},{id:4,x:.49,y:.88,label:'p (nested)'}];
+  const lookup=new Map(nodes.map(n=>[n.id,n]));[[7,0],[7,1],[7,5],[7,6],[1,2],[1,3],[3,4]].forEach(([p,c])=>{const a=lookup.get(p),b=lookup.get(c);line(ctx,a.x*w,a.y*h+17,b.x*w,b.y*h-17,C.line,1.7)});
+  nodes.forEach(n=>{const nw=Math.min(133,w*.22),nh=35,x=n.x*w-nw/2,y=n.y*h-nh/2,yes=matched.has(n.id);if(yes)rect(ctx,x-3-pulse()*2,y-3-pulse()*2,nw+6+pulse()*4,nh+6+pulse()*4,'#b8e6d9',null,9);rect(ctx,x,y,nw,nh,yes?C.green:C.white,yes?C.teal:C.line,7);txt(ctx,n.label,n.x*w,n.y*h,12,yes?C.teal:C.ink,yes?750:500,'center')});
+ }
+}
+const stateNotes=['Normal: base styles apply before any special state matches.','Hover: button:hover matches while the pointer is over the button.','Focus: input:focus matches while the input has focus.','Checked: input:checked matches a selected checkbox or radio.','Disabled: button:disabled matches when the button cannot be activated.'];
+function drawState(){const a=canvasContext('stateCanvas');if(!a)return;const{ctx,w,h}=a;const x=(w-Math.min(w-32,300))/2,bw=Math.min(w-32,300),y=27;
+ rect(ctx,x,y,bw,43,pseudo===1?'#15263a':pseudo===4?'#d9e0e5':'#e7edf3',pseudo===1?'#15263a':C.line,9);txt(ctx,pseudo===4?'Disabled button':'Hover me',w/2,y+22,15,pseudo===1?C.white:pseudo===4?C.muted:C.ink,700,'center');
+ rect(ctx,x,y+59,bw,43,C.white,pseudo===2?C.blue:C.line,8);if(pseudo===2){ctx.strokeStyle='rgba(51,90,184,'+(.4+pulse()*.4)+')';ctx.lineWidth=2;ctx.strokeRect(x-3,y+56,bw+6,49)}txt(ctx,pseudo===2?'Focused input':'Email input',x+12,y+81,14,C.muted,500);
+ rect(ctx,x,y+120,23,23,pseudo===3?C.teal:C.white,pseudo===3?C.teal:C.line,5);if(pseudo===3)txt(ctx,'✓',x+11.5,y+132,16,C.white,800,'center');txt(ctx,'Checkbox',x+34,y+132,14,C.ink,600);
+ txt(ctx,['Normal (base styles)',':hover',':focus',':checked',':disabled'][pseudo],w/2,h-18,13,C.teal,750,'center',true);
+}
+const cascades=[
+ {rules:['p { color: red; }','p { color: blue; }'],winner:1,color:'#2457b9',css:'p { color: red; }\np { color: blue; }',note:'Both rules have the same specificity and priority, so the later declaration wins.'},
+ {rules:['p { color: blue; }','p { color: red; }'],winner:1,color:'#c83232',css:'p { color: blue; }\np { color: red; }',note:'Reversing the source order reverses the winner because both selectors remain equally specific.'},
+ {rules:['.notice { color: red; }','p { color: blue; }'],winner:0,color:'#c83232',css:'.notice { color: red; }\np { color: blue; }',note:'The earlier class selector has higher specificity than p. Under equal origin, importance and layer, it wins.'}
+];
+function drawCascade(){const a=canvasContext('cascadeCanvas');if(!a)return;const{ctx,w,h}=a;const current=cascades[cascadeIndex],bw=Math.min(w-26,440),x=(w-bw)/2;
+ current.rules.forEach((r,i)=>{const y=15+i*51,win=i===current.winner;rect(ctx,x,y,bw,42,win?C.green:C.white,win?C.teal:C.line,8);txt(ctx,r,x+10,y+21,w<400?12:14,C.ink,600,'left',true);txt(ctx,win?'WINS':'LOSES',x+bw-10,y+21,10,win?C.teal:C.muted,800,'right')});
+ arrow(ctx,w/2,113,w/2,135);rect(ctx,x,145,bw,65,C.white,C.line,9);txt(ctx,'Which color wins?',w/2,173,23,current.color,750,'center');txt(ctx,'Computed paragraph color',w/2,196,11,C.muted,500,'center');
+}
+function drawAll(){drawLayers();drawSyntax();drawSelectors();drawState();drawCascade()}
+function controlGroup(id,attr,handler){document.getElementById(id).addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;for(const b of document.getElementById(id).querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===button));handler(Number(button.dataset[attr]));beginDiagramMotion();drawAll()})}
+controlGroup('layers','layer',n=>{layer=n;document.getElementById('layerNote').textContent=layersNotes[n]});
+controlGroup('syntaxControls','token',n=>{token=n;document.getElementById('syntaxNote').textContent=syntaxNotes[n]});
+controlGroup('stateControls','state',n=>{pseudo=n;document.getElementById('stateNote').textContent=stateNotes[n]});
+controlGroup('cascadeControls','cascade',n=>{cascadeIndex=n;document.getElementById('cascadeNote').textContent=cascades[n].note;labs.cascade.css.value=cascades[n].css;labs.cascade.selectFile('css');renderLab('cascade')});
+const selectorOptions=document.getElementById('selectorOptions');selectors.forEach((s,i)=>{const b=make('button',{type:'button'},s.s);b.dataset.selector=i;b.setAttribute('aria-pressed',String(i===0));selectorOptions.append(b)});
+function updateSelector(n){selectorIndex=n;const s=selectors[n];document.getElementById('selectorInfo').textContent=s.d+' Matches: '+s.match.length+' diagram node'+(s.match.length===1?'':'s')+'.';labs.selector.css.value=s.rule;labs.selector.selectFile('css');renderLab('selector')}
+controlGroup('selectorOptions','selector',updateSelector);updateSelector(0);
+if('ResizeObserver' in window){const observer=new ResizeObserver(drawAll);canvases.forEach(c=>observer.observe(c))}else window.addEventListener('resize',drawAll);
+const diagramDrawers={layersCanvas:drawLayers,syntaxCanvas:drawSyntax,selectorCanvas:drawSelectors,stateCanvas:drawState,cascadeCanvas:drawCascade};
+const visibleDiagrams=new Set(canvases.map(c=>c.id));
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){const id=entry.target.id;if(entry.isIntersecting){visibleDiagrams.add(id);diagramDrawers[id]()}else visibleDiagrams.delete(id)}});canvases.forEach(c=>observer.observe(c))}
+let lastPaint=0;function tick(t){if(!paused&&t>=animateUntil){paused=true;for(const id of visibleDiagrams)diagramDrawers[id]()}else if(!paused&&!document.hidden&&visibleDiagrams.size){clock+=Math.min(100,t-last);if(t-lastPaint>=33){for(const id of visibleDiagrams)diagramDrawers[id]();lastPaint=t}}last=t;requestAnimationFrame(tick)}requestAnimationFrame(tick);drawAll();
+
+const questions=[
+ ['What does CSS control?',['HTML meaning','Presentation and styling','Database queries'],1,'CSS describes presentation. HTML supplies structure and meaning.'],
+ ['Which selector matches a paragraph at any depth inside .card?',['.card > p','.card p','#card'],1,'The space is the descendant combinator. > only matches a direct child.'],
+ ['Which selector targets an email input?',['input:email','input.email','input[type="email"]'],2,'Attribute selectors match an attribute and optional value.'],
+ ['How do you write a CSS comment?',['// comment','/* comment */','<!-- comment -->'],1,'CSS uses /* ... */ for comments.'],
+ ['If all cascade factors are equal, which declaration wins?',['First','Later in source order','Longest selector text'],1,'Source order resolves otherwise equal competing declarations.']
+];
+const quiz=document.getElementById('quiz');questions.forEach((q,i)=>{const f=make('fieldset'),lg=make('legend',{},(i+1)+'. '+q[0]);f.append(lg);q[1].forEach((answer,j)=>{const label=make('label'),input=make('input',{type:'radio',name:'q'+i,value:j});label.append(input,document.createTextNode(answer));f.append(label)});const fb=make('div',{className:'feedback'});fb.setAttribute('aria-live','polite');f.append(fb);quiz.append(f)});
+document.getElementById('grade').onclick=()=>{let correct=0,attempted=0;[...quiz.querySelectorAll('fieldset')].forEach((f,i)=>{const selected=f.querySelector('input:checked'),fb=f.querySelector('.feedback');if(!selected){fb.textContent='Choose an answer.';fb.className='feedback bad';return}attempted++;const yes=Number(selected.value)===questions[i][2];correct+=Number(yes);fb.textContent=(yes?'Correct. ':'Not quite. ')+questions[i][3];fb.className='feedback '+(yes?'good':'bad')});document.getElementById('score').textContent=correct+' of '+questions.length+' correct · '+attempted+' attempted.'};
+</script>
+</body>
+</html>
