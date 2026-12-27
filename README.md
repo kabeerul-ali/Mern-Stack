@@ -41,7 +41,7 @@ Selected HTML documents → sandboxed lesson / Q&A / project
 
 The frontend reads the latest branch revision and tracker, then fetches only the selected documents at the same commit SHA. A short-lived catalog and bounded in-memory cache avoid redundant requests; reloading the page requests the current branch revision. No token or HTML is saved in browser storage. Only subject, topic and view selection is persisted. If GitHub is unreachable, the app displays an error with retry controls.
 
-Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions.
+Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions. The iframe layout handshake retries dropped/delayed size messages and does not depend on animation callbacks. If automatic sizing is temporarily unavailable, the loaded lesson remains readable in a scrollable frame with a Fit lesson control.
 
 ## Learning experience
 
@@ -73,13 +73,15 @@ src/
   github-content.js       Direct GitHub requests and memory cache
   content-model.js        Roadmap mapping and path validation
   LessonFrame.jsx         Isolated lesson display
-  lesson-document.js      Height/navigation bridge
+  lesson-document.js      Lesson document preparation
+  lesson-bridge.js        Retryable iframe height/navigation protocol
   navigation.js           Topic selection
   styles.css              Responsive design
 scripts/
   check-content.mjs       Live source check
 tests/
   github-api.test.js      GitHub client tests
+  lesson-bridge.test.js   Dropped-message and resize regression tests
   navigation.test.js      Topic navigation tests
 ```
 
