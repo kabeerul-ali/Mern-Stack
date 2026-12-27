@@ -15,27 +15,31 @@ A step-by-step learning repository covering HTML, CSS, JavaScript, React, Node.j
 
 1. Read [the complete roadmap](./ROADMAP.md).
 2. Check [completed topics](./ROADMAP-COMPLETED.md).
-3. Current subject: [CSS](./CSS/README.md).
+3. Open the [full interactive syllabus and content tracker](./ROADMAP-CONTENT-TRACKER.html) (226 roadmap topics).
+4. Open [the HTML learning index](./README.html).
 
 ## Repository structure
 
 ```text
 Mern-Stack/
 ├── README.md
+├── README.html
 ├── ROADMAP.md
 ├── ROADMAP-COMPLETED.md
+├── ROADMAP-CONTENT-TRACKER.html
 ├── HTML/
-    ├── README.md
-    └── qa/
-        └── README.md
-└── CSS/
-    ├── README.md
-    ├── 01-introduction-selectors.md
-    └── qa/
-        └── 01-introduction-selectors.md
+│   ├── README.html
+│   └── qa/
+│       └── README.html
+├── CSS/
+│   ├── README.html
+│   ├── 01-introduction-selectors.html
+│   └── qa/
+│       └── 01-introduction-selectors.html
+└── ... (other subject folders)
 ```
 
-More subject folders will be created when we begin those subjects. This keeps the repository organised and avoids creating empty folders for subjects we have not started.
+Subject notes, interview Q&A and subject indexes use HTML as the canonical learning format. Duplicate Markdown copies have been removed. The original roadmap and learner-completion files remain Markdown, and the CSS project README linked from the roadmap is retained. Content availability is tracked separately from learner completion.
 
 ## Language
 
