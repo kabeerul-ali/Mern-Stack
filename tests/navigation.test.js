@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { makeCatalog } from '../server/content-model.mjs';
+import { makeCatalog } from '../src/content-model.js';
 import { tracker, revision } from './fixtures/mock-tracker.js';
 import { defaultSelection, resolveSelection, parseHash, toHash, subjectSelection, stepSelection, selectionForPath } from '../src/navigation.js';
 const catalog = makeCatalog(tracker,revision);

@@ -1,5 +1,9 @@
-import { makeCatalog, contentPaths, safePath } from './content-model.mjs';
-import { githubSource } from './config.mjs';
+import { makeCatalog, contentPaths, safePath } from './content-model.js';
+const githubSource = Object.freeze({
+  owner: 'kabeerul-ali',
+  repo: 'Mern-Stack',
+  branch: 'clear-clean-explain',
+});
 
 export class ContentError extends Error {
   constructor(status, message, retryAfter) {
@@ -28,12 +32,11 @@ export function createGitHubContent({ token = '', fetchImpl = globalThis.fetch, 
     const headers = {
       Accept: accept,
       'X-GitHub-Api-Version': '2022-11-28',
-      'User-Agent': 'MERN-Stack-by-Kabeerul',
       ...(auth ? { Authorization: 'Bearer ' + auth } : {}),
     };
     let response;
     try {
-      response = await fetchImpl(url, { headers, redirect: 'error', signal: AbortSignal.timeout(20_000) });
+      response = await fetchImpl(url, { headers, mode: 'cors', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(20_000) });
     } catch (error) {
       throw new ContentError(error?.name === 'TimeoutError' ? 504 : 502, 'Could not connect to GitHub. Check your connection and try again.');
     }
@@ -43,7 +46,7 @@ export function createGitHubContent({ token = '', fetchImpl = globalThis.fetch, 
         const retry = Number(response.headers.get('retry-after')) || Math.max(1, Number(response.headers.get('x-ratelimit-reset')) - Math.floor(now()/1000)) || 60;
         throw new ContentError(429, 'GitHub API rate limit reached. Wait before retrying; configure a GitHub token for authenticated access.', Math.min(3600, Math.ceil(retry)));
       }
-      if (response.status === 401 || response.status === 403) throw new ContentError(502, 'GitHub access was denied. Check the server GITHUB_TOKEN and repository Contents read permission.');
+      if (response.status === 401 || response.status === 403) throw new ContentError(502, 'GitHub access was denied. Check VITE_GITHUB_TOKEN in .env.local and repository Contents read permission.');
       if (response.status === 404) throw new ContentError(502, 'GitHub source content was not found. Check repository access and the content branch.');
       throw new ContentError(502, 'GitHub returned an upstream error. Please try again.');
     }
@@ -51,7 +54,8 @@ export function createGitHubContent({ token = '', fetchImpl = globalThis.fetch, 
     if (size > MAX_BYTES) throw new ContentError(502, 'GitHub source document exceeds the size limit.');
     const reader = response.body?.getReader();
     if (!reader) throw new ContentError(502, 'GitHub returned an empty response.');
-    const chunks = [];
+    const decoder = new TextDecoder();
+    let text = '';
     let bytes = 0;
     try {
       while (true) {
@@ -62,13 +66,13 @@ export function createGitHubContent({ token = '', fetchImpl = globalThis.fetch, 
           await reader.cancel();
           throw new ContentError(502, 'GitHub source document exceeds the size limit.');
         }
-        chunks.push(Buffer.from(value));
+        text += decoder.decode(value, { stream: true });
       }
     } catch (error) {
       if (error instanceof ContentError) throw error;
       throw new ContentError(502, 'GitHub response was interrupted. Try again.');
     } finally {reader.releaseLock();}
-    return Buffer.concat(chunks).toString('utf8');
+    return text + decoder.decode();
   }
   async function json(url) {
     const text = await githubGet(url, 'application/vnd.github+json');

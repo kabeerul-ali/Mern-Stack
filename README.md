@@ -1,6 +1,6 @@
 # MERN Stack by Kabeerul
 
-A responsive React + Vite learning platform backed by the live GitHub content API. The canonical lessons are fetched from the `clear-clean-explain` branch of `kabeerul-ali/Mern-Stack`.
+A local **React + Vite frontend only** learning platform. Subjects, topics, HTML lessons, interview Q&A and project guides load directly from the GitHub REST API for the `clear-clean-explain` branch of `kabeerul-ali/Mern-Stack`.
 
 ## Run locally
 
@@ -10,82 +10,76 @@ Use Node.js 22 LTS or newer (or Node 20.19+).
 git clone -b mern-stack-platform --single-branch https://github.com/kabeerul-ali/Mern-Stack.git
 cd Mern-Stack
 npm ci
-Copy-Item .env.example .env
-notepad .env
+Copy-Item .env.example .env.local
+notepad .env.local
 npm run dev
 ```
 
-Open http://localhost:5173 (or the port Vite prints). The React app and API run together; no separate dev server or database is needed.
+Open http://localhost:5173 (or the port Vite prints). There is no Express, Node API server, database, or local content snapshot.
 
-## GitHub token
+## GitHub token (optional, local usage only)
 
-Create a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) with access to the Mern-Stack repository and **Contents: Read-only** permission. Put it in your local `.env`:
+The source repository is public, so the app works without a token under GitHub's unauthenticated API rate limit. To authenticate requests, create a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) restricted to **Mern-Stack**, with **Contents: Read-only** permission.
+
+In your local `.env.local`:
 
 ```dotenv
-GITHUB_TOKEN=your_personal_access_token
-PORT=4173
+VITE_GITHUB_TOKEN=your_personal_access_token
 ```
 
-Do not share the token, commit `.env`, or prefix the token variable with `VITE_`. The server uses the token in its Authorization header; browser responses do not include it. Because the content repository is public, an empty token also works in unauthenticated mode, but with lower API rate limits. No secret is included in this repository.
+Restart Vite after changing the file. **VITE_ environment variables are visible to browser code and compiled builds.** The token is not a server-side secret. Do not expose the local dev server to other devices, share a token-bearing bundle, deploy it publicly, or commit/share the token. `.env.local` is Git-ignored. For a public deployment, leave the token blank (public API mode) or use a server-side proxy.
 
-## Live content architecture
+## Direct GitHub data
 
 ```text
-React UI
-   ↓ same-origin /api/catalog and /api/lesson
-Node.js API (server-side token, fixed repository allowlist)
-   ↓ GitHub REST API
-clear-clean-explain branch
-   ├── ROADMAP-CONTENT-TRACKER.json
-   └── HTML lessons / interview Q&A / project guides
+React + Vite frontend
+  ↓ direct GitHub REST API (optional read-only token)
+  ↓ clear-clean-explain branch commit SHA
+ROADMAP-CONTENT-TRACKER.json → subjects/topics
+Selected HTML documents → sandboxed lesson / Q&A / project
 ```
 
-The API reads the latest source branch commit and tracker. On selection, it requests only the needed HTML files at that commit SHA. It holds a short-lived catalog and bounded HTML cache in server memory to avoid excess API calls. No local lesson snapshot or bundled catalog is used. Source updates become visible on reload after the catalog cache expires (up to 60 seconds). If GitHub is unreachable, the app shows a retryable error rather than serving an outdated local copy.
+The frontend reads the latest branch revision and tracker, then fetches only the selected documents at the same commit SHA. A short-lived catalog and bounded in-memory cache avoid redundant requests; reloading the page requests the current branch revision. No token or HTML is saved in browser storage. Only subject, topic and view selection is persisted. If GitHub is unreachable, the app displays an error with retry controls.
 
-The API checks requested paths against the loaded tracker. Returned HTML is served as text and rendered in an isolated, sandboxed iframe with its original CSP, Canvas animations and browser code labs.
+Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions.
 
 ## Learning experience
 
-- All roadmap subjects and their topics appear in roadmap order, using friendly names rather than filenames.
-- The first visit begins at the first Web Foundations topic. Selecting a new subject opens its first topic.
-- The selected subject, topic and content view restore via URL hash and browser storage.
-- Previous/Next controls appear after the lesson and are disabled at the first/last topic of a subject.
-- Interview Q&A and the phase project guide remain available within their own views.
-- The top navigation stays sticky, the desktop sidebar fixed, and mobile topics open in a drawer.
+- Sticky, horizontally scrollable subject navigation.
+- Fixed desktop topic sidebar; responsive mobile drawer.
+- Topic names and learning content, not raw Markdown/HTML filenames.
+- Previous/Next buttons at the end of content, disabled at subject boundaries.
+- Interview Q&A and phase project guides.
+- URL hash and browser storage restore subject, topic and view.
 
-## Production
+## Checks
 
 ```bash
 npm test
 npm run check:content
 npm run build
-npm start
+npm run preview
 ```
 
-Open http://localhost:4173, or set `PORT` on your host. Deploy to a Node.js-capable host with `GITHUB_TOKEN` configured as a server environment variable. Unlike a static-only deployment, a running backend is required to keep the token private.
-
-`npm run check:content` checks the real GitHub catalog and loads a sample lesson; it uses the configured token if present. `npm test` uses mocked GitHub responses and tests routing, authentication headers, cache, and input validation, without consuming GitHub quota.
+`npm run check:content` uses the same GitHub client to verify the live source catalog and a sample HTML lesson. Unit tests mock GitHub responses and verify routing, authorization, cache, validation and errors without consuming GitHub quota.
 
 ## Project structure
 
 ```text
 src/
   App.jsx                 Learning layout and live catalog
-  api.js                  Same-origin frontend requests
-  LessonFrame.jsx         Sandbox lesson renderer
+  api.js                  Frontend GitHub client entry
+  github-content.js       Direct GitHub requests and memory cache
+  content-model.js        Roadmap mapping and path validation
+  LessonFrame.jsx         Isolated lesson display
   lesson-document.js      Height/navigation bridge
-  navigation.js           Topic routing
-server/
-  github-content.mjs      GitHub API requests, validation and cache
-  content-model.mjs       Roadmap mapping
-  api.mjs                 HTTP API endpoints
-  index.mjs               Production server
-  config.mjs              Server-only environment and source repository
+  navigation.js           Topic selection
+  styles.css              Responsive design
 scripts/
   check-content.mjs       Live source check
 tests/
-  github-api.test.js      API tests
+  github-api.test.js      GitHub client tests
   navigation.test.js      Topic navigation tests
 ```
 
-Content availability does not mean learner mastery or proof that phase projects have been built/deployed. Server/database examples still require the environment described in each lesson.
+Content availability does not imply learner mastery, executed backend/database examples, or completed phase projects.
