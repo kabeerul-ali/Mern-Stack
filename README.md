@@ -36,12 +36,14 @@ React + Vite frontend
   ↓ direct GitHub REST API (optional read-only token)
   ↓ main branch commit SHA
 ROADMAP-CONTENT-TRACKER.json → subjects/topics
-Selected HTML documents → sandboxed lesson / Q&A / project
+Selected HTML documents → native phone/tablet reader or sandboxed desktop lesson
 ```
 
 The frontend reads the latest branch revision and tracker, then fetches only the selected documents at the same commit SHA. A short-lived catalog and bounded in-memory cache avoid redundant requests; reloading the page requests the current branch revision. No token or HTML is saved in browser storage. Only subject, topic and view selection is persisted. If GitHub is unreachable, the app displays an error with retry controls.
 
-Existing Canvas diagrams and code labs remain isolated in sandboxed iframes, with the original lesson security restrictions. The iframe layout handshake retries dropped/delayed size messages and does not depend on animation callbacks. The parent sends the available content width on load, resize, and phone rotation, so mobile lesson styles do not depend solely on the iframe viewport. If automatic sizing is temporarily unavailable, the loaded lesson uses a viewport-height scrollable frame and automatically retries; a Fit lesson control is also available.
+On phones and tablets (up to 1023px), the main reading content is native, full-width DOM inside a Shadow DOM, not an iframe. The reader uses a strict tag/attribute allow-list and local styles: no repository scripts, remote styles, inline handlers, or active elements execute in the app. Paragraphs, code blocks, tables, Q&A, and practice content scroll with the main page. Canvas diagrams and editable code labs retain independent sandboxed frames in their original positions. The handcrafted CSS introduction exposes its section-specific interactive exercises on demand, keeping its explanatory text native. Desktop keeps the original sandboxed full-lesson view.
+
+The iframe layout handshake automatically retries delayed reports. The frame uses its measured container width and updates on phone rotation and desktop layout changes. If an interactive frame cannot automatically fit, its own scrollable fallback remains available; it cannot shrink the main reading content.
 
 ## Learning experience
 
@@ -75,6 +77,10 @@ src/
   LessonFrame.jsx         Isolated lesson display
   lesson-document.js      Lesson document preparation
   lesson-bridge.js        Retryable iframe height/navigation protocol
+  NativeLesson.jsx        Full-width native phone reader and sandbox widget portals
+  native-lesson.js        Static content allow-list and widget extraction
+  native-lesson.css       Scoped native lesson styles
+  SandboxedLesson.jsx     Dimension-controlled isolated document
   navigation.js           Topic selection
   styles.css              Responsive design
 scripts/

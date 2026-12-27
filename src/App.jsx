@@ -200,7 +200,7 @@ function LearningApp({catalog}){
   }
   async function onCopy(text){
     try { await navigator.clipboard.writeText(text); notification('Code copied'); }
-    catch { notification('Select the code and press Ctrl/Cmd+C.'); }
+    catch { notification('Select the code and use Copy.'); }
   }
   return <>
     <a className="skip-link" href="#main-content" onClick={e=>{e.preventDefault();heading.current?.focus();}}>Skip to lesson</a>

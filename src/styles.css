@@ -89,10 +89,8 @@ button:disabled:focus-visible{outline:none}
 .lesson-documents{width:100%;min-width:0;max-width:100%}
 .lesson-frame-wrap{position:relative;width:100%;min-width:0;max-width:100%;contain:inline-size}
 .lesson-frame-wrap+.lesson-frame-wrap{border-top:1px solid var(--border);margin-top:12px;padding-top:14px}
-/* Avoid WebKit's intrinsic-width expansion on sandboxed frames containing
-   long code, tables, or nested previews. Only the frame's container determines
-   its width; the bridge owns its height. */
-.lesson-frame{border:0;display:block;width:1px;min-width:100%;max-width:100%;height:clamp(400px,72vh,800px);height:clamp(400px,72dvh,800px);background:white}
+/* Sandbox frames use their measured parent width, without the old 1px/min-width trick. */
+.lesson-frame{border:0;display:block;width:100%;min-width:0;max-width:100%;height:clamp(400px,72vh,800px);height:clamp(400px,72dvh,800px);background:white}
 .lesson-frame-wrap[data-layout=fallback] .lesson-frame{height:max(300px,calc(100vh - var(--top-height) - 16px));height:max(300px,calc(100dvh - var(--top-height) - 16px))}
 .lesson-loading{min-height:280px;display:flex;justify-content:center;align-items:center;gap:9px;color:var(--muted);font-size:14px}
 .lesson-frame-wrap:has(.lesson-frame) .lesson-loading{position:absolute;top:0;left:0;right:0}
@@ -211,3 +209,6 @@ button:disabled:focus-visible{outline:none}
 
 .lesson-layout-notice{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:12px 0;padding:12px 14px;border:1px solid var(--border);background:var(--surface);color:var(--muted);border-radius:9px;font-size:13px}
 .lesson-layout-notice button{min-height:40px;padding:8px 12px;border:1px solid #cbe0d7;border-radius:8px;background:#fff;color:var(--accent);font-size:13px;font-weight:650}
+
+.native-lesson-wrap,.native-lesson-host{display:block;width:100%;min-width:0;max-width:100%;margin:0}
+.native-lesson-wrap+.native-lesson-wrap{border-top:1px solid var(--border);margin-top:12px;padding-top:14px}
